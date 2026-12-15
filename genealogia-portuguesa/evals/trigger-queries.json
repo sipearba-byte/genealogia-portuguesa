@@ -14,7 +14,9 @@
     "pesquisa deu zero resultados para o apelido do meu avô, quer dizer que não existe?",
     "my great-grandfather was baptised in Madeira in 1890, where do I find the record?",
     "o meu bisavô foi preso pela PIDE na Madeira? onde se vê isso?",
-    "será que os meus antepassados madeirenses trabalharam nas levadas ou morreram a fazê-las?"
+    "será que os meus antepassados madeirenses trabalharam nas levadas ou morreram a fazê-las?",
+    "posso usar a Travessa do ABM para achar os irmãos de um antepassado do Estreito?",
+    "escreve-me a história de vida de um antepassado a partir do assento do batismo, sem inventar"
   ],
   "should_not_trigger": [
     "escreve uma função em Python que calcule a idade a partir da data de nascimento",

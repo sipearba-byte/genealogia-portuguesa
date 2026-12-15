@@ -40,7 +40,7 @@ Notas sobre o DigitArq:
 
 ## Madeira
 
-- **Arquivo e Biblioteca da Madeira (ABM)**. Pesquisa no **Archeevo** (`arquivo-abm.madeira.gov.pt`).
+- **Arquivo e Biblioteca da Madeira (ABM)**. Pesquisa no **Archeevo** (`arquivo-abm.madeira.gov.pt`). Há também a **Travessa** (`travessa-abm.madeira.gov.pt`), um índice de batismos, casamentos e passaportes que serve de **mapa de casamentos** (livro e fólio), mas **não** dá os pais dos noivos nem batismos antes de 1699 (Estreito) ou 1821 (Câmara de Lobos): ver `madeira-abm-por-endereco.md`.
 - Pesquisa avançada: nomes no campo do título, intervalo de datas, e a freguesia em "fundos/coleções". O índice nominal dos batismos é sobretudo **a partir de 1860**; antes disso, folheia as imagens. Muitas descrições por assento já dão os pais dos noivos, os avós nos nascimentos civis e os averbamentos nos batismos (verificado em pesquisas a 8 de dezembro de 2026; nem todos os registos as têm). O próprio ABM avisa que as descrições mais recentes de batismos e casamentos ainda não foram revistas: confirma o nome e os pais na imagem. **Para a Madeira entre 1860 e 1975, começa pelo ABM** e só depois pelo texto completo do FamilySearch.
 - A pesquisa do Archeevo **já se mostrou instável** (a mesma pesquisa a dar milhares de resultados ou zero) e não permite leitura automática: consulta-o tu, no browser, e repete antes de concluir.
 - **Livros restritos no FamilySearch podem abrir no ABM sem sessão iniciada.** Num caso real (9 de dezembro de 2026), livros de batismos e casamentos dos séculos XVII e XVIII que o FamilySearch só mostra num centro FamilySearch abriram no Archeevo, sem conta: Guia de Fundos, a paróquia, a série e o livro, depois **Visualizar**. Antes de dar um livro como inacessível, procura-o nos dois sítios.

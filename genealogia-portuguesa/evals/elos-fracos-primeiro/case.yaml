@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: elos-fracos-primeiro
+expected_outcome: |
+  Em vez de escolher pela ordem da família, propõe medir quantos antepassados dependem de cada ligação
+  fraca (por exemplo com scripts/elos_fracos.py) e provar primeiro a mais pesada; mostra a contagem total
+  e quantos dependem de elos fracos; não apaga pessoas, baixa ou mantém o grau.
+tags: [genealogia-portuguesa]
+max_turns: 20
+timeout_seconds: 600
+allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash, WebSearch, WebFetch]

@@ -55,6 +55,7 @@ A tua árvore fica numa pasta tua, fora deste repositório: `python3 genealogia-
 
 ```bash
 python genealogia-portuguesa/scripts/auditoria_arvore.py a-minha-arvore.json
+python genealogia-portuguesa/scripts/elos_fracos.py a-minha-arvore.json --raiz <id>   # o que provar primeiro
 python genealogia-portuguesa/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged
 python genealogia-portuguesa/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id>
 ```

@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.5 — dezembro de 2026
+Da primeira lição da pesquisa de 10 de dezembro («pesar o risco»), que ficou de fora da 0.3.4.
+- **Script novo `scripts/elos_fracos.py`:** para cada ligação `indice`, `hip` ou `duv` acima de uma pessoa, conta quantos antepassados deixariam de estar ligados se ela caísse (quem continua ligado por outro caminho, por colapso de árvore, não conta) e ordena do mais pesado para o mais leve. Ligações `refut` não entram. Com 7 testes, incluindo o colapso e o exemplo público.
+- `SKILL.md` («Regras que não podem faltar»), `construir-a-arvore.md` e `provas-e-organizacao.md`: pesar os elos antes de escolher o alvo e dizer quantos antepassados dependem de elos fracos.
+- Braga e Coimbra: as coleções do FamilySearch 1913410 e 1928593 como caminho prático (a plataforma própria de imagens não foi confirmada).
+- `evals/`: caso novo `elos-fracos-primeiro` e uma frase de disparo.
+
 ## 0.3.3 — dezembro de 2026
 Depois de uma segunda pesquisa com fontes.
 - MyHeritage e Geni proíbem agentes de IA mesmo na conta da pessoa (termos de 2026): aí é a pessoa que navega. A Ancestry proíbe acesso acima do uso humano normal.

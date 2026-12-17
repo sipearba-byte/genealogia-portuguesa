@@ -84,3 +84,13 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Uma pista refutada fica escrita**, com o porquê, para ninguém a repetir.
 - **Conta com o rendimento real:** na leitura à vista de livros dos séculos XVII e XVIII sem texto automático, três horas deram três casais novos. Uma margem difícil lida com zoom alto pode pedir seis ecrãs por imagem. Usa estes números para escolher as pontas.
 - **Diz sempre o número de antepassados diretos** no início de cada atualização: é o que a pessoa quer saber.
+- **Pesa os elos antes de escolher o alvo.** Numa árvore grande, poucos elos fracos seguram muita gente: no caso real, 15 ligações em dúvida seguravam 61% dos antepassados. `python scripts/elos_fracos.py arvore.json --raiz ID` lista cada ligação `indice`, `hip` ou `duv` com o número de antepassados que se perdiam se ela caísse. Prova primeiro as do topo e, a cada atualização, diz o total e quantos dependem de elos fracos.
+- **Regista os negativos:** o livro, o intervalo de anos ou de imagens e a freguesia já lidos sem resultado, para ninguém os repetir.
+- **Procura o índice do próprio livro.** Muitos livros paroquiais têm índice manuscrito no fim. Lê-o antes de varrer o corpo, e confirma depois o assento na imagem.
+- **Ordem por elo:** casamento do casal → batismos dos filhos (o mais velho primeiro) → casamento dos pais, 25 anos (±5) antes → margens do assento → só depois fontes não paroquiais. Ver `madeira-abm-por-endereco.md` para a Madeira.
+- **Para cada irmão que desaparece**, procura passaportes e certidões no estrangeiro: dão pais e pistas.
+- **Ficha de variantes de nome** por pessoa (Manoel/Manuel, Fonseca/Fontes), cada uma com a fonte. A mulher não muda de apelido ao casar; os filhos herdam o do pai ou o da mãe, sem regra fixa.
+- **Rótulos honestos nas notas:** uma nota não pode contradizer o grau (já se viu «Provável» com a nota «Em dúvida»). Separa «Provado pela imagem» de «só índice».
+- **Ramos em espera** (uma árvore de terceiros que talvez seja verdadeira, uma pista forte sem assento) ficam num ficheiro e numa nota, **nunca como pessoas ligadas** e fora da contagem.
+- **Vários leitores ao mesmo tempo:** cada um com um livro, no máximo dois no arquivo e três no FamilySearch. Pede-lhes que confirmem que o zoom devolve imagem (armadilha 51), que anotem só o lido e que deixem o número da imagem e da descrição. Quem coordena confirma antes de mexer na árvore.
+

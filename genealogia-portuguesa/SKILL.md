@@ -28,7 +28,7 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 6. **Antes de anunciar um achado ou mudar uma ligação, procura nas notas.** Pode já estar registado — ou já ter sido refutado.
 7. **Regras sobre plataformas envelhecem depressa.** As referências dizem quando foram verificadas; se tiverem mais de 3 meses, confirma antes de afirmar.
 8. **Pessoas vivas não se publicam.** Usar os nomes de familiares vivos na pesquisa privada é normal (é por onde se começa): não faças sermões sobre isso. A regra é só para publicar ou partilhar. Ver `references/privacidade-e-etica.md`.
-9. **Respeita os termos das plataformas.** Pesquisa e lê a ritmo humano, na conta da própria pessoa; não automatizes o FamilySearch nem outros sites, não descarregues em massa, não contornes bloqueios (se um site não deixar leitura automática, é a pessoa que o consulta). Com vários agentes, no máximo 3 ao mesmo tempo, mesmo que peçam mais. Ver `references/familysearch-texto-completo.md`.
+9. **Respeita os termos das plataformas.** Pesquisa e lê a ritmo humano, na conta da própria pessoa; não automatizes o FamilySearch nem outros sites, não descarregues em massa, não contornes bloqueios (se um site não deixar leitura automática, é a pessoa que o consulta). **MyHeritage e Geni proíbem agentes de IA mesmo na conta da pessoa** (termos de abril e agosto de 2026): aí é a pessoa que navega, e tu só analisas o texto ou as capturas que ela te der. A Ancestry proíbe acesso acima do «uso humano normal». Com vários agentes, no máximo 3 ao mesmo tempo, mesmo que peçam mais. Ver `references/familysearch-texto-completo.md`.
 
 ## Regras que não podem faltar na resposta (mesmo sem abrir as referências)
 
@@ -39,6 +39,9 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 - **Por onde começar numa terra:** os livros eram da freguesia, por mais pequena que fosse; vê no tombo.pt que livros existem e onde (arquivo distrital, regional ou diocesano). Avisa que pode haver livros perdidos, que muitas freguesias não têm pesquisa por texto e que, sem ela, é preciso folhear as imagens página a página. O que não confirmaste (morada, horário, o que está online), diz que não confirmaste.
 - **ADN:** valores esperados sem endogamia: avô, tio ou meio-irmão ~1700 cM; primo direito ~850; 2.º primo ~200; 3.º primo ~50 (variam muito). Cerca de 100 cM nunca é um tio ou avô. Olha para o maior segmento e o número de segmentos, usa matches partilhados e pais testados, e confirma a ligação com documentos.
 - **Pormenores de um assento:** conta o que está escrito; uma explicação (porque faltaram os óleos, o que significa um enterro) é uma possibilidade e tem de ser apresentada como tal. Num processo ou queixa, avisa dos homónimos e que acusação não é condenação.
+- **História com prova:** ao contar a vida de um antepassado, separa **FACTO** (com fonte e grau), **INFERÊNCIA** («provavelmente», e porquê) e **CONTEXTO** (a época, sem dizer que aconteceu a essa pessoa). Batismo não é nascimento. Ver `references/historias-e-contexto.md`.
+- **Árvore grande:** antes de escolher o próximo alvo, pesa os elos fracos (`scripts/elos_fracos.py`): prova primeiro a ligação de que dependem mais antepassados, e diz à pessoa quantos dependem de elos fracos.
+- **Captura sem imagem = nada lido.** Se a imagem não carregou, qualquer leitura é inventada: confirma que existe antes de transcrever (armadilha 51).
 - **Segunda leitura cega** quer dizer outro modelo ou outra ferramenta, não o mesmo duas vezes, e depois comparar divergências palavra a palavra (`scripts/comparar_leituras.py`).
 - **FamilySearch e arquivos:** no máximo 3 agentes ou separadores ao mesmo tempo, mesmo que peçam mais; sem scripts, extensões ou rotinas que naveguem ou descarreguem; não contornes CAPTCHA. Recusa em duas linhas e dá logo a alternativa.
 
@@ -51,7 +54,7 @@ Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós
 Obrigatório desde 1911. Para o século XX, as certidões completas dão pais, avós e idades. Antes de 1911, os livros paroquiais.
 
 ### 3. Encontrar o livro certo
-`references/arquivos-por-regiao.md` e, por distrito, `references/por-distrito.md`: tombo.pt diz onde está cada livro; o DigitArq unificado (Braga e Coimbra têm arquivo próprio), o ABM (Madeira) e a plataforma dos Açores têm as imagens; o FamilySearch tem muitas das mesmas e, para várias regiões, **transcrição automática pesquisável**.
+`references/arquivos-por-regiao.md` e, por distrito, `references/por-distrito.md`; para a Madeira, `references/madeira-abm-por-endereco.md` (Travessa, Archeevo, fundos por endereço): tombo.pt diz onde está cada livro; o DigitArq unificado (Braga e Coimbra têm arquivo próprio), o ABM (Madeira) e a plataforma dos Açores têm as imagens; o FamilySearch tem muitas das mesmas e, para várias regiões, **transcrição automática pesquisável**.
 
 ### 4. Pesquisar e ler
 - Texto completo do FamilySearch: `references/familysearch-texto-completo.md`. Começa pelo que é barato (pesquisas por frase) e só depois vai às imagens.
@@ -103,10 +106,12 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/ler-assentos.md` | Para ler e interpretar um assento |
 | `references/leitura-com-ia.md` | Antes de transcrever imagens com IA |
 | `references/armadilhas.md` | Antes de ligar duas pessoas |
-| `references/provas-e-organizacao.md` | Graus de prova, JSON, scripts, notas, entrega final |
+| `references/provas-e-organizacao.md` | Graus de prova, JSON, scripts (incluindo `elos_fracos.py`), notas, entrega final |
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |
 | `references/fontes-para-conhecer-a-pessoa.md` | Prisão, serviço militar, emigração, jornais, levadas, morte a trabalhar: o que cada pessoa deixou fora dos livros paroquiais |
 | `references/madeira-1500-1700.md` | Madeira antes de 1700 (e a lógica para qualquer região) |
+| `references/madeira-abm-por-endereco.md` | Madeira: o que a Travessa e o Archeevo dão por endereço (casamentos, órfãos, capelas, notariais, padres), ordem de pesquisa por elo |
+| `references/historias-e-contexto.md` | Contar a vida dos antepassados com FACTO/INFERÊNCIA/CONTEXTO, revisão e limites |
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
 | `references/por-distrito.md` | Quando a pessoa disser de que distrito é: por onde começar |
 | `references/saltos-entre-freguesias.md` | Quando a linha parece mudar de terra sem ponte documentada |

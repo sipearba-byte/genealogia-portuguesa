@@ -1,5 +1,31 @@
 # Alterações
 
+## 0.3.5 — dezembro de 2026
+Da primeira lição da pesquisa de 10 de dezembro («pesar o risco»), que ficou de fora da 0.3.4.
+- **Script novo `scripts/elos_fracos.py`:** para cada ligação `indice`, `hip` ou `duv` acima de uma pessoa, conta quantos antepassados deixariam de estar ligados se ela caísse (quem continua ligado por outro caminho, por colapso de árvore, não conta) e ordena do mais pesado para o mais leve. Ligações `refut` não entram. Com 7 testes, incluindo o colapso e o exemplo público.
+- `SKILL.md` («Regras que não podem faltar»), `construir-a-arvore.md` e `provas-e-organizacao.md`: pesar os elos antes de escolher o alvo e dizer quantos antepassados dependem de elos fracos.
+- Braga e Coimbra: as coleções do FamilySearch 1913410 e 1928593 como caminho prático (a plataforma própria de imagens não foi confirmada).
+- `evals/`: caso novo `elos-fracos-primeiro` e uma frase de disparo.
+
+## 0.3.3 — dezembro de 2026
+Depois de uma segunda pesquisa com fontes.
+- MyHeritage e Geni proíbem agentes de IA mesmo na conta da pessoa (termos de 2026): aí é a pessoa que navega. A Ancestry proíbe acesso acima do uso humano normal.
+- Abreviaturas: mais apelidos, meses (7bro a Xbro), ordinais que não são meses, abreviaturas ambíguas, algarismos que se confundem e numerais romanos, com fonte.
+- Repositório Genealógico Nacional: endereço, cobertura e método.
+- ADN: estado da 23andMe, da Ancestry e da FamilyTreeDNA em 2026; GEDmatch para segmentos e «Are Your Parents Related?».
+- Texto completo do FamilySearch fora do Labs, sem lista pública de coleções; saídas de IA das plataformas são fontes derivadas.
+- `evals/`: caso novo `myheritage-agente-ia`.
+- `privacidade-e-etica.md`: tabela «Agentes de IA e termos de cada plataforma» e o que fazer quando a pessoa pede para ignorar os termos.
+
+## 0.3.4 — dezembro de 2026
+De uma pesquisa de vários dias numa árvore real de mais de 730 antepassados diretos, mais uma ronda de testes por endereço aos arquivos da Madeira. Nenhum dado da família entra na skill.
+- Referência nova `madeira-abm-por-endereco.md`: a Travessa do ABM como **mapa de casamentos** (e o que **não** dá: pais dos noivos e batismos antes de 1699/1821), parâmetros que funcionam (`de`/`ate`, aspas, faceta que mistura freguesias), filtros do Archeevo (`ScopeContent`), prefixos de fundos, cobertura medida dos órfãos por freguesia, capelas com «dados biográficos», notariais (sem índice nominal), padres e dispensas (sem itens em linha), Geneanet por endereço, e a ordem de pesquisa por elo.
+- Referência nova `historias-e-contexto.md`: FACTO / INFERÊNCIA / CONTEXTO, batismo não é nascimento, revisão por segundo leitor, o contexto quase nunca liga à pessoa.
+- `armadilhas.md` (51-57): capturas sem imagem dão leituras inventadas; duplicados que contam duas vezes; hipótese de data desmentida pela idade; nomes de índice trocados; faceta que apanha outra paróquia; lenda da origem algarvia; clérigos, militares e dispensas como fontes extra. O título da secção das armadilhas 47-49 passa a dizer 0.3.1 (dizia 0.3.3 por engano).
+- `construir-a-arvore.md` (secção 7): registar negativos, índice manuscrito no fim do livro, ordem por elo, irmãos emigrados, fichas de variantes de nome, rótulos que não contradizem as notas, ramos em espera, vários leitores em paralelo.
+- `madeira-1500-1700.md` (5-B): origem dos povoadores como tendência e não como prova. `leitura-com-ia.md`: «quando a imagem não aparece». `arquivos-por-regiao.md`: nota sobre a Travessa.
+- `SKILL.md`: duas regras novas na lista «que não podem faltar», linhas novas na tabela de ficheiros; três casos de teste novos em `evals/`.
+
 ## 0.3.2 — dezembro de 2026
 Vindas de uma pesquisa real na Madeira.
 - ABM: as descrições por assento dão muitas vezes os pais; pesquisa avançada por código de referência e título; nomes deformados; itens que mostram folhas vizinhas.

@@ -47,6 +47,7 @@ Your own tree stays in a folder of yours, outside this repository: `python3 gene
 
 ```bash
 python genealogia-portuguesa/scripts/auditoria_arvore.py my-tree.json
+python genealogia-portuguesa/scripts/elos_fracos.py my-tree.json --raiz <id>   # which links to prove first
 python genealogia-portuguesa/scripts/json_para_gedcom.py my-tree.json tree.ged
 python genealogia-portuguesa/scripts/gerar_arvore_html.py my-tree.json tree.html --raiz <id>
 ```

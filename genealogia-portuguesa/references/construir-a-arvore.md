@@ -84,6 +84,7 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Uma pista refutada fica escrita**, com o porquê, para ninguém a repetir.
 - **Conta com o rendimento real:** na leitura à vista de livros dos séculos XVII e XVIII sem texto automático, três horas deram três casais novos. Uma margem difícil lida com zoom alto pode pedir seis ecrãs por imagem. Usa estes números para escolher as pontas.
 - **Diz sempre o número de antepassados diretos** no início de cada atualização: é o que a pessoa quer saber.
+- **Pesa os elos antes de escolher o alvo.** Numa árvore grande, poucos elos fracos seguram muita gente: no caso real, 15 ligações em dúvida seguravam 61% dos antepassados. `python scripts/elos_fracos.py arvore.json --raiz ID` lista cada ligação `indice`, `hip` ou `duv` com o número de antepassados que se perdiam se ela caísse. Prova primeiro as do topo e, a cada atualização, diz o total e quantos dependem de elos fracos.
 - **Regista os negativos:** o livro, o intervalo de anos ou de imagens e a freguesia já lidos sem resultado, para ninguém os repetir.
 - **Procura o índice do próprio livro.** Muitos livros paroquiais têm índice manuscrito no fim. Lê-o antes de varrer o corpo, e confirma depois o assento na imagem.
 - **Ordem por elo:** casamento do casal → batismos dos filhos (o mais velho primeiro) → casamento dos pais, 25 anos (±5) antes → margens do assento → só depois fontes não paroquiais. Ver `madeira-abm-por-endereco.md` para a Madeira.

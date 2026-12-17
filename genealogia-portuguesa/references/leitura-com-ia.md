@@ -38,3 +38,7 @@ Antes de processar um livro inteiro: 10–20 assentos lidos à vista por uma pes
 ## Divulgação
 
 Quando partilhares, diz que a transcrição foi proposta por IA e verificada — ver `privacidade-e-etica.md`.
+
+## Quando a imagem não aparece
+Se a captura diz que a imagem foi removida, está em branco ou o zoom devolve só o fundo, **não há leitura**: qualquer texto que o modelo produza é invenção. Confirma que a imagem existe antes de ler, faz um zoom por imagem e apaga as notas escritas a partir de capturas vazias. Ver armadilha 51.
+

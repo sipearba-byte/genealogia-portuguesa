@@ -1,5 +1,11 @@
 # Alterações
 
+## Por publicar — skill nova `genealogia-europeia`
+- Pasta `genealogia-europeia/`: método comum (assentos lidos à vista, nunca ligar por nomes, 2 assentos = provável) e módulos por país: Portugal, Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia. Cada facto leva (v) verificado ou (c) a confirmar; sem dados de famílias.
+- Scripts `verificar_ligacoes.py` e `conv_calendario.py`, com 12 testes.
+- Referências comuns: calendários e vocabulário, privacidade (RGPD) e termos de serviço, workshop de 45 minutos para grupos internacionais.
+- A `genealogia-portuguesa` não mudou.
+
 ## 0.3.5 — dezembro de 2026
 Da primeira lição da pesquisa de 10 de dezembro («pesar o risco»), que ficou de fora da 0.3.4.
 - **Script novo `scripts/elos_fracos.py`:** para cada ligação `indice`, `hip` ou `duv` acima de uma pessoa, conta quantos antepassados deixariam de estar ligados se ela caísse (quem continua ligado por outro caminho, por colapso de árvore, não conta) e ordena do mais pesado para o mais leve. Ligações `refut` não entram. Com 7 testes, incluindo o colapso e o exemplo público.

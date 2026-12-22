@@ -1,0 +1,19 @@
+{
+  "should_trigger": [
+    "Um colega polaco quer saber de onde vinha a família dele. Por onde começamos?",
+    "Tenho um assento de batismo em latim da Galícia, como o leio?",
+    "Where do I find Italian civil records before 1866?",
+    "Quero ensinar genealogia a participantes de um Erasmus de vários países.",
+    "A família do meu avô era da Turquia otomana, que registos existem?",
+    "Encontrei dois homens com o mesmo nome em Espanha, posso ligá-los à mesma família?",
+    "Preciso de converter uma data juliana de 1700 para gregoriana."
+  ],
+  "should_not_trigger": [
+    "Procuro o batismo do meu bisavô em Câmara de Lobos (Madeira).",
+    "Que lendas e jogos tradicionais tem a minha terra?",
+    "Escreve um script Python para ler um CSV.",
+    "Pede-me a certidão de nascimento atual do cartão de cidadão.",
+    "Quem foi a rainha Vitória e quais os seus antepassados reais?"
+  ],
+  "nota": "Para Portugal em profundidade, usa genealogia-portuguesa; este módulo só orienta."
+}

@@ -21,6 +21,10 @@ Ao fim de várias semanas, com a ajuda do Claude, a árvore já tinha mais de 70
 - Inclui scripts em Python, sem dependências: auditoria da árvore, exportação para GEDCOM e uma árvore interativa em HTML, que mostra os antepassados de cima para baixo (tu no topo, depois os pais, os avós…), com clique em cada pessoa para ver os detalhes.
 - Ajuda a contar o que se descobriu: curiosidades, progresso por geração e a história da família em capítulos.
 
+## E fora de Portugal?
+
+A pasta [`genealogia-europeia/`](genealogia-europeia/) é uma skill irmã, com o mesmo método de prova e módulos curtos para Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia.
+
 ## Instalar
 
 - **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portuguesa` e depois `/plugin install genealogia-portuguesa@genealogia-portuguesa`. Para atualizar: `/plugin marketplace update`.

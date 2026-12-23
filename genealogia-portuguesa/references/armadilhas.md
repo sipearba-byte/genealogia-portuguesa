@@ -102,3 +102,16 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 55. **A faceta de uma paróquia pode apanhar outra com o nome contido.** «Câmara de Lobos» apanha o «Estreito de Câmara de Lobos»: confirma a paróquia em cada resultado antes de contar o registo.
 56. **Genealogias publicadas e árvores online repetem lendas.** «Veio do Algarve» é uma frase de um cronista, não uma estatística: nos estudos de povoamento da Madeira os povoadores documentados vêm sobretudo do norte (cerca de 64% contra 25% do Algarve, num estudo) e a origem concreta de cada família ainda tem de se provar. Serve de ponto de partida, nunca de prova.
 57. **Um clérigo, um militar de patente, um escrivão ou um casamento entre parentes na família abre outras fontes** (habilitação *de genere*, dispensa, Santo Ofício, capelas). Procura-as: ver `madeira-abm-por-endereco.md` para o que existe em linha na Madeira e o que só existe em sala de leitura.
+
+## Acrescentado na versão 0.3.6 (de uma árvore real, ronda de provar hipóteses)
+
+58. **Contar hipóteses como pessoas firmes.** Ligações só por nomes, freguesia e datas inflacionam a contagem. Separa firmes de hipóteses e não anuncies metas sem assentos lidos. Ver `hipoteses-e-pontos-fracos.md`.
+59. **Padrinhos com os nomes dos pais não são prova.** Com nomes comuns é coincidência; só vale o parentesco escrito.
+60. **Ler dentro do ramo não solta o ramo.** O ganho está no ponto fraco: calcula o ganho conjunto e lê primeiro o nó que desbloqueia mais pessoas.
+61. **«O casamento não existe» pode ser uma imagem mal lida.** O assento pode estar na metade esquerda de uma imagem de duas páginas, ou no topo da seguinte; a tinta do verso vaza e engana. Lê as duas metades e a página seguinte, e faz uma segunda leitura cega antes de Provado.
+62. **Uma letra trocada muda a pessoa.** Barbora/Barbosa, José/João, Paio/Pico, Ferreira/Pereira: reconfirma a leitura que decide a identidade.
+63. **Pais que aparecem como avós = geração a mais.** Audita; normalmente é a mesma pessoa duplicada. Funde só com duas provas.
+64. **Scripts de lote que cortam as linhas `CONT` das notas.** Compara as notas antes e depois de cada script e faz backup.
+65. **Um óbito já lido costuma resolver sem abrir livro nenhum.** Procura primeiro nas fichas e notas (óbito de 1860 em diante dá pais e cônjuge).
+66. **Dispensa de grau ≠ prova de identidade.** Só serve se o grau bater com o parentesco calculado na árvore, e pode ser afinidade; precisa de um segundo indício.
+

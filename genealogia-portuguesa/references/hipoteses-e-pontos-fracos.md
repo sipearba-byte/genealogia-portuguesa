@@ -59,3 +59,34 @@ No máximo duas sessões de leitura no ABM em simultâneo, com pausas (cerca de 
 ## 8. Privacidade
 
 Estas lições valem sem nomes. Num artefacto ou num ficheiro partilhável, não publiques vivos nem os nomes dos familiares próximos, e mantém privado o conteúdo da árvore da pessoa.
+
+## 9. Rótulos, auditoria e contagem (segunda ronda)
+
+- **Define os rótulos uma vez e escreve a definição no ficheiro.** Uma proposta que funcionou: Provado = três assentos vistos, ou dois com prova direta; Provável = dois; Em dúvida = um. Índice e catálogo não contam como assento visto. Um campo «imagem vista: sim / não / por confirmar» em cada ligação evita rótulos genéricos («Provado» sem dizer se foi imagem ou índice).
+- **Conta por travessia, não por etiqueta.** A contagem a partir da pessoa que pára nas hipóteses não é o número de fichas com rótulo firme (há fichas firmes atrás de uma hipótese). Diz sempre qual das duas é.
+- **Audita a árvore de tempos a tempos** (só leitura): ciclos, datas impossíveis, «Provável» sem imagem, notas antigas que ficaram, duplicados. Uma auditoria pode e deve **baixar** a contagem.
+- **Casamento ligado só por nomes com mais de 40 anos até ao casamento do filho** fica em Hipótese.
+- **Pai ou avô novo pede segunda leitura cega** antes de entrar. Uma ligação entre freguesias aceite e anulada no mesmo dia: num assento lia-se um apelido e no outro um parecido.
+- Quando uma hipótese passa a firme, procura logo **duplicados** e **pais já lidos** em notas de outras fichas.
+- **Antes de mandar ler um assento, procura-o pelos nomes** nos achados anteriores: quem leu pode não ter citado o identificador do item.
+
+## 10. Indícios que renderam (indício, não prova)
+
+- O **apelido de um avô ou avó que reaparece nos netos** (não vale se já é o apelido do pai ou da mãe).
+- Os **nomes próprios e apelidos dos filhos comparados com os dos tios** já na árvore; os casamentos de irmãos, procurados por um apelido raro.
+- Um **batismo pode excluir o casal homónimo**: relê os motivos das ligações recusadas contra os batismos novos.
+- Variantes na pesquisa: um apelido no masculino e no feminino (Gramacho/Gramacha), Alves/Álvares; um apelido raro com dois nomes próprios, sem exigir os dois apelidos.
+- «Par único no índice» não é identificação.
+
+## 11. Fontes que costumam escapar (Madeira; confirmar noutras regiões)
+
+- **Livro «sem imagem» no ABM**: num livro misto, procura a ficha irmã com a mesma cota (batismos, casamentos, óbitos); as imagens do livro inteiro podem estar só numa delas. Confirma abrindo.
+- **Róis de crismados** (série /005 da freguesia, muitas vezes dentro dos livros de batismos, 1575-1814): em alguns anos dão o filho com os pais. Servem de segundo assento, não provam a identidade do noivo. Vê também a imagem anterior.
+- **Índices manuscritos de batismos** (no fim do livro ou em filme do FamilySearch) dão segundo assento para muitos casais de uma vez.
+- **Óbitos com testamento** e **registos de testamentos** (Câmara ou Misericórdia): o catálogo e artigos do arquivo regional publicam cotas.
+- **Descrições de capelas e de inventários de órfãos** no catálogo: cruzam apelidos e relações; são índice.
+
+## 12. Carregar a árvore em sites
+
+Exporta uma cópia: vivos das gerações próximas privados, sem colaterais sem datas, só o rótulo de certeza nas notas, e o original intacto. Não carregues hipóteses numa árvore mundial partilhada (Geni): espalham-se. O carregamento e a leitura nos sites que proíbem agentes de IA são da pessoa.
+

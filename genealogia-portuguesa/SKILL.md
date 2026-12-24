@@ -108,7 +108,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/ler-assentos.md` | Para ler e interpretar um assento |
 | `references/leitura-com-ia.md` | Antes de transcrever imagens com IA |
 | `references/armadilhas.md` | Antes de ligar duas pessoas |
-| `references/hipoteses-e-pontos-fracos.md` | Contagem firmes/hipóteses, subir hipóteses, método por ponto fraco, leitura difícil, duplicados, scripts de lote |
+| `references/hipoteses-e-pontos-fracos.md` | Contagem firmes/hipóteses, subir hipóteses, método por ponto fraco, leitura difícil, duplicados, scripts de lote, auditoria de rótulos, fontes que escapam, carregar a árvore em sites |
 | `references/provas-e-organizacao.md` | Graus de prova, JSON, scripts (incluindo `elos_fracos.py`), notas, entrega final |
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |
 | `references/fontes-para-conhecer-a-pessoa.md` | Prisão, serviço militar, emigração, jornais, levadas, morte a trabalhar: o que cada pessoa deixou fora dos livros paroquiais |

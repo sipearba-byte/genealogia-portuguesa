@@ -3,7 +3,8 @@
 ## 0.3.6 — dezembro de 2026
 De uma ronda de provar hipóteses numa árvore real com mais de mil pessoas na linha. Nenhum dado da família entra na skill.
 - Referência nova `hipoteses-e-pontos-fracos.md`: firmes contra hipóteses, regra para subir hipóteses (dois indícios independentes), método por ponto fraco com ganho conjunto, onde está a prova (óbitos depois de 1859-60, batismos de 1727-62 e depois de 1860), leitura difícil (tinta do verso, imagem de duas páginas, segunda leitura cega), duplicados e gerações trocadas, defeito de scripts que cortam linhas `CONT`, ritmo no ABM.
-- `armadilhas.md` (58-66) e três regras novas em `SKILL.md`; regra 9 em `genealogia-europeia/SKILL.md`.
+- Segunda ronda (24-12): definição de rótulos e campo «imagem vista», contagem por travessia, segunda leitura cega para pais novos, indícios que renderam, livros escondidos na ficha irmã, róis de crismados, exportação para sites.
+- `armadilhas.md` (58-70) e três regras novas em `SKILL.md`; regra 9 em `genealogia-europeia/SKILL.md`.
 
 ## Por publicar — skill nova `genealogia-europeia`
 - Pasta `genealogia-europeia/`: método comum (assentos lidos à vista, nunca ligar por nomes, 2 assentos = provável) e módulos por país: Portugal, Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia. Cada facto leva (v) verificado ou (c) a confirmar; sem dados de famílias.

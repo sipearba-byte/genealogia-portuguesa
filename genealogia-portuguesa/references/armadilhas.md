@@ -114,4 +114,8 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 64. **Scripts de lote que cortam as linhas `CONT` das notas.** Compara as notas antes e depois de cada script e faz backup.
 65. **Um óbito já lido costuma resolver sem abrir livro nenhum.** Procura primeiro nas fichas e notas (óbito de 1860 em diante dá pais e cônjuge).
 66. **Dispensa de grau ≠ prova de identidade.** Só serve se o grau bater com o parentesco calculado na árvore, e pode ser afinidade; precisa de um segundo indício.
+67. **«Provado» sem dizer se foi imagem ou índice.** Regista «imagem vista» em cada ligação e define os rótulos uma vez. Índice e catálogo não contam como assento.
+68. **Contar etiquetas em vez de percorrer a árvore.** Fichas firmes atrás de uma hipótese inflacionam. Ver `hipoteses-e-pontos-fracos.md`, secção 9.
+69. **Ler duas vezes o mesmo assento.** Antes de o pedir, procura-o nos achados pelos nomes, não só pelo identificador.
+70. **«Este livro não tem imagem.»** Num livro misto, vê a ficha irmã com a mesma cota antes de desistir.
 

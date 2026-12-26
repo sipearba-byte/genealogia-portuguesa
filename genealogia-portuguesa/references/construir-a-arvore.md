@@ -14,7 +14,7 @@ Lê isto quando a pessoa pede «guia-me», «passo a passo», quando traz achado
 Antes de pesquisar, fixa a **freguesia**: um concelho tem várias. Vê no tombo.pt os livros de cada uma e qual o arquivo (Viseu: Arquivo Distrital de Viseu, no DigitArq; Madeira: ABM).
 
 ### Antes de subir muito, desce pelos primos
-Depois de saber quem são os bisavós, segue os irmãos dos avós e os filhos deles até aos vivos. Os parentes afastados mais velhos costumam ter álbuns sem legendas e histórias que não estão em nenhum livro.
+Depois de saber quem são os bisavós, segue os irmãos dos avós e os filhos deles até aos vivos. Um parente encontrado num site de genealogia pode ter fotografias e certidões dos antepassados comuns: escreve-lhe e pergunta (o que vier é pista ou cópia, confirma no assento). Os parentes afastados mais velhos costumam ter álbuns sem legendas e histórias que não estão em nenhum livro.
 - Pede para ver os álbuns, mesmo quando dizem que «não há nada de interessante».
 - Fotografa em casa deles e pergunta logo **quem é quem**; anota os nomes por posição.
 - Não fiques com os originais: fotografa, ajuda a acondicionar e pede que os passem a um descendente.
@@ -64,6 +64,7 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 5. **Colaterais depois.** Termina a sessão com três próximos alvos escritos.
 
 ### Guardar para quem vem depois
+- Tem sempre uma **cópia tua** da árvore (GEDCOM ou folha): numa árvore partilhada, outros podem fundir pessoas por terem o mesmo nome. Para começar sem pagar há, por exemplo, o Gramps, o FamilySearch (árvore partilhada) e o Geneanet; confirma o que cada um dá de graça.
 - Aponta sempre a **referência do livro e o número da imagem**: é o que permite voltar lá. Um programa que funciona no computador sem ligação (como o Gramps) mantém a árvore privada; numa árvore partilhada (FamilySearch), outros podem alterá-la.
 - Digitaliza o que encontrares (fotografias, cartas, diários, certidões) e **põe os nomes em cada fotografia** enquanto há quem os saiba.
 - Guarda o par **original digitalizado + transcrição**: a transcrição lê-se e pesquisa-se, o original prova.

@@ -128,6 +128,8 @@ Medido a 26-12-2026 (letras erradas em 100, mesma contagem de acima, contra a tr
 | 8 linhas em letra encadeada (séc. XVI) | 27 | 4,5 com os recortes de linha do especialista; 8,5 a encontrar as linhas sozinho |
 | 4 páginas de letra legível | 2,2 | 8,8 (com os recortes do especialista) |
 
+Atenção: os «recortes do especialista» desta tabela foram usados como caixas retangulares, o que prejudica o kraken. Os números dele com esses recortes são provavelmente piores do que o real (ver «O corte das linhas»).
+
 Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num batismo datado de 1643, em cópia posterior de letra limpa, leu o texto quase todo, com erros pequenos («Pedrinhos» por «Padrinhos», falhou a abertura «Aos»).
 
 **Ressalva:** são documentos da Inquisição, o mesmo género com que o modelo foi treinado, e podem incluir a mesma mão. Em livros paroquiais espera pior. Numa página de óbitos de 1611 a saída foi legível e coerente, mas **não foi medida**.
@@ -146,9 +148,13 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 
 ### Saber onde desconfiar: ler três vezes e marcar as diferenças
 
-`scripts/ler_com_duvidas.py pagina.jpg TraPrInq.mlmodel` lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada.
+`scripts/ler_com_duvidas.py pagina.jpg TraPrInq.mlmodel` lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Repetido em 36 outras páginas com o corte de linhas automático: 9 % e 67 %, com 18 % das palavras marcadas. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada.
 
 Num assento com tinta do verso, passa primeiro o `remover_verso.py`: sem isso o kraken parte as linhas aos bocados e o texto sai ilegível.
+
+### O corte das linhas
+
+O corte automático do kraken serve bem. Em 8 páginas, com o corte automático errou 6,8 letras em 100; com caixas retangulares à volta de cada linha errou 19, porque apanham tinta das linhas vizinhas. Não recortar linhas em retângulos.
 
 ### Do manual da BYU (a confirmar no assento)
 

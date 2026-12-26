@@ -58,7 +58,7 @@ Obrigatório desde 1911. Para o século XX, as certidões completas dão pais, a
 
 ### 4. Pesquisar e ler
 - Texto completo do FamilySearch: `references/familysearch-texto-completo.md`. Começa pelo que é barato (pesquisas por frase) e só depois vai às imagens.
-- Ler cada assento: `references/ler-assentos.md`. Com IA: `references/leitura-com-ia.md` (transcrição diplomática, segunda leitura cega por outro modelo, rever sempre nomes e datas).
+- Ler cada assento: `references/ler-assentos.md`. Letra difícil: `references/letra-antiga.md`. Com IA: `references/leitura-com-ia.md` (transcrição diplomática, segunda leitura cega por outro modelo, rever sempre nomes e datas).
 - **Casamento primeiro, batismos depois.** Descobre cedo que livros nomeiam os quatro avós.
 - Regista cada pesquisa, incluindo os zeros e porquê: `templates/registo-de-pesquisas.md`. Para um problema concreto, começa por `templates/plano-de-pesquisa.md` (inclui o círculo FAN: padrinhos, testemunhas, vizinhos).
 - Duas leituras cegas do mesmo assento? `scripts/comparar_leituras.py a.txt b.txt` lista as divergências e marca sempre nomes, números e abreviaturas.
@@ -105,6 +105,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/familysearch-texto-completo.md` | Antes de pesquisar no FamilySearch; quando uma pesquisa dá zero |
 | `references/ler-assentos.md` | Para ler e interpretar um assento |
 | `references/leitura-com-ia.md` | Antes de transcrever imagens com IA |
+| `references/letra-antiga.md` | Assento dado como ilegível, letra dos séculos XVI–XVIII, tinta desbotada ou que passa do verso |
 | `references/armadilhas.md` | Antes de ligar duas pessoas |
 | `references/provas-e-organizacao.md` | Graus de prova, JSON, scripts (incluindo `elos_fracos.py`), notas, entrega final |
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |

@@ -10,9 +10,9 @@ normalmente a imagem seguinte para um fólio recto e a anterior para um fólio v
 em frações de 0 a 1, servem para imagens com duas páginas (ex.: 0.5,0,1,1 é a metade direita) e
 devem deixar as duas imagens a mostrar a mesma folha.
 
-O verso é espelhado, alinhado por pequenos blocos e só se apaga onde a tinta da frente é bem mais
-fraca do que a do verso. A saída é uma AJUDA de leitura: traços finos podem desaparecer. Ler sempre
-ao lado do original e nunca dar um nome como certo só pela imagem limpa.
+O verso é espelhado, alinhado (rotação, escala, desvio e depois pequenos blocos) e subtrai-se uma
+parte da sua tinta. Se o alinhamento não for de confiança, a imagem sai sem alterações. A saída é
+uma AJUDA de leitura. Ler sempre ao lado do original e nunca dar um nome como certo só pela imagem limpa.
 
 Requer numpy e Pillow (pip install numpy pillow).
 """
@@ -27,7 +27,12 @@ except ImportError:  # pragma: no cover
 
 BLOCO = 512
 DESVIO_MAXIMO = 40   # pixéis de ajuste local em relação ao desvio global
-QUALIDADE_MINIMA = 0.12
+QUALIDADE_MINIMA = 0.12    # por bloco
+QUALIDADE_FOLHA = 0.19     # abaixo disto o alinhamento da folha não é de confiança
+LARGURA_BUSCA = 900
+ANGULOS = (-2.0, -1.25, -0.5, 0.0, 0.5, 1.25, 2.0)
+ESCALAS = (0.95, 0.975, 1.0, 1.025, 1.05)
+FORCA = 0.5                # parte da tinta do verso que se subtrai
 
 
 def tinta(cinza):
@@ -65,26 +70,59 @@ def inicios(total, bloco):
     return sorted(set(list(range(0, total - bloco + 1, passo)) + [total - bloco]))
 
 
+def alinhar_folha(frente, verso):
+    """Procura a rotação, a escala e o desvio que sobrepõem o verso (já espelhado) à frente.
+
+    Trabalha em imagens reduzidas. Devolve (qualidade, ângulo, escala, dy, dx), com o desvio
+    em pixéis da imagem original. Duas fotografias da mesma folha raramente ficam direitas:
+    sem a rotação e a escala, o desvio sozinho falha.
+    """
+    f = min(1.0, LARGURA_BUSCA / frente.width)
+    tam = (max(1, round(frente.width * f)), max(1, round(frente.height * f)))
+    a, _ = tinta(frente.resize(tam, Image.LANCZOS))
+    a = np.where(a < 90, a, 0)
+    pequeno = verso.resize(tam, Image.LANCZOS)
+    melhor = (0.0, 0.0, 1.0, 0, 0)
+    for angulo in ANGULOS:
+        for escala in ESCALAS:
+            b, _ = tinta(transformar(pequeno, angulo, escala))
+            dy, dx, q = desvio(a, np.where(b > 50, b, 0))
+            if q > melhor[0]:
+                melhor = (q, angulo, escala, round(dy / f), round(dx / f))
+    return melhor
+
+
+def transformar(imagem, angulo, escala):
+    """Roda e redimensiona à volta do centro, mantendo o tamanho e o fundo com a cor do papel."""
+    papel = int(np.percentile(np.asarray(imagem), 80))
+    if angulo:
+        imagem = imagem.rotate(angulo, Image.BILINEAR, fillcolor=papel)
+    if escala == 1.0:
+        return imagem
+    nova = imagem.resize((round(imagem.width * escala), round(imagem.height * escala)), Image.BILINEAR)
+    tela = Image.new("L", imagem.size, papel)
+    tela.paste(nova, ((imagem.width - nova.width) // 2, (imagem.height - nova.height) // 2))
+    return tela
+
+
 def limpar(frente, verso):
-    """Recebe duas imagens PIL; devolve (imagem limpa em cinzentos, fração de blocos alinhados)."""
+    """Recebe duas imagens PIL; devolve (imagem limpa em cinzentos, fração de blocos alinhados).
+
+    Se não conseguir alinhar o verso com confiança, devolve a frente sem alterações e 0.
+    """
     frente = frente.convert("L")
     verso = verso.convert("L").transpose(Image.Transpose.FLIP_LEFT_RIGHT).resize(frente.size)
+    q, angulo, escala, gy, gx = alinhar_folha(frente, verso)
+    if q < QUALIDADE_FOLHA:
+        return frente, 0.0
+
     a, papel = tinta(frente)
-    b, _ = tinta(verso)
-    a_fraca = np.where(a < 70, a, 0)        # o que passou do verso é fraco na frente
+    b, _ = tinta(transformar(verso, angulo, escala))
+    b = deslocar(b, gy, gx)
+    a_fraca = np.where(a < 90, a, 0)        # o que passou do verso é fraco na frente
     b_forte = np.where(b > 50, b, 0)        # e forte no verso
     altura, largura = a.shape
     lado = min(BLOCO, altura, largura)
-
-    # desvio global: o melhor bloco da zona central
-    candidatos = [
-        desvio(a_fraca[y:y + lado, x:x + lado], b_forte[y:y + lado, x:x + lado])
-        for y in {min(altura // 3, altura - lado), min(altura // 2, altura - lado)}
-        for x in {min(largura // 4, largura - lado), min(largura // 2, largura - lado)}
-    ]
-    gy, gx, _ = max(candidatos, key=lambda r: r[2])
-    b = deslocar(b, gy, gx)
-    b_forte = np.where(b > 50, b, 0)
 
     soma = np.zeros_like(a)
     pesos = np.zeros_like(a)
@@ -92,21 +130,20 @@ def limpar(frente, verso):
     bons = total = 0
     for y in inicios(altura, lado):
         for x in inicios(largura, lado):
-            dy, dx, q = desvio(a_fraca[y:y + lado, x:x + lado], b_forte[y:y + lado, x:x + lado])
+            dy, dx, qb = desvio(a_fraca[y:y + lado, x:x + lado], b_forte[y:y + lado, x:x + lado])
             total += 1
-            if q < QUALIDADE_MINIMA or max(abs(dy), abs(dx)) > DESVIO_MAXIMO:
+            if qb < QUALIDADE_MINIMA or max(abs(dy), abs(dx)) > DESVIO_MAXIMO:
                 dy = dx = 0
             else:
                 bons += 1
             soma[y:y + lado, x:x + lado] += deslocar(b[y:y + lado, x:x + lado], dy, dx) * janela
             pesos[y:y + lado, x:x + lado] += janela
     alinhado = soma / np.maximum(pesos, 1e-6)
-    alinhado = Image.fromarray(np.clip(alinhado, 0, 255).astype(np.uint8))
-    alinhado = np.asarray(alinhado.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1)), np.float32)
 
-    apagar = (alinhado > 35) & (a < alinhado * 0.8)
-    saida = np.where(apagar, papel, np.asarray(frente, np.float32))
-    return Image.fromarray(saida.astype(np.uint8)), bons / total
+    # subtrair só uma parte da tinta do verso, em vez de apagar: não corta os traços da frente
+    saida = np.asarray(frente, np.float32) + FORCA * alinhado * (a < papel)
+    saida = np.where(a < papel, np.minimum(saida, papel), np.asarray(frente, np.float32))
+    return Image.fromarray(np.clip(saida, 0, 255).astype(np.uint8)), bons / total
 
 
 def recortar(imagem, texto):
@@ -131,7 +168,9 @@ def main(argv=None):
     )
     limpa.save(o.saida)
     print(f"Gravado {o.saida}. Blocos alinhados com o verso: {alinhados:.0%}.")
-    if alinhados < 0.3:
+    if alinhados == 0:
+        print("AVISO: não consegui alinhar o verso. A imagem saiu sem alterações.")
+    elif alinhados < 0.3:
         print("AVISO: pouco alinhamento. Confirma que o verso é mesmo as costas desta folha.")
 
 

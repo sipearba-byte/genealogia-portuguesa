@@ -41,3 +41,23 @@ def test_apaga_o_verso_e_conserva_a_frente():
 
 def test_recorte_em_fracoes():
     assert remover_verso.recortar(Image.new("L", (100, 50)), "0.5,0,1,1").size == (50, 50)
+
+
+def test_verso_fotografado_torto():
+    frente, verso = pagina(1), pagina(2)
+    limpa = np.asarray(frente, np.float32)
+    passou = np.asarray(verso.transpose(Image.Transpose.FLIP_LEFT_RIGHT), np.float32)
+    suja = np.minimum(limpa, 230 - (230 - passou) * 0.3)
+    torto = verso.rotate(1.25, Image.BILINEAR, fillcolor=230, translate=(17, -23))
+    saida, _ = remover_verso.limpar(Image.fromarray(suja.astype(np.uint8)), torto)
+    saida = np.asarray(saida, np.float32)
+    so_verso = (passou < 100) & (limpa > 200)
+    assert saida[so_verso].mean() > suja[so_verso].mean() + 30
+    assert saida[limpa < 100].mean() < 60
+
+
+def test_pagina_que_nao_e_o_verso_nao_mexe():
+    frente = pagina(1)
+    saida, alinhados = remover_verso.limpar(frente, pagina(3))
+    assert alinhados == 0
+    assert np.array_equal(np.asarray(saida), np.asarray(frente))

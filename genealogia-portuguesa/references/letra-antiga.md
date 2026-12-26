@@ -44,10 +44,13 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 
 ### Tinta do verso: usar a página de trás
 
-`scripts/remover_verso.py frente.jpg verso.jpg limpa.png` espelha a imagem das costas da folha, alinha-a por blocos e apaga o que passou. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa `--recorte-frente` e `--recorte-verso` (ex.: `0.5,0,1,1`).
+`scripts/remover_verso.py frente.jpg verso.jpg limpa.png` espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa `--recorte-frente` e `--recorte-verso` (ex.: `0.5,0,1,1`). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa.
 
-- Funciona só com a imagem das costas da **mesma** folha. Se o aviso disser que há pouco alinhamento, a página está errada.
-- É uma ajuda, não uma prova: pode apagar traços finos da frente. Ler ao lado do original.
+Uma versão anterior, sem acertar a rotação, **piorava** a leitura. Se uma ferramenta de realce não for medida, não se pode assumir que ajuda.
+
+### Tinta desbotada: nivelar o fundo
+
+`scripts/nivelar_fundo.py pagina.jpg saida.png` retira o tom do papel (canal azul) e reforça a tinta. Só ajuda quando a tinta está fraca; numa página legível quase não muda nada. Meter a imagem a preto e branco puro é pior.
 
 ## Quando a letra não se deixa ler
 
@@ -78,7 +81,20 @@ Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 2
 
 ### Outras observações (não cegas)
 
-- Tinta do verso, dois pares de páginas: o programa alinhou as costas (71 % e 100 % dos blocos) e a tinta passada quase desapareceu, com o texto da frente conservado. Não se mediu o efeito na contagem de erros.
+- Teste fixo com o leitor kraken (3 páginas da Inquisição, cerca de 2400 letras, degradação simulada em computador), letras erradas em 100:
+
+| Imagem | Erradas em 100 |
+|---|---|
+| Original | 14,4 |
+| Reduzida a metade | 17,3 |
+| Preto e branco puro | 18,8 |
+| Tinta desbotada, sem tratar | 47,7 |
+| Tinta desbotada, fundo nivelado | 15,1 |
+
+- Tinta do verso simulada, página a página (limpa → com verso → depois da ferramenta): 4,5 → 9,2 → 4,5; 30,1 → 32,3 → 30,3; na terceira (11,8 → 50,6) não conseguiu alinhar e deixou como estava. A versão anterior da ferramenta, nas três juntas, passava de 33 para 39.
+- Tinta do verso real (um casamento de 1769, Madeira): o kraken errava 61 em 100 e passou a 49, comparado com uma leitura humana-assistida do mesmo assento (não é verdade confirmada). À vista, a tinta passada quase desapareceu. O limiar de confiança do alinhamento foi afinado em apenas 6 pares certos e 6 errados.
+- **Antes de dar um assento como «ilegível», descarregar a imagem em tamanho total.** Vários assentos dados como ilegíveis a partir de capturas de ecrã leram-se na imagem inteira.
+- **Não ler já a pensar no nome que se espera.** Num assento de 1728 quem sabia o nome esperado leu «Pereira»; uma leitura cega leu «Pires». Nas abreviaturas, olha a última letra: `Piz`, `Pir.s` = Pires; `Pra`, `Pr.a` = Pereira.
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
 - Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
 
@@ -123,6 +139,9 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 - Enviar imagens a um serviço externo é uma decisão da pessoa: pergunta antes.
 
 ## Fontes
+
+- BYU Script Tutorial, português (abreviaturas, alfabeto, glossário, documentos para treinar): https://script.byu.edu/portuguese-handwriting/introduction
+- *Basic Portuguese Paleography* (BYU, 1978): https://script.byu.edu/portuguese-handwriting/resources/basic-portuguese-paleography
 
 - BYU Script Tutorial, Portuguese: https://script.byu.edu/portuguese-handwriting/alphabet/alphabet (e páginas «Practical Suggestions», «Abbreviations», «Handwriting History»).
 - Dados de teste: `SSamDav/portuguese-handwriting-16th-19th` (Hugging Face, CC BY 4.0).

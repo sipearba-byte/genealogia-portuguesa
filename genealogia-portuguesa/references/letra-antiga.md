@@ -82,6 +82,29 @@ Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 2
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
 - Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
 
+### Um segundo leitor, no próprio computador: kraken + TraPrInq
+
+Modelo aberto (CC BY 4.0) para manuscritos portugueses dos séc. XVI–XIX. Corre em CPU, em segundos por página, e **as imagens não saem do computador**.
+
+```bash
+python3 -m venv kr && . kr/bin/activate && pip install kraken
+curl -L -o TraPrInq.mlmodel "https://zenodo.org/api/records/14538271/files/TraPrInq.mlmodel/content"
+kraken -i pagina.jpg saida.txt segment -bl ocr -m TraPrInq.mlmodel
+```
+
+- Dá-lhe a imagem **descarregada em resolução total**, uma página de cada vez. Uma captura de ecrã pequena sai como lixo.
+- É o mais útil onde o resto falha (letra encadeada ou processual). Em letra limpa o modelo de conversa leu melhor.
+- Usa-o como segunda leitura cega: compara com `scripts/comparar_leituras.py`. Onde os dois discordam num nome ou data, fica por confirmar.
+
+Medido a 26-12-2026 (letras erradas em 100, mesma contagem de acima, contra a transcrição do especialista):
+
+| Material | IA de conversa | kraken + TraPrInq |
+|---|---|---|
+| 8 linhas em letra encadeada (séc. XVI) | 27 | 4,5 com os recortes de linha do especialista; 8,5 a encontrar as linhas sozinho |
+| 4 páginas de letra legível | 2,2 | 8,8 (com os recortes do especialista) |
+
+**Ressalva:** são documentos da Inquisição, o mesmo género com que o modelo foi treinado, e podem incluir a mesma mão. Em livros paroquiais espera pior. Numa página de óbitos de 1611 a saída foi legível e coerente, mas **não foi medida**.
+
 ### Modelos que leem manuscritos (verificado a 26-12-2026)
 
 - Em assentos paroquiais portugueses de 1621–1737 (desafio «Tombo», no Kaggle), a pontuação dos modelos vai de muito fraca a razoável, conforme o modelo: o séc. XVII é o mais difícil. Um artigo com o mesmo tipo de imagens mediu que deixar o modelo recortar e ampliar melhora o resultado, a um custo de tokens muito maior: https://mariofilho.com/gemini-portuguese-parish-records/

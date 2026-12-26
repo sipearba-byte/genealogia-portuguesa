@@ -9,6 +9,8 @@
 - **FamilySearch Madeira**: coleção de índice com imagens (mais de um milhão de registos, datas inconsistentes na página); não a confundas com a pesquisa de texto completo.
 
 ## Bases e projetos de voluntários
+- Guia para iniciantes do tombo.pt: https://tombo.pt/conteudo/como-comecar-sua-arvore-genealogica (lido em dezembro de 2026: passos, o que cada tipo de assento dá por época, como pedir fotocópias não certificadas; os preços não têm data, confirma-os).
+- Indicados por um utilizador e **ainda não verificados**: índice de antigos estudantes da Universidade de Coimbra (Arquivo da UC, `pesquisa.auc.uc.pt`, «pesquisar no âmbito do fundo»); `repositoriohistorico.pt` (índices, habilitações de genere, Santo Ofício). Também não verificado: que os censos nominais antigos não se conservaram e que em Leiria e Santarém há muito pouco antes de 1800 (perdas nas invasões francesas); confirma no arquivo antes de desistir.
 - **GenealogiaFB** (blogue, índices de registos paroquiais por distrito, voluntários).
 - **Repositório Genealógico Nacional** (Casa de Sarmento, Universidade do Minho, Guimarães; `porgener.csarmento.uminho.pt`): reconstituição de paróquias pelo método de Norberta Amorim, do séc. XVI a 1911, gratuito; mais de um milhão de indivíduos (número de 2016), sobretudo no Norte e em duas ilhas dos Açores (uma é o Pico). Confirma a ligação com os assentos: é uma base derivada.
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).
@@ -19,7 +21,7 @@
 ## Aprender a ler
 - **BYU Script – Português manuscrito** (script.byu.edu/portugues-manuscrito): tutorial gratuito de paleografia, galeria por século e tipo de registo.
 - Cursos pagos já realizados (CIDEHUS/Évora 2025; UMinho 2025): sem edição de 2026 encontrada.
-- Comunidades: Azores Genealogy (grupo Google, em inglês, muito ativo); grupos de Facebook (não verificados).
+- Comunidades: Azores Genealogy (grupo Google, em inglês, muito ativo); grupos de Facebook que ajudam a ler assentos, como «Genealogia Portugal» (referido por utilizadores, não verificado; não publiques dados de vivos).
 
 ## Pistas vindas de comunidades (não verificadas)
 - Um comentário no r/Genealogy refere uma base da Universidade do Minho (`ghp.ics.uminho.pt`) com índices para a maioria das ilhas dos Açores, pesquisáveis por nome (sem transcrição). Não consegui abrir o site: confirma antes de contar com ele.

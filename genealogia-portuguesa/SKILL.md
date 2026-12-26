@@ -40,7 +40,9 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 - **ADN:** valores esperados sem endogamia: avô, tio ou meio-irmão ~1700 cM; primo direito ~850; 2.º primo ~200; 3.º primo ~50 (variam muito). Cerca de 100 cM nunca é um tio ou avô. Olha para o maior segmento e o número de segmentos, usa matches partilhados e pais testados, e confirma a ligação com documentos.
 - **Pormenores de um assento:** conta o que está escrito; uma explicação (porque faltaram os óleos, o que significa um enterro) é uma possibilidade e tem de ser apresentada como tal. Num processo ou queixa, avisa dos homónimos e que acusação não é condenação.
 - **História com prova:** ao contar a vida de um antepassado, separa **FACTO** (com fonte e grau), **INFERÊNCIA** («provavelmente», e porquê) e **CONTEXTO** (a época, sem dizer que aconteceu a essa pessoa). Batismo não é nascimento. Ver `references/historias-e-contexto.md`.
-- **Árvore grande:** antes de escolher o próximo alvo, pesa os elos fracos (`scripts/elos_fracos.py`): prova primeiro a ligação de que dependem mais antepassados, e diz à pessoa quantos dependem de elos fracos.
+- **Árvore grande:** antes de escolher o próximo alvo, pesa os elos fracos (`scripts/elos_fracos.py`): prova primeiro a ligação de que dependem mais antepassados, e diz à pessoa quantos dependem de elos fracos. Calcula o ganho conjunto e lê primeiro o ponto fraco, não os assentos de dentro do ramo (`references/hipoteses-e-pontos-fracos.md`).
+- **Contagem honesta:** separa sempre antepassados **firmes** de **hipóteses** (ligação só por nomes, freguesia e datas). Não anuncies uma meta sem assentos lidos à vista e corrige logo uma contagem inflacionada. Padrinhos com os nomes dos pais não são prova.
+- **Leitura difícil** (tinta do verso, imagem de duas páginas, cópia ilegível): amplia, lê a página seguinte e faz segunda leitura cega independente antes de Provado; reconfirma apelidos que decidem identidade (Barbora/Barbosa, José/João). Depois de scripts de lote, confirma que as notas não perderam linhas `CONT` e faz backup.
 - **Captura sem imagem = nada lido.** Se a imagem não carregou, qualquer leitura é inventada: confirma que existe antes de transcrever (armadilha 51).
 - **Segunda leitura cega** quer dizer outro modelo ou outra ferramenta, não o mesmo duas vezes, e depois comparar divergências palavra a palavra (`scripts/comparar_leituras.py`).
 - **FamilySearch e arquivos:** no máximo 3 agentes ou separadores ao mesmo tempo, mesmo que peçam mais; sem scripts, extensões ou rotinas que naveguem ou descarreguem; não contornes CAPTCHA. Recusa em duas linhas e dá logo a alternativa.
@@ -106,6 +108,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/ler-assentos.md` | Para ler e interpretar um assento |
 | `references/leitura-com-ia.md` | Antes de transcrever imagens com IA |
 | `references/armadilhas.md` | Antes de ligar duas pessoas |
+| `references/hipoteses-e-pontos-fracos.md` | Contagem firmes/hipóteses, subir hipóteses, método por ponto fraco, leitura difícil, duplicados, scripts de lote, auditoria de rótulos, fontes que escapam, carregar a árvore em sites |
 | `references/provas-e-organizacao.md` | Graus de prova, JSON, scripts (incluindo `elos_fracos.py`), notas, entrega final |
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |
 | `references/fontes-para-conhecer-a-pessoa.md` | Prisão, serviço militar, emigração, jornais, levadas, morte a trabalhar: o que cada pessoa deixou fora dos livros paroquiais |

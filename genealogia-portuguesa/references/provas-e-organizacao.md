@@ -121,6 +121,8 @@ Corre a auditoria depois de cada sessão grande.
 - **Registo de pesquisas** (`templates/registo-de-pesquisas.md`): uma linha por pesquisa — fonte, anos/folhas, termos e variantes, resultado, e **o motivo provável de um zero**. É o que permite dizer "razoavelmente exaustiva" e o que impede repetir becos.
 - **Nota de sessão** (`templates/nota-de-sessao.md`): achados com citação e grau, becos fechados, mapas imagem → data, próximos alvos.
 - **Documento-mestre**: estado da árvore em números, o que está provado, questões em aberto, onde está cada ficheiro — revisto com data.
+- **Antes de entregar, faz uma passagem contra ti**: um revisor (pessoa ou outro modelo) com a ordem de procurar falhas, datas impossíveis e elos sem prova. Dois modelos a concordar continuam a não ser prova.
+- **A IA propõe, a pessoa aprova** cada mudança à árvore dela; nada entra sem se ver o quê e porquê.
 - **Antes de anunciar um achado, confronta com o dossiê.** Já aconteceu apresentar como "novo" algo que estava registado.
 
 ## 9. História em prosa e árvore interativa (a entrega final)

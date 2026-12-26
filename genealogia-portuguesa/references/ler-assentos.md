@@ -69,6 +69,14 @@ Atenção: «8.º» e «9.º» sem «bro» são ordinais (oitavo, nono), não me
 
 Uma abreviatura expandida é **um palpite**: só aceites a leitura quando a vires por extenso noutro assento da mesma pessoa. Os assentos mais antigos costumam abreviar menos.
 
+**Letras que se confundem** (a forma muda de escrivão para escrivão: compara sempre com palavras seguras da mesma mão):
+- o **s** comprido parece um **f**; num «ss» podem vir as duas formas do s;
+- **u, n, v** e às vezes **r** são quase o mesmo traço: decide pelo nome ou pela palavra inteira, não pela letra;
+- **c** e **e** pequenos, e **I** e **J** maiúsculos (também **i/j** e **i/y**), trocam-se;
+- maiúsculas como **F** e **T**, ou **L** e **S**, têm laços parecidos; **h** pequeno pode ser um risco quase sem forma.
+
+Manuais gratuitos: *Paleografia Portuguesa Básica* (FamilySearch, 1978: `familysearch.org/en/wiki/img_auth.php/6/65/Paleografia-Portuguesa-Basica_1.pdf`) e o quadro de letras da BYU (`script.byu.edu/portugues-manuscrito`).
+
 Para leitura de letra antiga há glossários de paleografia portuguesa online (ex.: BYU Script, "Portuguese Handwriting"), e ferramentas de reconhecimento de manuscritos com modelos para português dos séculos XVI–XIX.
 
 ## Nomes, apelidos e alcunhas
@@ -76,6 +84,8 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Nomes religiosos não são apelidos**: «de Jesus», «da Conceição», «do Espírito Santo», «do Sacramento», «dos Reis». Uma mulher pode aparecer com um desses num assento e com o apelido de família noutro.
 - **Os apelidos passam pela mãe tanto como pelo pai**, e por vezes pelo padrinho. Irmãos podem ter apelidos diferentes.
 - **O mesmo homem pode usar dois apelidos** ao longo da vida.
+- **Antes de 1911 não havia regra**: o apelido podia vir do pai, da mãe, dos avós, dos padrinhos, de um lugar, de uma alcunha ou da devoção, e muitas crianças eram batizadas só com o nome próprio. O batismo pode não dar apelido nenhum.
+- **O mesmo apelido na mesma terra não prova parentesco.** E um apelido que tem brasão não dá brasão a quem o usa: só a descendência documentada diz alguma coisa.
 - **As mulheres aparecem com o apelido de solteira** quando agem sozinhas (por exemplo, como madrinhas) e com o do marido nos atos dele.
 - **Alcunhas**: um "apelido" com artigo («o Ruivo», «o Velho») é alcunha. Um apelido que sugere origem estrangeira («Francês», «Inglês») pode ser só alcunha — lê a naturalidade no assento.
 - **O casamento faz-se em geral na freguesia da noiva**: procura lá primeiro.
@@ -85,7 +95,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 
 - Confirma o ano no corpo do assento, não no título do livro.
 - "Aos vinte e nove dias…" seguido de "digo" é uma correção do pároco ("vinte e dois, digo vinte e nove").
-- Batismos costumam ser poucos dias depois do nascimento; nem sempre.
+- Batismos costumam ser poucos dias depois do nascimento; nem sempre (às vezes meses): se não está no ano esperado, procura nos seguintes.
 
 ## Acrescentado na versão 0.2.1
 
@@ -100,3 +110,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Marca a leitura como duvidosa e deixa o assento para a sala de leitura.
 - **Os óbitos do séc. XVIII** dão estado civil, sepultura e, por vezes, o testamento resumido (hábito, missas, acompanhantes, herdeiros, testamenteiro); os do XIX dão idade, cônjuge, pais e naturalidade dos pais. As missas «pelos pais, sogros, maridos» revelam parentescos e casamentos anteriores.
 - **Os batismos de 1860–1910** (Madeira) nomeiam os quatro avós, com notas na margem de casamento e óbito; ler o batismo de um irmão sobe uma geração.
+
+## Quando é uma IA a ler a imagem
+- Antes de pedir a leitura, **recorta** o assento e **aumenta o contraste**, sem alterar os traços; guarda o original.
+- Leitura, tradução do latim e ligações propostas por IA são **pistas** até alguém confirmar na imagem. A IA pode inventar e soar certa; outra IA a concordar não é prova.

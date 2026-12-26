@@ -3,13 +3,24 @@
 Lê isto quando a pessoa pede «guia-me», «passo a passo», quando traz achados para pôr em ficheiro ou quando já tem muito material desarrumado.
 
 ## 0. A ordem geral
-1. Os vivos (nomes, datas, terras, papéis em casa).
+1. Os vivos (nomes, datas, terras, papéis em casa): os mais velhos primeiro, álbuns, caixas de papéis e o cemitério da terra. Os antepassados esperam; quem se lembra deles não.
 2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Passam para os arquivos distritais ou regionais os livros de óbitos com mais de 30 anos, de casamentos com mais de 50 e de nascimentos com mais de 100 (DL 324/2007, art. 15.º: só livros já informatizados, em lotes de cinco em cinco anos); o resto está na Conservatória do Registo Civil (certidão ao balcão ou em civilonline.mj.pt, paga). As transferências podem estar atrasadas: confirma onde está o livro.
 3. Livros paroquiais, antes de 1911. Quem nasceu em 1905 tem batismo na paróquia, não registo civil.
+
+**Do zero, sem anos nem freguesias:** começa pela tua própria certidão de nascimento (costuma nomear pais e avós) e pede a seguinte a partir dela, uma geração de cada vez. O arquivo distrital ou regional ajuda presencialmente a procurar; as cópias podem ser pagas.
+
+**Poupar nas certidões:** em dezembro de 2026, a certidão custa 10 € online e 20 € em papel (justica.gov.pt). O Regulamento Emolumentar (art. 18.º, n.º 7.3) prevê também a fotocópia **não certificada**, a 1 € por página, que chega para genealogia. Pergunta à conservatória se a faz para o assento que queres e se a envia por correio ou e-mail: não está confirmado que todas o façam.
 
 **Atalho:** o óbito ou o casamento civil de alguém nascido antes de 1911, mas que casou ou morreu depois, pode dar os pais e a naturalidade. É muitas vezes mais barato do que procurar o batismo.
 
 Antes de pesquisar, fixa a **freguesia**: um concelho tem várias. Vê no tombo.pt os livros de cada uma e qual o arquivo (Viseu: Arquivo Distrital de Viseu, no DigitArq; Madeira: ABM).
+
+### Antes de subir muito, desce pelos primos
+Depois de saber quem são os bisavós, segue os irmãos dos avós e os filhos deles até aos vivos. Um parente encontrado num site de genealogia pode ter fotografias e certidões dos antepassados comuns: escreve-lhe e pergunta (o que vier é pista ou cópia, confirma no assento). Os parentes afastados mais velhos costumam ter álbuns sem legendas e histórias que não estão em nenhum livro.
+- Pede para ver os álbuns, mesmo quando dizem que «não há nada de interessante».
+- Fotografa em casa deles e pergunta logo **quem é quem**; anota os nomes por posição.
+- Não fiques com os originais: fotografa, ajuda a acondicionar e pede que os passem a um descendente.
+- O que é de vivos fica privado (ver `privacidade-e-etica.md`).
 
 ## 1. O ciclo de cada geração
 Para subir de uma pessoa para os pais dela, repete sempre os mesmos passos:
@@ -54,12 +65,23 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 4. **Os cadernos não se deitam fora**: numera-os e cita a página em `notas`.
 5. **Colaterais depois.** Termina a sessão com três próximos alvos escritos.
 
+### Guardar para quem vem depois
+- Tem sempre uma **cópia tua** da árvore (GEDCOM ou folha): numa árvore partilhada, outros podem fundir pessoas por terem o mesmo nome. Para começar sem pagar há, por exemplo, o Gramps, o FamilySearch (árvore partilhada) e o Geneanet; confirma o que cada um dá de graça.
+- Guarda um **dossiê privado** por família: documentos, recortes de jornais, pistas e papéis de parentes colaterais. O que for sensível (um processo-crime, por exemplo) fica fora da árvore partilhada.
+- Aponta sempre a **referência do livro e o número da imagem**: é o que permite voltar lá. Um programa que funciona no computador sem ligação (como o Gramps) mantém a árvore privada; numa árvore partilhada (FamilySearch), outros podem alterá-la.
+- Digitaliza o que encontrares (fotografias, cartas, diários, certidões) e **põe os nomes em cada fotografia** enquanto há quem os saiba.
+- Guarda o par **original digitalizado + transcrição**: a transcrição lê-se e pesquisa-se, o original prova.
+- Decide o sítio antes de juntar material (pastas fixas, uma pasta «por digitalizar» que se esvazia).
+- A cópia principal fica contigo (computador), com pelo menos uma cópia noutro sítio (disco externo ou nuvem). Uma árvore que só está num site pode perder-se ou ser alterada por outros.
+- Dá cópias à família: protege o material e convida outros a ajudar.
+
 ## 4. Uma prenda para a família
 Árvore e uma página de história, só com o que está confirmado (o resto assinalado como «pensamos que»). Os scripts escondem os vivos por defeito; para uma prenda privada, com o acordo dos próprios, usa `--incluir-vivos` (senão a avó não aparece) e não a publiques na internet. Com quem não é genealogista, fala em «visto no original», «só num índice», «ainda por confirmar», não em códigos nem nomes de scripts.
 
 ## 5. Casos que se repetem
 - **Não se sabe a freguesia do casamento, mas há filhos:** diz que a data pede livros paroquiais (antes de 1911); encontra o batismo (ou a certidão) de um filho, que dá a freguesia dos pais; depois procura o casamento nessa freguesia (e na da noiva) nos anos antes do primeiro filho.
 - **Exposto** (criança deixada na roda ou à porta, sem pais declarados): lê o assento inteiro e as margens; livros de expostos da câmara ou da Misericórdia; casamento e óbito posteriores; reconhecimento ou perfilhação. Diz que muitas vezes não se passa daqui.
+- **Emigrante que não aparece:** os índices das listas de embarque e desembarque trazem apelidos mal lidos e nomes próprios na língua do país (João pode surgir como Jan ou Johann): procura variantes e folheia. No país de destino, vê também o recenseamento militar e os registos de estrangeiros.
 - **Foi para o Brasil e não voltou:** passaportes no arquivo distrital ou regional (Madeira: ABM; confirma os anos da série); do lado brasileiro, listas de passageiros e de imigrantes (Arquivo Nacional, museus e arquivos estaduais), registo civil brasileiro e registos consulares; para a vida dele, recenseamento militar e jornais. Não prometas saber o fim nem inventes a vida.
 - **Porto Santo** é um concelho de uma só freguesia (Nossa Senhora da Piedade).
 
@@ -68,6 +90,8 @@ No fim de cada sessão guarda a árvore, uma nota (achados, zeros, próximos tr�
 
 Para o MyHeritage e outros sites: o GEDCOM toma a última palavra como apelido; quando o apelido são duas ou mais palavras («da Silva», «Costa Pimenta»), acrescenta o campo `apelido` à pessoa.
 - **Dois casamentos com o mesmo nome:** três hipóteses a testar: o mesmo homem viúvo; um filho (também de um casamento anterior ao primeiro que conheces); um homónimo.
+- **Averbamentos:** lê sempre a margem do assento. Pode ter o casamento ou o óbito, com data e lugar, sobretudo nos assentos mais recentes.
+- **Nascidos em Angola, Moçambique e outras ex-colónias:** o tombo.pt não chega lá. Procura no FamilySearch, no arquivo nacional do país e pergunta na Conservatória dos Registos Centrais se o assento foi integrado (nem todos foram; a confirmar caso a caso). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial.
 - **Ultramar (Cabo Verde e outros):** do lado de lá, o arquivo nacional do país, o registo civil local e as coleções do FamilySearch dão muitas vezes a naturalidade em Portugal. Quem foi como militar, funcionário ou degredado pode não ter passaporte.
 - **Madeira no século XX:** ABM (Archeevo) primeiro: casamentos civis e batismos com averbamentos. Um item pode mostrar as folhas erradas ou um assento cortado: vê os itens vizinhos. Os perfis da árvore do FamilySearch trazem por vezes a ligação direta ao ABM.
 - **Figuras públicas e terceiros:** só antepassados falecidos; filiações incógnitas, doenças ou prisões não vão para nada que se partilhe; diz que a ponte até às pessoas vivas assenta em informação pública, se for o caso.
@@ -81,6 +105,8 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Dois assentos à vista para subir de grau.** Um casamento que nomeia os pais é um só assento: a proposta fica em espera até haver outro (batismo do próprio, casamento de um irmão com os mesmos pais, batismo de um neto que nomeia os avós). Um irmão identificado só por ter pais com os mesmos nomes é inferência: diz-o e confirma por outro lado.
 - **Quando o livro anterior não existe** (o assento diz que faltam anos, ou o arquivo não tem o volume), a linha fecha nesse livro: regista-o e passa para outra ponta. Os óbitos e os casamentos dos irmãos dessa geração podem ainda dar os pais.
 - **Corrige o nome pela fonte.** Uma árvore herdada tem nomes que nenhum assento dá. Quando os assentos dizem outro nome ou apelido, regista o do assento e guarda o outro como variante.
+- **O que a família conta é «história de família»**, um rótulo à parte da hipótese: guarda quem contou e não o contes como facto sem documento.
+- **Guarda um recorte do assento com o trecho assinalado**, ao lado da imagem inteira, para qualquer pessoa conferir a leitura depressa.
 - **Uma pista refutada fica escrita**, com o porquê, para ninguém a repetir.
 - **Conta com o rendimento real:** na leitura à vista de livros dos séculos XVII e XVIII sem texto automático, três horas deram três casais novos. Uma margem difícil lida com zoom alto pode pedir seis ecrãs por imagem. Usa estes números para escolher as pontas.
 - **Diz sempre o número de antepassados diretos** no início de cada atualização: é o que a pessoa quer saber.

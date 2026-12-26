@@ -19,6 +19,8 @@ Antes: pede autorização para gravar ou tomar notas. Leva fotografias antigas �
 ## Saídas e regressos
 - Alguém da família emigrou? Para onde, quando, e voltou?
 - Há cartas, fotografias, passaportes, papéis antigos guardados?
+- Posso ver os álbuns? Quem é cada pessoa nesta fotografia?
+- Quem é a pessoa mais velha da família, mesmo afastada, com quem eu devia falar?
 
 ## Além dos livros
 - Alguém foi à tropa, à guerra ou esteve preso? Alguém foi detido a tentar emigrar?

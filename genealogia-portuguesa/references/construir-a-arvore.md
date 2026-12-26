@@ -7,6 +7,8 @@ Lê isto quando a pessoa pede «guia-me», «passo a passo», quando traz achado
 2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Passam para os arquivos distritais ou regionais os livros de óbitos com mais de 30 anos, de casamentos com mais de 50 e de nascimentos com mais de 100 (DL 324/2007, art. 15.º: só livros já informatizados, em lotes de cinco em cinco anos); o resto está na Conservatória do Registo Civil (certidão ao balcão ou em civilonline.mj.pt, paga). As transferências podem estar atrasadas: confirma onde está o livro.
 3. Livros paroquiais, antes de 1911. Quem nasceu em 1905 tem batismo na paróquia, não registo civil.
 
+**Do zero, sem anos nem freguesias:** começa pela tua própria certidão de nascimento (costuma nomear pais e avós) e pede a seguinte a partir dela, uma geração de cada vez. O arquivo distrital ou regional ajuda presencialmente a procurar; as cópias podem ser pagas.
+
 **Poupar nas certidões:** em dezembro de 2026, a certidão custa 10 € online e 20 € em papel (justica.gov.pt). O Regulamento Emolumentar (art. 18.º, n.º 7.3) prevê também a fotocópia **não certificada**, a 1 € por página, que chega para genealogia. Pergunta à conservatória se a faz para o assento que queres e se a envia por correio ou e-mail: não está confirmado que todas o façam.
 
 **Atalho:** o óbito ou o casamento civil de alguém nascido antes de 1911, mas que casou ou morreu depois, pode dar os pais e a naturalidade. É muitas vezes mais barato do que procurar o batismo.

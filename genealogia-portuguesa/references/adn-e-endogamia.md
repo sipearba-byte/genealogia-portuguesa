@@ -5,6 +5,9 @@
 ## O que o ADN faz e não faz
 - **Complementa** os documentos; não os substitui. A prova de cada antepassado continua documental.
 - O ADN autossómico rende sobretudo até ao **séc. XIX** (primos até ~4.º–5.º grau). Não chega a 1600.
+- Para **encontrar parentes**, o teste vale o que valer a base de dados da empresa: um teste que só dá percentagens de origem, saúde, ou com poucos parentes teus na base ajuda pouco a genealogia. Antes de comprar, confirma se dá lista de *matches* e de que países são os clientes.
+- As percentagens de origem não dizem quem foram os antepassados: para nomes e datas, começa pelos assentos (os antigos estão online e são gratuitos).
+- **Privacidade**: confirma onde a empresa guarda os dados, se os podes apagar e quem lhes pode aceder. Bases de ADN já foram usadas pela polícia para identificar pessoas através de parentes afastados (caso «Golden State Killer», EUA, 2018).
 - Para perguntas antigas numa só linha: **Y-ADN** (linha paterna direta) e **ADNmt** (linha materna direta).
 
 ## Quanto ADN se espera (total partilhado, sem endogamia)

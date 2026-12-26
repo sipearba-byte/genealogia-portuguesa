@@ -85,7 +85,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 
 - Confirma o ano no corpo do assento, não no título do livro.
 - "Aos vinte e nove dias…" seguido de "digo" é uma correção do pároco ("vinte e dois, digo vinte e nove").
-- Batismos costumam ser poucos dias depois do nascimento; nem sempre.
+- Batismos costumam ser poucos dias depois do nascimento; nem sempre (às vezes meses): se não está no ano esperado, procura nos seguintes.
 
 ## Acrescentado na versão 0.2.1
 

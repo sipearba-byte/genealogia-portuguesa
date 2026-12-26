@@ -9,6 +9,7 @@
 - **FamilySearch Madeira**: coleção de índice com imagens (mais de um milhão de registos, datas inconsistentes na página); não a confundas com a pesquisa de texto completo.
 
 ## Bases e projetos de voluntários
+- Guia para iniciantes do tombo.pt: https://tombo.pt/conteudo/como-comecar-sua-arvore-genealogica (indicado por um utilizador; não aberto por mim).
 - **GenealogiaFB** (blogue, índices de registos paroquiais por distrito, voluntários).
 - **Repositório Genealógico Nacional** (Casa de Sarmento, Universidade do Minho, Guimarães; `porgener.csarmento.uminho.pt`): reconstituição de paróquias pelo método de Norberta Amorim, do séc. XVI a 1911, gratuito; mais de um milhão de indivíduos (número de 2016), sobretudo no Norte e em duas ilhas dos Açores (uma é o Pico). Confirma a ligação com os assentos: é uma base derivada.
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).

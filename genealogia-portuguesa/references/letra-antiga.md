@@ -144,6 +144,12 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 - Afinar o TraPrInq com 44 linhas do mesmo processo **não melhorou** a página deixada de fora (4,5 → 4,9). Seriam precisas muito mais linhas transcritas e confirmadas.
 - McCATMuS (outro modelo aberto) errou muito mais nestas páginas: 66 e 36 em 100, contra 14 e 9 do TraPrInq.
 
+### Saber onde desconfiar: ler três vezes e marcar as diferenças
+
+`scripts/ler_com_duvidas.py pagina.jpg TraPrInq.mlmodel` lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada.
+
+Num assento com tinta do verso, passa primeiro o `remover_verso.py`: sem isso o kraken parte as linhas aos bocados e o texto sai ilegível.
+
 ### Do manual da BYU (a confirmar no assento)
 
 - Pares que se confundem: c/e, r/v, u/v/n, j/s, f/s. Nas datas: 1/7, 5/9, 3/5. Um algarismo mal lido muda a geração.

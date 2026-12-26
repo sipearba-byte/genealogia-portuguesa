@@ -101,7 +101,7 @@ curl -L -o TraPrInq.mlmodel "https://zenodo.org/api/records/14538271/files/TraPr
 kraken -i pagina.jpg saida.txt segment -bl ocr -m TraPrInq.mlmodel
 ```
 
-- Dá-lhe a imagem **descarregada em resolução total**, uma página de cada vez. Uma captura de ecrã pequena sai como lixo.
+- Dá-lhe a imagem **descarregada em resolução total**, uma página de cada vez. O que conta é o tamanho das letras na imagem: um assento de letra limpa numa captura de 705 píxeis de largura saiu quase todo certo; a mesma página de 1814 em captura de ecrã inteiro, com o assento minúsculo, saiu como lixo, e recortes pequenos de um assento de 1578 também.
 - É o mais útil onde o resto falha (letra encadeada ou processual). Em letra limpa o modelo de conversa leu melhor.
 - Usa-o como segunda leitura cega: compara com `scripts/comparar_leituras.py`. Onde os dois discordam num nome ou data, fica por confirmar.
 
@@ -111,6 +111,8 @@ Medido a 26-12-2026 (letras erradas em 100, mesma contagem de acima, contra a tr
 |---|---|---|
 | 8 linhas em letra encadeada (séc. XVI) | 27 | 4,5 com os recortes de linha do especialista; 8,5 a encontrar as linhas sozinho |
 | 4 páginas de letra legível | 2,2 | 8,8 (com os recortes do especialista) |
+
+Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num batismo datado de 1643, em cópia posterior de letra limpa, leu o texto quase todo, com erros pequenos («Pedrinhos» por «Padrinhos», falhou a abertura «Aos»).
 
 **Ressalva:** são documentos da Inquisição, o mesmo género com que o modelo foi treinado, e podem incluir a mesma mão. Em livros paroquiais espera pior. Numa página de óbitos de 1611 a saída foi legível e coerente, mas **não foi medida**.
 

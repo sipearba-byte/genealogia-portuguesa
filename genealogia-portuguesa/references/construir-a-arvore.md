@@ -65,6 +65,7 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 
 ### Guardar para quem vem depois
 - Tem sempre uma **cópia tua** da árvore (GEDCOM ou folha): numa árvore partilhada, outros podem fundir pessoas por terem o mesmo nome. Para começar sem pagar há, por exemplo, o Gramps, o FamilySearch (árvore partilhada) e o Geneanet; confirma o que cada um dá de graça.
+- Guarda um **dossiê privado** por família: documentos, recortes de jornais, pistas e papéis de parentes colaterais. O que for sensível (um processo-crime, por exemplo) fica fora da árvore partilhada.
 - Aponta sempre a **referência do livro e o número da imagem**: é o que permite voltar lá. Um programa que funciona no computador sem ligação (como o Gramps) mantém a árvore privada; numa árvore partilhada (FamilySearch), outros podem alterá-la.
 - Digitaliza o que encontrares (fotografias, cartas, diários, certidões) e **põe os nomes em cada fotografia** enquanto há quem os saiba.
 - Guarda o par **original digitalizado + transcrição**: a transcrição lê-se e pesquisa-se, o original prova.

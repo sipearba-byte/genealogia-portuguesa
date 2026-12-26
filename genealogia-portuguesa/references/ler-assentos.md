@@ -76,6 +76,8 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Nomes religiosos não são apelidos**: «de Jesus», «da Conceição», «do Espírito Santo», «do Sacramento», «dos Reis». Uma mulher pode aparecer com um desses num assento e com o apelido de família noutro.
 - **Os apelidos passam pela mãe tanto como pelo pai**, e por vezes pelo padrinho. Irmãos podem ter apelidos diferentes.
 - **O mesmo homem pode usar dois apelidos** ao longo da vida.
+- **Antes de 1911 não havia regra**: o apelido podia vir do pai, da mãe, dos avós, dos padrinhos, de um lugar, de uma alcunha ou da devoção, e muitas crianças eram batizadas só com o nome próprio. O batismo pode não dar apelido nenhum.
+- **O mesmo apelido na mesma terra não prova parentesco.** E um apelido que tem brasão não dá brasão a quem o usa: só a descendência documentada diz alguma coisa.
 - **As mulheres aparecem com o apelido de solteira** quando agem sozinhas (por exemplo, como madrinhas) e com o do marido nos atos dele.
 - **Alcunhas**: um "apelido" com artigo («o Ruivo», «o Velho») é alcunha. Um apelido que sugere origem estrangeira («Francês», «Inglês») pode ser só alcunha — lê a naturalidade no assento.
 - **O casamento faz-se em geral na freguesia da noiva**: procura lá primeiro.

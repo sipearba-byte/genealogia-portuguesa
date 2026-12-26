@@ -118,4 +118,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 68. **Contar etiquetas em vez de percorrer a árvore.** Fichas firmes atrás de uma hipótese inflacionam. Ver `hipoteses-e-pontos-fracos.md`, secção 9.
 69. **Ler duas vezes o mesmo assento.** Antes de o pedir, procura-o nos achados pelos nomes, não só pelo identificador.
 70. **«Este livro não tem imagem.»** Num livro misto, vê a ficha irmã com a mesma cota antes de desistir.
+71. **A mulher «sem apelido».** Em alguns sítios e épocas há assentos de mulheres só com o nome próprio («Maria, solteira»). Não inventes o apelido pela filha nem concluas que é outra pessoa quando noutro assento aparece com um.
+72. **«Pai incógnito» não quer dizer desconhecido.** Lê a margem e o fim do assento: alguns padres registam o pai que a mãe declarou («deu por pai…»). É uma declaração, regista-a como tal; outros documentos (óbito, testamento, batismos dos netos) podem confirmá-la.
+73. **Aceitar a ligação automática de um site** por nome, terra e ano. Em terras pequenas é muitas vezes um homónimo, e um só casal errado arrasta gerações (incluindo as ligações a nobres e reis das árvores alheias). Abre o documento antes de ligar.
 

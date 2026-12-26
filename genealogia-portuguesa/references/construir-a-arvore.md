@@ -3,13 +3,20 @@
 Lê isto quando a pessoa pede «guia-me», «passo a passo», quando traz achados para pôr em ficheiro ou quando já tem muito material desarrumado.
 
 ## 0. A ordem geral
-1. Os vivos (nomes, datas, terras, papéis em casa).
+1. Os vivos (nomes, datas, terras, papéis em casa): os mais velhos primeiro, álbuns, caixas de papéis e o cemitério da terra. Os antepassados esperam; quem se lembra deles não.
 2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Passam para os arquivos distritais ou regionais os livros de óbitos com mais de 30 anos, de casamentos com mais de 50 e de nascimentos com mais de 100 (DL 324/2007, art. 15.º: só livros já informatizados, em lotes de cinco em cinco anos); o resto está na Conservatória do Registo Civil (certidão ao balcão ou em civilonline.mj.pt, paga). As transferências podem estar atrasadas: confirma onde está o livro.
 3. Livros paroquiais, antes de 1911. Quem nasceu em 1905 tem batismo na paróquia, não registo civil.
 
 **Atalho:** o óbito ou o casamento civil de alguém nascido antes de 1911, mas que casou ou morreu depois, pode dar os pais e a naturalidade. É muitas vezes mais barato do que procurar o batismo.
 
 Antes de pesquisar, fixa a **freguesia**: um concelho tem várias. Vê no tombo.pt os livros de cada uma e qual o arquivo (Viseu: Arquivo Distrital de Viseu, no DigitArq; Madeira: ABM).
+
+### Antes de subir muito, desce pelos primos
+Depois de saber quem são os bisavós, segue os irmãos dos avós e os filhos deles até aos vivos. Os parentes afastados mais velhos costumam ter álbuns sem legendas e histórias que não estão em nenhum livro.
+- Pede para ver os álbuns, mesmo quando dizem que «não há nada de interessante».
+- Fotografa em casa deles e pergunta logo **quem é quem**; anota os nomes por posição.
+- Não fiques com os originais: fotografa, ajuda a acondicionar e pede que os passem a um descendente.
+- O que é de vivos fica privado (ver `privacidade-e-etica.md`).
 
 ## 1. O ciclo de cada geração
 Para subir de uma pessoa para os pais dela, repete sempre os mesmos passos:
@@ -53,6 +60,13 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 3. **Começa pela linha direta**, de ti para cima, uma geração de cada vez. Para cada ligação pergunta: «que documento diz isto e onde está?». Sem resposta, fica `hip`.
 4. **Os cadernos não se deitam fora**: numera-os e cita a página em `notas`.
 5. **Colaterais depois.** Termina a sessão com três próximos alvos escritos.
+
+### Guardar para quem vem depois
+- Digitaliza o que encontrares (fotografias, cartas, diários, certidões) e **põe os nomes em cada fotografia** enquanto há quem os saiba.
+- Guarda o par **original digitalizado + transcrição**: a transcrição lê-se e pesquisa-se, o original prova.
+- Decide o sítio antes de juntar material (pastas fixas, uma pasta «por digitalizar» que se esvazia).
+- A cópia principal fica contigo (computador), com pelo menos uma cópia noutro sítio (disco externo ou nuvem). Uma árvore que só está num site pode perder-se ou ser alterada por outros.
+- Dá cópias à família: protege o material e convida outros a ajudar.
 
 ## 4. Uma prenda para a família
 Árvore e uma página de história, só com o que está confirmado (o resto assinalado como «pensamos que»). Os scripts escondem os vivos por defeito; para uma prenda privada, com o acordo dos próprios, usa `--incluir-vivos` (senão a avó não aparece) e não a publiques na internet. Com quem não é genealogista, fala em «visto no original», «só num índice», «ainda por confirmar», não em códigos nem nomes de scripts.

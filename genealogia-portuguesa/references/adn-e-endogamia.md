@@ -37,7 +37,7 @@ Em ilhas e aldeias pequenas, os casais tinham muitas vezes antepassados em comum
 - Um lado endogâmico pode "abafar" o outro (há exemplos com 9 vezes mais *matches* de um lado).
 
 ## Testar a família: por onde começar
-*Antes de testar alguém vivo: o consentimento é pessoal e informado (um teste pode revelar filiações inesperadas, parentes desconhecidos e riscos de privacidade). Ninguém deve ser testado por pressão.*
+*Antes de testar alguém vivo: o consentimento é pessoal e informado (um teste pode revelar filiações inesperadas, parentes desconhecidos e riscos de privacidade). Ninguém deve ser testado por pressão. Os dados de um teste também dizem coisas sobre os parentes que não o fizeram, e os relatórios de saúde, quando existem, podem assustar: avisa antes e explica que se podem recusar.*
 
 1. **A geração mais velha viva** (avós, pais) rende mais do que netos e irmãos.
 2. Com os **dois pais testados**:

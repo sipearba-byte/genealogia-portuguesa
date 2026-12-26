@@ -42,7 +42,12 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 | Tinta que passa do verso | Ampliar sem filtros; usar o tom (a tinta da frente é em geral a mais escura e de bordo nítido) | Subir o contraste: o verso fica tão preto como a frente e os traços finos perdem-se |
 | Imagem pequena ou esbatida | Procurar outra digitalização (FamilySearch, ficha irmã no arquivo, outra cópia do livro) | Ampliar uma captura de ecrã: não cria detalhe |
 
-Por testar: espelhar a imagem da página de trás, alinhá-la e subtraí-la da frente.
+### Tinta do verso: usar a página de trás
+
+`scripts/remover_verso.py frente.jpg verso.jpg limpa.png` espelha a imagem das costas da folha, alinha-a por blocos e apaga o que passou. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa `--recorte-frente` e `--recorte-verso` (ex.: `0.5,0,1,1`).
+
+- Funciona só com a imagem das costas da **mesma** folha. Se o aviso disser que há pouco alinhamento, a página está errada.
+- É uma ajuda, não uma prova: pode apagar traços finos da frente. Ler ao lado do original.
 
 ## Quando a letra não se deixa ler
 
@@ -50,14 +55,30 @@ Contorna o assento antes de desistir: batismos dos irmãos (pais e, em certas é
 
 ## O que foi medido
 
-Teste pequeno, um só leitor (IA), **não cego**; vale como indicação, não como taxa.
+Testes pequenos, um só leitor (IA). Dão uma indicação, não uma taxa. Os dois primeiros usam páginas da Inquisição (séc. XVI–XIX) com transcrição de especialista; **não são livros paroquiais**, e as linhas não eram as mesmas nas duas condições.
 
-- Óbitos de 1611–1613, letra original nítida, três assentos: ampliar o recorte **não mudou a leitura** face à página inteira.
+| Teste | Letras erradas em 100, página inteira | Em recorte ampliado |
+|---|---|---|
+| 4 páginas, 24 linhas por condição | 3,0 | 1,2 |
+| Outras 4 páginas, página reduzida a 800 px de altura | 1,3 | 3,2 |
+
+(Contagem sem acentos nem maiúsculas e com `u`/`v`, `i`/`j`/`y` equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
+
+Outras observações (não cegas):
+
+- Tinta do verso, dois pares de páginas: o programa alinhou as costas (71 % e 100 % dos blocos) e a tinta passada quase desapareceu, com o texto da frente conservado. Não se mediu o efeito na contagem de erros.
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
-- Casamento de 1749 desbotado (leituras anteriores do mesmo projeto): realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
+- Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
+
+### Modelos que leem manuscritos (verificado a 26-12-2026)
+
+- Em assentos paroquiais portugueses de 1621–1737 (desafio «Tombo», no Kaggle), a pontuação dos modelos vai de muito fraca a razoável, conforme o modelo: o séc. XVII é o mais difícil. Um artigo com o mesmo tipo de imagens mediu que deixar o modelo recortar e ampliar melhora o resultado, a um custo de tokens muito maior: https://mariofilho.com/gemini-portuguese-parish-records/
+- Há um modelo Transkribus para português dos séc. XVI–XIX (TraPrInq), treinado em processos da Inquisição, com cerca de 5 % de letras erradas nesse tipo de documento: https://zenodo.org/records/14543904
+- Enviar imagens a um serviço externo é uma decisão da pessoa: pergunta antes.
 
 ## Fontes
 
 - BYU Script Tutorial, Portuguese: https://script.byu.edu/portuguese-handwriting/alphabet/alphabet (e páginas «Practical Suggestions», «Abbreviations», «Handwriting History»).
+- Dados de teste: `SSamDav/portuguese-handwriting-16th-19th` (Hugging Face, CC BY 4.0).
 - E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
 - J. Marques, «Práticas paleográficas em Portugal no século XV»: https://repositorio-aberto.up.pt/bitstream/10216/8983/2/artigo3501.pdf

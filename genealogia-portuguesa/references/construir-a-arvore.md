@@ -105,6 +105,8 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Dois assentos à vista para subir de grau.** Um casamento que nomeia os pais é um só assento: a proposta fica em espera até haver outro (batismo do próprio, casamento de um irmão com os mesmos pais, batismo de um neto que nomeia os avós). Um irmão identificado só por ter pais com os mesmos nomes é inferência: diz-o e confirma por outro lado.
 - **Quando o livro anterior não existe** (o assento diz que faltam anos, ou o arquivo não tem o volume), a linha fecha nesse livro: regista-o e passa para outra ponta. Os óbitos e os casamentos dos irmãos dessa geração podem ainda dar os pais.
 - **Corrige o nome pela fonte.** Uma árvore herdada tem nomes que nenhum assento dá. Quando os assentos dizem outro nome ou apelido, regista o do assento e guarda o outro como variante.
+- **O que a família conta é «história de família»**, um rótulo à parte da hipótese: guarda quem contou e não o contes como facto sem documento.
+- **Guarda um recorte do assento com o trecho assinalado**, ao lado da imagem inteira, para qualquer pessoa conferir a leitura depressa.
 - **Uma pista refutada fica escrita**, com o porquê, para ninguém a repetir.
 - **Conta com o rendimento real:** na leitura à vista de livros dos séculos XVII e XVIII sem texto automático, três horas deram três casais novos. Uma margem difícil lida com zoom alto pode pedir seis ecrãs por imagem. Usa estes números para escolher as pontas.
 - **Diz sempre o número de antepassados diretos** no início de cada atualização: é o que a pessoa quer saber.

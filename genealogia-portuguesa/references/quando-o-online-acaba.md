@@ -44,6 +44,7 @@ Uma linha que fecha num exposto, num filho de pais incógnitos ou num livro perd
 
 ## Acrescentado na versão 0.2.1
 
+- **Antes de pedir um documento**, confirma no catálogo do arquivo que ele existe, com essa cota. Uma IA pode inventar documentos e cotas, e o pedido só dá trabalho a toda a gente.
 - **Pedidos de reproduções a arquivos**: confirma o custo por imagem e o prazo de disponibilidade (num caso, as imagens ficam online só 30 dias: descarrega logo). Regra útil: só usar fontes gratuitas e deixar o resto para a sala de leitura, com a cota completa e o que cada assento deve provar.
 - **Passaportes dos governos civis** (índices por ano) apanham irmãos que emigraram, com nomes dos pais; úteis sobretudo para 1876–1890 e para destinos como o Brasil e os EUA. Listas de passageiros (Boston, Ellis Island) e passaportes de regresso dão idades, aspeto, acompanhante e datas.
 - **Livros de expostos**: ler por inteiro os livros do período antes de concluir que não há rasto; o nome de quem criou a criança («criado em casa de…») é a pista; contas dos expostos e livros de amas podem estar sem imagem. Depois só ADN.

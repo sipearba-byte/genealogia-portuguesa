@@ -19,7 +19,7 @@
 ## Aprender a ler
 - **BYU Script – Português manuscrito** (script.byu.edu/portugues-manuscrito): tutorial gratuito de paleografia, galeria por século e tipo de registo.
 - Cursos pagos já realizados (CIDEHUS/Évora 2025; UMinho 2025): sem edição de 2026 encontrada.
-- Comunidades: Azores Genealogy (grupo Google, em inglês, muito ativo); grupos de Facebook (não verificados).
+- Comunidades: Azores Genealogy (grupo Google, em inglês, muito ativo); grupos de Facebook que ajudam a ler assentos, como «Genealogia Portugal» (referido por utilizadores, não verificado; não publiques dados de vivos).
 
 ## Pistas vindas de comunidades (não verificadas)
 - Um comentário no r/Genealogy refere uma base da Universidade do Minho (`ghp.ics.uminho.pt`) com índices para a maioria das ilhas dos Açores, pesquisáveis por nome (sem transcrição). Não consegui abrir o site: confirma antes de contar com ele.

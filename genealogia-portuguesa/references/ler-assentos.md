@@ -69,6 +69,14 @@ Atenção: «8.º» e «9.º» sem «bro» são ordinais (oitavo, nono), não me
 
 Uma abreviatura expandida é **um palpite**: só aceites a leitura quando a vires por extenso noutro assento da mesma pessoa. Os assentos mais antigos costumam abreviar menos.
 
+**Letras que se confundem** (a forma muda de escrivão para escrivão: compara sempre com palavras seguras da mesma mão):
+- o **s** comprido parece um **f**; num «ss» podem vir as duas formas do s;
+- **u, n, v** e às vezes **r** são quase o mesmo traço: decide pelo nome ou pela palavra inteira, não pela letra;
+- **c** e **e** pequenos, e **I** e **J** maiúsculos (também **i/j** e **i/y**), trocam-se;
+- maiúsculas como **F** e **T**, ou **L** e **S**, têm laços parecidos; **h** pequeno pode ser um risco quase sem forma.
+
+Manuais gratuitos: *Paleografia Portuguesa Básica* (FamilySearch, 1978: `familysearch.org/en/wiki/img_auth.php/6/65/Paleografia-Portuguesa-Basica_1.pdf`) e o quadro de letras da BYU (`script.byu.edu/portugues-manuscrito`).
+
 Para leitura de letra antiga há glossários de paleografia portuguesa online (ex.: BYU Script, "Portuguese Handwriting"), e ferramentas de reconhecimento de manuscritos com modelos para português dos séculos XVI–XIX.
 
 ## Nomes, apelidos e alcunhas

@@ -10,6 +10,7 @@
 
 ## Bases e projetos de voluntários
 - Guia para iniciantes do tombo.pt: https://tombo.pt/conteudo/como-comecar-sua-arvore-genealogica (lido em dezembro de 2026: passos, o que cada tipo de assento dá por época, como pedir fotocópias não certificadas; os preços não têm data, confirma-os).
+- Indicados por um utilizador e **ainda não verificados**: índice de antigos estudantes da Universidade de Coimbra (Arquivo da UC, `pesquisa.auc.uc.pt`, «pesquisar no âmbito do fundo»); `repositoriohistorico.pt` (índices, habilitações de genere, Santo Ofício). Também não verificado: que os censos nominais antigos não se conservaram e que em Leiria e Santarém há muito pouco antes de 1800 (perdas nas invasões francesas); confirma no arquivo antes de desistir.
 - **GenealogiaFB** (blogue, índices de registos paroquiais por distrito, voluntários).
 - **Repositório Genealógico Nacional** (Casa de Sarmento, Universidade do Minho, Guimarães; `porgener.csarmento.uminho.pt`): reconstituição de paróquias pelo método de Norberta Amorim, do séc. XVI a 1911, gratuito; mais de um milhão de indivíduos (número de 2016), sobretudo no Norte e em duas ilhas dos Açores (uma é o Pico). Confirma a ligação com os assentos: é uma base derivada.
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).

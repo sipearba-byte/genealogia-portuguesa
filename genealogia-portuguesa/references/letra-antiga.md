@@ -150,7 +150,7 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 
 ### Saber onde desconfiar: ler três vezes e marcar as diferenças
 
-`scripts/ler_com_duvidas.py pagina.jpg TraPrInq.mlmodel` lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Repetido em 36 outras páginas com o corte de linhas automático: 9 % e 67 %, com 18 % das palavras marcadas. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada.
+`scripts/ler_com_duvidas.py pagina.jpg TraPrInq.mlmodel` lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Repetido em 36 outras páginas com o corte de linhas automático: 9 % e 67 %, com 18 % das palavras marcadas. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada. Só nas palavras com maiúscula (em boa parte nomes), nas mesmas 36 páginas: 10 % erradas sem marca, 72 % com marca.
 
 Num assento com tinta do verso, passa primeiro o `remover_verso.py`: sem isso o kraken parte as linhas aos bocados e o texto sai ilegível.
 

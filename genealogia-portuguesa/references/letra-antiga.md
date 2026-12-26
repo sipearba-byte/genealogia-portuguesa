@@ -138,6 +138,12 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 - Há um modelo Transkribus para português dos séc. XVI–XIX (TraPrInq), treinado em processos da Inquisição, com cerca de 5 % de letras erradas nesse tipo de documento: https://zenodo.org/records/14543904
 - Enviar imagens a um serviço externo é uma decisão da pessoa: pergunta antes.
 
+### Do manual da BYU (a confirmar no assento)
+
+- Pares que se confundem: c/e, r/v, u/v/n, j/s, f/s. Nas datas: 1/7, 5/9, 3/5. Um algarismo mal lido muda a geração.
+- Abreviaturas: ponto, til ou acento, letras subidas no fim, ou um número no princípio (`7bro` setembro, `8bro` outubro, `9bro` novembro, `Xbro` dezembro). A letra subida é a última da palavra: serve para distinguir nomes parecidos.
+- O efeito destas regras na contagem de erros não foi medido.
+
 ## Fontes
 
 - BYU Script Tutorial, português (abreviaturas, alfabeto, glossário, documentos para treinar): https://script.byu.edu/portuguese-handwriting/introduction

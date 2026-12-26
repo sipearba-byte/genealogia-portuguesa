@@ -158,6 +158,10 @@ Num assento com tinta do verso, passa primeiro o `remover_verso.py`: sem isso o 
 
 O corte automático do kraken serve bem. Em 8 páginas, com o corte automático errou 6,8 letras em 100; com caixas retangulares à volta de cada linha errou 19, porque apanham tinta das linhas vizinhas. Não recortar linhas em retângulos.
 
+### Imagens pequenas e tinta desbotada, com o corte automático
+
+8 páginas, letras erradas em 100: original 6,8; reduzida a 40 % 10,8; reduzida e depois ampliada ao tamanho original 8,2; desbotada 10,7; desbotada e com o fundo nivelado 9,2. **Se só tens uma imagem pequena, amplia-a antes de a dar ao kraken**, mas descarregar o original é melhor. O ganho de nivelar o fundo é bem menor do que na tabela anterior (47,7 → 15,1), que foi medida com recortes em retângulo.
+
 ### Do manual da BYU (a confirmar no assento)
 
 - Pares que se confundem: c/e, r/v, u/v/n, j/s, f/s. Nas datas: 1/7, 5/9, 3/5. Um algarismo mal lido muda a geração.

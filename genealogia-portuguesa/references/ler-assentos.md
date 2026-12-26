@@ -100,3 +100,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Marca a leitura como duvidosa e deixa o assento para a sala de leitura.
 - **Os óbitos do séc. XVIII** dão estado civil, sepultura e, por vezes, o testamento resumido (hábito, missas, acompanhantes, herdeiros, testamenteiro); os do XIX dão idade, cônjuge, pais e naturalidade dos pais. As missas «pelos pais, sogros, maridos» revelam parentescos e casamentos anteriores.
 - **Os batismos de 1860–1910** (Madeira) nomeiam os quatro avós, com notas na margem de casamento e óbito; ler o batismo de um irmão sobe uma geração.
+
+## Quando é uma IA a ler a imagem
+- Antes de pedir a leitura, **recorta** o assento e **aumenta o contraste**, sem alterar os traços; guarda o original.
+- Leitura, tradução do latim e ligações propostas por IA são **pistas** até alguém confirmar na imagem. A IA pode inventar e soar certa; outra IA a concordar não é prova.

@@ -81,6 +81,7 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 ## 5. Casos que se repetem
 - **Não se sabe a freguesia do casamento, mas há filhos:** diz que a data pede livros paroquiais (antes de 1911); encontra o batismo (ou a certidão) de um filho, que dá a freguesia dos pais; depois procura o casamento nessa freguesia (e na da noiva) nos anos antes do primeiro filho.
 - **Exposto** (criança deixada na roda ou à porta, sem pais declarados): lê o assento inteiro e as margens; livros de expostos da câmara ou da Misericórdia; casamento e óbito posteriores; reconhecimento ou perfilhação. Diz que muitas vezes não se passa daqui.
+- **Emigrante que não aparece:** os índices das listas de embarque e desembarque trazem apelidos mal lidos e nomes próprios na língua do país (João pode surgir como Jan ou Johann): procura variantes e folheia. No país de destino, vê também o recenseamento militar e os registos de estrangeiros.
 - **Foi para o Brasil e não voltou:** passaportes no arquivo distrital ou regional (Madeira: ABM; confirma os anos da série); do lado brasileiro, listas de passageiros e de imigrantes (Arquivo Nacional, museus e arquivos estaduais), registo civil brasileiro e registos consulares; para a vida dele, recenseamento militar e jornais. Não prometas saber o fim nem inventes a vida.
 - **Porto Santo** é um concelho de uma só freguesia (Nossa Senhora da Piedade).
 

@@ -64,7 +64,19 @@ Testes pequenos, um só leitor (IA). Dão uma indicação, não uma taxa. Os doi
 
 (Contagem sem acentos nem maiúsculas e com `u`/`v`, `i`/`j`/`y` equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
 
-Outras observações (não cegas):
+### Letra difícil (encadeada, séc. XVI): o maior risco é inventar
+
+Oito linhas de um escrivão, lidas às cegas e comparadas com a transcrição do especialista: **27 letras erradas em 100**, contra 1 a 3 em letra legível. Os erros não pareciam erros. Eram frases plausíveis que não estavam lá:
+
+| Lido | O que lá estava |
+|---|---|
+| «vinte quatro de setembro» | «do monte que cai em setembro» |
+| «a guarda» | «a sua casa» |
+| «a Cristo Jesus» | «um jejum» |
+
+Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 26). É um só teste, de 8 linhas. **Regra: em letra encadeada ou processual, NUNCA tratar uma leitura de IA como leitura; data, nome ou parentesco só contam depois de confirmados por outro assento ou por quem saiba ler essa letra.**
+
+### Outras observações (não cegas)
 
 - Tinta do verso, dois pares de páginas: o programa alinhou as costas (71 % e 100 % dos blocos) e a tinta passada quase desapareceu, com o texto da frente conservado. Não se mediu o efeito na contagem de erros.
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.

@@ -138,6 +138,12 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 - Há um modelo Transkribus para português dos séc. XVI–XIX (TraPrInq), treinado em processos da Inquisição, com cerca de 5 % de letras erradas nesse tipo de documento: https://zenodo.org/records/14543904
 - Enviar imagens a um serviço externo é uma decisão da pessoa: pergunta antes.
 
+### Juntar as duas leituras, treinar e outros leitores (26-12-2026)
+
+- Primeiro lê tu, às cegas; só depois olha para o rascunho do kraken e revê onde discordam. Em 8 linhas novas e legíveis, a leitura da IA errou 3,6 letras em 100 e o kraken 10, mas o kraken acertou uma palavra que a IA tinha errado («todas» / «todos»). Na letra muito difícil foi ao contrário (27 contra 4,5). Uma só página de cada, não é regra.
+- Afinar o TraPrInq com 44 linhas do mesmo processo **não melhorou** a página deixada de fora (4,5 → 4,9). Seriam precisas muito mais linhas transcritas e confirmadas.
+- McCATMuS (outro modelo aberto) errou muito mais nestas páginas: 66 e 36 em 100, contra 14 e 9 do TraPrInq.
+
 ### Do manual da BYU (a confirmar no assento)
 
 - Pares que se confundem: c/e, r/v, u/v/n, j/s, f/s. Nas datas: 1/7, 5/9, 3/5. Um algarismo mal lido muda a geração.

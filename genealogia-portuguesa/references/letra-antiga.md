@@ -82,6 +82,15 @@ Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 2
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
 - Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
 
+### Regras de transcrição (método BYU e conselhos para IA)
+
+Manter linhas e abreviaturas, começar pelas fórmulas e datas, e pôr entre `[ ]` o que for duvidoso. Experimentado em mais 8 linhas da mesma mão encadeada:
+
+- 9 letras erradas em 100 (antes, noutras linhas, 27). **Não se pode atribuir a melhoria às regras:** eram linhas diferentes, de texto muito formulaico, e já depois de ver a transcrição certa das primeiras. No mesmo trecho o kraken errou 4.
+- Os parênteses retos avisam pouco: 97 % das letras fora deles estavam certas e 92 % das que estavam dentro também. Só 25 letras ficaram entre parênteses. **Falta de `[ ]` não quer dizer que a palavra esteja certa.**
+- «Anota o palpite e avança» é bom para quem lê à mão, desde que o palpite fique marcado como tal; nunca passa para a árvore.
+- Não testado: dar à IA os nomes esperados (um só leitor não consegue fazer o teste às cegas, e há risco de ler o que se espera), modo sem raciocínio, PDF contra JPG.
+
 ### Um segundo leitor, no próprio computador: kraken + TraPrInq
 
 Modelo aberto (CC BY 4.0) para manuscritos portugueses dos séc. XVI–XIX. Corre em CPU, em segundos por página, e **as imagens não saem do computador**.

@@ -1,0 +1,179 @@
+# Letra antiga: ler o que parece ilegível
+
+*Dezembro de 2026. Para abreviaturas e fórmulas ver `ler-assentos.md`; para o protocolo com IA ver `leitura-com-ia.md`.*
+
+## Regras
+
+- NUNCA escrevas um nome que o contexto sugere mas a tinta não mostra. Marca `[?]`.
+- NUNCA apliques uma leitura nova antes de uma segunda leitura cega (outro leitor, sem ver a primeira nem os nomes esperados).
+- SEMPRE lê primeiro a imagem tal como está; o realce é uma cópia, nunca a substitui.
+
+## Que letra é
+
+| Época aproximada | Letra mais comum | O que esperar |
+|---|---|---|
+| Até c. 1640 | Cortesã, processual, encadeada | Palavras pegadas, muitas abreviaturas; um alfabeto moderno ajuda pouco |
+| c. 1550 em diante | Humanística (itálica) e mistas | Parecida com a cursiva atual; `s` longo, `u`/`v` e `i`/`y` trocados |
+| Séc. XVIII–XIX | Cursiva redonda ou inclinada | Os quadros de alfabeto correntes servem bem |
+
+As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em linha são cópias posteriores**, de letra limpa: fáceis de ler, mas podem ter erros de copista. Se a letra é nova demais para a data, regista «cópia».
+
+## Confusões que mudam uma pessoa
+
+- Letras: `c`/`e` · `r`/`v` · `u`/`v`/`n` · `j`/`s` · `f`/`s` longo (`ſ`). Duas letras iguais seguidas podem ter formas diferentes (`ſs`).
+- Nomes: Barbora/Barbosa · Paio/Pico · Ferreira/Pereira · Martins/Martinho · Canha/Cunha · José/João.
+- Números: 1/7 · 5/9 · 3/5. Confirma por extenso e pelos assentos vizinhos.
+- Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
+
+## Método: o alfabeto deste pároco
+
+1. **Encontra o assento certo.** Lê as duas páginas e a imagem seguinte; um assento pode começar no fundo de uma e acabar na outra.
+2. **Recorta um assento de cada vez** e amplia o recorte (2–3×). Uma página dupla inteira é reduzida antes de o modelo a ver.
+3. **Lê as palavras que já sabes**: data por extenso, «aos … dias do mês de», «filho de … e de sua mulher», «foram testemunhas», a assinatura do pároco.
+4. **Faz o alfabeto dele**: de cada palavra certa, anota como traça cada letra (as maiúsculas à parte). 3 a 5 assentos vizinhos chegam para começar.
+5. **Na palavra difícil**, conta as hastes (acima) e as caudas (abaixo), identifica letra a letra contra o alfabeto do passo 4 (um quadro geral é só o segundo recurso) e escreve o que se vê: `Fr[?]z`.
+6. **Só depois** compara com nomes conhecidos da freguesia. Se o nome esperado só encaixa ignorando letras, não é.
+
+## Realce: quando ajuda e quando estraga
+
+| Problema | Faz | Não faças |
+|---|---|---|
+| Tinta desbotada | Subtrair o fundo (desfocagem larga) e esticar o contraste; em imagem a cores, usar os canais azul e verde | Binarizar a preto e branco |
+| Tinta que passa do verso | Ampliar sem filtros; usar o tom (a tinta da frente é em geral a mais escura e de bordo nítido) | Subir o contraste: o verso fica tão preto como a frente e os traços finos perdem-se |
+| Imagem pequena ou esbatida | Procurar outra digitalização (FamilySearch, ficha irmã no arquivo, outra cópia do livro) | Ampliar uma captura de ecrã: não cria detalhe |
+
+### Tinta do verso: usar a página de trás
+
+`scripts/remover_verso.py frente.jpg verso.jpg limpa.png` espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa `--recorte-frente` e `--recorte-verso` (ex.: `0.5,0,1,1`). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa.
+
+**Limite:** testada em 4 pares reais da Madeira. Num (1769) a tinta passada quase desapareceu. Num (1728) havia pouca tinta passada e pouco mudou. Noutro (1668), em que as duas páginas passaram muito uma para a outra e a imagem é pequena, **apagou também texto da frente**. Num (1566) não conseguiu alinhar. Ler sempre ao lado do original e nunca decidir um nome só pela imagem limpa.
+
+Uma versão anterior, sem acertar a rotação, **piorava** a leitura. Se uma ferramenta de realce não for medida, não se pode assumir que ajuda.
+
+### Tinta desbotada: nivelar o fundo
+
+`scripts/nivelar_fundo.py pagina.jpg saida.png` retira o tom do papel (canal azul) e reforça a tinta. Só ajuda quando a tinta está fraca; numa página legível quase não muda nada. Meter a imagem a preto e branco puro é pior.
+
+## Quando a letra não se deixa ler
+
+Contorna o assento antes de desistir: batismos dos irmãos (pais e, em certas épocas, os quatro avós), casamentos dos filhos, óbitos, índices do livro, a outra cópia. Depois: «não lido», com o motivo, e fica para a sala de leitura (a luz e o original veem o que a digitalização perde).
+
+## O que foi medido
+
+Testes pequenos, um só leitor (IA). Dão uma indicação, não uma taxa. Os dois primeiros usam páginas da Inquisição (séc. XVI–XIX) com transcrição de especialista; **não são livros paroquiais**, e as linhas não eram as mesmas nas duas condições.
+
+| Teste | Letras erradas em 100, página inteira | Em recorte ampliado |
+|---|---|---|
+| 4 páginas, 24 linhas por condição | 3,0 | 1,2 |
+| Outras 4 páginas, página reduzida a 800 px de altura | 1,3 | 3,2 |
+
+(Contagem sem acentos nem maiúsculas e com `u`/`v`, `i`/`j`/`y` equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
+
+### Letra difícil (encadeada, séc. XVI): o maior risco é inventar
+
+Oito linhas de um escrivão, lidas às cegas e comparadas com a transcrição do especialista: **27 letras erradas em 100**, contra 1 a 3 em letra legível. Os erros não pareciam erros. Eram frases plausíveis que não estavam lá:
+
+| Lido | O que lá estava |
+|---|---|
+| «vinte quatro de setembro» | «do monte que cai em setembro» |
+| «a guarda» | «a sua casa» |
+| «a Cristo Jesus» | «um jejum» |
+
+Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 26). É um só teste, de 8 linhas. **Regra: em letra encadeada ou processual, NUNCA tratar uma leitura de IA como leitura; data, nome ou parentesco só contam depois de confirmados por outro assento ou por quem saiba ler essa letra.**
+
+### Outras observações (não cegas)
+
+- Teste fixo com o leitor kraken (3 páginas da Inquisição, cerca de 2400 letras, degradação simulada em computador), letras erradas em 100:
+
+| Imagem | Erradas em 100 |
+|---|---|
+| Original | 14,4 |
+| Reduzida a metade | 17,3 |
+| Preto e branco puro | 18,8 |
+| Tinta desbotada, sem tratar | 47,7 |
+| Tinta desbotada, fundo nivelado | 15,1 |
+
+- Tinta do verso simulada, página a página (limpa → com verso → depois da ferramenta): 4,5 → 9,2 → 4,5; 30,1 → 32,3 → 30,3; na terceira (11,8 → 50,6) não conseguiu alinhar e deixou como estava. A versão anterior da ferramenta, nas três juntas, passava de 33 para 39.
+- Tinta do verso real (um casamento de 1769, Madeira): o kraken errava 61 em 100 e passou a 49, comparado com uma leitura humana-assistida do mesmo assento (não é verdade confirmada). À vista, a tinta passada quase desapareceu. O limiar de confiança do alinhamento foi afinado em apenas 6 pares certos e 6 errados.
+- **Antes de dar um assento como «ilegível», descarregar a imagem em tamanho total.** Vários assentos dados como ilegíveis a partir de capturas de ecrã leram-se na imagem inteira.
+- **Não ler já a pensar no nome que se espera.** Num assento de 1728 quem sabia o nome esperado leu «Pereira»; uma leitura cega leu «Pires». Nas abreviaturas, olha a última letra: `Piz`, `Pir.s` = Pires; `Pra`, `Pr.a` = Pereira.
+- Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
+- Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
+
+### Regras de transcrição (método BYU e conselhos para IA)
+
+Manter linhas e abreviaturas, começar pelas fórmulas e datas, e pôr entre `[ ]` o que for duvidoso. Experimentado em mais 8 linhas da mesma mão encadeada:
+
+- 9 letras erradas em 100 (antes, noutras linhas, 27). **Não se pode atribuir a melhoria às regras:** eram linhas diferentes, de texto muito formulaico, e já depois de ver a transcrição certa das primeiras. No mesmo trecho o kraken errou 4.
+- Os parênteses retos avisam pouco: 97 % das letras fora deles estavam certas e 92 % das que estavam dentro também. Só 25 letras ficaram entre parênteses. **Falta de `[ ]` não quer dizer que a palavra esteja certa.**
+- «Anota o palpite e avança» é bom para quem lê à mão, desde que o palpite fique marcado como tal; nunca passa para a árvore.
+- Não testado: dar à IA os nomes esperados (um só leitor não consegue fazer o teste às cegas, e há risco de ler o que se espera), modo sem raciocínio, PDF contra JPG.
+
+### Um segundo leitor, no próprio computador: kraken + TraPrInq
+
+Modelo aberto (CC BY 4.0) para manuscritos portugueses dos séc. XVI–XIX. Corre em CPU, em segundos por página, e **as imagens não saem do computador**.
+
+```bash
+python3 -m venv kr && . kr/bin/activate && pip install kraken
+curl -L -o TraPrInq.mlmodel "https://zenodo.org/api/records/14538271/files/TraPrInq.mlmodel/content"
+kraken -i pagina.jpg saida.txt segment -bl ocr -m TraPrInq.mlmodel
+```
+
+- Dá-lhe a imagem **descarregada em resolução total**, uma página de cada vez. O que conta é o tamanho das letras na imagem: um assento de letra limpa numa captura de 705 píxeis de largura saiu quase todo certo; a mesma página de 1814 em captura de ecrã inteiro, com o assento minúsculo, saiu como lixo, e recortes pequenos de um assento de 1578 também.
+- É o mais útil onde o resto falha (letra encadeada ou processual). Em letra limpa o modelo de conversa leu melhor.
+- Usa-o como segunda leitura cega: compara com `scripts/comparar_leituras.py`. Onde os dois discordam num nome ou data, fica por confirmar.
+
+Medido a 26-12-2026 (letras erradas em 100, mesma contagem de acima, contra a transcrição do especialista):
+
+| Material | IA de conversa | kraken + TraPrInq |
+|---|---|---|
+| 8 linhas em letra encadeada (séc. XVI) | 27 | 4,5 com os recortes de linha do especialista; 8,5 a encontrar as linhas sozinho |
+| 4 páginas de letra legível | 2,2 | 8,8 (com os recortes do especialista) |
+
+Atenção: os «recortes do especialista» desta tabela foram usados como caixas retangulares, o que prejudica o kraken. Os números dele com esses recortes são provavelmente piores do que o real (ver «O corte das linhas»).
+
+Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num batismo datado de 1643, em cópia posterior de letra limpa, leu o texto quase todo, com erros pequenos («Pedrinhos» por «Padrinhos», falhou a abertura «Aos»).
+
+**Ressalva:** são documentos da Inquisição, o mesmo género com que o modelo foi treinado, e podem incluir a mesma mão. Em livros paroquiais espera pior. Numa página de óbitos de 1611 a saída foi legível e coerente, mas **não foi medida**.
+
+### Modelos que leem manuscritos (verificado a 26-12-2026)
+
+- Em assentos paroquiais portugueses de 1621–1737 (desafio «Tombo», no Kaggle), a pontuação dos modelos vai de muito fraca a razoável, conforme o modelo: o séc. XVII é o mais difícil. Um artigo com o mesmo tipo de imagens mediu que deixar o modelo recortar e ampliar melhora o resultado, a um custo de tokens muito maior: https://mariofilho.com/gemini-portuguese-parish-records/
+- Há um modelo Transkribus para português dos séc. XVI–XIX (TraPrInq), treinado em processos da Inquisição, com cerca de 5 % de letras erradas nesse tipo de documento: https://zenodo.org/records/14543904
+- Enviar imagens a um serviço externo é uma decisão da pessoa: pergunta antes.
+
+### Juntar as duas leituras, treinar e outros leitores (26-12-2026)
+
+- Primeiro lê tu, às cegas; só depois olha para o rascunho do kraken e revê onde discordam. Em 8 linhas novas e legíveis, a leitura da IA errou 3,6 letras em 100 e o kraken 10, mas o kraken acertou uma palavra que a IA tinha errado («todas» / «todos»). Na letra muito difícil foi ao contrário (27 contra 4,5). Uma só página de cada, não é regra.
+- Afinar o TraPrInq com 44 linhas do mesmo processo **não melhorou** a página deixada de fora (4,5 → 4,9). Seriam precisas muito mais linhas transcritas e confirmadas.
+- McCATMuS (outro modelo aberto) errou muito mais nestas páginas: 66 e 36 em 100, contra 14 e 9 do TraPrInq.
+
+### Saber onde desconfiar: ler três vezes e marcar as diferenças
+
+`scripts/ler_com_duvidas.py pagina.jpg TraPrInq.mlmodel` lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Repetido em 36 outras páginas com o corte de linhas automático: 9 % e 67 %, com 18 % das palavras marcadas. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada. Só nas palavras com maiúscula (em boa parte nomes), nas mesmas 36 páginas: 10 % erradas sem marca, 72 % com marca.
+
+Num assento com tinta do verso, passa primeiro o `remover_verso.py`: sem isso o kraken parte as linhas aos bocados e o texto sai ilegível.
+
+### O corte das linhas
+
+O corte automático do kraken serve bem. Em 8 páginas, com o corte automático errou 6,8 letras em 100; com caixas retangulares à volta de cada linha errou 19, porque apanham tinta das linhas vizinhas. Não recortar linhas em retângulos.
+
+### Imagens pequenas e tinta desbotada, com o corte automático
+
+8 páginas, letras erradas em 100: original 6,8; reduzida a 40 % 10,8; reduzida e depois ampliada ao tamanho original 8,2; desbotada 10,7; desbotada e com o fundo nivelado 9,2. **Se só tens uma imagem pequena, amplia-a antes de a dar ao kraken**, mas descarregar o original é melhor. O ganho de nivelar o fundo é bem menor do que na tabela anterior (47,7 → 15,1), que foi medida com recortes em retângulo.
+
+### Do manual da BYU (a confirmar no assento)
+
+- Pares que se confundem: c/e, r/v, u/v/n, j/s, f/s. Nas datas: 1/7, 5/9, 3/5. Um algarismo mal lido muda a geração.
+- Abreviaturas: ponto, til ou acento, letras subidas no fim, ou um número no princípio (`7bro` setembro, `8bro` outubro, `9bro` novembro, `Xbro` dezembro). A letra subida é a última da palavra: serve para distinguir nomes parecidos.
+- O efeito destas regras na contagem de erros não foi medido.
+
+## Fontes
+
+- BYU Script Tutorial, português (abreviaturas, alfabeto, glossário, documentos para treinar): https://script.byu.edu/portuguese-handwriting/introduction
+- *Basic Portuguese Paleography* (BYU, 1978): https://script.byu.edu/portuguese-handwriting/resources/basic-portuguese-paleography
+
+- BYU Script Tutorial, Portuguese: https://script.byu.edu/portuguese-handwriting/alphabet/alphabet (e páginas «Practical Suggestions», «Abbreviations», «Handwriting History»).
+- Dados de teste: `SSamDav/portuguese-handwriting-16th-19th` (Hugging Face, CC BY 4.0).
+- E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
+- J. Marques, «Práticas paleográficas em Portugal no século XV»: https://repositorio-aberto.up.pt/bitstream/10216/8983/2/artigo3501.pdf

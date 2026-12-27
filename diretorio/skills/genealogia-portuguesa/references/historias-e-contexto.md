@@ -15,15 +15,15 @@ Uma ficha por pessoa: facto, fonte, grau da pessoa na árvore, inferência, cont
 - **A história de contexto quase nunca liga à pessoa.** Num caso real, 114 textos sobre a época encontraram uma só pessoa da árvore. O contexto explica o mundo; não lhe atribuas uma notícia só porque o apelido coincide.
 - **Uma história de lugar (a levada, a seca, o açúcar) é do lugar.** Se a pessoa morava lá, diz «viveu num sítio onde…», não «viu».
 - **Revisão por outro leitor.** Num trabalho de 24 lotes de histórias, a revisão por um segundo leitor apanhou erros em cerca de metade dos itens (datas, trocas de pais, inferências escritas como factos). Não publiques sem esta passagem.
-- **Pessoas vivas e nascidos depois de 1925**: fora das histórias partilháveis. Ver `privacidade-e-etica.md`.
-- **Pessoas escravizadas ou em situações dolorosas:** conta o que está escrito, sem enfeite (ver `condicao-social-e-escravatura.md`).
+- **Pessoas vivas e nascidos depois de 1925**: fora das histórias partilháveis. Ver privacidade-e-etica.md.
+- **Pessoas escravizadas ou em situações dolorosas:** conta o que está escrito, sem enfeite (ver condicao-social-e-escravatura.md).
 
 ## 3. Onde buscar o contexto (sem dados da família)
-Estudos e obras de referência abertos, o arquivo regional (capelas, órfãos, passaportes), jornais digitalizados e memórias paroquiais. Pesquisa só por lugar, época e tipo de documento, **nunca com nomes de pessoas** em serviços que não sejam o arquivo onde estás a procurar a pessoa. Ver `madeira-abm-por-endereco.md` e `fontes-para-conhecer-a-pessoa.md`.
+Estudos e obras de referência abertos, o arquivo regional (capelas, órfãos, passaportes), jornais digitalizados e memórias paroquiais. Pesquisa só por lugar, época e tipo de documento, **nunca com nomes de pessoas** em serviços que não sejam o arquivo onde estás a procurar a pessoa. Ver madeira-abm-por-endereco.md e fontes-para-conhecer-a-pessoa.md.
 
 ## 4. Formatos que funcionam
 - **Mapa das migrações**, uma cor por ramo: só com terras tiradas de assentos; o que for hipótese vai a tracejado.
-Um cartão curto («Hoje na história da família»: um facto, uma imagem do assento, uma linha de contexto), um capítulo por linha de família (`templates/historia-da-familia.md`) e um quadro de «linhas» na árvore interativa. Com humor, mas sem gozar com a pessoa: a piada é sobre o mundo da época.
+Um cartão curto («Hoje na história da família»: um facto, uma imagem do assento, uma linha de contexto), um capítulo por linha de família (templates/historia-da-familia.md) e um quadro de «linhas» na árvore interativa. Com humor, mas sem gozar com a pessoa: a piada é sobre o mundo da época.
 
 ## 5. Para quem quer partilhar o método online
-Se a pessoa quiser mostrar o método na internet, partilha o **método** e uma família **inventada** (`exemplo/familia-inventada.html`), nunca a árvore real. Nas comunidades de genealogia, mostra o assento (sem nomes de vivos) e pergunta pela leitura, em vez de afirmar a identificação.
+Se a pessoa quiser mostrar o método na internet, partilha o **método** e uma família **inventada** (exemplo/familia-inventada.html), nunca a árvore real. Nas comunidades de genealogia, mostra o assento (sem nomes de vivos) e pergunta pela leitura, em vez de afirmar a identificação.

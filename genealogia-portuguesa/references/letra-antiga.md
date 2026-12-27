@@ -52,15 +52,13 @@ Uma versão anterior, sem acertar a rotação, **piorava** a leitura. Se uma fer
 
 ### Tinta do verso muito forte: manchas negras
 
-Quando o que passou está tão escuro como a escrita da frente, ou mais, o `remover_verso.py` passa sozinho a um **modo forte**: alinha pelas manchas, em blocos pequenos, e clareia mais onde o verso tem tinta. Come traços da frente onde os dois se cruzam, por isso lê sempre ao lado do original.
+Quando o que passou está tão escuro como a escrita da frente, ou mais, o `remover_verso.py` passa sozinho a um **modo forte**: alinha pelas manchas, em blocos pequenos, e clareia mais onde o verso tem tinta. Come traços da frente onde os dois se cruzam. Serve **só para olhar**, ao lado do original.
 
-Medido com o kraken em 3 páginas com o verso simulado (rodado e desviado): com o verso forte, o erro passou de 38 para 19 em cada 100 letras; com o verso muito forte, de 49 para 24. A página limpa dava 14, e numa das três o alinhamento falhou no caso mais forte. Num assento real de 1739 quase todo tapado, passaram a ler-se os noivos e parte dos pais e avós, numa só leitura, ainda sem confirmação.
+### O que a limpeza do verso vale, medido em folhas reais
 
-**Não uses filtros de nitidez para isto.** Guardar só o pormenor fino parecia ajudar à vista, mas no mesmo tipo de teste o erro subiu de 8 para 13 e de 16 para 26, e uma leitura cega de três assentos reais não confirmou ganho.
+Em cerca de 60 páginas reais da Inquisição (séculos XVI a XIX), com as costas verdadeiras da folha e transcrição conhecida, o leitor automático (kraken com TraPrInq) leu **pior** a página limpa: o erro passou de 5,9 para 6,4 em cada 100 letras, e de 5,4 para 7,4 nas páginas tratadas em modo forte. Em páginas com o verso simulado tinha melhorado muito (de 38 para 19), por isso a simulação não chega como prova. Estas páginas reais liam-se quase todas bem; não está medido o que acontece num assento quase tapado. Este leitor foi treinado em documentos da mesma coleção.
 
-### Tinta desbotada: nivelar o fundo
-
-`scripts/nivelar_fundo.py pagina.jpg saida.png` retira o tom do papel (canal azul) e reforça a tinta. Só ajuda quando a tinta está fraca; numa página legível quase não muda nada. Meter a imagem a preto e branco puro é pior.
+Na prática: lê primeiro o original. Usa a página limpa só para tirar dúvidas, e nunca a entregues ao leitor automático em vez do original.
 
 ## Quando a letra não se deixa ler
 
@@ -160,7 +158,7 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 
 `scripts/ler_com_duvidas.py pagina.jpg TraPrInq.mlmodel` lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Repetido em 36 outras páginas com o corte de linhas automático: 9 % e 67 %, com 18 % das palavras marcadas. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada. Só nas palavras com maiúscula (em boa parte nomes), nas mesmas 36 páginas: 10 % erradas sem marca, 72 % com marca.
 
-Num assento com tinta do verso, passa primeiro o `remover_verso.py`: sem isso o kraken parte as linhas aos bocados e o texto sai ilegível.
+Num assento com tinta do verso, corre o kraken no original. Só se ele partir as linhas aos bocados experimenta também a página limpa com `remover_verso.py`, e compara as duas leituras.
 
 ### O corte das linhas
 

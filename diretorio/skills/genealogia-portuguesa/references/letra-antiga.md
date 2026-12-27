@@ -1,10 +1,10 @@
 # Letra antiga: ler o que parece ilegível
 
-*Dezembro de 2026. Para abreviaturas e fórmulas ver `ler-assentos.md`; para o protocolo com IA ver `leitura-com-ia.md`.*
+*Dezembro de 2026. Para abreviaturas e fórmulas ver ler-assentos.md; para o protocolo com IA ver leitura-com-ia.md.*
 
 ## Regras
 
-- NUNCA escrevas um nome que o contexto sugere mas a tinta não mostra. Marca `[?]`.
+- NUNCA escrevas um nome que o contexto sugere mas a tinta não mostra. Marca [dúvida].
 - NUNCA apliques uma leitura nova antes de uma segunda leitura cega (outro leitor, sem ver a primeira nem os nomes esperados).
 - SEMPRE lê primeiro a imagem tal como está; o realce é uma cópia, nunca a substitui.
 
@@ -13,14 +13,14 @@
 | Época aproximada | Letra mais comum | O que esperar |
 |---|---|---|
 | Até c. 1640 | Cortesã, processual, encadeada | Palavras pegadas, muitas abreviaturas; um alfabeto moderno ajuda pouco |
-| c. 1550 em diante | Humanística (itálica) e mistas | Parecida com a cursiva atual; `s` longo, `u`/`v` e `i`/`y` trocados |
+| c. 1550 em diante | Humanística (itálica) e mistas | Parecida com a cursiva atual; s longo, u/v e i/y trocados |
 | Séc. XVIII–XIX | Cursiva redonda ou inclinada | Os quadros de alfabeto correntes servem bem |
 
 As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em linha são cópias posteriores**, de letra limpa: fáceis de ler, mas podem ter erros de copista. Se a letra é nova demais para a data, regista «cópia».
 
 ## Confusões que mudam uma pessoa
 
-- Letras: `c`/`e` · `r`/`v` · `u`/`v`/`n` · `j`/`s` · `f`/`s` longo (`ſ`). Duas letras iguais seguidas podem ter formas diferentes (`ſs`).
+- Letras: c/e · r/v · u/v/n · j/s · f/s longo (ſ). Duas letras iguais seguidas podem ter formas diferentes (ſs).
 - Nomes: Barbora/Barbosa · Paio/Pico · Ferreira/Pereira · Martins/Martinho · Canha/Cunha · José/João.
 - Números: 1/7 · 5/9 · 3/5. Confirma por extenso e pelos assentos vizinhos.
 - Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
@@ -31,7 +31,7 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 2. **Recorta um assento de cada vez** e amplia o recorte (2–3×). Uma página dupla inteira é reduzida antes de o modelo a ver.
 3. **Lê as palavras que já sabes**: data por extenso, «aos … dias do mês de», «filho de … e de sua mulher», «foram testemunhas», a assinatura do pároco.
 4. **Faz o alfabeto dele**: de cada palavra certa, anota como traça cada letra (as maiúsculas à parte). 3 a 5 assentos vizinhos chegam para começar.
-5. **Na palavra difícil**, conta as hastes (acima) e as caudas (abaixo), identifica letra a letra contra o alfabeto do passo 4 (um quadro geral é só o segundo recurso) e escreve o que se vê: `Fr[?]z`.
+5. **Na palavra difícil**, conta as hastes (acima) e as caudas (abaixo), identifica letra a letra contra o alfabeto do passo 4 (um quadro geral é só o segundo recurso) e escreve o que se vê: Fr[dúvida]z.
 6. **Só depois** compara com nomes conhecidos da freguesia. Se o nome esperado só encaixa ignorando letras, não é.
 
 ## Realce: quando ajuda e quando estraga
@@ -44,7 +44,7 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 
 ### Tinta do verso: usar a página de trás
 
-A ferramenta de limpeza do verso espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa `--recorte-frente` e `--recorte-verso` (ex.: `0.5,0,1,1`). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa.
+A ferramenta de limpeza do verso espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa o filtro correspondente do sítio e o filtro correspondente do sítio (ex.: 0.5,0,1,1). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa.
 
 **Limite:** testada em 4 pares reais da Madeira. Num (1769) a tinta passada quase desapareceu. Num (1728) havia pouca tinta passada e pouco mudou. Noutro (1668), em que as duas páginas passaram muito uma para a outra e a imagem é pequena, **apagou também texto da frente**. Num (1566) não conseguiu alinhar. Ler sempre ao lado do original e nunca decidir um nome só pela imagem limpa.
 
@@ -52,15 +52,13 @@ Uma versão anterior, sem acertar a rotação, **piorava** a leitura. Se uma fer
 
 ### Tinta do verso muito forte: manchas negras
 
-Quando o que passou está tão escuro como a escrita da frente, ou mais, a ferramenta de limpeza do verso passa sozinho a um **modo forte**: alinha pelas manchas, em blocos pequenos, e clareia mais onde o verso tem tinta. Come traços da frente onde os dois se cruzam, por isso lê sempre ao lado do original.
+Quando o que passou está tão escuro como a escrita da frente, ou mais, a ferramenta de limpeza do verso passa sozinho a um **modo forte**: alinha pelas manchas, em blocos pequenos, e clareia mais onde o verso tem tinta. Come traços da frente onde os dois se cruzam. Serve **só para olhar**, ao lado do original.
 
-Medido com o kraken em 3 páginas com o verso simulado (rodado e desviado): com o verso forte, o erro passou de 38 para 19 em cada 100 letras; com o verso muito forte, de 49 para 24. A página limpa dava 14, e numa das três o alinhamento falhou no caso mais forte. Num assento real de 1739 quase todo tapado, passaram a ler-se os noivos e parte dos pais e avós, numa só leitura, ainda sem confirmação.
+### O que a limpeza do verso vale, medido em folhas reais
 
-**Não uses filtros de nitidez para isto.** Guardar só o pormenor fino parecia ajudar à vista, mas no mesmo tipo de teste o erro subiu de 8 para 13 e de 16 para 26, e uma leitura cega de três assentos reais não confirmou ganho.
+Em cerca de 60 páginas reais da Inquisição (séculos XVI a XIX), com as costas verdadeiras da folha e transcrição conhecida, o leitor automático (kraken com TraPrInq) leu **pior** a página limpa: o erro passou de 5,9 para 6,4 em cada 100 letras, e de 5,4 para 7,4 nas páginas tratadas em modo forte. Em páginas com o verso simulado tinha melhorado muito (de 38 para 19), por isso a simulação não chega como prova. Estas páginas reais liam-se quase todas bem; não está medido o que acontece num assento quase tapado. Este leitor foi treinado em documentos da mesma coleção.
 
-### Tinta desbotada: nivelar o fundo
-
-A ferramenta de nivelamento do fundo retira o tom do papel (canal azul) e reforça a tinta. Só ajuda quando a tinta está fraca; numa página legível quase não muda nada. Meter a imagem a preto e branco puro é pior.
+Na prática: lê primeiro o original. Usa a página limpa só para tirar dúvidas, e nunca a entregues ao leitor automático em vez do original.
 
 ## Quando a letra não se deixa ler
 
@@ -75,7 +73,7 @@ Testes pequenos, um só leitor (IA). Dão uma indicação, não uma taxa. Os doi
 | 4 páginas, 24 linhas por condição | 3,0 | 1,2 |
 | Outras 4 páginas, página reduzida a 800 px de altura | 1,3 | 3,2 |
 
-(Contagem sem acentos nem maiúsculas e com `u`/`v`, `i`/`j`/`y` equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
+(Contagem sem acentos nem maiúsculas e com u/v, i/j/y equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
 
 ### Letra difícil (encadeada, séc. XVI): o maior risco é inventar
 
@@ -104,16 +102,16 @@ Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 2
 - Tinta do verso simulada, página a página (limpa → com verso → depois da ferramenta): 4,5 → 9,2 → 4,5; 30,1 → 32,3 → 30,3; na terceira (11,8 → 50,6) não conseguiu alinhar e deixou como estava. A versão anterior da ferramenta, nas três juntas, passava de 33 para 39.
 - Tinta do verso real (um casamento de 1769, Madeira): o kraken errava 61 em 100 e passou a 49, comparado com uma leitura humana-assistida do mesmo assento (não é verdade confirmada). À vista, a tinta passada quase desapareceu. O limiar de confiança do alinhamento foi afinado em apenas 6 pares certos e 6 errados.
 - **Antes de dar um assento como «ilegível», descarregar a imagem em tamanho total.** Vários assentos dados como ilegíveis a partir de capturas de ecrã leram-se na imagem inteira.
-- **Não ler já a pensar no nome que se espera.** Num assento de 1728 quem sabia o nome esperado leu «Pereira»; uma leitura cega leu «Pires». Nas abreviaturas, olha a última letra: `Piz`, `Pir.s` = Pires; `Pra`, `Pr.a` = Pereira.
+- **Não ler já a pensar no nome que se espera.** Num assento de 1728 quem sabia o nome esperado leu «Pereira»; uma leitura cega leu «Pires». Nas abreviaturas, olha a última letra: Piz, Pir.s = Pires; Pra, Pr.a = Pereira.
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
 - Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
 
 ### Regras de transcrição (método BYU e conselhos para IA)
 
-Manter linhas e abreviaturas, começar pelas fórmulas e datas, e pôr entre `[ ]` o que for duvidoso. Experimentado em mais 8 linhas da mesma mão encadeada:
+Manter linhas e abreviaturas, começar pelas fórmulas e datas, e pôr entre [ ] o que for duvidoso. Experimentado em mais 8 linhas da mesma mão encadeada:
 
 - 9 letras erradas em 100 (antes, noutras linhas, 27). **Não se pode atribuir a melhoria às regras:** eram linhas diferentes, de texto muito formulaico, e já depois de ver a transcrição certa das primeiras. No mesmo trecho o kraken errou 4.
-- Os parênteses retos avisam pouco: 97 % das letras fora deles estavam certas e 92 % das que estavam dentro também. Só 25 letras ficaram entre parênteses. **Falta de `[ ]` não quer dizer que a palavra esteja certa.**
+- Os parênteses retos avisam pouco: 97 % das letras fora deles estavam certas e 92 % das que estavam dentro também. Só 25 letras ficaram entre parênteses. **Falta de [ ] não quer dizer que a palavra esteja certa.**
 - «Anota o palpite e avança» é bom para quem lê à mão, desde que o palpite fique marcado como tal; nunca passa para a árvore.
 - Não testado: dar à IA os nomes esperados (um só leitor não consegue fazer o teste às cegas, e há risco de ler o que se espera), modo sem raciocínio, PDF contra JPG.
 
@@ -156,7 +154,7 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 
 A ferramenta de leitura com dúvidas lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Repetido em 36 outras páginas com o corte de linhas automático: 9 % e 67 %, com 18 % das palavras marcadas. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada. Só nas palavras com maiúscula (em boa parte nomes), nas mesmas 36 páginas: 10 % erradas sem marca, 72 % com marca.
 
-Num assento com tinta do verso, passa primeiro a ferramenta de limpeza do verso: sem isso o kraken parte as linhas aos bocados e o texto sai ilegível.
+Num assento com tinta do verso, corre o kraken no original. Só se ele partir as linhas aos bocados experimenta também a página limpa com a ferramenta de limpeza do verso, e compara as duas leituras.
 
 ### O corte das linhas
 
@@ -169,7 +167,7 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 ### Do manual da BYU (a confirmar no assento)
 
 - Pares que se confundem: c/e, r/v, u/v/n, j/s, f/s. Nas datas: 1/7, 5/9, 3/5. Um algarismo mal lido muda a geração.
-- Abreviaturas: ponto, til ou acento, letras subidas no fim, ou um número no princípio (`7bro` setembro, `8bro` outubro, `9bro` novembro, `Xbro` dezembro). A letra subida é a última da palavra: serve para distinguir nomes parecidos.
+- Abreviaturas: ponto, til ou acento, letras subidas no fim, ou um número no princípio (7bro setembro, 8bro outubro, 9bro novembro, Xbro dezembro). A letra subida é a última da palavra: serve para distinguir nomes parecidos.
 - O efeito destas regras na contagem de erros não foi medido.
 
 ## Fontes
@@ -178,6 +176,6 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - *Basic Portuguese Paleography* (BYU, 1978): https://script.byu.edu/portuguese-handwriting/resources/basic-portuguese-paleography
 
 - BYU Script Tutorial, Portuguese: https://script.byu.edu/portuguese-handwriting/alphabet/alphabet (e páginas «Practical Suggestions», «Abbreviations», «Handwriting History»).
-- Dados de teste: `SSamDav/portuguese-handwriting-16th-19th` (Hugging Face, CC BY 4.0).
+- Dados de teste: SSamDav/portuguese-handwriting-16th-19th (Hugging Face, CC BY 4.0).
 - E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
 - J. Marques, «Práticas paleográficas em Portugal no século XV»: https://repositorio-aberto.up.pt/bitstream/10216/8983/2/artigo3501.pdf

@@ -20,7 +20,7 @@ Depois de saber quem são os bisavós, segue os irmãos dos avós e os filhos de
 - Pede para ver os álbuns, mesmo quando dizem que «não há nada de interessante».
 - Fotografa em casa deles e pergunta logo **quem é quem**; anota os nomes por posição.
 - Não fiques com os originais: fotografa, ajuda a acondicionar e pede que os passem a um descendente.
-- O que é de vivos fica privado (ver `privacidade-e-etica.md`).
+- O que é de vivos fica privado (ver privacidade-e-etica.md).
 
 ## 1. O ciclo de cada geração
 Para subir de uma pessoa para os pais dela, repete sempre os mesmos passos:
@@ -30,39 +30,39 @@ Para subir de uma pessoa para os pais dela, repete sempre os mesmos passos:
 3. **Encontra o livro** (tombo.pt, depois o arquivo ou o FamilySearch) e **vê a imagem**.
 4. **Escreve logo no ficheiro**: os pais, o grau de cada ligação, a fonte com livro e imagem.
 5. **Calcula onde procurar a seguir**: ano do casamento menos a idade dá o batismo (aproximado); o casamento dos pais costuma estar antes do batismo do primeiro filho (começa pelos 1 a 2 anos antes desse filho e alarga); a naturalidade diz a freguesia.
-6. **Confirma com o batismo da pessoa** antes de subir mais: tem de bater com os pais do casamento. Se não bater, a ligação fica `duv`.
+6. **Confirma com o batismo da pessoa** antes de subir mais: tem de bater com os pais do casamento. Se não bater, a ligação fica duv.
 
 Se um passo falhar, do mais barato para o mais caro: variantes do nome; datas mais largas (a idade pode falhar 5 anos ou mais); o óbito, o casamento e os batismos dos filhos, que dizem a naturalidade; folhear as imagens; freguesias vizinhas; irmãos e padrinhos.
 
-**Quando parar:** quando percorreste os anos prováveis na freguesia indicada e nas vizinhas, e os documentos alternativos não deram nada. Escreve o que procuraste (livro, anos, imagens), o resultado e o que falta ver; deixa a ligação como `hip` e segue por outro ramo.
+**Quando parar:** quando percorreste os anos prováveis na freguesia indicada e nas vizinhas, e os documentos alternativos não deram nada. Escreve o que procuraste (livro, anos, imagens), o resultado e o que falta ver; deixa a ligação como hip e segue por outro ramo.
 
 Quando o pedido é explícito («passo a passo»), dá os passos completos, geração a geração, com o documento e o que ele dá. A regra da resposta curta é para perguntas abertas sem pedido de guia.
 
-**Do tombo.pt à imagem** (percurso verificado a 8 de dezembro de 2026): distrito, concelho, freguesia; na página da freguesia há as séries (nascimentos, casamentos, óbitos) com os anos de cada livro; o nome do livro abre o visualizador do arquivo (no DigitArq abre sem iniciar sessão). Para citar, guarda o nome do ficheiro mostrado em baixo (por exemplo `PT-ADSTR-PRQ-...-0002_m0007.jpg`) e o número da imagem.
+**Do tombo.pt à imagem** (percurso verificado a 8 de dezembro de 2026): distrito, concelho, freguesia; na página da freguesia há as séries (nascimentos, casamentos, óbitos) com os anos de cada livro; o nome do livro abre o visualizador do arquivo (no DigitArq abre sem iniciar sessão). Para citar, guarda o nome do ficheiro mostrado em baixo (por exemplo PT-ADSTR-PRQ-...-0002_m0007) e o número da imagem.
 
 Antes de dar um livro como perdido (incêndio, falta): vê no tombo.pt e no catálogo do FamilySearch se foi fotografado antes da perda, e se há duplicados ou extratos no arquivo diocesano.
 
 ## 2. Passar os achados para o ficheiro
 | Situação | Como registar |
 |---|---|
-| Imagem do assento vista por ti ou pela pessoa | `nivel: imagem`, ligação `orig`; em `notas`, quem leu. Se não viste a imagem, diz que o grau assenta na leitura da pessoa. |
-| Certidão em casa | Pede para a fotografar e diz de que livro é cópia. Se é fotocópia do assento, conta como `imagem`. Se é uma certidão passada por extrato ou copiada à mão, é derivada: `nivel: transcricao`, ligação `indice`, até ver o assento. |
-| Índice que concorda com uma imagem já vista | Facto à parte, `nivel: indice`. Se o índice é do mesmo assento, usa o mesmo `grupo` (não é prova nova). Se é de outro assento (batismo, além do casamento), outro `grupo`. Não baixa nem sobe o `orig`. |
-| Só memória da família | Cria a pessoa se houver ao menos um nome e a relação, com ligação `hip` e um facto `nivel: oral` com quem contou e quando. |
-| Data de um batismo | Em `nascimento` com `"tipo": "batismo"`. Não ponhas datas estimadas para quem o documento não data. Ser nomeado como avô não prova que estava vivo. |
+| Imagem do assento vista por ti ou pela pessoa | nivel: imagem, ligação orig; em notas, quem leu. Se não viste a imagem, diz que o grau assenta na leitura da pessoa. |
+| Certidão em casa | Pede para a fotografar e diz de que livro é cópia. Se é fotocópia do assento, conta como imagem. Se é uma certidão passada por extrato ou copiada à mão, é derivada: nivel: transcricao, ligação indice, até ver o assento. |
+| Índice que concorda com uma imagem já vista | Facto à parte, nivel: indice. Se o índice é do mesmo assento, usa o mesmo grupo (não é prova nova). Se é de outro assento (batismo, além do casamento), outro grupo. Não baixa nem sobe o orig. |
+| Só memória da família | Cria a pessoa se houver ao menos um nome e a relação, com ligação hip e um facto nivel: oral com quem contou e quando. |
+| Data de um batismo | Em nascimento com "tipo": "batismo". Não ponhas datas estimadas para quem o documento não data. Ser nomeado como avô não prova que estava vivo. |
 | Nome incompleto | Escreve o que se sabe («Manuel (apelido desconhecido)»). Não completes o apelido. |
 | Quem pede a árvore e os vivos | Entram, para a árvore ter ponto de partida (os scripts omitem vivos ao exportar). Se faltar o nome, «Eu». |
-| Geração em falta (sabe-se que é bisneta, não por que avô) | Não inventes o elo. Pergunta, ou cria a pessoa em falta com nome «(desconhecido)» e a ligação `hip`. |
+| Geração em falta (sabe-se que é bisneta, não por que avô) | Não inventes o elo. Pergunta, ou cria a pessoa em falta com nome «(desconhecido)» e a ligação hip. |
 
-Cada ligação precisa de um facto que a diga: no `texto` desse facto escreve a relação tal como está («filho de…»). Depois corre a ferramenta de auditoria da árvore.
+Cada ligação precisa de um facto que a diga: no texto desse facto escreve a relação tal como está («filho de…»). Depois corre a ferramenta de auditoria da árvore.
 
 ## 3. Arrumar material já acumulado
 Não passes tudo a limpo de uma vez. Por esta ordem:
 
-1. **Uma pasta com três coisas**: a árvore num só sítio, `imagens/` e as notas. A árvore pode ser o `arvore.json` (que tu preenches e verificas por ela), uma folha de cálculo (colunas: pessoa, pai, mãe, grau, fonte) ou um programa como o Gramps (gratuito). Não obrigues um amador a editar ficheiros ou correr scripts.
-2. **Nome das imagens**: `ano_tipo_pessoa_freguesia_img.jpg` (ex.: `1884_casamento_JoaoTeste_SaoExemplo_img57.jpg`). Captura sem livro nem número de imagem vai para `imagens/por-identificar/`.
-3. **Começa pela linha direta**, de ti para cima, uma geração de cada vez. Para cada ligação pergunta: «que documento diz isto e onde está?». Sem resposta, fica `hip`.
-4. **Os cadernos não se deitam fora**: numera-os e cita a página em `notas`.
+1. **Uma pasta com três coisas**: a árvore num só sítio, imagens/ e as notas. A árvore pode ser o arvore.json (que tu preenches e verificas por ela), uma folha de cálculo (colunas: pessoa, pai, mãe, grau, fonte) ou um programa como o Gramps (gratuito). Não obrigues um amador a editar ficheiros ou correr scripts.
+2. **Nome das imagens**: ano, tipo de assento, pessoa, freguesia e número da imagem (ex.: 1884, casamento, João Teste, São Exemplo, imagem 57). Captura sem livro nem número de imagem vai para imagens/por-identificar/.
+3. **Começa pela linha direta**, de ti para cima, uma geração de cada vez. Para cada ligação pergunta: «que documento diz isto e onde está?». Sem resposta, fica hip.
+4. **Os cadernos não se deitam fora**: numera-os e cita a página em notas.
 5. **Colaterais depois.** Termina a sessão com três próximos alvos escritos.
 
 ### Guardar para quem vem depois
@@ -76,7 +76,7 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 - Dá cópias à família: protege o material e convida outros a ajudar.
 
 ## 4. Uma prenda para a família
-Árvore e uma página de história, só com o que está confirmado (o resto assinalado como «pensamos que»). Os scripts escondem os vivos por defeito; para uma prenda privada, com o acordo dos próprios, usa `--incluir-vivos` (senão a avó não aparece) e não a publiques na internet. Com quem não é genealogista, fala em «visto no original», «só num índice», «ainda por confirmar», não em códigos nem nomes de scripts.
+Árvore e uma página de história, só com o que está confirmado (o resto assinalado como «pensamos que»). Os scripts escondem os vivos por defeito; para uma prenda privada, com o acordo dos próprios, usa o filtro correspondente do sítio (senão a avó não aparece) e não a publiques na internet. Com quem não é genealogista, fala em «visto no original», «só num índice», «ainda por confirmar», não em códigos nem nomes de scripts.
 
 ## 5. Casos que se repetem
 - **Não se sabe a freguesia do casamento, mas há filhos:** diz que a data pede livros paroquiais (antes de 1911); encontra o batismo (ou a certidão) de um filho, que dá a freguesia dos pais; depois procura o casamento nessa freguesia (e na da noiva) nos anos antes do primeiro filho.
@@ -88,7 +88,7 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 ## 6. Continuar noutra conversa e poupar créditos
 No fim de cada sessão guarda a árvore, uma nota (achados, zeros, próximos três alvos) e o registo de pesquisas na mesma pasta. Na sessão seguinte abre uma **conversa nova** e lê só essa pasta; é mais barato do que arrastar uma conversa longa. Se tens acesso à pasta, lê-a tu em vez de pedir à pessoa para colar.
 
-Para o MyHeritage e outros sites: o GEDCOM toma a última palavra como apelido; quando o apelido são duas ou mais palavras («da Silva», «Costa Pimenta»), acrescenta o campo `apelido` à pessoa.
+Para o MyHeritage e outros sites: o GEDCOM toma a última palavra como apelido; quando o apelido são duas ou mais palavras («da Silva», «Costa Pimenta»), acrescenta o campo apelido à pessoa.
 - **Dois casamentos com o mesmo nome:** três hipóteses a testar: o mesmo homem viúvo; um filho (também de um casamento anterior ao primeiro que conheces); um homónimo.
 - **Averbamentos:** lê sempre a margem do assento. Pode ter o casamento ou o óbito, com data e lugar, sobretudo nos assentos mais recentes.
 - **Nascidos em Angola, Moçambique e outras ex-colónias:** o tombo.pt não chega lá. Procura no FamilySearch, no arquivo nacional do país e pergunta na Conservatória dos Registos Centrais se o assento foi integrado (nem todos foram; a confirmar caso a caso). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial.
@@ -114,10 +114,10 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Uma pista refutada fica escrita**, com o porquê, para ninguém a repetir.
 - **Conta com o rendimento real:** na leitura à vista de livros dos séculos XVII e XVIII sem texto automático, três horas deram três casais novos. Uma margem difícil lida com zoom alto pode pedir seis ecrãs por imagem. Usa estes números para escolher as pontas.
 - **Diz sempre o número de antepassados diretos** no início de cada atualização: é o que a pessoa quer saber.
-- **Pesa os elos antes de escolher o alvo.** Numa árvore grande, poucos elos fracos seguram muita gente: no caso real, 15 ligações em dúvida seguravam 61% dos antepassados. A ferramenta de elos fracos lista cada ligação `indice`, `hip` ou `duv` com o número de antepassados que se perdiam se ela caísse. Prova primeiro as do topo e, a cada atualização, diz o total e quantos dependem de elos fracos.
+- **Pesa os elos antes de escolher o alvo.** Numa árvore grande, poucos elos fracos seguram muita gente: no caso real, 15 ligações em dúvida seguravam 61% dos antepassados. A ferramenta de elos fracos lista cada ligação indice, hip ou duv com o número de antepassados que se perdiam se ela caísse. Prova primeiro as do topo e, a cada atualização, diz o total e quantos dependem de elos fracos.
 - **Regista os negativos:** o livro, o intervalo de anos ou de imagens e a freguesia já lidos sem resultado, para ninguém os repetir.
 - **Procura o índice do próprio livro.** Muitos livros paroquiais têm índice manuscrito no fim. Lê-o antes de varrer o corpo, e confirma depois o assento na imagem.
-- **Ordem por elo:** casamento do casal → batismos dos filhos (o mais velho primeiro) → casamento dos pais, 25 anos (±5) antes → margens do assento → só depois fontes não paroquiais. Ver `madeira-abm-por-endereco.md` para a Madeira.
+- **Ordem por elo:** casamento do casal → batismos dos filhos (o mais velho primeiro) → casamento dos pais, 25 anos (±5) antes → margens do assento → só depois fontes não paroquiais. Ver madeira-abm-por-endereco.md para a Madeira.
 - **Para cada irmão que desaparece**, procura passaportes e certidões no estrangeiro: dão pais e pistas.
 - **Ficha de variantes de nome** por pessoa (Manoel/Manuel, Fonseca/Fontes), cada uma com a fonte. A mulher não muda de apelido ao casar; os filhos herdam o do pai ou o da mãe, sem regra fixa.
 - **Rótulos honestos nas notas:** uma nota não pode contradizer o grau (já se viu «Provável» com a nota «Em dúvida»). Separa «Provado pela imagem» de «só índice».

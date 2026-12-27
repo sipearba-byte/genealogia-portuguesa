@@ -1,7 +1,17 @@
 # Alterações
 
+## 0.3.20 — dezembro de 2026
+- `remover_verso.py` ganha um modo forte para quando a tinta do verso tapa a da frente, para ver ao lado do original.
+- Guia de letra antiga: em folhas reais, o leitor automático leu pior a página limpa do que o original. A limpeza passa a ser apoio à vista.
+
+## 0.3.19 — dezembro de 2026
+- Edição do diretório em texto corrido: sem código, comandos nem filtros de endereço (motivo da segunda recusa).
+
+## 0.3.18 — dezembro de 2026
+- Retirado o último nome de ficheiro de imagem da edição do diretório.
+
 ## 0.3.17 — dezembro de 2026
-- `remover_verso.py` ganha um modo forte para quando a tinta do verso tapa a da frente. Em páginas simuladas, o erro do leitor automático caiu para cerca de metade.
+- A edição do diretório deixa de nomear ficheiros de imagem no texto (motivo da primeira recusa).
 
 ## 0.3.16 — dezembro de 2026
 - O README do diretório lista os serviços para onde podem ir dados.

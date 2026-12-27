@@ -7,7 +7,7 @@ Lições de uma árvore real com mais de mil pessoas na linha direta, depois de 
 **Hipótese** = ligação feita só por nomes, freguesia e datas, sem filho, avós, alcunha ou outro dado que a confirme. A pessoa fica na árvore, marcada, **fora da contagem firme**.
 
 - Mantém sempre separadas três contagens: **firmes** (Provado + Provável), **em dúvida** (há assento à vista, mas falta confirmar) e **hipóteses**. Diz as três ao utilizador, nunca só a soma. Só as firmes entram na história como facto.
-- Os rótulos são os códigos de `provas-e-organizacao.md`: Provado = `orig`, Provável = `prob`, Em dúvida = `duv`, Hipótese = `hip`.
+- Os rótulos são os códigos de provas-e-organizacao.md: Provado = orig, Provável = prob, Em dúvida = duv, Hipótese = hip.
 - **Um conflito por resolver** (datas, nomes ou duas fontes que se contradizem) não deixa a ligação passar de Em dúvida.
 - Uma meta («chegar às mil») só se anuncia com assentos lidos. Se uma contagem inflacionada foi dada por engano, corrige-a logo e diz quanto era firme.
 - Padrinhos com os mesmos nomes dos pais **não são prova**: nomes comuns repetem-se por coincidência. Vale o padrinho com parentesco escrito («tio», «avô»).
@@ -32,7 +32,7 @@ Cada ramo de hipóteses costuma pender de **uma só ligação** (o ponto fraco):
 - **Batismos de c. 1727 a 1762** nomeiam os quatro avós; **a partir de c. 1860** voltam a nomear. Os de c. 1760 a 1859 só dão pais, morada, ofício e padrinhos. Antes de 1727, quase nunca. Confirma a janela em cada livro (medida em livros do Estreito e de Câmara de Lobos).
 - **Casamentos** nomeiam os pais; o que falta quase sempre é provar que o casal do assento é o da árvore.
 - **Descrições por extenso no catálogo do ABM** (processos, capelas, testamentos): resumos de arquivista, úteis para confirmar um apelido ou uma relação e para achar o assento, mas são índice, não imagem. Regista como alerta e não corrijas a árvore sem ler o documento.
-- ABM, API de descrições: filtros por série (por exemplo `PCML03/002` e `PFUN07/002`; `PFUN05` é Santo António, não outra freguesia) e por datas (`UnitDateInitial` menor/maior que) cruzam títulos com os casais sem pais sem abrir imagens.
+- No Archeevo, filtra por série e por datas para reduzir os resultados.
 
 ## 4. Leitura difícil
 
@@ -50,13 +50,13 @@ Cada ramo de hipóteses costuma pender de **uma só ligação** (o ponto fraco):
 ## 6. Ferramentas de lote
 
 - **Faz backup antes de cada ronda** e escreve o que mudou.
-- Scripts que reescrevem notas de um GEDCOM (um programa próprio e semelhantes) podem **perder as linhas `CONT`** (continuação) de um bloco de nota e deixar frases cortadas e factos sem fonte. Depois de qualquer script, compara o texto das notas antes e depois e confirma que nenhuma perdeu linhas. Trata `CONC` e `CONT` as duas.
-- Ao contar antepassados seguindo `FAMC`, corta o valor ao primeiro espaço: pode vir texto colado.
+- Scripts que reescrevem notas de um GEDCOM (um programa próprio e semelhantes) podem **perder as linhas CONT** (continuação) de um bloco de nota e deixar frases cortadas e factos sem fonte. Depois de qualquer script, compara o texto das notas antes e depois e confirma que nenhuma perdeu linhas. Trata CONC e CONT as duas.
+- Ao contar antepassados seguindo FAMC, corta o valor ao primeiro espaço: pode vir texto colado.
 - Quem aplica achados é **uma só sessão**; as outras só escrevem ficheiros de achados com cada afirmação etiquetada FACTO, INFERÊNCIA ou HIPÓTESE.
 
 ## 7. Ritmo nos arquivos
 
-No máximo duas sessões de leitura no ABM em simultâneo, com pausas (cerca de 100 imagens seguidas fazem o visualizador limitar). O FamilySearch abre um filme direto com o parâmetro de imagem (`i`), sem passar pela lista. Tudo a ritmo humano, na sessão da própria pessoa.
+No máximo duas sessões de leitura no ABM em simultâneo, com pausas (cerca de 100 imagens seguidas fazem o visualizador limitar). O FamilySearch abre um filme direto com o parâmetro de imagem (i), sem passar pela lista. Tudo a ritmo humano, na sessão da própria pessoa.
 
 ## 8. Privacidade
 

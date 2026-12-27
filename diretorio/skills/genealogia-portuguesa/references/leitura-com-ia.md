@@ -17,13 +17,13 @@
 ## Protocolo
 
 1. **Segmentar**: um assento de cada vez (o nome na margem e a data são as âncoras). Em projetos grandes, ~1 em cada 6 "registos" extraídos automaticamente eram dois assentos fundidos — e o padrinho de um passava para o outro.
-2. **Transcrição diplomática** primeiro: tal como está escrito, com as abreviaturas, sem corrigir. Marca `[?]` nas leituras incertas e `[ilegível]` no que não se lê. Nunca completes um nome "pelo contexto". Dá a cada linha uma confiança (alta, média, baixa), para se rever primeiro as baixas na imagem; a confiança dada pelo modelo não é prova.
+2. **Transcrição diplomática** primeiro: tal como está escrito, com as abreviaturas, sem corrigir. Marca [dúvida] nas leituras incertas e [ilegível] no que não se lê. Nunca completes um nome "pelo contexto". Dá a cada linha uma confiança (alta, média, baixa), para se rever primeiro as baixas na imagem; a confiança dada pelo modelo não é prova.
 3. **Segunda leitura cega**: outro modelo, de outra família (ou o modelo do Transkribus como testemunha não-IA), sem ver a primeira leitura.
 4. **Comparar** (a ferramenta de comparação de leituras) e rever à vista só as divergências — e **sempre** nomes, datas e números, mesmo quando concordam.
-5. **Expandir abreviaturas** com um glossário, guardando as duas formas (`Glz` → `Gonçalves`). Nunca normalizar apelidos.
-6. **Extrair** para o esquema fixo do tipo de assento (`templates/assento.json`), com o trecho de origem em cada campo.
+5. **Expandir abreviaturas** com um glossário, guardando as duas formas (Glz → Gonçalves). Nunca normalizar apelidos.
+6. **Extrair** para o esquema fixo do tipo de assento (templates/assento.json), com o trecho de origem em cada campo.
 7. **Verificar**: campos obrigatórios presentes (ex.: batismo sem pai nem nota de "pais incógnitos" → suspeito), datas coerentes com o livro e com os assentos vizinhos, nenhum nome copiado do assento ao lado.
-8. Marca o facto com `nivel: "transcricao"` até alguém confirmar na imagem; aí passa a `imagem`.
+8. Marca o facto com nivel: "transcricao" até alguém confirmar na imagem; aí passa a imagem.
 
 ## Piloto por livro
 
@@ -37,11 +37,11 @@ Antes de processar um livro inteiro: 10–20 assentos lidos à vista por uma pes
 
 ## Divulgação
 
-Quando partilhares, diz que a transcrição foi proposta por IA e verificada — ver `privacidade-e-etica.md`.
+Quando partilhares, diz que a transcrição foi proposta por IA e verificada — ver privacidade-e-etica.md.
 
 ## Quando a imagem não aparece
 Se a captura diz que a imagem foi removida, está em branco ou o zoom devolve só o fundo, **não há leitura**: qualquer texto que o modelo produza é invenção. Confirma que a imagem existe antes de ler, faz um zoom por imagem e apaga as notas escritas a partir de capturas vazias. Ver armadilha 51.
 
 ## Usar o que a pessoa já confirmou como teste
 
-Assentos que a pessoa já leu e confirmou servem de teste: pede a leitura sem mostrar os nomes e compara. Mede duas coisas em separado, porque falham de maneiras diferentes: **encontrou o assento certo?** e **leu-o bem?** Um assento bem transcrito da criança errada é o pior erro. Onde as leituras discordam, volta à imagem: nem a primeira leitura nem a confirmada ganham sem se ver. Vê também quantos erros estavam assinalados com `[?]`.
+Assentos que a pessoa já leu e confirmou servem de teste: pede a leitura sem mostrar os nomes e compara. Mede duas coisas em separado, porque falham de maneiras diferentes: **encontrou o assento certo?** e **leu-o bem?** Um assento bem transcrito da criança errada é o pior erro. Onde as leituras discordam, volta à imagem: nem a primeira leitura nem a confirmada ganham sem se ver. Vê também quantos erros estavam assinalados com [dúvida].

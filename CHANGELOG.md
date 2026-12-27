@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.9 — dezembro de 2026
+- Referência nova `familia-fora-de-portugal.md`: como partir de um documento em Portugal, e por onde começar no Brasil, Cabo Verde, Angola, Goa, Macau, Venezuela, África do Sul e outros.
+
 ## 0.3.8 — dezembro de 2026
 De uma leitura mais completa de sete projetos públicos de genealogia. Só ideias, escritas por palavras nossas.
 - Teste às cegas num ramo já conhecido, e assentos já confirmados como teste de leitura (encontrar e ler medem-se em separado).

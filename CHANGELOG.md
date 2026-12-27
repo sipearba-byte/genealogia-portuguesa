@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.14 — dezembro de 2026
+- A edição do diretório deixa de remeter para a skill europeia, que não vai incluída.
+
 ## 0.3.13 — dezembro de 2026
 - A edição do diretório (`diretorio/`) leva só a genealogia-portuguesa.
 

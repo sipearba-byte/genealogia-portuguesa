@@ -8,7 +8,7 @@
 | **Casamento** | Data, noivos, pais dos noivos, testemunhas | Avós dos noivos, naturalidades, estado (viúvo de…), dispensas de parentesco, freguesias onde correram os banhos |
 | **Óbito** | Data, nome, estado (casado/viúvo de…), sepultura | Idade (sistemático só no séc. XIX), testamento ou "disposição pia" transcritos, causa da morte (morte súbita, apoplexia), pobreza ("não fez testamento por ser pobre") |
 
-**Para ler com IA, segue o protocolo em `leitura-com-ia.md`** (transcrição diplomática, segunda leitura cega, rever nomes e datas).
+**Para ler com IA, segue o protocolo em leitura-com-ia.md** (transcrição diplomática, segunda leitura cega, rever nomes e datas).
 
 **Descobre cedo que livros nomeiam os quatro avós.** Varia por freguesia e por época (ex.: numa mesma terra, os batismos de 1728–1771 nomeiam avós e os de 1699–1728 só os pais). Cada assento com avós vale três gerações, e os batismos são muito mais numerosos que os casamentos.
 
@@ -75,7 +75,7 @@ Uma abreviatura expandida é **um palpite**: só aceites a leitura quando a vire
 - **c** e **e** pequenos, e **I** e **J** maiúsculos (também **i/j** e **i/y**), trocam-se;
 - maiúsculas como **F** e **T**, ou **L** e **S**, têm laços parecidos; **h** pequeno pode ser um risco quase sem forma.
 
-Manuais gratuitos: *Paleografia Portuguesa Básica* (FamilySearch, 1978: `familysearch.org/en/wiki/img_auth.php/6/65/Paleografia-Portuguesa-Basica_1.pdf`) e o quadro de letras da BYU (`script.byu.edu/portugues-manuscrito`).
+Manuais gratuitos: *Paleografia Portuguesa Básica* (FamilySearch, 1978: familysearch.org/en/wiki/img_auth.php/6/65/Paleografia-Portuguesa-Basica_1.pdf) e o quadro de letras da BYU (script.byu.edu/portugues-manuscrito).
 
 Para leitura de letra antiga há glossários de paleografia portuguesa online (ex.: BYU Script, "Portuguese Handwriting"), e ferramentas de reconhecimento de manuscritos com modelos para português dos séculos XVI–XIX.
 

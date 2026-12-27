@@ -21,7 +21,7 @@ Quem pesquisa a família por vezes desiste ao fim de semanas de zeros. As descob
 9. **Pessoas apagadas dos registos.** Expostos (sem pais), escravizados (sem apelido), filhos naturais. Registar com cuidado e respeito.
 10. **A própria técnica.** Descobrir que uma regra mudou os assentos (por exemplo a ordem episcopal de 1732 para nomear os avós), que um livro catalogado como «crismas» era o de batismos, que a leitura «Lucrécia» existia mesmo. Também é uma boa curiosidade para quem pesquisa.
 
-11. **Vidas fora do livro paroquial.** Um boletim militar da Grande Guerra, um passaporte, uma notícia de jornal, uma detenção política. Onde procurar: `fontes-para-conhecer-a-pessoa.md`. Dizer «não se encontrou» também é um resultado.
+11. **Vidas fora do livro paroquial.** Um boletim militar da Grande Guerra, um passaporte, uma notícia de jornal, uma detenção política. Onde procurar: fontes-para-conhecer-a-pessoa.md. Dizer «não se encontrou» também é um resultado.
 
 ## Perguntar sem cansar
 Perguntar ajuda a afinar a pesquisa, mas perguntas a mais cansam. Regras:
@@ -29,7 +29,7 @@ Perguntar ajuda a afinar a pesquisa, mas perguntas a mais cansam. Regras:
 2. **A meio, só em bifurcações reais**: quando há dois caminhos com custos ou resultados diferentes e a resposta muda o que vais fazer (um pedido pago ao arquivo ou uma pesquisa mais lenta e gratuita; subir a linha materna ou a paterna; seguir uma pista de emigração). Não perguntes o que podes decidir com bom senso.
 3. **Uma pergunta de cada vez, com opção por defeito**: «se não disseres nada, sigo pela linha materna».
 4. **Perguntas de gosto** («o que achaste mais interessante? queres mais histórias, mais datas, ou factos curiosos?») fazem-se no fim de um bloco, junto das curiosidades, e não a meio do trabalho. Aí parecem conversa e não interrupção.
-5. **Respeita o «não me perguntes nada»** (ver `poupar-tempo-e-quando-bates-num-muro.md`): guarda as dúvidas para o fim.
+5. **Respeita o «não me perguntes nada»** (ver poupar-tempo-e-quando-bates-num-muro.md): guarda as dúvidas para o fim.
 6. **Aprende com as respostas e não repitas.** Se a pessoa já disse que quer as histórias, não voltes a perguntar; regista o objetivo na nota de sessão.
 
 ## Números com fonte (dezembro de 2026; confirma antes de citar)

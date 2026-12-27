@@ -28,13 +28,13 @@ Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda,
 | **Macau** | Arquivo de Macau (archives.gov.mo) (v) | Não encontrámos índice de nomes aberto |
 | **Venezuela** | Índice Genealógico (indicegenealogico.net) (v), sobretudo o leste; FamilySearch, paróquias e registo civil (c) | Um zero fora do leste não diz nada |
 | **África do Sul** | eGGSA, batismos e casamentos transcritos (v); processos de herança nos arquivos nacionais, com a participação de óbito (c) | Cobre sobretudo congregações europeias |
-| **EUA, Havai, Guiana, Trindade, Suriname** | Ver `fontes-para-conhecer-a-pessoa.md` e `arquivos-por-regiao.md` | Nos EUA, naturalizações e listas de passageiros dão muitas vezes a terra de origem |
+| **EUA, Havai, Guiana, Trindade, Suriname** | Ver fontes-para-conhecer-a-pessoa.md e arquivos-por-regiao.md | Nos EUA, naturalizações e listas de passageiros dão muitas vezes a terra de origem |
 
 ## Nascidos nas ex-colónias, ainda no século XX
 Procura primeiro os documentos da própria família (cédula, certidão, passaporte, caderneta militar). Depois pergunta na Conservatória dos Registos Centrais se o assento foi integrado: nem todos foram (c). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial, não os assentos de cada pessoa.
 
 ## Pessoas escravizadas e libertas
-Aparecem muitas vezes só com o nome próprio, em assentos, inventários, cartas de alforria e listas de matrícula. Um apelido igual ao de um senhor não prova nada. Ver `condicao-social-e-escravatura.md` e conta-o com respeito, separando o que o documento diz.
+Aparecem muitas vezes só com o nome próprio, em assentos, inventários, cartas de alforria e listas de matrícula. Um apelido igual ao de um senhor não prova nada. Ver condicao-social-e-escravatura.md e conta-o com respeito, separando o que o documento diz.
 
 ## O que dizer à pessoa
 Diz até onde as fontes em linha chegam para aquele país e época, e o que só se resolve com um pedido ao arquivo, à diocese ou ao registo civil de lá. Não envies pedidos em nome dela.

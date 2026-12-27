@@ -3,8 +3,8 @@
 Caso típico: cinco gerações conhecidas numa terra (por exemplo Braga) e, a seguir, os pais ou avós parecem ser de outra (por exemplo Porto), sem nenhum documento que ligue as duas. Isto acontece muitas vezes e há três explicações possíveis, por esta ordem de probabilidade: **a ligação está errada** (homónimos), **a ligação é certa mas a família mudou-se e o assento do salto não foi encontrado**, ou **a ligação é certa mas está noutro tipo de fonte**.
 
 ## 1. Primeiro verifica se a ponte existe
-- Há um documento que nomeie os pais da pessoa de baixo? Ou é só o mesmo nome, mais ou menos na mesma época? Se for só o nome, a ligação é `hip` e talvez nem exista.
-- Procura homónimos nas duas terras (ver `armadilhas.md`). Num caso real, uma «ponte» desfez-se quando se leu o assento inteiro.
+- Há um documento que nomeie os pais da pessoa de baixo? Ou é só o mesmo nome, mais ou menos na mesma época? Se for só o nome, a ligação é hip e talvez nem exista.
+- Procura homónimos nas duas terras (ver armadilhas.md). Num caso real, uma «ponte» desfez-se quando se leu o assento inteiro.
 
 ## 2. Procura o salto no próprio papel da pessoa de baixo
 Os melhores indícios da origem estão nos documentos da geração que fez a mudança:
@@ -21,14 +21,14 @@ Pelo casal candidato no Porto: ver todos os filhos batizados lá e seguir cada u
 
 ## 4. Fontes que atravessam freguesias
 - Registos de **Governo Civil** (passaportes, termos de identidade), **recrutamento**, **notariais** e **inventários**, **confrarias**.
-- **Índices e coleções de distrito** (tombo.pt e os distritos de cada terra, ver `por-distrito.md`): uma pessoa pode estar no distrito de origem, no de destino ou nos dois.
-- **ADN**: no século XIX ajuda a ligar ramos de terras diferentes (matches nas duas regiões; ver `adn-e-endogamia.md`).
+- **Índices e coleções de distrito** (tombo.pt e os distritos de cada terra, ver por-distrito.md): uma pessoa pode estar no distrito de origem, no de destino ou nos dois.
+- **ADN**: no século XIX ajuda a ligar ramos de terras diferentes (matches nas duas regiões; ver adn-e-endogamia.md).
 
 ## 5. Como registar
-- Mantém os dois lados desenhados e a ligação entre eles como **`hip`** (ou `prob` se tiveres indícios independentes), com a razão escrita. Não a apresentes como facto.
-- Escreve um **argumento de prova** (`templates/argumento-de-prova.md`) com o que falta: «o casamento X na terra nova».
+- Mantém os dois lados desenhados e a ligação entre eles como **hip** (ou prob se tiveres indícios independentes), com a razão escrita. Não a apresentes como facto.
+- Escreve um **argumento de prova** (templates/argumento-de-prova.md) com o que falta: «o casamento X na terra nova».
 - Põe o assento do salto na lista de pedidos ao arquivo.
-- Se esgotares as vias, diz-o e marca onde fecha (ver «Saber parar» em `quando-o-online-acaba.md`).
+- Se esgotares as vias, diz-o e marca onde fecha (ver «Saber parar» em quando-o-online-acaba.md).
 
 ## Os padrinhos dizem que papéis procurar
 

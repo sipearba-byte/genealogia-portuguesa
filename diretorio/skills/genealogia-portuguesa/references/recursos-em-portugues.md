@@ -10,9 +10,9 @@
 
 ## Bases e projetos de voluntários
 - Guia para iniciantes do tombo.pt: https://tombo.pt/conteudo/como-comecar-sua-arvore-genealogica (lido em dezembro de 2026: passos, o que cada tipo de assento dá por época, como pedir fotocópias não certificadas; os preços não têm data, confirma-os).
-- Indicados por um utilizador e **ainda não verificados**: índice de antigos estudantes da Universidade de Coimbra (Arquivo da UC, `pesquisa.auc.uc.pt`, «pesquisar no âmbito do fundo»); `repositoriohistorico.pt` (índices, habilitações de genere, Santo Ofício). Também não verificado: que os censos nominais antigos não se conservaram e que em Leiria e Santarém há muito pouco antes de 1800 (perdas nas invasões francesas); confirma no arquivo antes de desistir.
+- Indicados por um utilizador e **ainda não verificados**: índice de antigos estudantes da Universidade de Coimbra (Arquivo da UC, pesquisa.auc.uc.pt, «pesquisar no âmbito do fundo»); repositoriohistorico.pt (índices, habilitações de genere, Santo Ofício). Também não verificado: que os censos nominais antigos não se conservaram e que em Leiria e Santarém há muito pouco antes de 1800 (perdas nas invasões francesas); confirma no arquivo antes de desistir.
 - **GenealogiaFB** (blogue, índices de registos paroquiais por distrito, voluntários).
-- **Repositório Genealógico Nacional** (Casa de Sarmento, Universidade do Minho, Guimarães; `porgener.csarmento.uminho.pt`): reconstituição de paróquias pelo método de Norberta Amorim, do séc. XVI a 1911, gratuito; mais de um milhão de indivíduos (número de 2016), sobretudo no Norte e em duas ilhas dos Açores (uma é o Pico). Confirma a ligação com os assentos: é uma base derivada.
+- **Repositório Genealógico Nacional** (Casa de Sarmento, Universidade do Minho, Guimarães; porgener.csarmento.uminho.pt): reconstituição de paróquias pelo método de Norberta Amorim, do séc. XVI a 1911, gratuito; mais de um milhão de indivíduos (número de 2016), sobretudo no Norte e em duas ilhas dos Açores (uma é o Pico). Confirma a ligação com os assentos: é uma base derivada.
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).
 - **Biblioteca Nacional Digital** (nobiliários e a revista *Tombo Histórico e Genealógico*); **Hemeroteca Digital de Lisboa**.
 - **Fontes pagas** (2023): bases de remessas para o Brasil do CEPESE; Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.
@@ -24,7 +24,7 @@
 - Comunidades: Azores Genealogy (grupo Google, em inglês, muito ativo); grupos de Facebook que ajudam a ler assentos, como «Genealogia Portugal» (referido por utilizadores, não verificado; não publiques dados de vivos).
 
 ## Pistas vindas de comunidades (não verificadas)
-- Um comentário no r/Genealogy refere uma base da Universidade do Minho (`ghp.ics.uminho.pt`) com índices para a maioria das ilhas dos Açores, pesquisáveis por nome (sem transcrição). Não consegui abrir o site: confirma antes de contar com ele.
+- Um comentário no r/Genealogy refere uma base da Universidade do Minho (ghp.ics.uminho.pt) com índices para a maioria das ilhas dos Açores, pesquisáveis por nome (sem transcrição). Não consegui abrir o site: confirma antes de contar com ele.
 - Conselhos repetidos nas comunidades: saber o concelho e a freguesia é o primeiro passo; o tombo.pt e o DigitArq têm a maior parte dos livros anteriores a 1911.
 
 ## Ferramentas de código aberto
@@ -34,6 +34,6 @@
 Prazos de acesso do registo civil, RGPD em genealogia, preços de certidões, cobertura online de Inquisição, habilitações, notariais e Misericórdia.
 
 ## Índices abertos (testados em dezembro de 2026)
-- `passaportes.genea.pt`: índice de passaportes, muitas vezes com o nome dos pais. Na Madeira cobria só 1872-1890.
-- `paroquiais.genea.pt`: índice de atos paroquiais, com falhas grandes em algumas freguesias e épocas.
+- passaportes.genea.pt: índice de passaportes, muitas vezes com o nome dos pais. Na Madeira cobria só 1872-1890.
+- paroquiais.genea.pt: índice de atos paroquiais, com falhas grandes em algumas freguesias e épocas.
 - São só índices: confirma sempre na imagem do arquivo. Zero resultados não quer dizer que o assento não exista.

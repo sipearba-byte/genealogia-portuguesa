@@ -8,7 +8,7 @@
 
 ## Sala de leitura do arquivo
 - Muitos livros têm original legível onde o microfilme está borrado.
-- Leva **uma lista de uma página**, por prioridade, com: o que procuras, porque importa (que ligação decide), livro/cota, folha ou intervalo de datas. Modelo em `templates/lista-sala-de-leitura.md`.
+- Leva **uma lista de uma página**, por prioridade, com: o que procuras, porque importa (que ligação decide), livro/cota, folha ou intervalo de datas. Modelo em templates/lista-sala-de-leitura.md.
 - Pede fotografias ou reproduções quando o arquivo permitir.
 - Muitos arquivos aceitam **pedidos à distância** (pagos), úteis para um assento específico.
 
@@ -32,17 +32,17 @@
 - **Recrutamento militar:** as listas do recenseamento costumam estar no arquivo do município, por ano. Estar recenseado não prova que serviu.
 - **Passaporte e carta de chamada:** mostram a intenção de viajar e quem chamou a pessoa. A chegada prova-se com um registo do país de destino.
 
-Para saber **como era a pessoa** (preso, soldado, emigrante, morto em obra), vê `fontes-para-conhecer-a-pessoa.md`.
+Para saber **como era a pessoa** (preso, soldado, emigrante, morto em obra), vê fontes-para-conhecer-a-pessoa.md.
 
 ## ADN
-O ADN complementa os documentos e rende sobretudo no séc. XIX (expostos, filhos de pais incógnitos, ramos emigrados). Para perguntas antigas numa só linha, Y-ADN ou ADNmt. Método, endogamia e mudanças recentes nas empresas: `adn-e-endogamia.md`.
+O ADN complementa os documentos e rende sobretudo no séc. XIX (expostos, filhos de pais incógnitos, ramos emigrados). Para perguntas antigas numa só linha, Y-ADN ou ADNmt. Método, endogamia e mudanças recentes nas empresas: adn-e-endogamia.md.
 
 ## Madeira antes de 1700
-Fundos concretos (Resíduos e Capelas, inventários, arquivo Clode, Câmara Eclesiástica, Provedoria, Cabido, habilitações) e a estratégia "dono da terra → rendeiros": `madeira-1500-1700.md`. A lógica serve para qualquer região: quando os sacramentos acabam, procura as séries que registam terra, dinheiro e reputação.
+Fundos concretos (Resíduos e Capelas, inventários, arquivo Clode, Câmara Eclesiástica, Provedoria, Cabido, habilitações) e a estratégia "dono da terra → rendeiros": madeira-1500-1700.md. A lógica serve para qualquer região: quando os sacramentos acabam, procura as séries que registam terra, dinheiro e reputação.
 
 ## Memória oral
 - As pessoas mais velhas sabem o que nenhum arquivo tem: alcunhas, quem emigrou e para onde, sítios, irmãos que morreram novos, segundos casamentos.
-- Grava (com autorização) ou toma notas no próprio dia. Guião em `templates/guiao-entrevista-familia.md`.
+- Grava (com autorização) ou toma notas no próprio dia. Guião em templates/guiao-entrevista-familia.md.
 - Trata com cuidado temas dolorosos (abandono, ilegitimidade, pobreza, mortes de crianças): para a família, podem não ser "só história".
 
 ## Saber parar

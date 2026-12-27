@@ -22,3 +22,10 @@ def test_texto_do_diretorio_sem_nomes_de_imagem():
         if f.is_file() and f.suffix != ".png":
             achado = padrao.search(f.read_text(encoding="utf-8"))
             assert not achado, f"{f}: {achado.group(0)}"
+
+
+def test_texto_do_diretorio_sem_comandos_nem_codigos():
+    padrao = re.compile(r"`|(?<![\w-])--[a-z]|%[0-9A-F]{2}|[?&][A-Za-z_.]+=|\{|\$")
+    for f in (RAIZ / "diretorio").rglob("*.md"):
+        achado = padrao.search(f.read_text(encoding="utf-8"))
+        assert not achado, f"{f}: {achado.group(0)}"

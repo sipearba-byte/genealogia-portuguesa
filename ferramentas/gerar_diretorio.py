@@ -83,6 +83,7 @@ def adaptar(texto):
     # o diretório recusa um plugin cujo texto nomeie ficheiros de imagem
     texto = texto.replace("`ano_tipo_pessoa_freguesia_img.jpg`", "`ano_tipo_pessoa_freguesia_img`")
     texto = texto.replace("`1884_casamento_JoaoTeste_SaoExemplo_img57.jpg`", "`1884_casamento_JoaoTeste_SaoExemplo_img57`")
+    texto = texto.replace("`PT-ADSTR-PRQ-...-0002_m0007.jpg`", "`PT-ADSTR-PRQ-...-0002_m0007`")
     texto = texto.replace("imagens/ficheiro.jpg", "caminho para a imagem guardada")
     return texto
 

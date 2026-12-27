@@ -23,7 +23,7 @@ Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 ## Centro
 | Distrito | Onde começar | Notas |
 |---|---|---|
-| **Coimbra** | Arquivo da Universidade de Coimbra (Rua de São Pedro 2; auc-geral@auc.uc.pt; incorporou o fundo do arquivo distrital); FS ~491 mil imagens | Fora da rede DGLAB; passaportes 1835–1938; arquivo municipal sobretudo administrativo |
+| **Coimbra** | Arquivo da Universidade de Coimbra (Rua de São Pedro 2; auc-geral@auc.uc.pt; incorporou o fundo do arquivo distrital); FS ~491 mil imagens | Fora da rede DGLAB; os paroquiais das freguesias do distrito (por exemplo de Penela) procuram-se no Arquivo da Universidade (confirmar no tombo.pt); passaportes 1835–1938; arquivo municipal sobretudo administrativo |
 | **Aveiro** | DigitArq; FS ~572 mil imagens | Recebeu livros de Coimbra em 1976; rodas de expostos de Águeda, Paus, Aveiro e Feira (1839–1870); blogue GenealogiaFB com índices (março 2026) |
 | **Viseu** | DigitArq; FS ~1,03 M imagens (inclui paróquias vizinhas) | Norte do distrito (Lamego) tem arquivo diocesano local; passaportes desde 1854 |
 | **Guarda** | DigitArq + Torre do Tombo; FS ~816 mil imagens | Arquivo da diocese depositado no distrital em 2021 (consulta online prevista não confirmada) |
@@ -34,7 +34,7 @@ Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 | Distrito | Onde começar | Notas |
 |---|---|---|
 | **Lisboa** | **Torre do Tombo** (livros paroquiais de Lisboa acrescentados em lotes ao DigitArq; acesso livre a partir dos 16 anos, pedidos online); FS >3 M registos | Biblioteca Nacional (BNDigital, com OCR); Arquivo Histórico Militar (livros mestres, GERMIL); Arquivo Histórico da Marinha (processos individuais fechados 50 anos após a morte ou 75 após o documento; pedidos remotos com 15 dias úteis); arquivo histórico da Santa Casa da Misericórdia (senhas da roda dos expostos; marcação por e-mail); Arquivo Municipal de Lisboa e Arquivo do Patriarcado: não confirmados |
-| **Santarém** | DigitArq (distrital na rede DGLAB); FS ~790 mil registos | Nada verificado sobre arquivos municipais ou diocesanos |
+| **Santarém** | DigitArq (distrital na rede DGLAB); FS ~790 mil registos | Golegã: paróquia `PT/ADSTR/PRQ/PGLG02` (1831–1911) e Azinhaga `PT/ADSTR/PRQ/PGLG01` (1830–1911); os livros mais antigos estão na Torre do Tombo com o mesmo código `PGLG` (vê em tombo.pt/f/glg02 e /f/glg01). Nada verificado sobre arquivos municipais ou diocesanos |
 | **Setúbal** | DigitArq (o endereço antigo redireciona); FS ~1,09 M | Há uma coleção separada de registo civil e diversos 1649–1936 no FS (só vista em pesquisa) |
 
 ## Sul

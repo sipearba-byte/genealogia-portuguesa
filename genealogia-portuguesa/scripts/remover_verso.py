@@ -38,6 +38,7 @@ FORCA = 0.5                # parte da tinta do verso que se subtrai
 ANGULOS_FORTE = (-2.0, -1.5, -1.0, -0.5, 0.0, 0.5, 1.0, 1.5, 2.0)
 ESCALAS_FORTE = (0.97, 0.985, 1.0, 1.015, 1.03)
 QUALIDADE_FORTE = 0.35
+QUALIDADE_FORTE_COM_ACORDO = 0.22   # chega se os dois modos encontrarem o mesmo alinhamento
 BLOCO_FORTE = 192
 FORCA_FORTE = 0.8
 
@@ -119,9 +120,10 @@ def limpar(frente, verso):
     """
     frente = frente.convert("L")
     verso = verso.convert("L").transpose(Image.Transpose.FLIP_LEFT_RIGHT).resize(frente.size)
-    q, angulo, escala, gy, gx = alinhar_folha(frente, verso)
+    normal = alinhar_folha(frente, verso)
+    q, angulo, escala, gy, gx = normal
     if q < QUALIDADE_FOLHA:
-        return limpar_forte(frente, verso)
+        return limpar_forte(frente, verso, normal)
 
     a, papel = tinta(frente)
     b, _ = tinta(transformar(verso, angulo, escala))
@@ -153,14 +155,20 @@ def limpar(frente, verso):
     return Image.fromarray(np.clip(saida, 0, 255).astype(np.uint8)), bons / total
 
 
-def limpar_forte(frente, verso):
+def mesmo_alinhamento(a, b):
+    """Dois resultados de alinhar_folha que apontam para o mesmo sítio."""
+    return abs(a[1] - b[1]) <= 0.75 and abs(a[3] - b[3]) <= 8 and abs(a[4] - b[4]) <= 8
+
+
+def limpar_forte(frente, verso, normal):
     """Para quando o verso domina a frente: alinha pelas manchas escuras, em blocos pequenos.
 
     Recebe o verso já espelhado. Apaga mais do que o modo normal, por isso também come
     traços da frente onde se cruzam com os do verso: serve só para ler ao lado do original.
     """
-    q, angulo, escala, gy, gx = alinhar_folha(frente, verso, forte=True)
-    if q < QUALIDADE_FORTE:
+    forte = alinhar_folha(frente, verso, forte=True)
+    q, angulo, escala, gy, gx = forte
+    if q < QUALIDADE_FORTE and not (q >= QUALIDADE_FORTE_COM_ACORDO and mesmo_alinhamento(normal, forte)):
         return frente, 0.0
 
     a, papel = tinta(frente)

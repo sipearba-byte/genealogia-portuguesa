@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.17 — dezembro de 2026
+- A edição do diretório deixa de nomear ficheiros de imagem no texto (motivo da primeira recusa).
+
 ## 0.3.16 — dezembro de 2026
 - O README do diretório lista os serviços para onde podem ir dados.
 

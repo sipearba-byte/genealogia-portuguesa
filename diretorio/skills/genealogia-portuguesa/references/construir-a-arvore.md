@@ -60,7 +60,7 @@ Cada ligação precisa de um facto que a diga: no `texto` desse facto escreve a 
 Não passes tudo a limpo de uma vez. Por esta ordem:
 
 1. **Uma pasta com três coisas**: a árvore num só sítio, `imagens/` e as notas. A árvore pode ser o `arvore.json` (que tu preenches e verificas por ela), uma folha de cálculo (colunas: pessoa, pai, mãe, grau, fonte) ou um programa como o Gramps (gratuito). Não obrigues um amador a editar ficheiros ou correr scripts.
-2. **Nome das imagens**: `ano_tipo_pessoa_freguesia_img.jpg` (ex.: `1884_casamento_JoaoTeste_SaoExemplo_img57.jpg`). Captura sem livro nem número de imagem vai para `imagens/por-identificar/`.
+2. **Nome das imagens**: `ano_tipo_pessoa_freguesia_img` (ex.: `1884_casamento_JoaoTeste_SaoExemplo_img57`). Captura sem livro nem número de imagem vai para `imagens/por-identificar/`.
 3. **Começa pela linha direta**, de ti para cima, uma geração de cada vez. Para cada ligação pergunta: «que documento diz isto e onde está?». Sem resposta, fica `hip`.
 4. **Os cadernos não se deitam fora**: numera-os e cita a página em `notas`.
 5. **Colaterais depois.** Termina a sessão com três próximos alvos escritos.

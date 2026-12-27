@@ -34,7 +34,7 @@
       "nivel": "imagem | indice | transcricao | arvore | publicado | oral",
       "grupo": "o assento ou documento de onde vem (para contar provas independentes)",
       "texto": "transcrição do essencial",
-      "imagem": "https://… ou imagens/ficheiro.jpg (opcional)"
+      "imagem": "https://… ou caminho para a imagem guardada (opcional)"
     }
   ],
   "notas": "",

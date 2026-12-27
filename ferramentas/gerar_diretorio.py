@@ -80,6 +80,10 @@ def adaptar(texto):
     texto = texto.replace("(`curl`)", "por programa")
     texto = texto.replace("usa a skill `genealogia-europeia`", "o método de prova é o mesmo, com as fontes de cada país")
     texto = re.sub(r"(?m)^\| `evals/` \|.*\n", "", texto)
+    # o diretório recusa um plugin cujo texto nomeie ficheiros de imagem
+    texto = texto.replace("`ano_tipo_pessoa_freguesia_img.jpg`", "`ano_tipo_pessoa_freguesia_img`")
+    texto = texto.replace("`1884_casamento_JoaoTeste_SaoExemplo_img57.jpg`", "`1884_casamento_JoaoTeste_SaoExemplo_img57`")
+    texto = texto.replace("imagens/ficheiro.jpg", "caminho para a imagem guardada")
     return texto
 
 

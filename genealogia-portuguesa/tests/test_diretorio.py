@@ -1,3 +1,4 @@
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -13,3 +14,11 @@ def test_edicao_do_diretorio_em_dia(tmp_path):
     """Se falhar, corre: python3 ferramentas/gerar_diretorio.py"""
     subprocess.run([sys.executable, str(RAIZ / "ferramentas/gerar_diretorio.py"), str(tmp_path / "d")], check=True)
     assert ficheiros(tmp_path / "d") == ficheiros(RAIZ / "diretorio")
+
+
+def test_texto_do_diretorio_sem_nomes_de_imagem():
+    padrao = re.compile(r"\.(png|jpe?g|gif|webp|svg|ico|bmp|tiff?)\b", re.I)
+    for f in (RAIZ / "diretorio").rglob("*"):
+        if f.is_file() and f.suffix != ".png":
+            achado = padrao.search(f.read_text(encoding="utf-8"))
+            assert not achado, f"{f}: {achado.group(0)}"

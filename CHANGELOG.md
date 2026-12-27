@@ -1,7 +1,10 @@
 # Alterações
 
-## 0.3.12 — dezembro de 2026
+## 0.3.13 — dezembro de 2026
 - `remover_verso.py` ganha um modo forte para quando a tinta do verso tapa a da frente. Em páginas simuladas, o erro do leitor automático caiu para cerca de metade.
+
+## 0.3.12 — dezembro de 2026
+- Pasta `diretorio/`: edição só de texto, sem programas, para o diretório de plugins do Claude. Gerada por `ferramentas/gerar_diretorio.py`.
 
 ## 0.3.11 — dezembro de 2026
 - Ícone e descrição com uma frase em inglês, para o diretório de plugins do Claude.

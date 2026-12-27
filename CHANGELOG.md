@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.18 — dezembro de 2026
+- Retirado o último nome de ficheiro de imagem da edição do diretório.
+
 ## 0.3.17 — dezembro de 2026
 - A edição do diretório deixa de nomear ficheiros de imagem no texto (motivo da primeira recusa).
 

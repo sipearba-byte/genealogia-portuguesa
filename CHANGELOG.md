@@ -1,5 +1,8 @@
 # Alterações
 
+## Por publicar
+- `scripts/realcar_nitidez.py`: realça a escrita nítida quando a tinta do verso tapa a da frente.
+
 ## 0.3.8 — dezembro de 2026
 De uma leitura mais completa de sete projetos públicos de genealogia. Só ideias, escritas por palavras nossas.
 - Teste às cegas num ramo já conhecido, e assentos já confirmados como teste de leitura (encontrar e ler medem-se em separado).

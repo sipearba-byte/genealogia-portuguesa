@@ -39,7 +39,7 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 | Problema | Faz | Não faças |
 |---|---|---|
 | Tinta desbotada | Subtrair o fundo (desfocagem larga) e esticar o contraste; em imagem a cores, usar os canais azul e verde | Binarizar a preto e branco |
-| Tinta que passa do verso | Ampliar sem filtros; usar o tom (a tinta da frente é em geral a mais escura e de bordo nítido) | Subir o contraste: o verso fica tão preto como a frente e os traços finos perdem-se |
+| Tinta que passa do verso | Ampliar sem filtros; se não chegar, `realcar_nitidez.py`; usar o tom (a tinta da frente é em geral a mais escura e de bordo nítido) | Subir o contraste: o verso fica tão preto como a frente e os traços finos perdem-se |
 | Imagem pequena ou esbatida | Procurar outra digitalização (FamilySearch, ficha irmã no arquivo, outra cópia do livro) | Ampliar uma captura de ecrã: não cria detalhe |
 
 ### Tinta do verso: usar a página de trás
@@ -49,6 +49,14 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 **Limite:** testada em 4 pares reais da Madeira. Num (1769) a tinta passada quase desapareceu. Num (1728) havia pouca tinta passada e pouco mudou. Noutro (1668), em que as duas páginas passaram muito uma para a outra e a imagem é pequena, **apagou também texto da frente**. Num (1566) não conseguiu alinhar. Ler sempre ao lado do original e nunca decidir um nome só pela imagem limpa.
 
 Uma versão anterior, sem acertar a rotação, **piorava** a leitura. Se uma ferramenta de realce não for medida, não se pode assumir que ajuda.
+
+### Tinta do verso muito forte: realçar a nitidez
+
+`scripts/realcar_nitidez.py pagina.jpg saida.png` guarda só o pormenor fino. A tinta que atravessa o papel fica desfocada; a da própria face tem bordos mais definidos. Não precisa da página de trás e experimenta-se **antes de dar um assento como ilegível**. Experimenta `--raio` 1 a 3.
+
+Visto em 3 assentos da Madeira (sem medida, só à vista): um de 1566, dado como ilegível, passou a ler-se quase todo; num de 1668 o texto ficou mais limpo; num de 1664, com tinta dos dois lados sobreposta, recuperaram-se a data, o local e várias palavras, mas não os nomes dos pais. O leitor automático não lê a imagem realçada: lê-a tu e pede uma segunda leitura cega. O filtro deixa contornos e falhas que podem parecer letras, por isso confirma cada nome no original.
+
+O que se experimentou no mesmo assento de 1664 e não resolveu: subtrair o verso (em densidade, por dominância, ou separando as duas faces por uma matriz de mistura), usar só o canal vermelho, ou ver o microfilme do FamilySearch.
 
 ### Tinta desbotada: nivelar o fundo
 

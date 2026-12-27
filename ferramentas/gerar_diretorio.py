@@ -28,8 +28,8 @@ NOMES = {
     "verificar_ligacoes": "a ferramenta de verificação de ligações",
 }
 NOTA = ("> Esta edição não traz programas. Onde o texto fala de uma «ferramenta», faz o passo "
-        "à mão ou escreve tu o código. A edição com as ferramentas está em "
-        "https://github.com/sipearba-byte/genealogia-portuguesa\n")
+        "à mão ou escreve tu o código. A edição com as ferramentas está no GitHub, "
+        "no repositório genealogia-portuguesa.\n")
 LEIAME = """# genealogia-portuguesa
 
 Skill para pesquisar antepassados em registos portugueses (continente, Madeira e Açores) com método de prova. Ajuda a encontrar os assentos, a lê-los e a não ligar a pessoa errada.
@@ -62,6 +62,52 @@ Licença MIT.
 """
 
 
+# A revisão automática do diretório recusa o que lhe pareça um comando, uma variável
+# ou um código de caracteres, por isso esta edição vai em texto corrido.
+RECEITA_ABM = """# Pesquisar no arquivo da Madeira
+
+No arquivo regional da Madeira há dois sítios: o Archeevo, com as descrições e as imagens, e a Travessa, um índice de batismos, casamentos e passaportes. Pesquisa neles no navegador.
+
+- Na Travessa, escreve o nome completo entre aspas e filtra pela paróquia. Confirma a paróquia em cada resultado.
+- No Archeevo, usa a pesquisa avançada pelo título e pelo código de referência da paróquia.
+- Um índice é uma pista. A prova é o assento lido na imagem.
+
+A receita detalhada está na edição completa, no GitHub.
+"""
+
+
+def codigo(m):
+    dentro = m.group(1)
+    if dentro == "?":
+        return "o ponto de interrogação"
+    if dentro == "*":
+        return "o asterisco"
+    if re.search(r"[=&%{}\\$<>]|^-|\?", dentro):
+        return "o filtro correspondente do sítio"
+    return dentro
+
+
+def limpar(texto):
+    texto = re.sub(r"(?ms)^[ \t]*```.*?^[ \t]*```[ \t]*\n", "", texto)
+    texto = texto.replace("; `--incluir-vivos` desliga)", ")")
+    texto = texto.replace("`porque_pai` / `porque_mae`", "A razão de cada ligação")
+    texto = texto.replace("`ano_tipo_pessoa_freguesia_img`", "ano, tipo de assento, pessoa, freguesia e número da imagem")
+    texto = texto.replace("`1884_casamento_JoaoTeste_SaoExemplo_img57`", "1884, casamento, João Teste, São Exemplo, imagem 57")
+    texto = re.sub(r"(?m)^- ABM, API de descrições:.*$", "- No Archeevo, filtra por série e por datas para reduzir os resultados.", texto)
+    texto = texto.replace("[?]", "[dúvida]")
+    texto = re.sub(r"\(`familysearch\.org/search/film/[^`]*`, caixa", "(na página do filme, caixa", texto)
+    texto = re.sub(r"(?s)Há quem relate que juntar `&q\.groupName=.*?nesse filme\.",
+                   "Há quem relate que se consegue limitar a pesquisa a um só filme (não testado por nós).", texto)
+    texto = re.sub(r"(?m)^- \*\*Paginar\*\*: .*?resultados\. ",
+                   "- **Paginar**: a primeira página mostra só os primeiros cem resultados; avança para as seguintes. ", texto)
+    texto = re.sub(r" \(`q\.marriageLikeDate[^`]*`\)", "", texto)
+    texto = re.sub(r"abrir o endereço com `\?i=N` mostra", "a vista de filme mostra", texto)
+    texto = re.sub(r" \(`filter\.ReferenceCode[^`]*` e `filter\.UnitTitle[^`]*`\)", "", texto)
+    texto = texto.replace("`-` exclui", "o sinal de menos exclui")
+    texto = re.sub(r"`([^`\n]*)`", codigo, texto)
+    return texto.replace("`", "")
+
+
 def adaptar(texto):
     # o bloco de instalação do kraken passa a uma frase
     texto = re.sub(r"```bash\n.*?\n```", "Instala o kraken e descarrega o modelo TraPrInq "
@@ -85,7 +131,7 @@ def adaptar(texto):
     texto = texto.replace("`1884_casamento_JoaoTeste_SaoExemplo_img57.jpg`", "`1884_casamento_JoaoTeste_SaoExemplo_img57`")
     texto = texto.replace("`PT-ADSTR-PRQ-...-0002_m0007.jpg`", "`PT-ADSTR-PRQ-...-0002_m0007`")
     texto = texto.replace("imagens/ficheiro.jpg", "caminho para a imagem guardada")
-    return texto
+    return limpar(texto)
 
 
 def gerar(destino):
@@ -100,7 +146,11 @@ def gerar(destino):
         for f in ficheiros:
             alvo = destino / "skills" / skill / f.relative_to(origem)
             alvo.parent.mkdir(parents=True, exist_ok=True)
-            texto = adaptar(f.read_text(encoding="utf-8"))
+            texto = f.read_text(encoding="utf-8")
+            if f.name == "madeira-abm-por-endereco.md":
+                texto = RECEITA_ABM
+            else:
+                texto = adaptar(texto)
             if f.name == "SKILL.md":
                 partes = texto.split("---\n", 2)
                 texto = "---\n" + partes[1] + "---\n\n" + NOTA + partes[2]

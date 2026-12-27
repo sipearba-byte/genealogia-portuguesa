@@ -21,7 +21,7 @@ O texto, os resumos e as respostas dos assistentes de IA das plataformas (Family
 - Usa **sempre o filtro de lugar** (país → região → concelho; nos Açores há mais um nível, a ilha). Sem filtro, os resultados afogam-se no Brasil.
 - Filtrar só pela região varre a região inteira; filtrar pelo concelho tira ruído.
 - Frases de **2 a 4 palavras entre aspas** funcionam melhor. Frases longas dão zero (a transcrição nunca é exatamente igual ao que esperas); palavras soltas dão dezenas de milhares.
-- **Duas frases entre aspas funcionam como OU**, não como E. Para exigir os dois termos, põe `+` antes de cada um (`+"Manoel Gomes" +"Anna"`); `-` exclui; `?` e `*` são curingas (não dentro de aspas nem no início da palavra). Uma frase entre aspas pode aceitar uma palavra pelo meio: confirma o nome no assento.
+- **Duas frases entre aspas funcionam como OU**, não como E. Para exigir os dois termos, põe + antes de cada um (+"Manoel Gomes" +"Anna"); o sinal de menos exclui; o ponto de interrogação e o asterisco são curingas (não dentro de aspas nem no início da palavra). Uma frase entre aspas pode aceitar uma palavra pelo meio: confirma o nome no assento.
 - **Os acentos contam**: «Quitéria» e «Quiteria» dão resultados diferentes. Pesquisa as duas formas.
 - Usa a **grafia antiga**: «Joze», «Manoel», «Anna», «Roza», «Ignacia», «Izabel», «Glz» (Gonçalves).
 - Junta o **sítio** (lugar dentro da freguesia) para filtrar.
@@ -85,7 +85,7 @@ Antes de concluir que um assento ou um livro não existe, verifica cada uma dest
 10. **O livro existe no FamilySearch mas não em texto completo.** Muitos livros antigos estão
     digitalizados no filme e não entraram na transcrição automática: a pesquisa dá zero e as imagens
     estão a dois cliques. **Antes de mandares a pessoa ao arquivo, folheia o filme no próprio
-    FamilySearch** (`familysearch.org/search/film/<número>`, caixa «Imagem» para saltar).
+    FamilySearch** (na página do filme, caixa «Imagem» para saltar).
 
 11. **O nome partido no fim da linha.** A transcrição pode guardar «Feli ciana» ou «Mo reira» em dois
     pedaços. Num nome que devia lá estar e não aparece, procura também por uma parte dele junto com
@@ -94,15 +94,13 @@ Antes de concluir que um assento ou um livro não existe, verifica cada uma dest
     as palavras aparecem separadas, em assentos diferentes. Só conta como resultado o que aparece
     realmente junto no texto; o número de resultados não é o número de pessoas encontradas.
 
-**Limitar a um filme.** Há quem relate que juntar `&q.groupName=<número DGS>` ao endereço limita a
-pesquisa a um só filme (não testado por nós). Um número errado dá zero sem erro: faz primeiro uma
-pesquisa de controlo com algo que sabes estar nesse filme.
+**Limitar a um filme.** Há quem relate que se consegue limitar a pesquisa a um só filme (não testado por nós).
 
 Quando nada disto explica o zero, a conclusão honesta é "não encontrado por esta via", não "não existe".
 
 ### Citar uma imagem de forma que se consiga seguir
-Cita o **número de imagem tal como o visualizador o mostra** (`Imagem 131 de 597`) e, de preferência,
-o `ark` da imagem. «Filme X, item 2, imagem 131» não se segue: a numeração por item não é a do filme,
+Cita o **número de imagem tal como o visualizador o mostra** (Imagem 131 de 597) e, de preferência,
+o ark da imagem. «Filme X, item 2, imagem 131» não se segue: a numeração por item não é a do filme,
 e quem for confirmar vai parar a outro livro e a outro século. Uma citação que não se consegue seguir
 não é melhor do que não ter citação.
 
@@ -113,7 +111,7 @@ Lida de seguida, parece que a continuação pertence ao assento seguinte — e a
 pessoa errada. Confirma sempre na imagem onde acaba cada assento.
 
 ### Pesquisa de controlo
-Antes de aceitar um zero, faz uma **pesquisa de controlo**: procura no mesmo livro e com o mesmo filtro algo que **tem** de lá estar (a fórmula «baptizei», o nome do pároco, a invocação da igreja). Se o controlo também der zero, o problema é a pesquisa ou a cobertura, não o teu antepassado. Regista o zero e o controlo no registo de pesquisas (`templates/registo-de-pesquisas.md`).
+Antes de aceitar um zero, faz uma **pesquisa de controlo**: procura no mesmo livro e com o mesmo filtro algo que **tem** de lá estar (a fórmula «baptizei», o nome do pároco, a invocação da igreja). Se o controlo também der zero, o problema é a pesquisa ou a cobertura, não o teu antepassado. Regista o zero e o controlo no registo de pesquisas (templates/registo-de-pesquisas.md).
 
 ### Monocultura de corpus
 Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, não do arquivo. Antes de declarar uma linha esgotada, confirma que passaste por pelo menos duas vias diferentes (texto completo, imagens folheadas, índice do arquivo, catálogo do DigitArq/Archeevo, sala de leitura).
@@ -129,13 +127,13 @@ Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, n�
 
 ## 7. Técnicas de escala (acrescentado na 0.2.1)
 
-- **Paginar**: junta `&offset=N` (com `count=100`) ao endereço de pesquisa; a primeira página mostra só os primeiros cem resultados. Regista os lotes já lidos. A pesquisa devolve no máximo cerca de 1100 entradas: torna a pesquisa mais específica (lugar, livro, par de nomes) em vez de tentares recolher tudo.
+- **Paginar**: a primeira página mostra só os primeiros cem resultados; avança para as seguintes. Regista os lotes já lidos. A pesquisa devolve no máximo cerca de 1100 entradas: torna a pesquisa mais específica (lugar, livro, par de nomes) em vez de tentares recolher tudo.
 - **Não automatizes o FamilySearch.** Os termos de uso (versão de 2023) proíbem descarga em massa, "scraping" e contornar controlos do site sem autorização escrita. Usa a pesquisa e a vista de transcrição normalmente, a ritmo humano, com a sessão da própria pessoa; não escrevas rotinas que percorram centenas de imagens nem chamadas diretas ao serviço interno. Para triagem em volume, usa os resultados que a pesquisa já devolve (paginados) e os índices alfabéticos. Pesquisa por pares (pai **e** mãe juntos): um só nome comum enche tudo de falsos positivos. Confirma os termos atuais antes de afirmar.
-- **Cada imagem tem o seu ark**; mudar o parâmetro `i` não muda o texto. Para ler um livro inteiro é preciso o ark de cada imagem; na vista de filme, confirma o número da imagem no endereço e espera por ela (repete por vezes a imagem anterior).
+- **Cada imagem tem o seu ark**; mudar o parâmetro i não muda o texto. Para ler um livro inteiro é preciso o ark de cada imagem; na vista de filme, confirma o número da imagem no endereço e espera por ela (repete por vezes a imagem anterior).
 - **Tabela de calibração** imagem → mês/ano por livro, guardada nas notas; relação fólio ≈ imagem + N nos livros com índice por fólio. Um livro de casamentos com índice alfabético por marido: ler primeiro o índice.
 - **Um separador por leitor.** Dois leitores (ou dois agentes) a mexer no mesmo separador baralham-se e o visualizador repete ou salta imagens. Cada leitor no seu separador, cada um num livro diferente, funcionou com três em simultâneo no caso real. Se o visualizador começar a repetir a imagem anterior ou a ficar sem texto, fecha o separador menos rentável e continua com menos. Guarda o ponto de leitura de cada separador e confirma-o ao retomar.
 - **O filtro de anos funciona, mas engana** (verificado a 8 de dezembro de 2026): os anos são tirados do texto (um livro de 1797-1812 aparece com «1860, 1931») e uma boa parte das páginas não tem ano nenhum (numa pesquisa, cerca de um terço), por isso desaparece ao filtrar. Filtra primeiro por lugar; usa o ano só para reduzir, nunca para concluir que não há.
-- **Verificado no mesmo dia:** `+"Manoel Gomes" +"Anna Roza"` deu 4.523 resultados; sem os `+`, 702.808. O filtro de lugar vai até ao concelho (na Madeira aparecem também algumas entradas com nome de paróquia na mesma lista).
+- **Verificado no mesmo dia:** +"Manoel Gomes" +"Anna Roza" deu 4.523 resultados; sem os +, 702.808. O filtro de lugar vai até ao concelho (na Madeira aparecem também algumas entradas com nome de paróquia na mesma lista).
 - **O filtro de lugar pára no concelho**: não há filtro por freguesia, e uma frase sem filtro de lugar devolve milhões de resultados (Brasil incluído). Para ficar só numa freguesia, junta à frase a invocação da igreja ou o nome do pároco, ou vai diretamente ao livro.
 - **Procura nomes raros de mulher entre aspas**; nomes de homem e ofícios dão ruído.
 - **Onde há acentos, pesquisa as duas formas** e testa variantes deformadas do OCR («Pereira» lido «Pereyra» ou «Ferreira»).
@@ -146,7 +144,7 @@ Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, n�
 ## 7b. Atalhos que renderam numa pesquisa de 700 antepassados (dezembro de 2026)
 - **Pesquisa de registos por nomes e anos**, lendo o texto da página de resultados, é muito mais rápida do que percorrer o painel «Índice de imagens» de um filme (incompleto, datas misturadas, nomes estragados).
 - **Pesquisa só pelo nome do pai** (sem a mãe), na freguesia e nos anos certos: aparecem os irmãos, e o batismo de um irmão confirma o casal quando o do antepassado não se encontra. Isto só funciona nas coleções indexadas por nome: em várias coleções da Madeira a pesquisa pelos pais deu zero por a coleção não estar indexada assim, e esse zero não prova nada.
-- Para casamentos, a data exata no filtro (`q.marriageLikeDate.exact=true`) corta os homónimos de outros anos.
+- Para casamentos, a data exata no filtro corta os homónimos de outros anos.
 - **A numeração das imagens desfasa-se** (cartões, imagens repetidas ou em falta). Antes de mandar ler um intervalo, faz um mapa imagem → mês/ano com pontos lidos a cada 15 a 30 imagens, e corrige-o quando um ponto não bate. Há imagens duplicadas (duas seguidas com a mesma página) e o número no endereço pode estar um abaixo do que o visualizador mostra: confere sempre o fólio ou a data no assento antes de citar.
 - **Uma cópia «em mau estado» no FamilySearch pode estar legível no arquivo**, e o contrário também: no caso real, uma leitura feita no ABM estava errada e a do filme do FamilySearch acertou. Quando um assento importa e a letra é difícil, lê-o nas duas fontes; três leituras concordantes resolvem.
 - **Imagens restritas** (só num centro FamilySearch ou biblioteca afiliada): antes de mandar a pessoa a um centro, procura o mesmo livro com imagem pública no arquivo (na Madeira, o ABM).
@@ -158,16 +156,16 @@ Num caso real, três agentes leram ao mesmo tempo três livros diferentes e enco
 
 - **Um agente, um livro, um separador, uma lista curta de alvos** (5 a 10 casais, com ano aproximado e as imagens onde procurar). Nunca dois agentes no mesmo livro.
 - **Dá a cada agente o mapa imagem → ano** já conhecido e diz-lhe onde estão os troços de texto mau, para que leia à vista só aí.
-- **O agente propõe, quem coordena confirma.** O agente devolve a transcrição do trecho, a imagem e o grau («só texto automático» ou «à vista»). Só entra na árvore depois de alguém conferir esse texto; o que vem só do texto automático entra como `duv` ou `indice`, nunca como `orig`.
+- **O agente propõe, quem coordena confirma.** O agente devolve a transcrição do trecho, a imagem e o grau («só texto automático» ou «à vista»). Só entra na árvore depois de alguém conferir esse texto; o que vem só do texto automático entra como duv ou indice, nunca como orig.
 - **O agente regista também o que não encontrou** e em que imagens procurou; é isso que mostra que o casal casou noutra freguesia ou antes da série.
 - **Ritmo humano.** Paralelo não quer dizer automático: cada agente navega na interface normal, imagem a imagem, sem rotinas nem chamadas diretas ao serviço (princípio 9). **No máximo 3 agentes ou separadores ao mesmo tempo, mesmo que a pessoa peça mais**: explica o limite e organiza o resto em rondas.
 - **Começa por um agente que descubra onde estão os livros** (catálogo, filme e número de imagens) das freguesias vizinhas antes de lançar os leitores: poupa leituras em livros errados.
-- Usa o modelo médio nos leitores e reserva o mais forte para quem decide as identidades (ver `poupar-tempo-e-quando-bates-num-muro.md`).
-- **Muitos livros não têm texto automático nem índice** («Não há indexação disponível para esta imagem»). Aí `get_page_text` só devolve números de miniaturas, e a leitura é à vista, com captura e zoom. Conta com cerca de uma hora por alvo e escolhe poucos alvos por agente. Confirma logo na primeira imagem se há texto; se não houver, avisa quem coordena antes de gastar tempo.
+- Usa o modelo médio nos leitores e reserva o mais forte para quem decide as identidades (ver poupar-tempo-e-quando-bates-num-muro.md).
+- **Muitos livros não têm texto automático nem índice** («Não há indexação disponível para esta imagem»). Aí get_page_text só devolve números de miniaturas, e a leitura é à vista, com captura e zoom. Conta com cerca de uma hora por alvo e escolhe poucos alvos por agente. Confirma logo na primeira imagem se há texto; se não houver, avisa quem coordena antes de gastar tempo.
 - **Procura primeiro o índice alfabético do próprio livro** (costuma estar nas primeiras imagens, depois da capa e de um cartão «ÍNDICE»): dá a folha de cada noivo e poupa percorrer o livro. Num livro foliado, calibra folha ≈ imagem − N. Os índices só chegam até ao ano em que foram feitos; o que casou depois não lá está.
 - **Um rolo pode ser misto**: cada volume traz batismos, casamentos e óbitos, com cartões («COMEÇO», «CONTINUA NO ROLO SEGUINTE», «FIM») e títulos («Título dos defuntos»). Localiza a secção de casamentos de cada volume antes de saltar para um ano.
 - **O painel «Índice de imagens» pode estar ligado à imagem errada** (apareceram nomes de 1780 num livro que acaba em 1752). Não o uses como confirmação de data.
-- **Navegação no visualizador**: abrir o endereço com `?i=N` mostra a grelha de miniaturas; um duplo clique numa miniatura pode abrir a imagem errada. O que funcionou: triplo clique na caixa «Imagem N», escrever o número, Enter. O zoom mantém-se ao mudar de imagem (volta ao ecrã inteiro antes de ler), e o filtro de contraste melhora umas páginas e estraga outras. Depois de abrir uma imagem, espera cerca de 10 s antes da primeira captura.
+- **Navegação no visualizador**: a vista de filme mostra a grelha de miniaturas; um duplo clique numa miniatura pode abrir a imagem errada. O que funcionou: triplo clique na caixa «Imagem N», escrever o número, Enter. O zoom mantém-se ao mudar de imagem (volta ao ecrã inteiro antes de ler), e o filtro de contraste melhora umas páginas e estraga outras. Depois de abrir uma imagem, espera cerca de 10 s antes da primeira captura.
 - **Anos por extenso confundem-se** («quarenta» e «cinquenta»): confirma pelo assento vizinho ou pela folha.
 - **Um segundo assento do mesmo casal pode ser regularização**: no caso real, o mesmo casal aparece em 1649 e em 1661 (registo posterior de um casamento feito numa ermida com licença). Conta como um só casamento e não uses o segundo como confirmação independente.
 - **Pais da noiva e nome da noiva podem não coincidir com o que se esperava** (lida «Luiza» onde se esperava «Maria»): regista a leitura da imagem e deixa a divergência escrita.

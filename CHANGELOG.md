@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.19 — dezembro de 2026
+- Edição do diretório em texto corrido: sem código, comandos nem filtros de endereço (motivo da segunda recusa).
+
 ## 0.3.18 — dezembro de 2026
 - Retirado o último nome de ficheiro de imagem da edição do diretório.
 

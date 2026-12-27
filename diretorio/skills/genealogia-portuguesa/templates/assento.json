@@ -4,7 +4,7 @@
   "fonte": {"freguesia": "", "livro": "", "imagem_ou_folha": "", "id_imagem": "", "nivel": "imagem | transcricao | indice"},
   "data_assento": {"valor": "AAAA-MM-DD", "trecho": ""},
   "data_evento": {"valor": "AAAA-MM-DD", "trecho": "nasceu a…"},
-  "transcricao_diplomatica": "texto tal como está, com abreviaturas, [?] e [ilegível]",
+  "transcricao_diplomatica": "texto tal como está, com abreviaturas, [dúvida] e [ilegível]",
   "leituras": [{"leitor": "modelo A", "texto": ""}, {"leitor": "modelo B (cego)", "texto": ""}],
   "divergencias": ["nome do padrinho: X vs Y — revisto na imagem: X"],
   "pessoas": [

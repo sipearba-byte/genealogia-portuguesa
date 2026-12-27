@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.16 — dezembro de 2026
+- O README do diretório lista os serviços para onde podem ir dados.
+
 ## 0.3.15 — dezembro de 2026
 - Página de privacidade (PRIVACY.md) e links de apoio e documentação para o diretório.
 

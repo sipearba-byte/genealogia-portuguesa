@@ -10,6 +10,7 @@
 7. Scripts
 8. Notas de sessão e registo de pesquisas
 9. História em prosa e árvore interativa
+10. Testar o método, não só a árvore
 
 ## 1. O padrão de prova (GPS) em cinco linhas
 
@@ -157,3 +158,10 @@ Antes de partilhar qualquer uma: confirma que a proteção de vivos está ligada
 
 ### Estados de conclusão (por pergunta, não por facto)
 Além do grau de cada ligação, dá um estado à **conclusão** de cada pergunta importante: `provado` (vários grupos de independência, pelo menos um original lido, conflitos explicados), `provável` (pelo menos dois grupos de independência, sem conflito aberto; um só grupo fica `possível`), `possível` (coerente, mas só por nome, idade ou lugar), `por resolver` (falta uma fonte concreta) e `refutado` (um documento diz o contrário; regista-o). Usa `templates/argumento-de-prova.md`. Quando o estado for `possível` ou inferior, não escrevas a ligação como facto nas histórias para a família.
+
+## 10. Testar o método, não só a árvore
+
+- **Teste às cegas num ramo que já conheces.** Escolhe um ramo provado, esconde-o a uma sessão nova (só a pessoa de partida e a freguesia) e vê se chega aos mesmos pais e avós. Mostra onde o método falha antes de o usares num ramo desconhecido. Regista o que acertou, o que falhou e o que deixou em aberto.
+- **Quando corriges uma leitura, revê o que dependia dela.** Uma data, um apelido ou um sítio relido pode mudar um candidato aceite ou recusado. Procura quem usou o valor antigo antes de fechar a correção.
+- **Antes de ligar um pai ou uma mãe, lê as ligações `refut` dessa pessoa.** Evita voltar a propor o que já foi testado.
+- **Lista de pistas soltas.** Uma frase estranha num assento, um padrinho com título, uma nota na margem: aponta-a numa lista à parte. Cada uma fecha como `explicada`, `procurada sem resultado` (diz onde) ou `guardada para depois`.

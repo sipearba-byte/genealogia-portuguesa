@@ -119,3 +119,9 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 ## Quando é uma IA a ler a imagem
 - Antes de pedir a leitura, **recorta** o assento e **aumenta o contraste**, sem alterar os traços; guarda o original.
 - Leitura, tradução do latim e ligações propostas por IA são **pistas** até alguém confirmar na imagem. A IA pode inventar e soar certa; outra IA a concordar não é prova.
+
+## Truques de leitura e de datas
+
+- **Número ou data ilegível:** lê o assento de antes e o de depois. A ordem do livro limita os valores possíveis. Regista como inferência, não como leitura.
+- **Palavras curtas que mudam um ramo** («paternos» ou «maternos», «neto» ou «sobrinho», «filho» ou «enteado»): amplia e relê antes de construir sobre elas.
+- **«Passou certidão» na margem não quer dizer que a pessoa estava viva** nessa data. A certidão pode ter sido pedida por um filho, por um neto ou por um processo. Vê quem a pediu, se a nota o disser.

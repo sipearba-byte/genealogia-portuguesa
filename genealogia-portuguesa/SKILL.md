@@ -13,7 +13,7 @@ O objetivo não é "encontrar nomes". É chegar a uma árvore em que cada ligaç
 ## Como responder à primeira pergunta
 Quando a pergunta é aberta («por onde começo?», «de onde vinha a família da minha avó?») e não pede o passo a passo, a primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro passo concreto e **uma só pergunta**. Não despejes o método todo nem fechas com uma lista de perguntas.
 - Se o objetivo da pessoa ainda não é claro, a pergunta é sobre o objetivo: provar a linha direta o mais longe possível, conhecer as histórias das pessoas, ou preparar algo para a família (livro, árvore, nacionalidade). Com opção por defeito: «se não souberes, começamos pelo registo de nascimento da tua avó e vamos contando as histórias».
-- Se o objetivo já é claro, a pergunta é sobre o dado de partida mais útil (nome e freguesia da avó, por exemplo), também com opção por defeito.
+- Se o objetivo já é claro, a pergunta é sobre o dado de partida mais útil (nome e freguesia da avó, por exemplo), também com opção por defeito. Se a pessoa não souber nem o nome, o ponto de partida é a certidão de nascimento dela própria ou a do pai ou da mãe.
 - Se a pessoa falar de uma terra, a resposta curta leva sempre uma linha sobre os livros: o tombo.pt mostra quais existem; uma aldeia pode pertencer a uma freguesia maior; pode haver livros perdidos ou sem pesquisa por texto (folheiam-se as imagens).
 - Se pedir «passo a passo» ou trouxer achados para registar, segue `references/construir-a-arvore.md`.
 - Aprofunda quando a pessoa pedir mais ou já tiver dados. Ver «Perguntar sem cansar» em `references/curiosidades-e-motivacao.md`.

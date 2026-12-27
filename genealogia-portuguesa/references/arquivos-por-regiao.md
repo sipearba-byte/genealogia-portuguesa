@@ -6,7 +6,7 @@
 
 - Os registos paroquiais foram retirados às paróquias no início do séc. XX e entregues ao Estado. Hoje estão nos arquivos distritais, na Torre do Tombo, nos arquivos regionais das ilhas e em alguns municipais e diocesanos.
 - A lei só incorporou batismos, casamentos e óbitos. Outros livros (róis de confessados, irmandades, processos de casamento, dispensas) podem estar na diocese ou na paróquia.
-- Os livros mais recentes (cerca dos últimos 100 anos) estão nas **conservatórias** e passam aos arquivos por lotes.
+- Os livros de registo civil mais recentes estão nas **conservatórias** e passam aos arquivos por lotes; o prazo depende do tipo de livro (ver «Antes de dar um livro como perdido»).
 - O tombo.pt contava 93,6% dos livros paroquiais online em junho de 2026 (https://tombo.pt/conteudo/13-anos-de-tombopt; Vila Real, Viana e Bragança abaixo da média); o tombo.pt mostra dois números por distrito sem os explicar (por exemplo Porto 41684/42081), o que sugere cobertura ainda maior, mas isso é inferência.
 
 ## Datas que mudam o que um assento contém
@@ -73,7 +73,7 @@ Notas sobre o DigitArq:
 
 ## Registo civil e nacionalidade
 
-- Depois de 1911: certidões completas nas conservatórias ou online; registos com mais de 100 anos passam aos arquivos.
+- Depois de 1911: certidões completas nas conservatórias ou online; a passagem aos arquivos tem prazos diferentes para óbitos, casamentos e nascimentos (ver «Antes de dar um livro como perdido»). Um livro civil que já está no arquivo pode não ter imagens online: nesse caso pede certidão ou escreve ao arquivo.
 - Para nacionalidade, o que conta são certidões oficiais; as regras mudaram em 2026. Confirma no IRN.
 
 ## Emigração
@@ -83,3 +83,10 @@ Notas sobre o DigitArq:
 - **Brasil**: listas de chegada e arquivos de imigração (por exemplo, o acervo digital do Museu da Imigração de São Paulo).
 - **Passaportes**: em alguns arquivos distritais, no ABM e na plataforma dos Açores. Podem trazer a família que viajava junta e a descrição física.
 - Pesquisa a forma portuguesa e a adaptada do nome.
+
+## Antes de dar um livro como perdido
+
+- **Açores, por ilha:** São Miguel e Santa Maria em Ponta Delgada; Terceira, São Jorge e Graciosa em Angra do Heroísmo; Faial, Pico, Flores e Corvo na Horta.
+- **Registo civil, quando passa para os arquivos:** o art. 15.º do Decreto-Lei 324/2007 prevê a transferência dos livros já informatizados com mais de 30 anos (óbitos), 50 (casamentos) e 100 (os restantes, incluindo nascimentos), contados do último assento. Um casamento de 1950 pode já estar num arquivo e um nascimento do mesmo ano ainda na conservatória. Na prática há atrasos: pergunta nos dois.
+- **Continente (por confirmar):** alguns livros anteriores a 1860 de Beja, Bragança, Castelo Branco, Faro, Guarda, Santarém e Vila Real podem estar na Torre do Tombo e não no arquivo distrital. Na zona de Lamego, procura também no arquivo diocesano.
+- **Um zero no registo civil entre 1878 e 1911** é normal para um católico: procura no livro paroquial.

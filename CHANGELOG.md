@@ -1,7 +1,19 @@
 # Alterações
 
-## 0.3.13 — dezembro de 2026
+## 0.3.17 — dezembro de 2026
 - `remover_verso.py` ganha um modo forte para quando a tinta do verso tapa a da frente. Em páginas simuladas, o erro do leitor automático caiu para cerca de metade.
+
+## 0.3.16 — dezembro de 2026
+- O README do diretório lista os serviços para onde podem ir dados.
+
+## 0.3.15 — dezembro de 2026
+- Página de privacidade (PRIVACY.md) e links de apoio e documentação para o diretório.
+
+## 0.3.14 — dezembro de 2026
+- A edição do diretório deixa de remeter para a skill europeia, que não vai incluída.
+
+## 0.3.13 — dezembro de 2026
+- A edição do diretório (`diretorio/`) leva só a genealogia-portuguesa.
 
 ## 0.3.12 — dezembro de 2026
 - Pasta `diretorio/`: edição só de texto, sem programas, para o diretório de plugins do Claude. Gerada por `ferramentas/gerar_diretorio.py`.

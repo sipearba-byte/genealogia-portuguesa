@@ -15,7 +15,7 @@ Num casamento civil em Portugal, pede a cópia integral e pergunta na conservat�
 As listas de imigrantes não o apanham. Procura o registo civil no cartório do lugar e o batismo na paróquia (no FamilySearch, por exemplo, os registos católicos de São Paulo, coleção 2177299) (c). Cada coleção em linha tem os seus anos: vê-os antes de dar um zero por bom. Se os pais eram portugueses, o ramo volta a Portugal pelo assento dele.
 
 ## Países europeus
-Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia: usa a skill `genealogia-europeia`.
+Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia: o método de prova é o mesmo, com as fontes de cada país.
 
 ## Fora da Europa
 | Onde | Por onde começar | Cuidado |

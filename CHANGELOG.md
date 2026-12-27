@@ -1,7 +1,7 @@
 # Alterações
 
 ## 0.3.10 — dezembro de 2026
-- `scripts/realcar_nitidez.py`: realça a escrita nítida quando a tinta do verso tapa a da frente.
+- Notas à margem, incluindo perfilhações que não dizem quem perfilhou, e códigos dos livros da Golegã e da Azinhaga. Sugestão de ca-piedade (#13).
 
 ## 0.3.9 — dezembro de 2026
 - Referência nova `familia-fora-de-portugal.md`: como partir de um documento em Portugal, e por onde começar no Brasil, Cabo Verde, Angola, Goa, Macau, Venezuela, África do Sul e outros.

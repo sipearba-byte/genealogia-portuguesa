@@ -125,3 +125,13 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Número ou data ilegível:** lê o assento de antes e o de depois. A ordem do livro limita os valores possíveis. Regista como inferência, não como leitura.
 - **Palavras curtas que mudam um ramo** («paternos» ou «maternos», «neto» ou «sobrinho», «filho» ou «enteado»): amplia e relê antes de construir sobre elas.
 - **«Passou certidão» na margem não quer dizer que a pessoa estava viva** nessa data. A certidão pode ter sido pedida por um filho, por um neto ou por um processo. Vê quem a pediu, se a nota o disser.
+
+## Notas à margem (averbamentos) e o que abrem
+- **Casamento e óbito:** dão a data e o lugar para procurar esse assento.
+- **Legitimação:** em geral liga a criança ao casamento dos pais. Procura esse casamento.
+- **Perfilhação (ou reconhecimento):** prova que alguém reconheceu a criança, mas a nota pode não dizer **quem**. Num caso enviado por uma utilizadora (Golegã, batismo de 1906, nota de 1917), a margem só remetia para o livro de perfilhações e legitimações do registo civil (ano e folha) e para o livro de transcrições. Não registes um pai sem o ler.
+- **Como chegar ao nome:** anota o tipo de livro, o ano, a folha e a conservatória tal como estão na margem. Pede certidão na conservatória ou ao arquivo distrital; algumas destas séries podem não estar acessíveis ao público nem em linha (no mesmo caso, pediam-se ao Arquivo Distrital de Santarém pelo serviço de pedidos). Enquanto esperas, vê os documentos posteriores da pessoa (casamento, óbito, nascimento dos filhos): podem já nomear o pai.
+- **Privacidade:** uma perfilhação é um assunto de família sensível, sobretudo se há netos vivos.
+
+## Livros inteiros para ler sem ligação
+Há programas de terceiros que descarregam todas as imagens de um livro. Não confirmámos que os termos dos arquivos o permitam. O agente não os corre sem a autorização do arquivo; pede-a primeiro, ou lê as imagens uma a uma.

@@ -52,6 +52,7 @@ Resposta **curta** (4 a 6 linhas): a ideia central, o primeiro passo e **uma só
 Comuns: `references/calendarios-e-vocabulario.md`, `references/privacidade-e-termos.md`, `references/ensinar-a-outros.md` (workshop de 45 minutos para um grupo internacional).
 
 ## Quando a família muda de país
+- Fora da Europa (Brasil, Cabo Verde, Angola, Goa, Macau, Venezuela, África do Sul): ver `genealogia-portuguesa/references/familia-fora-de-portugal.md`.
 - Emigração: vê primeiro registos de **passageiros, naturalizações e censos** do país de destino, que costumam dizer a terra de origem (a confirmar para cada país); depois vai ao arquivo da terra de origem.
 - Fronteiras: pesquisa pelo nome da terra **na língua e no estado da época** (Posen/Poznań, Lemberg/Lviv, Smyrna/İzmir). Vê o módulo do país.
 - Apelidos: um nome muda de forma ao passar de língua (Giovanni, Jean, Johann, João). Regista a forma do assento, nunca «normalizes».

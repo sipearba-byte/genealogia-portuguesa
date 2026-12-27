@@ -52,9 +52,9 @@ Uma versão anterior, sem acertar a rotação, **piorava** a leitura. Se uma fer
 
 ### Tinta do verso muito forte: realçar a nitidez
 
-`scripts/realcar_nitidez.py pagina.jpg saida.png` guarda só o pormenor fino. A tinta que atravessa o papel fica desfocada; a da própria face tem bordos mais definidos. Não precisa da página de trás e experimenta-se **antes de dar um assento como ilegível**. Experimenta `--raio` 1 a 3.
+`scripts/realcar_nitidez.py pagina.jpg saida.png` guarda só o pormenor fino. A tinta que atravessa o papel fica desfocada; a da própria face tem bordos mais definidos. Não precisa da página de trás e vale a pena experimentar antes de dar um assento como ilegível. Experimenta `--raio` 1 a 3.
 
-Visto em 3 assentos da Madeira (sem medida, só à vista): um de 1566, dado como ilegível, passou a ler-se quase todo; num de 1668 o texto ficou mais limpo; num de 1664, com tinta dos dois lados sobreposta, recuperaram-se a data, o local e várias palavras, mas não os nomes dos pais. O leitor automático não lê a imagem realçada: lê-a tu e pede uma segunda leitura cega. O filtro deixa contornos e falhas que podem parecer letras, por isso confirma cada nome no original.
+Visto em 3 assentos da Madeira, só à vista. Num de 1668 o texto ficou mais limpo. Nos de 1566 e 1664 quem aplicou o filtro achou que ajudava, mas uma **leitura cega** das imagens realçadas não confirmou o ganho nos nomes: em 1566 só a data ficou segura e todos os nomes próprios com confiança baixa; em 1664 os pais não se leram e o realce engrossou a tinta do verso, atrapalhando. Usa-o como segunda vista, sempre ao lado do original, nunca no lugar dele, e não contes um assento como lido por causa dele. O leitor automático não lê a imagem realçada. O filtro deixa contornos e falhas que podem parecer letras.
 
 O que se experimentou no mesmo assento de 1664 e não resolveu: subtrair o verso (em densidade, por dominância, ou separando as duas faces por uma matriz de mistura), usar só o canal vermelho, ou ver o microfilme do FamilySearch.
 

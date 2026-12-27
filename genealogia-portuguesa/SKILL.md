@@ -73,6 +73,7 @@ Como subir de geração em geração, passar achados para o ficheiro e arrumar c
 
 Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.md`. Scripts:
 - `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
+- `scripts/amostra_cega.py arvore.json` — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
 - `scripts/json_para_gedcom.py arvore.json arvore.ged (por defeito omite pessoas possivelmente vivas; `--incluir-vivos` desliga)` — GEDCOM para MyHeritage, FamilySearch, Ancestry.
 
 ### 7. Quando o online acaba

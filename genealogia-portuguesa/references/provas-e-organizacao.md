@@ -109,6 +109,8 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 
 - `nivel` de cada facto: `imagem` (visto no original), `indice`, `transcricao` (automática), `arvore` (colaborativa), `publicado` (genealogia impressa), `oral` (memória da família).
 - Datas incompletas são aceites: `"1781"`, `"1781-03"`, `"c. 1781"`.
+- `porque_pai` / `porque_mae`: uma frase por ligação a dizer que assento a sustenta. Aparece na árvore interativa.
+- `imagem` num facto (opcional): endereço `https` da imagem ou um ficheiro ao lado da árvore (`imagens/…`). Confirma os termos do arquivo antes de partilhar cópias de imagens.
 - `curiosidades`: frases curtas e verdadeiras que aparecem nos cartões da árvore interativa (ofício, se sabia escrever, alcunha, testamento, emigração).
 
 ## 7. Scripts
@@ -117,6 +119,8 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 - `python scripts/elos_fracos.py arvore.json --raiz ID [--max N] [--incluir-sem-grau]` — para cada ligação `indice`, `hip` ou `duv` acima da raiz, quantos antepassados dependem dela (contando o colapso de árvore: quem continua ligado por outro caminho não conta); ordena do mais pesado para o mais leve. Serve para escolher o que provar primeiro.
 - `python scripts/json_para_gedcom.py arvore.json arvore.ged [--incluir-vivos]` — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito omite quem pode estar vivo (na dúvida, trata como vivo).
 - `python scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> [--incluir-vivos]` — gera a árvore interativa (ver secção 9).
+
+- `python scripts/amostra_cega.py arvore.json [--n 10] [--saida pasta]` — sorteia ligações firmes para reler às cegas: `pedido.json` vai para o leitor (sem os pais esperados), `chave.json` fica contigo. Lista também as ligações firmes sem nenhum assento visto.
 
 Corre a auditoria depois de cada sessão grande.
 

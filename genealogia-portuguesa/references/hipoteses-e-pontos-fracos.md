@@ -92,3 +92,15 @@ Estas lições valem sem nomes. Num artefacto ou num ficheiro partilhável, não
 
 Exporta uma cópia: vivos das gerações próximas privados, sem colaterais sem datas, só o rótulo de certeza nas notas, e o original intacto. Não carregues hipóteses numa árvore mundial partilhada (Geni): espalham-se. O carregamento e a leitura nos sites que proíbem agentes de IA são da pessoa.
 
+## 13. Rever antes de ler mais
+
+Numa árvore grande, parte do ganho não pede leituras novas. Por esta ordem, numa pesquisa real:
+
+1. **Revê os rótulos.** Há ligações «Prováveis» cujas notas já citam três ou mais assentos. Sobem só se cada assento foi visto na imagem, escreve a pessoa e a ligação não assenta só em nomes. Se falhar, anota porquê.
+2. **Cruza o que já leste.** Um assento lido para um casal pode nomear os pais ou avós de outro.
+3. **Antes de baixar um rótulo, lê todas as notas da pessoa** e dos parentes: a prova pode estar na ficha ao lado.
+4. **Lê os assentos que nomeiam os quatro avós.** Casamentos de irmãos ou netos e batismos da janela em que o livro escreve os avós (secção 3): um só assento serve várias gerações. Testa primeiro três; se o livro não escreve os avós, muda de via.
+5. **Segunda leitura cega** aos achados com uma só leitura, antes de mexer na árvore.
+
+Depois de uma ronda grande, sorteia ligações firmes e relê-as às cegas (`scripts/amostra_cega.py`): mede quantas estavam erradas em vez de o supor.
+

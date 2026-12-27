@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.7 — dezembro de 2026
+- Guia de letra antiga (`references/letra-antiga.md`) e scripts para nivelar o fundo, tirar a tinta do verso e ler com dúvidas assinaladas.
+
 ## 0.3.6 — dezembro de 2026
 De uma ronda de provar hipóteses numa árvore real com mais de mil pessoas na linha. Nenhum dado da família entra na skill.
 - Referência nova `hipoteses-e-pontos-fracos.md`: firmes contra hipóteses, regra para subir hipóteses (dois indícios independentes), método por ponto fraco com ganho conjunto, onde está a prova (óbitos depois de 1859-60, batismos de 1727-62 e depois de 1860), leitura difícil (tinta do verso, imagem de duas páginas, segunda leitura cega), duplicados e gerações trocadas, defeito de scripts que cortam linhas `CONT`, ritmo no ABM.

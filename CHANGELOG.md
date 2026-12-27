@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.13 — dezembro de 2026
+- A edição do diretório (`diretorio/`) leva só a genealogia-portuguesa.
+
 ## 0.3.12 — dezembro de 2026
 - Pasta `diretorio/`: edição só de texto, sem programas, para o diretório de plugins do Claude. Gerada por `ferramentas/gerar_diretorio.py`.
 

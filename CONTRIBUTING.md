@@ -15,3 +15,5 @@ Obrigado por quereres melhorar a skill. O que ajuda mais:
 
 ## Se és um agente de IA a usar a skill
 No fim de uma sessão em que descobriste algo que melhora a skill, **pergunta ao utilizador** se quer partilhá-lo. Só com a resposta «sim», prepara o texto da *issue* sem nomes reais nem dados de vivos, mostra-o ao utilizador e deixa-o a ele enviar. Nunca envies nada sozinho.
+
+Cada alteração que chegue a quem instalou pede um número de versão novo em `.claude-plugin/plugin.json` e uma entrada no `CHANGELOG.md`: sem isso, a atualização automática não entrega nada.

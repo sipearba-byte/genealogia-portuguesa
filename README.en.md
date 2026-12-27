@@ -2,7 +2,11 @@
 
 An agent skill for Claude (and other AI agents) that helps research ancestors in Portuguese records: mainland Portugal, Madeira and the Azores.
 
-*Versão portuguesa: [README.md](README.md)*
+*Versão portuguesa: [README.md](README.md)* · MIT licence · [Changelog](CHANGELOG.md)
+
+**Tell Claude your grandparents' names and where they came from. It helps you find the records, read them and avoid linking the wrong person.**
+
+![Example tree, invented family](exemplo/img/1-abre-com-pais-e-avos.png)
 
 ## Why I made it
 
@@ -25,10 +29,20 @@ The skill itself is written in European Portuguese, since the records are in Por
 
 ## Install
 
-- **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portuguesa`, then `/plugin install genealogia-portuguesa@genealogia-portuguesa`. Update with `/plugin marketplace update`.
-- **Other agents:** `npx skills add sipearba-byte/genealogia-portuguesa`.
-- **Claude app:** download `genealogia-portuguesa.skill` and add it as a skill, if your plan allows it.
-- **By hand:** copy the `genealogia-portuguesa/` folder into your agent's skills folder.
+**Claude app (desktop or web)**
+1. Open **Customize → Plugins → Add → Add marketplace**.
+2. Enter `sipearba-byte/genealogia-portuguesa`.
+3. Install **genealogia-portuguesa**.
+4. For automatic updates: **Add → Manage marketplaces → ··· → Sync automatically**.
+
+**Claude Code**
+```
+/plugin marketplace add sipearba-byte/genealogia-portuguesa
+/plugin install genealogia-portuguesa@genealogia-portuguesa
+```
+Auto-update is off by default. Turn it on in `/plugin` → **Marketplaces** → genealogia-portuguesa → **Enable auto-update**. To update by hand: `/plugin marketplace update genealogia-portuguesa`.
+
+**Other agents:** `npx skills add sipearba-byte/genealogia-portuguesa`, or copy the `genealogia-portuguesa/` folder into your agent's skills folder.
 
 ## Example
 
@@ -38,7 +52,6 @@ To see what to expect at the end of the research (or midway), there is an **inve
 - Each person has a card with dates, where they lived, occupation, sources and how well the claim is proven.
 - It also shows repeated ancestors (cousin marriages) and where a line stops and why.
 
-![Tree on opening](exemplo/img/1-abre-com-pais-e-avos.png)
 ![One branch only](exemplo/img/3-so-um-ramo.png)
 
 Your own tree stays in a folder of yours, outside this repository: `python3 genealogia-portuguesa/scripts/gerar_arvore_html.py tree.json tree.html --raiz <id>`.

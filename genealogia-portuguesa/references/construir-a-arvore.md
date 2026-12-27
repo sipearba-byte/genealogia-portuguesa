@@ -107,6 +107,10 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Corrige o nome pela fonte.** Uma árvore herdada tem nomes que nenhum assento dá. Quando os assentos dizem outro nome ou apelido, regista o do assento e guarda o outro como variante.
 - **O que a família conta é «história de família»**, um rótulo à parte da hipótese: guarda quem contou e não o contes como facto sem documento.
 - **Guarda um recorte do assento com o trecho assinalado**, ao lado da imagem inteira, para qualquer pessoa conferir a leitura depressa.
+- **Lê o que outros anexaram à pessoa** no FamilySearch (separadores Fontes e Memórias), também ao cônjuge e aos filhos: há recortes de assentos que a pesquisa por nome não encontra. São pistas até veres o assento no livro. Se a imagem for restrita, não contornes.
+- **Os assentos de irmãos e netos valem muito:** um que nomeie os quatro avós pode confirmar várias gerações de uma vez. Cruza os que já leste com as ligações ainda em dúvida.
+- **Antes de baixar um grau, lê todas as notas da pessoa**: a prova pode já estar lá.
+- **Grupos de genealogia** ajudam a ler uma letra difícil (publica o recorte e a ligação, segundo as regras do grupo). Uma árvore coletiva de um grupo é pista, nunca prova.
 - **Uma pista refutada fica escrita**, com o porquê, para ninguém a repetir.
 - **Conta com o rendimento real:** na leitura à vista de livros dos séculos XVII e XVIII sem texto automático, três horas deram três casais novos. Uma margem difícil lida com zoom alto pode pedir seis ecrãs por imagem. Usa estes números para escolher as pontas.
 - **Diz sempre o número de antepassados diretos** no início de cada atualização: é o que a pessoa quer saber.

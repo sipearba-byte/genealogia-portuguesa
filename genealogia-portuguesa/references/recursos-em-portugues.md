@@ -32,3 +32,8 @@
 
 ## Por verificar
 Prazos de acesso do registo civil, RGPD em genealogia, preços de certidões, cobertura online de Inquisição, habilitações, notariais e Misericórdia.
+
+## Índices abertos (testados em dezembro de 2026)
+- `passaportes.genea.pt`: índice de passaportes, muitas vezes com o nome dos pais. Na Madeira cobria só 1872-1890.
+- `paroquiais.genea.pt`: índice de atos paroquiais, com falhas grandes em algumas freguesias e épocas.
+- São só índices: confirma sempre na imagem do arquivo. Zero resultados não quer dizer que o assento não exista.

@@ -6,7 +6,9 @@ Lições de uma árvore real com mais de mil pessoas na linha direta, depois de 
 
 **Hipótese** = ligação feita só por nomes, freguesia e datas, sem filho, avós, alcunha ou outro dado que a confirme. A pessoa fica na árvore, marcada, **fora da contagem firme**.
 
-- Mantém sempre separadas as contagens: **firmes** (Provado + Provável + Em dúvida com assento à vista) e **hipóteses**. Diz as duas ao utilizador, nunca só a soma.
+- Mantém sempre separadas três contagens: **firmes** (Provado + Provável), **em dúvida** (há assento à vista, mas falta confirmar) e **hipóteses**. Diz as três ao utilizador, nunca só a soma. Só as firmes entram na história como facto.
+- Os rótulos são os códigos de `provas-e-organizacao.md`: Provado = `orig`, Provável = `prob`, Em dúvida = `duv`, Hipótese = `hip`.
+- **Um conflito por resolver** (datas, nomes ou duas fontes que se contradizem) não deixa a ligação passar de Em dúvida.
 - Uma meta («chegar às mil») só se anuncia com assentos lidos. Se uma contagem inflacionada foi dada por engano, corrige-a logo e diz quanto era firme.
 - Padrinhos com os mesmos nomes dos pais **não são prova**: nomes comuns repetem-se por coincidência. Vale o padrinho com parentesco escrito («tio», «avô»).
 - **Para subir de hipótese são precisos dois indícios independentes** além de nomes, freguesia e datas. Servem: um sítio ou morada que se repete; um ofício ou alcunha; um parentesco escrito; uma dispensa cujo grau bate com o parentesco calculado na árvore (cuidado: pode ser afinidade); o mesmo cônjuge e os mesmos pais num óbito.

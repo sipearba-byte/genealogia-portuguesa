@@ -64,6 +64,7 @@ def adaptar(texto):
     texto = texto.replace("O a ferramenta", "A ferramenta").replace(" o a ferramenta", " a ferramenta")
     texto = re.sub(r"(?m)(^(?:- |\d+\. )?|\. |:\*\* )a ferramenta ", r"\1A ferramenta ", texto)
     texto = texto.replace("(`curl`)", "por programa")
+    texto = texto.replace("usa a skill `genealogia-europeia`", "o método de prova é o mesmo, com as fontes de cada país")
     texto = re.sub(r"(?m)^\| `evals/` \|.*\n", "", texto)
     return texto
 

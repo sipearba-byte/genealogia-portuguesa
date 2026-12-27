@@ -83,3 +83,10 @@ Notas sobre o DigitArq:
 - **Brasil**: listas de chegada e arquivos de imigração (por exemplo, o acervo digital do Museu da Imigração de São Paulo).
 - **Passaportes**: em alguns arquivos distritais, no ABM e na plataforma dos Açores. Podem trazer a família que viajava junta e a descrição física.
 - Pesquisa a forma portuguesa e a adaptada do nome.
+
+## Antes de dar um livro como perdido
+
+- **Açores, por ilha:** São Miguel e Santa Maria em Ponta Delgada; Terceira, São Jorge e Graciosa em Angra do Heroísmo; Faial, Pico, Flores e Corvo na Horta.
+- **Registo civil, quando passa para os arquivos:** o art. 15.º do Decreto-Lei 324/2007 prevê a transferência dos livros já informatizados com mais de 30 anos (óbitos), 50 (casamentos) e 100 (os restantes, incluindo nascimentos), contados do último assento. Um casamento de 1950 pode já estar num arquivo e um nascimento do mesmo ano ainda na conservatória. Na prática há atrasos: pergunta nos dois.
+- **Continente (por confirmar):** alguns livros anteriores a 1860 de Beja, Bragança, Castelo Branco, Faro, Guarda, Santarém e Vila Real podem estar na Torre do Tombo e não no arquivo distrital. Na zona de Lamego, procura também no arquivo diocesano.
+- **Um zero no registo civil entre 1878 e 1911** é normal para um católico: procura no livro paroquial.

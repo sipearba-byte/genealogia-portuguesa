@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.8 — dezembro de 2026
+De uma leitura mais completa de sete projetos públicos de genealogia. Só ideias, escritas por palavras nossas.
+- Teste às cegas num ramo já conhecido, e assentos já confirmados como teste de leitura (encontrar e ler medem-se em separado).
+- Rever o que dependia de uma leitura corrigida, ler as ligações recusadas antes de ligar pais, lista de pistas soltas.
+- Truques de leitura e de datas; padrinhos como pista sobre que papéis procurar.
+- Onde procurar antes de dar um livro como perdido (Açores por ilha, prazos do registo civil, Torre do Tombo e Lamego por confirmar).
+
 ## 0.3.7 — dezembro de 2026
 - Guia de letra antiga (`references/letra-antiga.md`) e scripts para nivelar o fundo, tirar a tinta do verso e ler com dúvidas assinaladas.
 

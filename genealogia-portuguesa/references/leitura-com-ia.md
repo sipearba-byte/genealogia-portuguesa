@@ -42,3 +42,6 @@ Quando partilhares, diz que a transcrição foi proposta por IA e verificada —
 ## Quando a imagem não aparece
 Se a captura diz que a imagem foi removida, está em branco ou o zoom devolve só o fundo, **não há leitura**: qualquer texto que o modelo produza é invenção. Confirma que a imagem existe antes de ler, faz um zoom por imagem e apaga as notas escritas a partir de capturas vazias. Ver armadilha 51.
 
+## Usar o que a pessoa já confirmou como teste
+
+Assentos que a pessoa já leu e confirmou servem de teste: pede a leitura sem mostrar os nomes e compara. Mede duas coisas em separado, porque falham de maneiras diferentes: **encontrou o assento certo?** e **leu-o bem?** Um assento bem transcrito da criança errada é o pior erro. Onde as leituras discordam, volta à imagem: nem a primeira leitura nem a confirmada ganham sem se ver. Vê também quantos erros estavam assinalados com `[?]`.

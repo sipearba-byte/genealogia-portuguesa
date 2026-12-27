@@ -29,3 +29,7 @@ Pelo casal candidato no Porto: ver todos os filhos batizados lá e seguir cada u
 - Escreve um **argumento de prova** (`templates/argumento-de-prova.md`) com o que falta: «o casamento X na terra nova».
 - Põe o assento do salto na lista de pedidos ao arquivo.
 - Se esgotares as vias, diz-o e marca onde fecha (ver «Saber parar» em `quando-o-online-acaba.md`).
+
+## Os padrinhos dizem que papéis procurar
+
+Se os padrinhos ou as testemunhas de uma família são pessoas com título, patente, cargo ou ordens («Dom», capitão, licenciado, padre), é uma pista sobre o meio em que a família vivia: experimenta testamentos, notariais, capelas, habilitações e dispensas. Se são vizinhos sem título, rendem mais os assentos de irmãos, os róis e os livros de expostos e da Misericórdia. É só uma ordem de pesquisa. Um padrinho não prova parentesco nem posição social.

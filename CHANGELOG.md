@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.15 — dezembro de 2026
+- Página de privacidade (PRIVACY.md) e links de apoio e documentação para o diretório.
+
 ## 0.3.14 — dezembro de 2026
 - A edição do diretório deixa de remeter para a skill europeia, que não vai incluída.
 

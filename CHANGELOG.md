@@ -5,6 +5,7 @@ De uma leitura mais completa de sete projetos públicos de genealogia. Só ideia
 - Teste às cegas num ramo já conhecido, e assentos já confirmados como teste de leitura (encontrar e ler medem-se em separado).
 - Rever o que dependia de uma leitura corrigida, ler as ligações recusadas antes de ligar pais, lista de pistas soltas.
 - Truques de leitura e de datas; padrinhos como pista sobre que papéis procurar.
+- Depois de testar com um principiante de Trás-os-Montes: prazos do registo civil sem contradições, livros civis sem imagens, como pedir a certidão sabendo pouco.
 - Onde procurar antes de dar um livro como perdido (Açores por ilha, prazos do registo civil, Torre do Tombo e Lamego por confirmar).
 
 ## 0.3.7 — dezembro de 2026

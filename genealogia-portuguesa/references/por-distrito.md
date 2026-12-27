@@ -17,7 +17,7 @@
 | **Braga** | Arquivo da Universidade do Minho (catálogo próprio em pesquisa.adb.uminho.pt); FamilySearch ~857 mil imagens 1530–1912 | Habilitações «de genere et moribus» (sacerdotes) 1596–1911, 970 mil imagens no FS, com genealogia até aos avós; passaportes 1800–1946; fundo do Cabido da Sé |
 | **Viana do Castelo** | DigitArq; FS ~786 mil imagens, 1537–1912 | Coleção «miscellaneous» 1636–1962 no FS (passaportes, testamentos, tutelas, inventários) |
 | **Vila Real** | DigitArq; FS ~396 mil imagens | Registos diocesanos 1575–1992 no FS (processos de casamento e dispensas que citam os pais); alguns livros do sistema antigo ainda não foram repostos no DigitArq |
-| **Bragança** | FS ~960 mil imagens; arquivo publicou imagens de paroquiais 2018–2022 | Livros da diocese Bragança-Miranda (142 mil imagens); o resto não confirmado |
+| **Bragança** | FS ~960 mil imagens; arquivo publicou imagens de paroquiais 2018–2022 | Livros da diocese Bragança-Miranda (142 mil imagens); o resto não confirmado. Lista de livros por concelho e freguesia: https://tombo.pt/d/braganca |
 Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 
 ## Centro

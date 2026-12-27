@@ -39,7 +39,7 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 | Problema | Faz | Não faças |
 |---|---|---|
 | Tinta desbotada | Subtrair o fundo (desfocagem larga) e esticar o contraste; em imagem a cores, usar os canais azul e verde | Binarizar a preto e branco |
-| Tinta que passa do verso | Ampliar sem filtros; se não chegar, `realcar_nitidez.py`; usar o tom (a tinta da frente é em geral a mais escura e de bordo nítido) | Subir o contraste: o verso fica tão preto como a frente e os traços finos perdem-se |
+| Tinta que passa do verso | Ampliar sem filtros; tirar o verso com `remover_verso.py` e a página de trás; usar o tom (a tinta da frente é em geral a mais escura e de bordo nítido) | Subir o contraste: o verso fica tão preto como a frente e os traços finos perdem-se |
 | Imagem pequena ou esbatida | Procurar outra digitalização (FamilySearch, ficha irmã no arquivo, outra cópia do livro) | Ampliar uma captura de ecrã: não cria detalhe |
 
 ### Tinta do verso: usar a página de trás
@@ -50,13 +50,13 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 
 Uma versão anterior, sem acertar a rotação, **piorava** a leitura. Se uma ferramenta de realce não for medida, não se pode assumir que ajuda.
 
-### Tinta do verso muito forte: realçar a nitidez
+### Tinta do verso muito forte: manchas negras
 
-`scripts/realcar_nitidez.py pagina.jpg saida.png` guarda só o pormenor fino. A tinta que atravessa o papel fica desfocada; a da própria face tem bordos mais definidos. Não precisa da página de trás e vale a pena experimentar antes de dar um assento como ilegível. Experimenta `--raio` 1 a 3.
+Quando o que passou está tão escuro como a escrita da frente, ou mais, o `remover_verso.py` passa sozinho a um **modo forte**: alinha pelas manchas, em blocos pequenos, e clareia mais onde o verso tem tinta. Come traços da frente onde os dois se cruzam, por isso lê sempre ao lado do original.
 
-Visto em 3 assentos da Madeira, só à vista. Num de 1668 o texto ficou mais limpo. Nos de 1566 e 1664 quem aplicou o filtro achou que ajudava, mas uma **leitura cega** das imagens realçadas não confirmou o ganho nos nomes: em 1566 só a data ficou segura e todos os nomes próprios com confiança baixa; em 1664 os pais não se leram e o realce engrossou a tinta do verso, atrapalhando. Usa-o como segunda vista, sempre ao lado do original, nunca no lugar dele, e não contes um assento como lido por causa dele. O leitor automático não lê a imagem realçada. O filtro deixa contornos e falhas que podem parecer letras.
+Medido com o kraken em 3 páginas com o verso simulado (rodado e desviado): com o verso forte, o erro passou de 38 para 19 em cada 100 letras; com o verso muito forte, de 49 para 24. A página limpa dava 14, e numa das três o alinhamento falhou no caso mais forte. Num assento real de 1739 quase todo tapado, passaram a ler-se os noivos e parte dos pais e avós, numa só leitura, ainda sem confirmação.
 
-O que se experimentou no mesmo assento de 1664 e não resolveu: subtrair o verso (em densidade, por dominância, ou separando as duas faces por uma matriz de mistura), usar só o canal vermelho, ou ver o microfilme do FamilySearch.
+**Não uses filtros de nitidez para isto.** Guardar só o pormenor fino parecia ajudar à vista, mas no mesmo tipo de teste o erro subiu de 8 para 13 e de 16 para 26, e uma leitura cega de três assentos reais não confirmou ganho.
 
 ### Tinta desbotada: nivelar o fundo
 

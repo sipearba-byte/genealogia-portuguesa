@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.11 — dezembro de 2026
+- Ícone e descrição com uma frase em inglês, para o diretório de plugins do Claude.
+
 ## 0.3.10 — dezembro de 2026
 - Notas à margem, incluindo perfilhações que não dizem quem perfilhou, e códigos dos livros da Golegã e da Azinhaga. Sugestão de ca-piedade (#13).
 

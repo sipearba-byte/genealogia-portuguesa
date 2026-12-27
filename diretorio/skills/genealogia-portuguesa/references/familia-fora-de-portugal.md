@@ -1,0 +1,40 @@
+# Quando a família vem de fora ou foi para fora
+
+Para quem tem um antepassado nascido noutro país, ou um que emigrou e não voltou. Vale para Lisboa e Porto como para as ilhas. Páginas marcadas **(v)** foram abertas em dezembro de 2026; o que está **(c)** é para confirmar antes de usar.
+
+## Começa sempre do lado que tens
+1. **Sobe em Portugal até ao documento que diz a naturalidade** (casamento, óbito, batismo de um filho, passaporte, recenseamento militar). Escreve o lugar tal como lá está. «Natural do Brasil» ou «de África» não chega: procura outro documento que diga a cidade ou a paróquia.
+2. **Não escolhas o arquivo pelo apelido nem pela memória da família.** São pistas. O país prova-se num documento.
+3. **Fixa o nome do lugar na data do acontecimento.** Fronteiras, nomes de cidades e municípios mudaram.
+4. **Separa três coisas:** pedir passaporte (intenção), chegar (lista de entrada) e ficar (assentos, registo civil no destino).
+5. **O nome muda de língua e de grafia** (João, John, Juan). Regista a forma de cada documento.
+
+Num casamento civil em Portugal, pede a cópia integral e pergunta na conservatória ou no arquivo pelo **processo de casamento**: os noivos entregavam documentos, às vezes a certidão de nascimento de lá (c: nem todos se conservaram).
+
+## Quem nasceu no Brasil
+As listas de imigrantes não o apanham. Procura o registo civil no cartório do lugar e o batismo na paróquia (no FamilySearch, por exemplo, os registos católicos de São Paulo, coleção 2177299) (c). Cada coleção em linha tem os seus anos: vê-os antes de dar um zero por bom. Se os pais eram portugueses, o ramo volta a Portugal pelo assento dele.
+
+## Países europeus
+Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia: usa a skill `genealogia-europeia`.
+
+## Fora da Europa
+| Onde | Por onde começar | Cuidado |
+|---|---|---|
+| **Brasil** | Ficheiros de estrangeiros no FamilySearch (coleção 5000160) (v); Arquivo Nacional, entradas de estrangeiros 1875–1987 (serviço em gov.br) (v); São Paulo: livros da hospedaria no Museu da Imigração, pesquisa por apelido (v); paróquia e cartório para nascimentos, casamentos e óbitos | Não há índice nacional de nomes: procura estado a estado. O município de hoje pode não existir na data: vê de qual saiu. O registo civil obrigatório é de 1889 (c) |
+| **Cabo Verde** | Arquivo Nacional: batismos 1839–1914, casamentos 1848–1914, óbitos 1857–1934 (atom.arquivonacional.cv) (v); FamilySearch, registos católicos 1787–1957, 2246703 (v) | A cobertura varia por ilha e freguesia, e há freguesias com o mesmo nome em ilhas diferentes (Nossa Senhora da Luz em São Vicente e no Maio): confirma a ilha |
+| **Angola** | Slave Societies Digital Archive (batismos de Luanda, imagens) (c); guia do FamilySearch Wiki «Angola Genealogy» (v); arquivo nacional e diocese | Sem índice completo por nome |
+| **Moçambique, São Tomé e Príncipe, Guiné** | Guias do FamilySearch Wiki; arquivo nacional, diocese e registo civil do país | Não encontrámos índice aberto por nome |
+| **Goa, Damão, Diu** | Guia do FamilySearch Wiki «Goa, India Genealogy», que inclui processos de candidatos a padre 1724–1996 e cópias de registos paroquiais no catálogo (v); certidões civis a partir de 1914 junto do governo de Goa (v) | Muitos livros são só para folhear |
+| **Macau** | Arquivo de Macau (archives.gov.mo) (v) | Não encontrámos índice de nomes aberto |
+| **Venezuela** | Índice Genealógico (indicegenealogico.net) (v), sobretudo o leste; FamilySearch, paróquias e registo civil (c) | Um zero fora do leste não diz nada |
+| **África do Sul** | eGGSA, batismos e casamentos transcritos (v); processos de herança nos arquivos nacionais, com a participação de óbito (c) | Cobre sobretudo congregações europeias |
+| **EUA, Havai, Guiana, Trindade, Suriname** | Ver `fontes-para-conhecer-a-pessoa.md` e `arquivos-por-regiao.md` | Nos EUA, naturalizações e listas de passageiros dão muitas vezes a terra de origem |
+
+## Nascidos nas ex-colónias, ainda no século XX
+Procura primeiro os documentos da própria família (cédula, certidão, passaporte, caderneta militar). Depois pergunta na Conservatória dos Registos Centrais se o assento foi integrado: nem todos foram (c). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial, não os assentos de cada pessoa.
+
+## Pessoas escravizadas e libertas
+Aparecem muitas vezes só com o nome próprio, em assentos, inventários, cartas de alforria e listas de matrícula. Um apelido igual ao de um senhor não prova nada. Ver `condicao-social-e-escravatura.md` e conta-o com respeito, separando o que o documento diz.
+
+## O que dizer à pessoa
+Diz até onde as fontes em linha chegam para aquele país e época, e o que só se resolve com um pedido ao arquivo, à diocese ou ao registo civil de lá. Não envies pedidos em nome dela.

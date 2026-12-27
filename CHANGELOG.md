@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.12 — dezembro de 2026
+- Pasta `diretorio/`: edição só de texto, sem programas, para o diretório de plugins do Claude. Gerada por `ferramentas/gerar_diretorio.py`.
+
 ## 0.3.11 — dezembro de 2026
 - Ícone e descrição com uma frase em inglês, para o diretório de plugins do Claude.
 

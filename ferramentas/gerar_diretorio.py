@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Gera diretorio/, a edição só de texto submetida ao diretório de plugins do Claude.
+
+O diretório não aceita programas de organizações não verificadas, por isso esta
+edição leva as skills, as referências e os modelos, sem scripts, testes e evals.
+Uso: python3 ferramentas/gerar_diretorio.py [destino]
+"""
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+SKILLS = ["genealogia-portuguesa", "genealogia-europeia"]
+NOMES = {
+    "elos_fracos": "a ferramenta de elos fracos",
+    "comparar_leituras": "a ferramenta de comparação de leituras",
+    "remover_verso": "a ferramenta de limpeza do verso",
+    "nivelar_fundo": "a ferramenta de nivelamento do fundo",
+    "ler_com_duvidas": "a ferramenta de leitura com dúvidas",
+    "auditoria_arvore": "a ferramenta de auditoria da árvore",
+    "amostra_cega": "a ferramenta de amostra cega",
+    "json_para_gedcom": "a ferramenta de exportação GEDCOM",
+    "gerar_arvore_html": "a ferramenta da árvore interativa",
+    "conv_calendario": "a ferramenta de conversão de calendários",
+    "verificar_ligacoes": "a ferramenta de verificação de ligações",
+}
+NOTA = ("> Esta edição não traz programas. Onde o texto fala de uma «ferramenta», faz o passo "
+        "à mão ou escreve tu o código. A edição com as ferramentas está em "
+        "https://github.com/sipearba-byte/genealogia-portuguesa\n")
+LEIAME = """# genealogia-portuguesa
+
+Skills para pesquisar antepassados em registos portugueses (continente, Madeira e Açores) e, com o mesmo método de prova, noutros países europeus. Ajudam a encontrar os assentos, a lê-los e a não ligar a pessoa errada.
+
+Portuguese and European genealogy skills for Claude: find parish and civil records, read old handwriting and prove each link before adding it to the tree.
+
+Para começar, diz ao Claude o nome dos teus avós e a terra deles.
+
+## Privacidade
+
+Esta edição é só texto: não corre programas e não tem servidores. O Claude pode pesquisar nomes em arquivos públicos quando lho pedes. Não publiques dados de pessoas vivas.
+
+Edição com ferramentas e exemplo: https://github.com/sipearba-byte/genealogia-portuguesa
+
+Licença MIT.
+"""
+
+
+def adaptar(texto):
+    # o bloco de instalação do kraken passa a uma frase
+    texto = re.sub(r"```bash\n.*?\n```", "Instala o kraken e descarrega o modelo TraPrInq "
+                   "(registo 14538271 do Zenodo) seguindo as instruções de cada projeto.",
+                   texto, flags=re.S)
+
+    def nome(m):
+        for chave, valor in NOMES.items():
+            if chave + ".py" in m.group(0):
+                return valor
+        return "um programa próprio"
+
+    texto = re.sub(r"`[^`\n]*\.py\b[^`\n]*`", nome, texto)
+    texto = texto.replace("O a ferramenta", "A ferramenta").replace(" o a ferramenta", " a ferramenta")
+    texto = re.sub(r"(?m)(^(?:- |\d+\. )?|\. |:\*\* )a ferramenta ", r"\1A ferramenta ", texto)
+    texto = texto.replace("(`curl`)", "por programa")
+    texto = re.sub(r"(?m)^\| `evals/` \|.*\n", "", texto)
+    return texto
+
+
+def gerar(destino):
+    destino = Path(destino)
+    if destino.exists():
+        shutil.rmtree(destino)
+    for skill in SKILLS:
+        origem = RAIZ / skill
+        ficheiros = [origem / "SKILL.md"]
+        for pasta in ("references", "templates"):
+            ficheiros += sorted((origem / pasta).glob("*"))
+        for f in ficheiros:
+            alvo = destino / "skills" / skill / f.relative_to(origem)
+            alvo.parent.mkdir(parents=True, exist_ok=True)
+            texto = adaptar(f.read_text(encoding="utf-8"))
+            if f.name == "SKILL.md":
+                partes = texto.split("---\n", 2)
+                texto = "---\n" + partes[1] + "---\n\n" + NOTA + partes[2]
+            alvo.write_text(texto, encoding="utf-8")
+    manifesto = json.loads((RAIZ / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
+    manifesto["skills"] = "./skills/"
+    (destino / ".claude-plugin").mkdir(parents=True, exist_ok=True)
+    (destino / ".claude-plugin/plugin.json").write_text(
+        json.dumps(manifesto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    shutil.copy(RAIZ / ".claude-plugin/icon.png", destino / ".claude-plugin/icon.png")
+    shutil.copy(RAIZ / "LICENSE", destino / "LICENSE")
+    (destino / "README.md").write_text(LEIAME, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    gerar(sys.argv[1] if len(sys.argv) > 1 else RAIZ / "diretorio")

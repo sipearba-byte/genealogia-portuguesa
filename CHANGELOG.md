@@ -1,7 +1,10 @@
 # Alterações
 
-## Por publicar
+## 0.3.10 — dezembro de 2026
 - `scripts/realcar_nitidez.py`: realça a escrita nítida quando a tinta do verso tapa a da frente.
+
+## 0.3.9 — dezembro de 2026
+- Referência nova `familia-fora-de-portugal.md`: como partir de um documento em Portugal, e por onde começar no Brasil, Cabo Verde, Angola, Goa, Macau, Venezuela, África do Sul e outros.
 
 ## 0.3.8 — dezembro de 2026
 De uma leitura mais completa de sete projetos públicos de genealogia. Só ideias, escritas por palavras nossas.

@@ -1,7 +1,7 @@
 ---
 name: genealogia-portuguesa
 description: >-
-  Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova — encontrar e ler assentos paroquiais e de registo civil (também com IA), montar e verificar a árvore, usar ADN em famílias endogâmicas, saber o que fazer quando o online acaba, e entregar à família uma árvore interativa e a história em capítulos. Usa esta skill sempre que alguém quiser descobrir antepassados portugueses, expandir uma abreviatura de um assento, calcular o grau de uma dispensa, pôr agentes ou scripts a ler arquivos, ler um batismo, casamento ou óbito antigo, pesquisar no FamilySearch, tombo.pt, DigitArq, ABM ou arquivos dos Açores, desfazer homónimos, interpretar matches de ADN, preparar uma ida à sala de leitura, ou organizar uma árvore em GEDCOM — mesmo que não diga "genealogia" (por exemplo "quem era o meu tetravô?", "de que freguesia vinha a família?", "procuro o assento do meu bisavô para a cidadania"). Não é para genealogia de casas reais ou figuras históricas sem pesquisa de registos, nem para código, nem para pedidos de documentos atuais (cartão de cidadão).
+  Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova — encontrar e ler assentos paroquiais e de registo civil (também com IA), montar e verificar a árvore, usar ADN em famílias endogâmicas, saber o que fazer quando o online acaba, e entregar à família uma árvore interativa e a história em capítulos. Usa esta skill sempre que alguém quiser descobrir antepassados portugueses, expandir uma abreviatura de um assento, calcular o grau de uma dispensa, pôr agentes ou scripts a ler arquivos, ler um batismo, casamento ou óbito antigo, pesquisar no FamilySearch, tombo.pt, DigitArq, ABM ou arquivos dos Açores, desfazer homónimos, interpretar matches de ADN, descobrir antepassados de quem vive em Portugal mas vieram do Brasil, de África, de Goa ou de outro país, preparar uma ida à sala de leitura, ou organizar uma árvore em GEDCOM — mesmo que não diga "genealogia" (por exemplo "quem era o meu tetravô?", "de que freguesia vinha a família?", "procuro o assento do meu bisavô para a cidadania"). Não é para genealogia de casas reais ou figuras históricas sem pesquisa de registos, nem para código, nem para pedidos de documentos atuais (cartão de cidadão).
 ---
 
 # Genealogia em registos portugueses
@@ -14,7 +14,8 @@ O objetivo não é "encontrar nomes". É chegar a uma árvore em que cada ligaç
 Quando a pergunta é aberta («por onde começo?», «de onde vinha a família da minha avó?») e não pede o passo a passo, a primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro passo concreto e **uma só pergunta**. Não despejes o método todo nem fechas com uma lista de perguntas.
 - Se o objetivo da pessoa ainda não é claro, a pergunta é sobre o objetivo: provar a linha direta o mais longe possível, conhecer as histórias das pessoas, ou preparar algo para a família (livro, árvore, nacionalidade). Com opção por defeito: «se não souberes, começamos pelo registo de nascimento da tua avó e vamos contando as histórias».
 - Se o objetivo já é claro, a pergunta é sobre o dado de partida mais útil (nome e freguesia da avó, por exemplo), também com opção por defeito. Se a pessoa não souber nem o nome, o ponto de partida é a certidão de nascimento dela própria ou a do pai ou da mãe.
-- Se a pessoa falar de uma terra, a resposta curta leva sempre uma linha sobre os livros: o tombo.pt mostra quais existem; uma aldeia pode pertencer a uma freguesia maior; pode haver livros perdidos ou sem pesquisa por texto (folheiam-se as imagens).
+- Se a terra for fora de Portugal, vê `references/familia-fora-de-portugal.md` (o tombo.pt não serve lá).
+- Se a pessoa falar de uma terra portuguesa, a resposta curta leva sempre uma linha sobre os livros: o tombo.pt mostra quais existem; uma aldeia pode pertencer a uma freguesia maior; pode haver livros perdidos ou sem pesquisa por texto (folheiam-se as imagens).
 - Se pedir «passo a passo» ou trouxer achados para registar, segue `references/construir-a-arvore.md`.
 - Aprofunda quando a pessoa pedir mais ou já tiver dados. Ver «Perguntar sem cansar» em `references/curiosidades-e-motivacao.md`.
 
@@ -104,6 +105,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | Ficheiro | Quando ler |
 |---|---|
 | `references/construir-a-arvore.md` | «Guia-me», «passo a passo», achados para ficheiro, arrumar material, prenda, exposto, emigrante, freguesia desconhecida, retomar noutra conversa, poupar créditos |
+| `references/familia-fora-de-portugal.md` | Antepassado nascido noutro país ou que emigrou (Brasil, África, Goa, Macau, Américas, Europa) |
 | `references/arquivos-por-regiao.md` | Onde estão os livros; datas que mudam o conteúdo dos assentos |
 | `references/familysearch-texto-completo.md` | Antes de pesquisar no FamilySearch; quando uma pesquisa dá zero |
 | `references/ler-assentos.md` | Para ler e interpretar um assento |

@@ -22,6 +22,7 @@ Uma ficha por pessoa: facto, fonte, grau da pessoa na árvore, inferência, cont
 Estudos e obras de referência abertos, o arquivo regional (capelas, órfãos, passaportes), jornais digitalizados e memórias paroquiais. Pesquisa só por lugar, época e tipo de documento, **nunca com nomes de pessoas** em serviços que não sejam o arquivo onde estás a procurar a pessoa. Ver `madeira-abm-por-endereco.md` e `fontes-para-conhecer-a-pessoa.md`.
 
 ## 4. Formatos que funcionam
+- **Mapa das migrações**, uma cor por ramo: só com terras tiradas de assentos; o que for hipótese vai a tracejado.
 Um cartão curto («Hoje na história da família»: um facto, uma imagem do assento, uma linha de contexto), um capítulo por linha de família (`templates/historia-da-familia.md`) e um quadro de «linhas» na árvore interativa. Com humor, mas sem gozar com a pessoa: a piada é sobre o mundo da época.
 
 ## 5. Para quem quer partilhar o método online

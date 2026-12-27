@@ -22,6 +22,8 @@
   "mae": "idMae",
   "certeza_pai": "orig | indice | prob | hip | duv | refut",
   "certeza_mae": "orig | indice | prob | hip | duv | refut",
+  "porque_pai": "uma frase: que assento diz que é este o pai",
+  "porque_mae": "uma frase: que assento diz que é esta a mãe",
   "oficio": "",
   "sitio": "",
   "factos": [
@@ -31,7 +33,8 @@
       "fonte": "Freguesia, Tipo AAAA-AAAA, imagem N (ID)",
       "nivel": "imagem | indice | transcricao | arvore | publicado | oral",
       "grupo": "o assento ou documento de onde vem (para contar provas independentes)",
-      "texto": "transcrição do essencial"
+      "texto": "transcrição do essencial",
+      "imagem": "https://… ou imagens/ficheiro.jpg (opcional)"
     }
   ],
   "notas": "",

@@ -18,3 +18,8 @@ O objetivo é um texto que a família lê de uma vez, num serão ou no Natal —
 - Citar o assento quando a frase original é bonita ou reveladora (curta).
 - Pessoas vivas: só com autorização.
 - Termina com um apelo: os mais velhos que contem o que se lembram. É o que nenhum arquivo tem.
+
+## Se for um livro, por gerações
+- Um capítulo por geração, com: uma página de **contexto histórico** (poucos acontecimentos, com datas confirmadas, sem os atribuir à família), um **esquema** do casal com pais e filhos, e o texto do casal com as fontes em notas.
+- Antes de escrever, lista por pessoa o essencial em falta (nascimento, casamento, óbito, profissão): é o plano de pesquisa que resta. No livro, o que falta diz-se que falta.
+- Numa versão que circule fora de casa, não entram pessoas vivas.

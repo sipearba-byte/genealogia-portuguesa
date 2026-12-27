@@ -2,7 +2,13 @@
 
 Uma skill para o Claude (e outros agentes de IA) que ajuda a pesquisar antepassados em registos portugueses: continente, Madeira e Açores.
 
-*English version: [README.en.md](README.en.md)*
+*English version: [README.en.md](README.en.md)* · Licença MIT · [O que mudou](CHANGELOG.md)
+
+**Diz ao Claude o nome dos teus avós e a terra deles. Ele ajuda-te a achar os assentos, a lê-los e a não ligar a pessoa errada.**
+
+![Exemplo de árvore, com uma família inventada](exemplo/img/1-abre-com-pais-e-avos.png)
+
+[Instalar](#instalar) · [Começar](#usar) · [Ver um exemplo](#exemplo) · [Privacidade](#privacidade-e-ética)
 
 ## Porque fiz isto
 
@@ -27,10 +33,20 @@ A pasta [`genealogia-europeia/`](genealogia-europeia/) é uma skill irmã, com o
 
 ## Instalar
 
-- **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portuguesa` e depois `/plugin install genealogia-portuguesa@genealogia-portuguesa`. Para atualizar: `/plugin marketplace update`.
-- **Outros agentes:** `npx skills add sipearba-byte/genealogia-portuguesa`.
-- **App do Claude:** descarrega o ficheiro `genealogia-portuguesa.skill` e adiciona-o como skill, se a tua conta permitir.
-- **À mão:** copia a pasta `genealogia-portuguesa/` para a pasta de skills do teu agente.
+**App do Claude (computador ou web)**
+1. Abre **Customize → Plugins → Add → Add marketplace**.
+2. Escreve `sipearba-byte/genealogia-portuguesa`.
+3. Instala **genealogia-portuguesa**.
+4. Para receberes as novidades sozinhas: **Add → Manage marketplaces → ··· → Sync automatically**.
+
+**Claude Code**
+```
+/plugin marketplace add sipearba-byte/genealogia-portuguesa
+/plugin install genealogia-portuguesa@genealogia-portuguesa
+```
+A atualização automática vem desligada. Liga-a em `/plugin` → **Marketplaces** → genealogia-portuguesa → **Enable auto-update**. Para atualizar à mão: `/plugin marketplace update genealogia-portuguesa`.
+
+**Outros agentes:** `npx skills add sipearba-byte/genealogia-portuguesa`, ou copia a pasta `genealogia-portuguesa/` para a pasta de skills do teu agente.
 
 ## Usar
 
@@ -50,7 +66,6 @@ Para veres o que esperar no fim da pesquisa (ou a meio dela), há uma **família
 - Cada pessoa tem ficha com datas, onde viveu, ofício, fontes e o grau de certeza da prova.
 - O que a árvore mostra: antepassados repetidos (famílias que se cruzam), linhas que páram e porquê.
 
-![Árvore a abrir](exemplo/img/1-abre-com-pais-e-avos.png)
 ![Só um ramo](exemplo/img/3-so-um-ramo.png)
 
 A tua árvore fica numa pasta tua, fora deste repositório: `python3 genealogia-portuguesa/scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id>`.

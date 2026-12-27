@@ -87,6 +87,17 @@ Antes de concluir que um assento ou um livro não existe, verifica cada uma dest
     estão a dois cliques. **Antes de mandares a pessoa ao arquivo, folheia o filme no próprio
     FamilySearch** (`familysearch.org/search/film/<número>`, caixa «Imagem» para saltar).
 
+11. **O nome partido no fim da linha.** A transcrição pode guardar «Feli ciana» ou «Mo reira» em dois
+    pedaços. Num nome que devia lá estar e não aparece, procura também por uma parte dele junto com
+    outro termo, e confirma no assento.
+12. **As palavras encontradas não estão juntas.** Uma frase entre aspas pode devolver uma página onde
+    as palavras aparecem separadas, em assentos diferentes. Só conta como resultado o que aparece
+    realmente junto no texto; o número de resultados não é o número de pessoas encontradas.
+
+**Limitar a um filme.** Há quem relate que juntar `&q.groupName=<número DGS>` ao endereço limita a
+pesquisa a um só filme (não testado por nós). Um número errado dá zero sem erro: faz primeiro uma
+pesquisa de controlo com algo que sabes estar nesse filme.
+
 Quando nada disto explica o zero, a conclusão honesta é "não encontrado por esta via", não "não existe".
 
 ### Citar uma imagem de forma que se consiga seguir

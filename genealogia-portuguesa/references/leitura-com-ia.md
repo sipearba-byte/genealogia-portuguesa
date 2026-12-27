@@ -17,7 +17,7 @@
 ## Protocolo
 
 1. **Segmentar**: um assento de cada vez (o nome na margem e a data são as âncoras). Em projetos grandes, ~1 em cada 6 "registos" extraídos automaticamente eram dois assentos fundidos — e o padrinho de um passava para o outro.
-2. **Transcrição diplomática** primeiro: tal como está escrito, com as abreviaturas, sem corrigir. Marca `[?]` nas leituras incertas e `[ilegível]` no que não se lê. Nunca completes um nome "pelo contexto".
+2. **Transcrição diplomática** primeiro: tal como está escrito, com as abreviaturas, sem corrigir. Marca `[?]` nas leituras incertas e `[ilegível]` no que não se lê. Nunca completes um nome "pelo contexto". Dá a cada linha uma confiança (alta, média, baixa), para se rever primeiro as baixas na imagem; a confiança dada pelo modelo não é prova.
 3. **Segunda leitura cega**: outro modelo, de outra família (ou o modelo do Transkribus como testemunha não-IA), sem ver a primeira leitura.
 4. **Comparar** (`scripts/comparar_leituras.py`) e rever à vista só as divergências — e **sempre** nomes, datas e números, mesmo quando concordam.
 5. **Expandir abreviaturas** com um glossário, guardando as duas formas (`Glz` → `Gonçalves`). Nunca normalizar apelidos.

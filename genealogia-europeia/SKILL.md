@@ -23,6 +23,8 @@ Resposta **curta** (4 a 6 linhas): a ideia central, o primeiro passo e **uma só
 7. **Privacidade.** Pessoas vivas não vão para árvores públicas, slides nem posts. Mortos não estão protegidos pelo RGPD (considerando 27), mas os dados de mortos revelam parentes vivos, e as leis nacionais fixam prazos para registos recentes (`references/privacidade-e-termos.md`).
 8. **Termos de serviço.** Sem scraping nem automatismos em sites que os proíbem (FamilySearch, ScotlandsPeople e Ancestry proíbem-no, ver a referência). Sem agentes de IA em MyHeritage e Geni. Lês páginas à vista, a um ritmo humano, e pedes à pessoa que cole o que está atrás de login.
 
+9. **Contagem honesta.** Separa sempre ligações firmes de hipóteses (só nomes, local e datas); uma hipótese só sobe com dois indícios independentes, e padrinhos com os mesmos nomes dos pais não contam. Não anuncies uma meta sem assentos lidos. Com muitas hipóteses, lê primeiro a ligação de que mais pessoas dependem. Para tinta vazada ou imagens de duas páginas, lê a página seguinte e faz segunda leitura cega independente; reconfirma os apelidos que decidem identidade. Detalhes em `genealogia-portuguesa/references/hipoteses-e-pontos-fracos.md`.
+
 ## Fluxo de trabalho
 1. **País e período:** a que país e a que época pertence o lugar *naquela data* (as fronteiras mudaram: Polónia, Alsácia, Itália, Grécia, Balcãs). Ver o módulo do país.
 2. **Que tipo de registo existe nessa data** (paroquial ou civil) e quem o guarda hoje.

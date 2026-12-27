@@ -59,6 +59,14 @@ def possivelmente_vivo(p, pessoas=None):
     return True
 
 
+def _sem_imagem_insegura(facto):
+    """Só aceita https ou um caminho relativo como imagem do assento."""
+    img = str(facto.get("imagem", "")).strip()
+    if img.startswith("https://") or (img and ":" not in img and not img.startswith(("/", "\\"))):
+        return dict(facto, imagem=img)
+    return {k: v for k, v in facto.items() if k != "imagem"}
+
+
 def preparar(pessoas, so_falecidos):
     out = {}
     for pid, p in pessoas.items():
@@ -75,6 +83,12 @@ def preparar(pessoas, so_falecidos):
             ref = p.get(campo)
             if ref in pessoas and p.get(f"certeza_{campo}") != "refut":
                 q[campo] = ref
+                porque = p.get(f"porque_{campo}")
+                # o «porquê» pode citar o pai ou a mãe: se estiverem privados, não passa
+                if porque and not vivo and not (so_falecidos and possivelmente_vivo(pessoas[ref], pessoas)):
+                    q[f"porque_{campo}"] = porque
+        if q.get("factos"):
+            q["factos"] = [_sem_imagem_insegura(f) for f in q["factos"]]
         out[pid] = q
     # filhos
     for pid, q in out.items():
@@ -246,10 +260,12 @@ function fichaCorpo(p){
   if(p.oficio) h += `<div class="linha"><span class="rot">Ofício:</span> ${esc(p.oficio)}</div>`;
   if(p.sitio) h += `<div class="linha"><span class="rot">Onde vivia:</span> ${esc(p.sitio)}</div>`;
   if(p.curiosidades && p.curiosidades.length) h += `<ul class="curios">${p.curiosidades.map(c => `<li>${esc(c)}</li>`).join("")}</ul>`;
+  if(p.porque_pai) h += `<div class="linha"><span class="rot">Porque é este o pai:</span> ${esc(p.porque_pai)}</div>`;
+  if(p.porque_mae) h += `<div class="linha"><span class="rot">Porque é esta a mãe:</span> ${esc(p.porque_mae)}</div>`;
   if(p.notas) h += `<div class="linha"><span class="rot">Notas:</span> ${esc(p.notas)}</div>`;
   if(p.factos && p.factos.length){
     h += `<details><summary>Fontes (${p.factos.length})</summary>` + p.factos.map(f =>
-      `<div class="fonte"><b>${esc(f.tipo||"")}</b> ${esc(f.data||"")} — ${esc(f.fonte||"")}${f.nivel ? ` <i>(${esc(f.nivel)})</i>` : ""}${f.texto ? `<br><i>«${esc(f.texto)}»</i>` : ""}</div>`).join("") + `</details>`;
+      `<div class="fonte"><b>${esc(f.tipo||"")}</b> ${esc(f.data||"")} — ${esc(f.fonte||"")}${f.nivel ? ` <i>(${esc(f.nivel)})</i>` : ""}${f.texto ? `<br><i>«${esc(f.texto)}»</i>` : ""}${f.imagem ? `<br><a href="${esc(f.imagem)}" target="_blank" rel="noopener">Ver a imagem do assento</a>` : ""}</div>`).join("") + `</details>`;
   }
   return h;
 }

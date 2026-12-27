@@ -26,6 +26,12 @@
 | **Passaportes e listas de passageiros** | Idade, estado, destino, parente mais próximo | Arquivos distritais, plataforma dos Açores, arquivos estrangeiros |
 | **Registo civil (após 1911)** | Pais, avós, idades | Conservatórias e arquivos |
 
+**Pistas dentro do que já leste** (confirma sempre no documento a que apontam):
+- **Óbito:** lê o texto e a margem à procura de testamento, testamenteiro e tabelião; é o caminho para encontrar o testamento.
+- **Habilitação de um descendente** (padre, familiar do Santo Ofício): pode trazer naturalidades e cópias de assentos de antepassados cujo livro se perdeu. A cópia cita-se à parte do original.
+- **Recrutamento militar:** as listas do recenseamento costumam estar no arquivo do município, por ano. Estar recenseado não prova que serviu.
+- **Passaporte e carta de chamada:** mostram a intenção de viajar e quem chamou a pessoa. A chegada prova-se com um registo do país de destino.
+
 Para saber **como era a pessoa** (preso, soldado, emigrante, morto em obra), vê `fontes-para-conhecer-a-pessoa.md`.
 
 ## ADN
@@ -44,6 +50,7 @@ Uma linha que fecha num exposto, num filho de pais incógnitos ou num livro perd
 
 ## Acrescentado na versão 0.2.1
 
+- **Antes de pedir um documento**, confirma no catálogo do arquivo que ele existe, com essa cota. Uma IA pode inventar documentos e cotas, e o pedido só dá trabalho a toda a gente.
 - **Pedidos de reproduções a arquivos**: confirma o custo por imagem e o prazo de disponibilidade (num caso, as imagens ficam online só 30 dias: descarrega logo). Regra útil: só usar fontes gratuitas e deixar o resto para a sala de leitura, com a cota completa e o que cada assento deve provar.
 - **Passaportes dos governos civis** (índices por ano) apanham irmãos que emigraram, com nomes dos pais; úteis sobretudo para 1876–1890 e para destinos como o Brasil e os EUA. Listas de passageiros (Boston, Ellis Island) e passaportes de regresso dão idades, aspeto, acompanhante e datas.
 - **Livros de expostos**: ler por inteiro os livros do período antes de concluir que não há rasto; o nome de quem criou a criança («criado em casa de…») é a pista; contas dos expostos e livros de amas podem estar sem imagem. Depois só ADN.

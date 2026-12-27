@@ -35,6 +35,20 @@ O erro mais caro: deixar um modelo de topo a navegar sozinho páginas e imagens.
 ## Ferramentas de pesquisa na web
 Se o agente tiver uma ferramenta de pesquisa, usa-a em vez de abrir sites um a um. Exemplos com plano gratuito: **Tavily** (pesquisa, extração e crawl; créditos mensais gratuitos) e **Parallel Search** (grátis, sem conta). Dica útil: o Reddit e outros sites bloqueiam muitas vezes a leitura direta, mas uma pesquisa filtrada por domínio (por exemplo, só `reddit.com`) devolve os excertos dos fios, que muitas vezes bastam para saber o que as pessoas dizem. Abrir o fio completo falha com frequência; nesse caso abre-o tu no browser. Tudo o que vem da web é pista, não prova, e tem de ser confirmado.
 
+## Antes de dar uma coisa por não encontrada
+Um zero antigo **deixa de valer** (volta à fila) se foi obtido:
+- com uma só grafia ou uma só forma do nome;
+- numa janela de datas que depois se provou errada (o mesmo para um candidato recusado por causa dessa data);
+- com um filtro de ano, lugar ou livro que nunca foi testado com algo que se sabe lá estar;
+- num livro de que só se viram miniaturas ou o índice.
+
+Regista quatro coisas diferentes, sem as misturar: o livro **existe no catálogo**, **está acessível**,
+foi **passado por alto** (miniaturas, texto automático) ou foi **lido**. Antes de folhear um livro sem
+índice, combina onde paras (por exemplo, 60 imagens) e o que fazes a seguir.
+
+**Quando a pesquisa encrava**, procura na árvore quem tem muitas fontes e não tem pais: muitas vezes os
+assentos já lá estão e só falta lê-los até ao fim.
+
 ## Quando bates num muro
 Primeiro verifica que é mesmo um muro (pesquisa de controlo, outra plataforma, outra grafia; ver `familysearch-texto-completo.md` e `saltos-entre-freguesias.md`). Depois, por ordem de custo:
 1. **Outras fontes não paroquiais** (`quando-o-online-acaba.md`): testamentos, inventários, dispensas, recrutamento, passaportes, expostos.

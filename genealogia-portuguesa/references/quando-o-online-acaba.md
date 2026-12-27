@@ -26,6 +26,12 @@
 | **Passaportes e listas de passageiros** | Idade, estado, destino, parente mais próximo | Arquivos distritais, plataforma dos Açores, arquivos estrangeiros |
 | **Registo civil (após 1911)** | Pais, avós, idades | Conservatórias e arquivos |
 
+**Pistas dentro do que já leste** (confirma sempre no documento a que apontam):
+- **Óbito:** lê o texto e a margem à procura de testamento, testamenteiro e tabelião; é o caminho para encontrar o testamento.
+- **Habilitação de um descendente** (padre, familiar do Santo Ofício): pode trazer naturalidades e cópias de assentos de antepassados cujo livro se perdeu. A cópia cita-se à parte do original.
+- **Recrutamento militar:** as listas do recenseamento costumam estar no arquivo do município, por ano. Estar recenseado não prova que serviu.
+- **Passaporte e carta de chamada:** mostram a intenção de viajar e quem chamou a pessoa. A chegada prova-se com um registo do país de destino.
+
 Para saber **como era a pessoa** (preso, soldado, emigrante, morto em obra), vê `fontes-para-conhecer-a-pessoa.md`.
 
 ## ADN

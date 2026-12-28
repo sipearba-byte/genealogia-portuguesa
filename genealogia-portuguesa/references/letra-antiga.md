@@ -24,6 +24,8 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 
 - Letras: `c`/`e` · `r`/`v` · `u`/`v`/`n` · `j`/`s` · `f`/`s` longo (`ſ`). Duas letras iguais seguidas podem ter formas diferentes (`ſs`).
 - Nomes: Barbora/Barbosa · Paio/Pico · Ferreira/Pereira · Martins/Martinho · Canha/Cunha · José/João.
+- Abreviaturas parecidas: `M.el` (Manoel) e `Miz` (Martins) só se separam pela letra subida do fim; compara com outra certa na mesma página.
+- Nomes próprios de mulher parecidos (`Marqueza`/`Margarida`): procura a letra que os separa (o `q` desce abaixo da linha) no texto e na margem, sem completar pelo nome mais comum.
 - Números: 1/7 · 5/9 · 3/5. Confirma por extenso e pelos assentos vizinhos.
 - Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
 

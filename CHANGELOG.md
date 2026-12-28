@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.28 — dezembro de 2026
+- Guia de letra antiga: como separar abreviaturas e nomes parecidos que mudam uma pessoa.
+
 ## 0.3.27 — dezembro de 2026
 - Quando um assento não se lê à primeira numa pesquisa normal, a skill passa a abrir sozinha o guia de letra antiga (imagem inteira, página de trás, recorte ampliado) antes de o dar como não lido.
 

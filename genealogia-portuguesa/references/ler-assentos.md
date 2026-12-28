@@ -107,11 +107,12 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Dispensas**: o grau escrito é uma pista e um teste. Contagem canónica (gerações desde o casal comum, pela linha mais comprida): 1.º = irmãos; 2.º = primos direitos (avós comuns); 3.º = primos em segundo grau (bisavós comuns); 4.º = primos em terceiro grau (**trisavós** comuns, quatro gerações acima de cada noivo). Até ao Código de Direito Canónico de 1917 o impedimento ia até ao 4.º grau; o cân. 1076 de 1917 baixou-o para o 3.º. Em 1983 (cân. 1091) a Igreja passou à contagem romana, em que primos direitos são 4.º grau: nos teus assentos, todos anteriores a 1911, o grau escrito é sempre o canónico desta tabela. «Grau igual» = os dois à mesma distância do tronco; «uma só via» = um só tronco; «afinidade» = parentesco por casamento anterior (pode haver dispensa sem parentesco de sangue). Procura o casal comum a essa distância.
 - **Ler ampliando**: amplia a imagem até três vezes e espera pela versão nítida; confirma números por extenso («vinte e nove» / «trinta e nove»; «oitocentos» pode ser «setecentos»). Um erro de idade inventa pessoas.
 - **Um assento cortado entre duas imagens** perde nomes (sobretudo o da mãe): lê o fim de uma e o início da seguinte.
-- **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Marca a leitura como duvidosa e deixa o assento para a sala de leitura.
+- **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Guarda também a imagem das costas da folha e tenta a limpeza do verso (`letra-antiga.md`). Se continuar a não se ler, marca a leitura como duvidosa e deixa o assento para a sala de leitura.
 - **Os óbitos do séc. XVIII** dão estado civil, sepultura e, por vezes, o testamento resumido (hábito, missas, acompanhantes, herdeiros, testamenteiro); os do XIX dão idade, cônjuge, pais e naturalidade dos pais. As missas «pelos pais, sogros, maridos» revelam parentescos e casamentos anteriores.
 - **Os batismos de 1860–1910** (Madeira) nomeiam os quatro avós, com notas na margem de casamento e óbito; ler o batismo de um irmão sobe uma geração.
 
 ## Antes de dizer «ilegível»
+- Segue `letra-antiga.md` (método com o alfabeto do pároco, tinta do verso com a página de trás, realce).
 - Descarrega a imagem inteira, no tamanho máximo. Uma captura de ecrã perde o que se lê na original.
 - Se o arquivo só der uma imagem pequena, procura a cópia do mesmo livro no FamilySearch, ou o contrário.
 - Anota também o que está riscado, escrito entre linhas, na margem e nas assinaturas.

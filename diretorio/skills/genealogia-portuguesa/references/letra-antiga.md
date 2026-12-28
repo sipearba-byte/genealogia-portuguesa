@@ -7,7 +7,7 @@
 - NUNCA escrevas um nome que o contexto sugere mas a tinta não mostra. Marca [dúvida].
 - Se a tinta permite duas leituras, escreve as duas ([Paio|Pico]), pela ordem do que te parece mais provável. NUNCA escolhas pelo nome que a árvore espera.
 - NUNCA corrijas a grafia do assento: copia Izabel, Glz ou Joanna como estão.
-- NUNCA apliques uma leitura nova antes de uma segunda leitura cega (outro leitor, sem ver a primeira nem os nomes esperados).
+- NUNCA apliques uma leitura nova antes de uma segunda leitura cega (outro leitor, sem ver a primeira nem os nomes esperados). Se viste os nomes esperados (no pedido, nas notas, numa conversa), diz isso e NÃO contes essa leitura como segunda.
 - SEMPRE lê primeiro a imagem tal como está; o realce é uma cópia, nunca a substitui.
 
 ## Que letra é
@@ -104,6 +104,7 @@ Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 2
 - Tinta do verso simulada, página a página (limpa → com verso → depois da ferramenta): 4,5 → 9,2 → 4,5; 30,1 → 32,3 → 30,3; na terceira (11,8 → 50,6) não conseguiu alinhar e deixou como estava. A versão anterior da ferramenta, nas três juntas, passava de 33 para 39.
 - Tinta do verso real (um casamento de 1769, Madeira): o kraken errava 61 em 100 e passou a 49, comparado com uma leitura humana-assistida do mesmo assento (não é verdade confirmada). À vista, a tinta passada quase desapareceu. O limiar de confiança do alinhamento foi afinado em apenas 6 pares certos e 6 errados.
 - **Antes de dar um assento como «ilegível», descarregar a imagem em tamanho total.** Vários assentos dados como ilegíveis a partir de capturas de ecrã leram-se na imagem inteira.
+- **Ler nomes de sítios e de pessoas num recorte ampliado, não na página inteira.** Num assento de 1785, a página inteira deu um nome de sítio errado e o recorte ampliado deu o certo.
 - **Não ler já a pensar no nome que se espera.** Num assento de 1728 quem sabia o nome esperado leu «Pereira»; uma leitura cega leu «Pires». Nas abreviaturas, olha a última letra: Piz, Pir.s = Pires; Pra, Pr.a = Pereira.
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
 - Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.

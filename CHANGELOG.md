@@ -4,6 +4,7 @@
 - `remover_verso.py` ganha um modo forte para quando a tinta do verso tapa a da frente, para ver ao lado do original.
 - Guia de letra antiga: em folhas reais, o leitor automático leu pior a página limpa do que o original. A limpeza passa a ser apoio à vista.
 - Guia de letra antiga: quando há duas leituras possíveis, escrevem-se as duas (`[Paio|Pico]`), sem escolher pelo nome esperado, e a grafia não se corrige.
+- Guia de letra antiga: uma leitura feita já a saber os nomes esperados não conta como segunda, e os nomes difíceis leem-se num recorte ampliado.
 
 ## 0.3.20 — dezembro de 2026
 - Lições de um teste num caso real: o resumo do catálogo não é prova, achar irmãos e inventários pelo catálogo, pesar os elos fracos cedo, evitar homónimos nos irmãos e cuidados a ler o livro.

@@ -58,7 +58,9 @@ def main():
     with open(a.json, encoding="utf-8") as fh:
         dados = json.load(fh)
     if isinstance(dados, dict):
-        dados = dados.get("pessoas", [])
+        if "pessoas" not in dados:
+            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
+        dados = dados["pessoas"]
     pedido, chave, sem = amostrar({p["id"]: p for p in dados}, a.n, a.semente)
     os.makedirs(a.saida, exist_ok=True)
     for nome, conteudo in (("pedido.json", pedido), ("chave.json", chave)):

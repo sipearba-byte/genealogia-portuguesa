@@ -106,8 +106,8 @@ def destaques(pessoas, raiz):
                 if isinstance(pessoas[i].get("nascimento"), dict) else None
             if v:
                 contagem[v] += 1
-        if contagem:
-            saida.append(f"{rotulo} mais frequentes: " + ", ".join(f"{k} ({n})" for k, n in contagem.most_common(5)) + ".")
+        if contagem and contagem.most_common(1)[0][1] > 1:
+            saida.append(f"{rotulo} mais frequentes: " + ", ".join(f"{k} ({n})" for k, n in contagem.most_common(5) if n > 1) + ".")
 
     com_historia = sum(1 for i in mortos if pessoas[i].get("curiosidades"))
     return saida, com_historia, len(mortos)

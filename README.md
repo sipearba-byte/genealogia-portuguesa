@@ -79,7 +79,7 @@ python genealogia-portuguesa/scripts/json_para_gedcom.py a-minha-arvore.json arv
 python genealogia-portuguesa/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id>
 ```
 
-Por defeito, o GEDCOM e a página omitem as pessoas que possam estar vivas (`--incluir-vivos` desliga isto, para uso privado). O formato do JSON está em `genealogia-portuguesa/references/provas-e-organizacao.md`. Para experimentar, usa a família inventada em `exemplo/` (tem erros de propósito para a auditoria apanhar).
+Por defeito, o GEDCOM e a página escondem os dados das pessoas que possam estar vivas (`--incluir-vivos` desliga isto, para uso privado). O formato do JSON está em `genealogia-portuguesa/references/provas-e-organizacao.md`. Para experimentar, usa a família inventada em `exemplo/` (tem erros de propósito para a auditoria apanhar).
 
 ## Como foi feita e o que ainda falta
 

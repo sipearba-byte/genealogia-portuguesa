@@ -138,7 +138,7 @@ Lições de um teste num caso real, feito de raiz a partir de dois nomes.
 - **Irmãos, sem juntar homónimos:** exige o nome igual e uma janela de anos, e salta casais de nomes muito comuns. Um «irmão» com o mesmo primeiro nome e um ano de nascimento ao lado do ano estimado pela idade é quase sempre o próprio antepassado. Procura também meios-irmãos, pelos pais que casaram duas vezes.
 - **Casamentos antigos:** títulos do género «noivo c.c. noiva» permitem achar o casamento dos pais; confirma sempre na imagem e com o casamento seguinte, que nomeie os avós.
 - **Certidões copiadas** no livro da freguesia do noivo e batismos que escrevem os quatro avós sobem várias pessoas de uma imagem: procura-os primeiro.
-- **Só se sabe o nome dos pais vivos:** começa por pedir ou procurar os casamentos dos avós.
+- **Só se sabe o nome dos pais vivos:** ainda não dá para procurar os avós. Pede primeiro a certidão de nascimento (cópia integral) da própria pessoa, ou do pai e da mãe: é aí que aparecem os nomes dos avós. Só depois procura os casamentos deles.
 - **Passaportes e processos achados só por nomes** dão quase sempre homónimos.
 
 ## Ao ler o livro

@@ -1,11 +1,20 @@
 # Alterações
 
-## 0.3.22 — dezembro de 2026
+## 0.3.23 — dezembro de 2026
 - `remover_verso.py` ganha um modo forte para quando a tinta do verso tapa a da frente, para ver ao lado do original.
 - Guia de letra antiga: em folhas reais, o leitor automático leu pior a página limpa do que o original. A limpeza passa a ser apoio à vista.
 - Guia de letra antiga: quando há duas leituras possíveis, escrevem-se as duas (`[Paio|Pico]`), sem escolher pelo nome esperado, e a grafia não se corrige.
 - Guia de letra antiga: uma leitura feita já a saber os nomes esperados não conta como segunda, e os nomes difíceis leem-se num recorte ampliado.
 - Guia de letra antiga: a página limpa do verso lê-se melhor à vista se se esticar o contraste dela.
+
+## 0.3.21 — dezembro de 2026
+- A árvore e o GEDCOM deixam de esconder antepassados antigos sem data de nascimento: um casamento com 90 anos ou mais, ou um pai nascido há 170 anos ou mais, mostram que já não estão vivos.
+- O GEDCOM guarda o lugar das pessoas vivas como «Pessoa viva», sem dados, para os dois lados da família não ficarem desligados.
+- No telemóvel, a árvore abre centrada na primeira pessoa com nome, em vez de mostrar faixas vazias.
+- Sem data de óbito, os cartões dizem «n. 1874» ou «bat. 1874», em vez de «1874 –», que parecia uma pessoa viva.
+- A árvore escreve as datas à portuguesa (13-1-1960) e, na pesquisa, distingue homónimos pelo ano do casamento quando não há outro.
+- A amostra cega mostra só as primeiras dez ligações sem imagem e guarda a lista toda num ficheiro.
+- Respostas para quem começa só com o nome dos pais vivos, para quem pesquisa a família de um amigo e para o passo depois do casamento dos avós.
 
 ## 0.3.20 — dezembro de 2026
 - Lições de um teste num caso real: o resumo do catálogo não é prova, achar irmãos e inventários pelo catálogo, pesar os elos fracos cedo, evitar homónimos nos irmãos e cuidados a ler o livro.

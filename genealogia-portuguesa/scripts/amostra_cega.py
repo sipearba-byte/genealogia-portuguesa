@@ -67,8 +67,12 @@ def main():
     print(f"{len(pedido)} ligações sorteadas em {a.saida}/. Entrega só o pedido.json a quem vai reler.")
     if sem:
         print(f"Atenção: {len(sem)} ligações firmes sem nenhum assento visto em imagem:")
-        for pid, campo in sem:
+        for pid, campo in sem[:10]:
             print(f"  {pid} ({campo})")
+        if len(sem) > 10:
+            print(f"  … mais {len(sem) - 10}, todas em {a.saida}/sem-imagem.json")
+        with open(os.path.join(a.saida, "sem-imagem.json"), "w", encoding="utf-8") as fh:
+            json.dump([{"pessoa": p, "campo": c} for p, c in sem], fh, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":

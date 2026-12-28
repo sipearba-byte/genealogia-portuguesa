@@ -6,7 +6,7 @@ Lições de uma árvore real com mais de mil pessoas na linha direta, depois de 
 
 **Hipótese** = ligação feita só por nomes, freguesia e datas, sem filho, avós, alcunha ou outro dado que a confirme. A pessoa fica na árvore, marcada, **fora da contagem firme**.
 
-- Mantém sempre separadas três contagens: **firmes** (Provado + Provável), **em dúvida** (há assento à vista, mas falta confirmar) e **hipóteses**. Diz as três ao utilizador, nunca só a soma. Só as firmes entram na história como facto.
+- Mantém sempre separadas três contagens: **firmes** (Provado + Provável), **em dúvida** (há assento à vista, mas falta confirmar), **hipóteses** e **só em índice** (indice: catálogo, resumo ou transcrição, até se ver a imagem). Diz as quatro ao utilizador, nunca só a soma. Só as firmes entram na história como facto.
 - Os rótulos são os códigos de provas-e-organizacao.md: Provado = orig, Provável = prob, Em dúvida = duv, Hipótese = hip.
 - **Um conflito por resolver** (datas, nomes ou duas fontes que se contradizem) não deixa a ligação passar de Em dúvida.
 - Uma meta («chegar às mil») só se anuncia com assentos lidos. Se uma contagem inflacionada foi dada por engano, corrige-a logo e diz quanto era firme.

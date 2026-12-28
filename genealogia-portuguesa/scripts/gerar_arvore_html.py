@@ -36,15 +36,36 @@ def _ano(p):
     return int(m.group(1)) if m else None
 
 
+def _anos_de(v):
+    m = re.search(r"(\d{4})", str((v or {}).get("data", "") if isinstance(v, dict) else v or ""))
+    return int(m.group(1)) if m else None
+
+
+def _prova_de_morte_pela_idade(p, pessoas, hoje):
+    """Datas à volta que só deixam uma leitura: a pessoa teria hoje mais de 100 anos."""
+    for c in p.get("casamento") or []:  # casou há 90 anos ou mais
+        a = _anos_de(c)
+        if a is not None and hoje - a >= 90:
+            return True
+    for ref in (p.get("pai"), p.get("mae")):  # um dos pais nasceu há 170 anos ou mais
+        a = _ano((pessoas or {}).get(ref) or {})
+        if a is not None and hoje - a >= 170:
+            return True
+    return False
+
+
 def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
-    nascimento, só é dado como falecido se tiver um descendente nascido há mais de 100 anos."""
+    nascimento, só é dado como falecido se casou há 90 anos ou mais, se um dos pais nasceu há 170
+    anos ou mais, ou se tem um descendente nascido há mais de 100 anos."""
     if p.get("obito"):
         return False
     hoje = datetime.date.today().year
     a = _ano(p)
     if a is not None:
         return hoje - a < 100
+    if _prova_de_morte_pela_idade(p, pessoas, hoje):
+        return False
     if pessoas:
         fila, vistos = [p.get("id")], set()
         while fila:  # filhos, netos, ...
@@ -222,8 +243,9 @@ const CERT = __CERTEZA__;
 const hist = [];
 let atual = RAIZ;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dia = d => String(d ?? "").replace(/^(\d{4})-(\d\d)(?:-(\d\d))?$/, (_, a, m, d) => d ? `${+d}-${+m}-${a}` : `${+m}-${a}`);  // 1960-01-13 → 13-1-1960
 const ano = e => { if(!e) return ""; const m = String(e.data||e).match(/\d{4}/); return m ? m[0] : ""; };
-const datas = p => { const n = ano(p.nascimento), o = ano(p.obito); return (n||o) ? `${n||"?"} – ${o||""}` : ""; };
+const datas = p => { const n = ano(p.nascimento), o = ano(p.obito); return o ? `${n||"?"} – ${o}` : n ? `${(p.nascimento||{}).tipo === "batismo" ? "bat." : "n."} ${n}` : ""; };  // sem óbito não se deixa «1874 –», que parece vivo
 const GM = ["","pai","avô","bisavô","trisavô","tetravô","pentavô","hexavô","heptavô","octavô"];
 const GF = ["","mãe","avó","bisavó","trisavó","tetravó","pentavó","hexavó","heptavó","octavó"];
 const nomeGer = (g, s) => (s === "F" ? GF : s === "M" ? GM : GM.map((m, i) => i ? m + "/" + GF[i] : ""))[g] || `antepassado da ${g}.ª geração`;
@@ -246,7 +268,7 @@ function mini(id, papel, cert){
 }
 function evento(rot, e){
   if(!e) return "";
-  const partes = [e.data, e.local].filter(Boolean).map(esc).join(", ");
+  const partes = [dia(e.data), e.local].filter(Boolean).map(esc).join(", ");
   const tipo = e.tipo === "batismo" ? "Batismo" : rot;
   return `<div class="linha"><span class="rot">${tipo}:</span> ${partes}</div>`;
 }
@@ -255,7 +277,7 @@ function fichaCorpo(p){
   if(p.privado) return `<div class="linha">Dados privados (pessoa possivelmente viva).</div>`;
   let h = evento("Nascimento", p.nascimento);
   (p.casamento||[]).forEach(c => { const cj = c.conjuge && P[c.conjuge] ? ` com ${esc(P[c.conjuge].nome)}` : "";
-    h += `<div class="linha"><span class="rot">Casamento:</span> ${esc([c.data,c.local].filter(Boolean).join(", "))}${cj}</div>`; });
+    h += `<div class="linha"><span class="rot">Casamento:</span> ${esc([dia(c.data),c.local].filter(Boolean).join(", "))}${cj}</div>`; });
   h += evento("Óbito", p.obito);
   if(p.oficio) h += `<div class="linha"><span class="rot">Ofício:</span> ${esc(p.oficio)}</div>`;
   if(p.sitio) h += `<div class="linha"><span class="rot">Onde vivia:</span> ${esc(p.sitio)}</div>`;
@@ -265,7 +287,7 @@ function fichaCorpo(p){
   if(p.notas) h += `<div class="linha"><span class="rot">Notas:</span> ${esc(p.notas)}</div>`;
   if(p.factos && p.factos.length){
     h += `<details><summary>Fontes (${p.factos.length})</summary>` + p.factos.map(f =>
-      `<div class="fonte"><b>${esc(f.tipo||"")}</b> ${esc(f.data||"")} — ${esc(f.fonte||"")}${f.nivel ? ` <i>(${esc(f.nivel)})</i>` : ""}${f.texto ? `<br><i>«${esc(f.texto)}»</i>` : ""}${f.imagem ? `<br><a href="${esc(f.imagem)}" target="_blank" rel="noopener">Ver a imagem do assento</a>` : ""}</div>`).join("") + `</details>`;
+      `<div class="fonte"><b>${esc(f.tipo||"")}</b> ${esc(dia(f.data||""))} — ${esc(f.fonte||"")}${f.nivel ? ` <i>(${esc(f.nivel)})</i>` : ""}${f.texto ? `<br><i>«${esc(f.texto)}»</i>` : ""}${f.imagem ? `<br><a href="${esc(f.imagem)}" target="_blank" rel="noopener">Ver a imagem do assento</a>` : ""}</div>`).join("") + `</details>`;
   }
   return h;
 }
@@ -292,7 +314,7 @@ document.getElementById("procura").oninput = e => {
   const q = sem(e.target.value.trim()); const r = document.getElementById("resultados");
   if(q.length < 2){ r.innerHTML = ""; return; }
   const ach = Object.values(P).filter(p => !p.privado && sem(p.nome||"").includes(q)).slice(0, 12);
-  r.innerHTML = ach.map(p => `<div onclick="buscar('${p.id}')">${esc(p.nome)} <span style="color:var(--suave)">${esc(datas(p))}</span></div>`).join("") || "<div>Sem resultados</div>";
+  r.innerHTML = ach.map(p => `<div onclick="buscar('${p.id}')">${esc(p.nome)} <span style="color:var(--suave)">${esc(datas(p) || ((p.casamento||[]).map(ano).find(Boolean) ? "casou " + (p.casamento||[]).map(ano).find(Boolean) : ""))}</span></div>`).join("") || "<div>Sem resultados</div>";
 };
 
 /* ===== Árvore de cima para baixo: tu no topo, os pais por baixo, depois os avós, e assim até ao fim ===== */
@@ -409,7 +431,7 @@ const ARV = (() => {
     const sub = vis.filter(s => s.g <= lim);
     const x0 = Math.min(...sub.map(s => s.x)), x1 = Math.max(...sub.map(s => s.x)) + NW, y1 = lim * PITCH + NH + 40;
     let k = Math.min(1.1, (b.width - LAB - 16) / (x1 - x0), (b.height - 40) / y1);
-    if(minK && k < minK){ k = minK; T.k = k; T.x = (b.width + LAB) / 2 - (nos[0].x + NW / 2) * k; T.y = 30; aplicar(); return; }  // pequeno demais: aproxima e centra em ti
+    if(minK && k < minK){ k = minK; T.k = k; const alvo = vis.find(s => !P[s.id].privado && s.g <= lim) ? [...vis].sort((a, b) => a.g - b.g).find(s => !P[s.id].privado) : nos[0]; T.x = (b.width + LAB) / 2 - (alvo.x + NW / 2) * k; T.y = 30; aplicar(); return; }  // pequeno demais: aproxima e centra na primeira pessoa com nome
     T.k = k; T.x = LAB + (b.width - LAB - 8 - (x1 - x0) * k) / 2 - x0 * k; T.y = 30; aplicar();
   }
   function inicio(){

@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.20 — dezembro de 2026
+- Lições de um teste num caso real: o resumo do catálogo não é prova, achar irmãos e inventários pelo catálogo, pesar os elos fracos cedo, evitar homónimos nos irmãos e cuidados a ler o livro.
+
 ## 0.3.19 — dezembro de 2026
 - Edição do diretório em texto corrido: sem código, comandos nem filtros de endereço (motivo da segunda recusa).
 

@@ -26,6 +26,10 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 - Nomes: Barbora/Barbosa · Paio/Pico · Ferreira/Pereira · Martins/Martinho · Canha/Cunha · José/João.
 - Abreviaturas parecidas: `M.el` (Manoel) e `Miz` (Martins) só se separam pela letra subida do fim; compara com outra certa na mesma página.
 - Nomes próprios de mulher parecidos (`Marqueza`/`Margarida`): procura a letra que os separa (o `q` desce abaixo da linha) no texto e na margem, sem completar pelo nome mais comum.
+- Depois do nome do pai ou da mãe, «que Deus tem» (`q Ds tem`) quer dizer que já morreu: não o leias como apelido.
+- Um apelido abreviado com a letra final em cima (`Vr.a` = Vieira, `Frz` = Fernandes) passa facilmente por outro apelido curto (`Luís`): compara a letra subida com outras da mesma página.
+- Lê sempre a nota à margem: pode dizer que a pessoa era conhecida por outro nome e remeter para outro assento.
+- Não peças a uma ferramenta de imagem generativa para «melhorar» um assento: redesenha letras. Ajusta só brilho e contraste.
 - Números: 1/7 · 5/9 · 3/5. Confirma por extenso e pelos assentos vizinhos.
 - Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
 

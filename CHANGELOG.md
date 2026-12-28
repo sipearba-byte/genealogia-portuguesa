@@ -2,6 +2,7 @@
 
 ## Por publicar (o número sai na fusão)
 - Guia de letra antiga: como separar abreviaturas e nomes parecidos que mudam uma pessoa.
+- Guia de letra antiga: «que Deus tem», apelidos abreviados, notas à margem e imagens «melhoradas» por IA.
 
 ## 0.3.31 — dezembro de 2026
 - Ferramenta nova de destaques da família (progresso por geração, filhos, idade ao casar, longevidade, bens, ofícios) e orientação sobre o que faz as pessoas continuar.

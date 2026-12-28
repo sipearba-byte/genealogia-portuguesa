@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.27 — dezembro de 2026
+- Quando um assento não se lê à primeira numa pesquisa normal, a skill passa a abrir sozinha o guia de letra antiga (imagem inteira, página de trás, recorte ampliado) antes de o dar como não lido.
+
 ## 0.3.26 — dezembro de 2026
 - Método em duas voltas (descobrir com hipóteses, provar casal a casal com a lista dos filhos) e contagem explicada quando muda.
 

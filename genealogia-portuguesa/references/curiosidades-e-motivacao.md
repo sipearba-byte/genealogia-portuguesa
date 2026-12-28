@@ -9,6 +9,18 @@ Quem pesquisa a família por vezes desiste ao fim de semanas de zeros. As descob
 - **Distingue o que é facto do que é contexto.** Uma epidemia ou uma fome no ano do nascimento é história, não prova sobre aquela pessoa. Diz «nesse ano houve…» e não «ele sofreu…».
 - Convida a pessoa a dizer o que achou mais interessante: a tua lista de curiosidades deve seguir o interesse dela.
 
+## O que faz as pessoas continuar
+Num inquérito a 775 pessoas que pesquisam a família (Moore e Rosenthal, revista Genealogy, 2021), o que mais contou como «muito importante» foi a curiosidade pelas raízes (76%), reconhecer quem veio antes (75%), o gosto pela história (68%) e saber quem se é (62%). Ou seja: não chega juntar nomes.
+
+A cada lote, dá por esta ordem:
+
+1. **O que cresceu**: pessoas novas e quantas são firmes, em dúvida ou hipóteses.
+2. **Um destaque sobre uma pessoa**, tirado da árvore (`scripts/destaques_familia.py`): quantos filhos teve, com que idade casou, quanto viveu, se deixou testamento ou inventário, que ofício tinha, se casou com um parente, de onde vinha.
+3. **Uma história curta**, com facto e contexto separados.
+4. **Um mistério em aberto** e o que se vai fazer para o resolver.
+
+Um destaque de alguém em hipótese diz-se como hipótese. «Casou cedo» ou «muitos filhos» só se compara com os outros da mesma árvore, a não ser que tenhas uma fonte sobre o que era normal na época e no lugar. Onde há bens (testamentos, inventários, dotes, capelas, escrituras) há quase sempre uma história: procura-os cedo, pelo nome de cada membro do casal.
+
 ## Tipos de curiosidade que se encontram nos registos
 1. **Parentesco escondido.** Uma dispensa «de segundo e terceiro grau» diz que os noivos eram primos; «por uma via» e «por outra» diz que o eram por dois caminhos. O grau escrito é um teste: calculado na árvore, bateu certo várias vezes. Numa terra pequena, quase toda a gente era parente de quase toda a gente; um pai e uma mãe podem partilhar vários casais de antepassados (colapso de pedigree). Tabela útil: 2.º grau = primos direitos; 3.º = primos em 2.º grau; 4.º = primos em 3.º grau (trisavós comuns).
 2. **Afinidade.** Casar com a irmã ou parente da mulher falecida também pedia dispensa, sem haver sangue comum. Dois irmãos casarem com duas irmãs também deixava rasto.
@@ -21,7 +33,9 @@ Quem pesquisa a família por vezes desiste ao fim de semanas de zeros. As descob
 9. **Pessoas apagadas dos registos.** Expostos (sem pais), escravizados (sem apelido), filhos naturais. Registar com cuidado e respeito.
 10. **A própria técnica.** Descobrir que uma regra mudou os assentos (por exemplo a ordem episcopal de 1732 para nomear os avós), que um livro catalogado como «crismas» era o de batismos, que a leitura «Lucrécia» existia mesmo. Também é uma boa curiosidade para quem pesquisa.
 
-11. **Vidas fora do livro paroquial.** Um boletim militar da Grande Guerra, um passaporte, uma notícia de jornal, uma detenção política. Onde procurar: `fontes-para-conhecer-a-pessoa.md`. Dizer «não se encontrou» também é um resultado.
+11. **Números de família.** Muitos filhos, casar muito novo ou muito tarde, viver muito, enviuvar e voltar a casar, ter bens.
+
+12. **Vidas fora do livro paroquial.** Um boletim militar da Grande Guerra, um passaporte, uma notícia de jornal, uma detenção política. Onde procurar: `fontes-para-conhecer-a-pessoa.md`. Dizer «não se encontrou» também é um resultado.
 
 ## Perguntar sem cansar
 Perguntar ajuda a afinar a pesquisa, mas perguntas a mais cansam. Regras:

@@ -16,6 +16,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SKILLS = ["genealogia-portuguesa"]
 NOMES = {
     "elos_fracos": "a ferramenta de elos fracos",
+    "destaques_familia": "a ferramenta de destaques da família",
     "comparar_leituras": "a ferramenta de comparação de leituras",
     "remover_verso": "a ferramenta de limpeza do verso",
     "nivelar_fundo": "a ferramenta de nivelamento do fundo",

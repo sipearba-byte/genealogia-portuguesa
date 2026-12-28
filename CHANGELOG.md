@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.26 — dezembro de 2026
+- Método em duas voltas (descobrir com hipóteses, provar casal a casal com a lista dos filhos) e contagem explicada quando muda.
+
 ## 0.3.25 — dezembro de 2026
 - Edição do diretório sem moradas web nem ligações (só os nomes dos sítios), para as versões novas passarem a revisão automática. A edição completa não muda.
 

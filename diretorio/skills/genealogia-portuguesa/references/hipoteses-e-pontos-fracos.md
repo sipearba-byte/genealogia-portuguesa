@@ -104,3 +104,15 @@ Numa árvore grande, parte do ganho não pede leituras novas. Por esta ordem, nu
 
 Depois de uma ronda grande, sorteia ligações firmes e relê-as às cegas (a ferramenta de amostra cega): mede quantas estavam erradas em vez de o supor.
 
+## 14. Muitas pessoas primeiro, provas depois
+
+Quando a pessoa quer uma árvore grande, trabalha em duas voltas e diz-lhe qual está a decorrer.
+
+1. **Descobrir.** Sobe o mais que as pistas deixam. Uma ligação feita só por nomes, freguesia e datas entra como hipótese, marcada, e nunca conta como firme.
+2. **Provar, casal a casal.** Começa pelos casais que seguram mais gente (secção dos pontos fracos). Para cada um:
+   - lê o **casamento** e pede uma **segunda leitura cega**;
+   - junta a **lista completa dos filhos** do casal, pelos batismos da freguesia nos anos prováveis. A lista mostra filhos que morreram e cujo nome passou a outro, separa casais homónimos e revela uma ligação impossível (datas sobrepostas, duas mães);
+   - sobe ou baixa o grau com o que se leu. Uma ligação que não aguenta passa a em dúvida ou a hipótese.
+
+**Explica sempre a contagem quando ela muda.** Diz quantas pessoas entraram, quantas subiram a firmes, quantas passaram a em dúvida ou a hipótese, e porquê. Um número de firmes que desce depois de uma ronda de provas não é trabalho perdido: são erros apanhados.
+

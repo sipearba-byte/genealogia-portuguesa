@@ -46,7 +46,7 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 
 ### Tinta do verso: usar a página de trás
 
-`scripts/remover_verso.py frente.jpg verso.jpg limpa.png` espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa `--recorte-frente` e `--recorte-verso` (ex.: `0.5,0,1,1`). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa.
+`scripts/remover_verso.py frente.jpg verso.jpg limpa.png` espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa `--recorte-frente` e `--recorte-verso` (ex.: `0.5,0,1,1`). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa. A imagem limpa sai muitas vezes lavada: estica o contraste **dela** (nunca o do original) e compara com o original. Foi visto à vista em poucas páginas, não medido.
 
 **Limite:** testada em 4 pares reais da Madeira. Num (1769) a tinta passada quase desapareceu. Num (1728) havia pouca tinta passada e pouco mudou. Noutro (1668), em que as duas páginas passaram muito uma para a outra e a imagem é pequena, **apagou também texto da frente**. Num (1566) não conseguiu alinhar. Ler sempre ao lado do original e nunca decidir um nome só pela imagem limpa.
 

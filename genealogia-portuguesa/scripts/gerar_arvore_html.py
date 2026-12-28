@@ -254,6 +254,7 @@ footer{text-align:center;color:var(--suave);font-size:.8rem;padding:20px}
   <h1>__TITULO__</h1>
   <div class="sub" id="contagem"></div>
   <div class="sub" title="Cada antepassado conta pelo elo mais fraco do caminho até ao ponto de partida.">__GRAUS__</div>
+__CONTAR__
 </header>
 <div class="barra">
   <input id="procura" placeholder="Procurar um nome…" autocomplete="off">
@@ -602,6 +603,18 @@ ARV.mostrar("arvore");
 """
 
 
+def caixa_contar(pessoas, raiz):
+    """Caixa fechada com os destaques da família (só falecidos); vazia se não houver nenhum."""
+    from destaques_familia import destaques  # importado aqui: destaques_familia também importa este ficheiro
+    linhas = destaques(pessoas, raiz)[0]
+    if not linhas:
+        return ""
+    itens = "".join(f"<li>{html.escape(linha)}</li>" for linha in linhas)
+    return ('<details class="contar"><summary>✨ Para contar à família</summary>'
+            f'<ul style="display:inline-block;text-align:left;margin:8px 0">{itens}</ul>'
+            '<div class="sub">Só o que está no ficheiro. O que aparece entre [ ] ainda não está provado.</div></details>')
+
+
 def main():
     ap = argparse.ArgumentParser(description="Gera uma árvore genealógica interativa em HTML.")
     ap.add_argument("json")
@@ -614,13 +627,16 @@ def main():
     with open(a.json, encoding="utf-8") as f:
         dados = json.load(f)
     if isinstance(dados, dict):
-        dados = dados.get("pessoas", [])
+        if "pessoas" not in dados:
+            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
+        dados = dados["pessoas"]
     pessoas = {p["id"]: p for p in dados}
     if a.raiz not in pessoas:
         raise SystemExit(f"A raiz '{a.raiz}' não existe no ficheiro.")
     prep = preparar(pessoas, not a.incluir_vivos)
     js = json.dumps(prep, ensure_ascii=False).replace("</", "<\\/")
-    pagina = (PAGINA.replace("__GRAUS__", html.escape(texto_por_grau(contar_por_grau(pessoas, a.raiz))))
+    pagina = (PAGINA.replace("__CONTAR__", caixa_contar(pessoas, a.raiz))
+              .replace("__GRAUS__", html.escape(texto_por_grau(contar_por_grau(pessoas, a.raiz))))
               .replace("__DADOS__", js)
               .replace("__RAIZ__", PREP_IDS[a.raiz])
               .replace("__CERTEZA__", json.dumps(CERTEZA, ensure_ascii=False))

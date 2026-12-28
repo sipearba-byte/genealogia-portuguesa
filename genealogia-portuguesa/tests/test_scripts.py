@@ -199,6 +199,28 @@ class Destaques(unittest.TestCase):
         self.assertIn("testamento", saida)
         self.assertNotIn("Pai Vivo", saida)
 
+    def test_formato_errado_avisa_em_vez_de_dizer_zero_erros(self):
+        with tempfile.TemporaryDirectory() as d:
+            errado = os.path.join(d, "errado.json")
+            with open(errado, "w", encoding="utf-8") as f:
+                f.write('{"eu": {"id": "eu"}}')
+            r = correr(os.path.join(S, "auditoria_arvore.py"), errado)
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn('lista de pessoas', r.stderr)
+
+    def test_arvore_html_leva_destaques_so_de_falecidos(self):
+        pessoas = [{"id": "eu", "nome": "Eu Viva", "vivo": True, "pai": "p"},
+                   {"id": "p", "nome": "Pai Vivo", "vivo": True, "pai": "a"},
+                   {"id": "a", "nome": "Avo <Antigo>", "nascimento": {"data": "1850"}, "obito": {"data": "1940"}}]
+        with tempfile.TemporaryDirectory() as d:
+            saida = os.path.join(d, "a.html")
+            correr(os.path.join(S, "gerar_arvore_html.py"), _json({p["id"]: p for p in pessoas}), saida, "--raiz", "eu")
+            with open(saida, encoding="utf-8") as f:
+                pagina = f.read()
+        caixa = pagina.split('<details class="contar">')[1].split("</details>")[0]
+        self.assertIn("Avo &lt;Antigo&gt;", caixa)
+        self.assertNotIn("Vivo", caixa)
+
     def test_data_mais_antiga_pode_ser_um_casamento(self):
         pessoas = {
             "eu": {"id": "eu", "pai": "a"},

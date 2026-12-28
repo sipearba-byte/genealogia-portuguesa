@@ -110,6 +110,10 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Lê o que outros anexaram à pessoa** no FamilySearch (separadores Fontes e Memórias), também ao cônjuge e aos filhos: há recortes de assentos que a pesquisa por nome não encontra. São pistas até veres o assento no livro. Se a imagem for restrita, não contornes.
 - **Os assentos de irmãos e netos valem muito:** um que nomeie os quatro avós pode confirmar várias gerações de uma vez. Cruza os que já leste com as ligações ainda em dúvida.
 - **Antes de baixar um grau, lê todas as notas da pessoa**: a prova pode já estar lá.
+- **Procura o casal antes de o criar.** Vários leitores propõem a mesma família com grafias diferentes: compara pais, data e documento com o que já lá está, ou a árvore cresce com duplicados.
+- **Aplica os achados à medida que ficam confirmados.** Leituras guardadas em ficheiros e nunca passadas à árvore não contam, e a pessoa não vê o progresso.
+- **Uma ligação herdada que ninguém documentou pode estar errada.** Um batismo de neto que nomeie os avós confirma-a ou desmente-a.
+- **Um filho nascido antes do casamento** pode ter um batismo que escreve os avós: procura também os anos antes do casamento.
 - **Grupos de genealogia** ajudam a ler uma letra difícil (publica o recorte e a ligação, segundo as regras do grupo). Uma árvore coletiva de um grupo é pista, nunca prova.
 - **Uma pista refutada fica escrita**, com o porquê, para ninguém a repetir.
 - **Conta com o rendimento real:** na leitura à vista de livros dos séculos XVII e XVIII sem texto automático, três horas deram três casais novos. Uma margem difícil lida com zoom alto pode pedir seis ecrãs por imagem. Usa estes números para escolher as pontas.

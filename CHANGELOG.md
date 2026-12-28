@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.23 — dezembro de 2026
+- `remover_verso.py` ganha um modo forte para quando a tinta do verso tapa a da frente, para ver ao lado do original.
+- Guia de letra antiga: em folhas reais, o leitor automático leu pior a página limpa do que o original. A limpeza passa a ser apoio à vista.
+- Guia de letra antiga: quando há duas leituras possíveis, escrevem-se as duas (`[Paio|Pico]`), sem escolher pelo nome esperado, e a grafia não se corrige.
+- Guia de letra antiga: uma leitura feita já a saber os nomes esperados não conta como segunda, e os nomes difíceis leem-se num recorte ampliado.
+- Guia de letra antiga: a página limpa do verso lê-se melhor à vista se se esticar o contraste dela.
+
 ## 0.3.21 — dezembro de 2026
 - A árvore e o GEDCOM deixam de esconder antepassados antigos sem data de nascimento: um casamento com 90 anos ou mais, ou um pai nascido há 170 anos ou mais, mostram que já não estão vivos.
 - O GEDCOM guarda o lugar das pessoas vivas como «Pessoa viva», sem dados, para os dois lados da família não ficarem desligados.

@@ -61,3 +61,17 @@ def test_pagina_que_nao_e_o_verso_nao_mexe():
     saida, alinhados = remover_verso.limpar(frente, pagina(3))
     assert alinhados == 0
     assert np.array_equal(np.asarray(saida), np.asarray(frente))
+
+
+def test_verso_mais_escuro_que_a_frente():
+    frente, verso = pagina(1), pagina(2)
+    limpa = np.asarray(frente.point(lambda v: 90 if v < 100 else v), np.float32)   # frente desbotada
+    passou = np.asarray(verso.transpose(Image.Transpose.FLIP_LEFT_RIGHT), np.float32)
+    passou = np.roll(passou, (9, -14), (0, 1))
+    suja = np.minimum(limpa, 230 - (230 - passou) * 0.95)      # manchas quase negras
+    saida, alinhados = remover_verso.limpar(Image.fromarray(suja.astype(np.uint8)), verso)
+    saida = np.asarray(saida, np.float32)
+    so_verso = (passou < 100) & (limpa > 200)
+    assert alinhados > 0.5
+    assert saida[so_verso].mean() > suja[so_verso].mean() + 60
+    assert saida[limpa < 100].mean() < 130

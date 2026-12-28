@@ -430,7 +430,7 @@ const ARV = (() => {
     const sub = vis.filter(s => s.g <= lim);
     const x0 = Math.min(...sub.map(s => s.x)), x1 = Math.max(...sub.map(s => s.x)) + NW, y1 = lim * PITCH + NH + 40;
     let k = Math.min(1.1, (b.width - LAB - 16) / (x1 - x0), (b.height - 40) / y1);
-    if(minK && k < minK){ k = minK; T.k = k; T.x = (b.width + LAB) / 2 - (nos[0].x + NW / 2) * k; T.y = 30; aplicar(); return; }  // pequeno demais: aproxima e centra em ti
+    if(minK && k < minK){ k = minK; T.k = k; const alvo = vis.find(s => !P[s.id].privado && s.g <= lim) ? [...vis].sort((a, b) => a.g - b.g).find(s => !P[s.id].privado) : nos[0]; T.x = (b.width + LAB) / 2 - (alvo.x + NW / 2) * k; T.y = 30; aplicar(); return; }  // pequeno demais: aproxima e centra na primeira pessoa com nome
     T.k = k; T.x = LAB + (b.width - LAB - 8 - (x1 - x0) * k) / 2 - x0 * k; T.y = 30; aplicar();
   }
   function inicio(){

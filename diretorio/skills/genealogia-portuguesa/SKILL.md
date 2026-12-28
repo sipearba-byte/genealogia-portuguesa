@@ -19,6 +19,7 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 - Se a terra for fora de Portugal, vê references/familia-fora-de-portugal.md (o tombo.pt não serve lá).
 - Se a pessoa falar de uma terra portuguesa, a resposta curta leva sempre uma linha sobre os livros: o tombo.pt mostra quais existem; uma aldeia pode pertencer a uma freguesia maior; pode haver livros perdidos ou sem pesquisa por texto (folheiam-se as imagens).
 - Se pedir «passo a passo» ou trouxer achados para registar, segue references/construir-a-arvore.md.
+- Se disser «encontrei o casamento dos avós, e agora?»: primeiro confirma a ligação (a certidão de nascimento do pai ou da mãe nomeia este casal?); sem isso é hip. Depois anota do assento os bisavós, as naturalidades e as idades, e dá um só passo seguinte: o nascimento ou batismo de um dos avós (antes de 1911, livro paroquial).
 - Aprofunda quando a pessoa pedir mais ou já tiver dados. Ver «Perguntar sem cansar» em references/curiosidades-e-motivacao.md.
 
 ## Princípios (lê isto antes de começar)
@@ -56,8 +57,12 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 ### 1. Começar pelos vivos
 Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou. Sugere que fale com os mais velhos **agora** — a memória oral é o que nenhum arquivo tem para o século XX. Guião em templates/guiao-entrevista-familia.md.
 
+**Se é a família de outra pessoa (um amigo):** confirma que essa pessoa quer e até onde. Pede-lhe as datas e freguesias de nascimento e casamento dos pais, e a certidão de nascimento dela ou dos pais, de preferência pedida pelos próprios. Avisa que podem surgir assuntos delicados (pai incógnito, adoção) e que é ela quem decide o que se conta. Não contactes a família por ela nem guardes mais dados de vivos do que os necessários.
+
 ### 2. Registo civil (desde 1911)
 Obrigatório desde 1911. Para o século XX, as certidões completas dão pais, avós e idades. Antes de 1911, os livros paroquiais.
+
+**Vivos e nascidos há menos de 100 anos:** é normal o nascimento não aparecer na internet nem num arquivo; não é a grafia. Não insistas em pesquisas por nome: o caminho é a certidão na conservatória (ou civilonline.mj.pt).
 
 ### 3. Encontrar o livro certo
 references/arquivos-por-regiao.md e, por distrito, references/por-distrito.md; para a Madeira, references/madeira-abm-por-endereco.md (Travessa, Archeevo, fundos por endereço): tombo.pt diz onde está cada livro; o DigitArq unificado (Braga e Coimbra têm arquivo próprio), o ABM (Madeira) e a plataforma dos Açores têm as imagens; o FamilySearch tem muitas das mesmas e, para várias regiões, **transcrição automática pesquisável**.
@@ -87,7 +92,7 @@ references/quando-o-online-acaba.md (sala de leitura, dispensas, testamentos, in
 
 ### 8. Entregar à família
 Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
-- **A árvore interativa**: a ferramenta da árvore interativa (protege pessoas possivelmente vivas por defeito). Uma página que abre sem internet: a árvore de cima para baixo (a pessoa de partida no topo, os pais por baixo, depois os avós, com a geração escrita em cada linha); carregar numa pessoa abre um painel com datas, lugares, ofício, **curiosidades**, grau de certeza e fontes; ao abrir só se veem pais e avós, as gerações mais distantes abrem-se com um «+», e dá para ver **só um ramo** («Só o lado da mãe», «Ver só este ramo») com a contagem de antepassados de cada lado. Preenche o campo curiosidades de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração).
+- **A árvore interativa**: a ferramenta da árvore interativa (protege pessoas possivelmente vivas por defeito). Uma página que abre sem internet: a árvore de cima para baixo (a pessoa de partida no topo, os pais por baixo, depois os avós, com a geração escrita em cada linha); carregar numa pessoa abre um painel com datas, lugares, ofício, **curiosidades**, grau de certeza e fontes; ao abrir só se veem pais e avós, as gerações mais distantes abrem-se com um «+», e dá para ver **só um ramo** («Só o lado da mãe», «Ver só este ramo») com a contagem de antepassados de cada lado. Preenche o campo curiosidades de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração). Para mostrar em privado à própria pessoa, com o acordo dela e dos vivos que aparecem, usa a opção que inclui os vivos (sem isso ficam só «Pessoa viva»); não publiques nem reencaminhes. Se não puderes correr o programa, entrega um esquema em texto com o que está confirmado e o que falta.
 - **A história da família** em capítulos: templates/historia-da-familia.md.
 
 ## Como responder à pessoa

@@ -1,7 +1,9 @@
 # Alterações
 
-## 0.3.30 — dezembro de 2026
+## 0.3.31 — dezembro de 2026
 - Guia de letra antiga: como separar abreviaturas e nomes parecidos que mudam uma pessoa.
+
+- Sessões longas: perguntar tempo, foco e frequência dos pontos de situação; auditar depois de cada lote; histórias a par dos nomes.
 
 ## 0.3.29 — dezembro de 2026
 - A árvore interativa e a auditoria mostram quantos antepassados são firmes, só em índice, em dúvida e hipóteses, contando cada um pelo elo mais fraco do caminho.

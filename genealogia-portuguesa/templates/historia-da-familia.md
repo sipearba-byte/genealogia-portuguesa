@@ -17,6 +17,8 @@ O objetivo é um texto que a família lê de uma vez, num serão ou no Natal —
 - Cada facto com a fonte numa nota (livro, imagem ou folha).
 - Citar o assento quando a frase original é bonita ou reveladora (curta).
 - Pessoas vivas: só com autorização.
+- O que se descobre depois entra no capítulo certo. O texto que a família recebe não leva secções com a data da sessão, ids nem notas de trabalho: isso fica na nota de sessão.
+- Antes de entregar, relê de seguida como quem não fez a pesquisa: cada «ele» e «ela» tem dono, e cada nome diz o que é à pessoa (bisavó, tio-trisavô).
 - Termina com um apelo: os mais velhos que contem o que se lembram. É o que nenhum arquivo tem.
 
 ## Se for um livro, por gerações

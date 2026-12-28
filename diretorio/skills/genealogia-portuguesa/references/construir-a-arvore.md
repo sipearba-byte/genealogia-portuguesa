@@ -135,3 +135,14 @@ Lições de um teste num caso real, feito de raiz a partir de dois nomes.
 - **Irmãos pelo catálogo:** pesquisa nos títulos os nomes do pai e da mãe juntos, em casamentos, óbitos, passaportes e processos. São pistas: confirma que não são homónimos, nem o próprio antepassado registado com outro nome. O batismo de um irmão que nomeie os avós pode provar uma geração inteira.
 - **Inventários, órfãos e capelas:** procura pelo nome de cada membro do casal. Os resumos podem dar datas aproximadas de morte, irmãos que faltavam e uma ligação entre gerações. Para provar, lê ou pede o processo.
 - **Elos fracos cedo:** corre a procura de elos fracos (a ferramenta de elos fracos) logo que a árvore tenha umas gerações, e de novo sempre que cresça muito. No teste, mais de cem antepassados dependiam de um só resumo do catálogo, e duas imagens resolveram.
+- **Irmãos, sem juntar homónimos:** exige o nome igual e uma janela de anos, e salta casais de nomes muito comuns. Um «irmão» com o mesmo primeiro nome e um ano de nascimento ao lado do ano estimado pela idade é quase sempre o próprio antepassado. Procura também meios-irmãos, pelos pais que casaram duas vezes.
+- **Casamentos antigos:** títulos do género «noivo c.c. noiva» permitem achar o casamento dos pais; confirma sempre na imagem e com o casamento seguinte, que nomeie os avós.
+- **Certidões copiadas** no livro da freguesia do noivo e batismos que escrevem os quatro avós sobem várias pessoas de uma imagem: procura-os primeiro.
+- **Só se sabe o nome dos pais vivos:** começa por pedir ou procurar os casamentos dos avós.
+- **Passaportes e processos achados só por nomes** dão quase sempre homónimos.
+
+## Ao ler o livro
+- **«Ilegível» não é «não encontrado».** Se a tinta comeu o assento, regista-o como ilegível, com a cota.
+- **Lê até ao fim e a página seguinte:** um assento pode estar anulado por erro, com a versão certa depois.
+- **As datas do catálogo às vezes erram** em anos: confirma pelo livro.
+- **Arquivo da Madeira:** a ficha do casamento abre muitas vezes só as imagens desse assento, e é o atalho mais rápido. Num livro com um assento por página, o número da imagem anda perto do dobro da folha. Se o visualizador deixar de carregar, faz uma pausa e trabalha no catálogo.

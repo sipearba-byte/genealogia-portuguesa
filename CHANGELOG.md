@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.22 — dezembro de 2026
+- A auditoria junta os avisos do pai e da mãe, diz o que fazer com cada tipo e explica que o mesmo antepassado entrar duas vezes não é erro.
+
 ## 0.3.21 — dezembro de 2026
 - A árvore e o GEDCOM deixam de esconder antepassados antigos sem data de nascimento: um casamento com 90 anos ou mais, ou um pai nascido há 170 anos ou mais, mostram que já não estão vivos.
 - O GEDCOM guarda o lugar das pessoas vivas como «Pessoa viva», sem dados, para os dois lados da família não ficarem desligados.

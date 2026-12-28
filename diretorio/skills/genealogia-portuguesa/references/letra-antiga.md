@@ -143,8 +143,8 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 
 ### Modelos que leem manuscritos (verificado a 26-12-2026)
 
-- Em assentos paroquiais portugueses de 1621–1737 (desafio «Tombo», no Kaggle), a pontuação dos modelos vai de muito fraca a razoável, conforme o modelo: o séc. XVII é o mais difícil. Um artigo com o mesmo tipo de imagens mediu que deixar o modelo recortar e ampliar melhora o resultado, a um custo de tokens muito maior: https://mariofilho.com/gemini-portuguese-parish-records/
-- Há um modelo Transkribus para português dos séc. XVI–XIX (TraPrInq), treinado em processos da Inquisição, com cerca de 5 % de letras erradas nesse tipo de documento: https://zenodo.org/records/14543904
+- Em assentos paroquiais portugueses de 1621–1737 (desafio «Tombo», no Kaggle), a pontuação dos modelos vai de muito fraca a razoável, conforme o modelo: o séc. XVII é o mais difícil. Um artigo com o mesmo tipo de imagens mediu que deixar o modelo recortar e ampliar melhora o resultado, a um custo de tokens muito maior
+- Há um modelo Transkribus para português dos séc. XVI–XIX (TraPrInq), treinado em processos da Inquisição, com cerca de 5 % de letras erradas nesse tipo de documento
 - Enviar imagens a um serviço externo é uma decisão da pessoa: pergunta antes.
 
 ### Juntar as duas leituras, treinar e outros leitores (26-12-2026)
@@ -175,10 +175,10 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 
 ## Fontes
 
-- BYU Script Tutorial, português (abreviaturas, alfabeto, glossário, documentos para treinar): https://script.byu.edu/portuguese-handwriting/introduction
-- *Basic Portuguese Paleography* (BYU, 1978): https://script.byu.edu/portuguese-handwriting/resources/basic-portuguese-paleography
+- BYU Script Tutorial, português (abreviaturas, alfabeto, glossário, documentos para treinar)
+- *Basic Portuguese Paleography* (BYU, 1978)
 
-- BYU Script Tutorial, Portuguese: https://script.byu.edu/portuguese-handwriting/alphabet/alphabet (e páginas «Practical Suggestions», «Abbreviations», «Handwriting History»).
+- BYU Script Tutorial, Portuguese (e páginas «Practical Suggestions», «Abbreviations», «Handwriting History»).
 - Dados de teste: SSamDav/portuguese-handwriting-16th-19th (Hugging Face, CC BY 4.0).
 - E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
-- J. Marques, «Práticas paleográficas em Portugal no século XV»: https://repositorio-aberto.up.pt/bitstream/10216/8983/2/artigo3501.pdf
+- J. Marques, «Práticas paleográficas em Portugal no século XV»

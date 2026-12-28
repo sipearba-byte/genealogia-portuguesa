@@ -75,7 +75,7 @@ Uma abreviatura expandida é **um palpite**: só aceites a leitura quando a vire
 - **c** e **e** pequenos, e **I** e **J** maiúsculos (também **i/j** e **i/y**), trocam-se;
 - maiúsculas como **F** e **T**, ou **L** e **S**, têm laços parecidos; **h** pequeno pode ser um risco quase sem forma.
 
-Manuais gratuitos: *Paleografia Portuguesa Básica* (FamilySearch, 1978: familysearch.org/en/wiki/img_auth.php/6/65/Paleografia-Portuguesa-Basica_1.pdf) e o quadro de letras da BYU (script.byu.edu/portugues-manuscrito).
+Manuais gratuitos: *Paleografia Portuguesa Básica* (FamilySearch, 1978: na wiki do FamilySearch) e o quadro de letras da BYU.
 
 Para leitura de letra antiga há glossários de paleografia portuguesa online (ex.: BYU Script, "Portuguese Handwriting"), e ferramentas de reconhecimento de manuscritos com modelos para português dos séculos XVI–XIX.
 

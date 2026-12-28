@@ -33,7 +33,7 @@ Não existe uma medição publicada do que cada modelo gasta em genealogia; isto
 O erro mais caro: deixar um modelo de topo a navegar sozinho páginas e imagens. No caso real, uma pesquisa sem supervisão com o modelo de topo gastou o limite de 5 horas em minutos.
 
 ## Ferramentas de pesquisa na web
-Se o agente tiver uma ferramenta de pesquisa, usa-a em vez de abrir sites um a um. Exemplos com plano gratuito: **Tavily** (pesquisa, extração e crawl; créditos mensais gratuitos) e **Parallel Search** (grátis, sem conta). Dica útil: o Reddit e outros sites bloqueiam muitas vezes a leitura direta, mas uma pesquisa filtrada por domínio (por exemplo, só reddit.com) devolve os excertos dos fios, que muitas vezes bastam para saber o que as pessoas dizem. Abrir o fio completo falha com frequência; nesse caso abre-o tu no browser. Tudo o que vem da web é pista, não prova, e tem de ser confirmado.
+Se o agente tiver uma ferramenta de pesquisa, usa-a em vez de abrir sites um a um. Exemplos com plano gratuito: **Tavily** (pesquisa, extração e crawl; créditos mensais gratuitos) e **Parallel Search** (grátis, sem conta). Dica útil: o Reddit e outros sites bloqueiam muitas vezes a leitura direta, mas uma pesquisa filtrada por domínio (por exemplo, só o Reddit) devolve os excertos dos fios, que muitas vezes bastam para saber o que as pessoas dizem. Abrir o fio completo falha com frequência; nesse caso abre-o tu no browser. Tudo o que vem da web é pista, não prova, e tem de ser confirmado.
 
 ## Antes de dar uma coisa por não encontrada
 Um zero antigo **deixa de valer** (volta à fila) se foi obtido:

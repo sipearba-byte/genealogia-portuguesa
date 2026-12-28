@@ -134,6 +134,60 @@ def adaptar(texto):
     return limpar(texto)
 
 
+# O diretório não aceita sozinho uma versão nova se as skills tiverem moradas web,
+# ligações ou transferências. Aqui ficam só os nomes dos sítios; as moradas estão na edição completa.
+SEM_MORADAS = [
+    (r"\(https://tombo\.pt/conteudo/13-anos-de-tombopt; ", "("),
+    (r": https://tombo\.pt/d/braganca", " na página de Bragança do site Tombo"),
+    (r"https://… ou caminho", "endereço ou caminho"),
+    (r":? ?https?://[^\s|)]+", ""),
+    (r"vê em tombo\.pt/f/glg02 e /f/glg01", "vê no site Tombo os códigos glg02 e glg01"),
+    (r"familysearch\.org/en/wiki/\S+?\.pdf", "na wiki do FamilySearch"),
+    (r" \(script\.byu\.edu/portugues-manuscrito\)", ""),
+    (r" \(archives\.gov\.mo\)", ""),
+    (r"serviço em gov\.br", "serviço no portal do governo"),
+    (r"\*\*DigitArq \(digitarq\.arquivos\.pt\)\*\*", "**DigitArq**"),
+    (r"Torre do Tombo \(digitarq\.arquivos\.pt\)", "Torre do Tombo (DigitArq)"),
+    (r"\(digitarq\.arquivos\.pt, ", "("),
+    (r"trocar \.pt por \.eu no link antigo, ver arquivos\.eu", "trocar o final pt por eu na ligação antiga, no serviço Arquivos EU"),
+    (r"; auc-geral@auc\.uc\.pt", ""),
+    (r", culturacores\.azores\.gov\.pt/ig/", ""),
+    (r"portal\.arquivos\.pt, ", ""),
+    (r" \((?:travessa|arquivo)-abm\.madeira\.gov\.pt\)", ""),
+    (r"civilonline\.mj\.pt", "no portal Civil Online"),
+    (r"justica\.gov\.pt", "portal da Justiça"),
+    (r" \(dglab\.gov\.pt\)", " (DGLAB)"),
+    (r"\(gov\.pt; ", "("),
+    (r" em pesquisa\.adb\.uminho\.pt", ""),
+    (r"pesquisa\.auc\.uc\.pt, ", ""),
+    (r"repositoriohistorico\.pt", "Repositório Histórico"),
+    (r"; porgener\.csarmento\.uminho\.pt", ""),
+    (r" \(ghp\.ics\.uminho\.pt\)", ""),
+    (r"passaportes\.genea\.pt:", "GeneaPT, passaportes:"),
+    (r"paroquiais\.genea\.pt:", "GeneaPT, paroquiais:"),
+    (r"arquivos\.eu", "Arquivos EU"),
+    (r"\): tombo\.pt diz", "): o site Tombo diz"),
+    (r"tombo\.pt", "site Tombo"),
+    (r"\bdownloads em massa", "descargas em massa"),
+    (r"só reddit\.com", "só o Reddit"),
+    (r"muitos links antigos", "muitas ligações antigas"),
+    (r"se o link de download falhar", "se a ligação para o ficheiro falhar"),
+    (r" \(indicegenealogico\.net\)", ""),
+    (r"em portuguesecollections\.org", "no sítio Portuguese Collections"),
+    (r"recupera links antigos", "recupera ligações antigas"),
+    (r"Links de download de", "Ligações para ficheiros de"),
+    (r"Muitos links antigos", "Muitas ligações antigas"),
+    (r"\bum link\b", "uma ligação"),
+    (r"\bLink para\b", "Ligação para"),
+]
+
+
+def sem_moradas(texto):
+    for padrao, novo in SEM_MORADAS:
+        texto = re.sub(padrao, novo, texto)
+    return texto
+
+
 def gerar(destino):
     destino = Path(destino)
     if destino.exists():
@@ -151,6 +205,7 @@ def gerar(destino):
                 texto = RECEITA_ABM
             else:
                 texto = adaptar(texto)
+            texto = sem_moradas(texto)
             if f.name == "SKILL.md":
                 partes = texto.split("---\n", 2)
                 texto = "---\n" + partes[1] + "---\n\n" + NOTA + partes[2]

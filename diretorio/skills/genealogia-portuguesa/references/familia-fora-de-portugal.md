@@ -20,13 +20,13 @@ Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda,
 ## Fora da Europa
 | Onde | Por onde começar | Cuidado |
 |---|---|---|
-| **Brasil** | Ficheiros de estrangeiros no FamilySearch (coleção 5000160) (v); Arquivo Nacional, entradas de estrangeiros 1875–1987 (serviço em gov.br) (v); São Paulo: livros da hospedaria no Museu da Imigração, pesquisa por apelido (v); paróquia e cartório para nascimentos, casamentos e óbitos | Não há índice nacional de nomes: procura estado a estado. O município de hoje pode não existir na data: vê de qual saiu. O registo civil obrigatório é de 1889 (c) |
+| **Brasil** | Ficheiros de estrangeiros no FamilySearch (coleção 5000160) (v); Arquivo Nacional, entradas de estrangeiros 1875–1987 (serviço no portal do governo) (v); São Paulo: livros da hospedaria no Museu da Imigração, pesquisa por apelido (v); paróquia e cartório para nascimentos, casamentos e óbitos | Não há índice nacional de nomes: procura estado a estado. O município de hoje pode não existir na data: vê de qual saiu. O registo civil obrigatório é de 1889 (c) |
 | **Cabo Verde** | Arquivo Nacional: batismos 1839–1914, casamentos 1848–1914, óbitos 1857–1934 (atom.arquivonacional.cv) (v); FamilySearch, registos católicos 1787–1957, 2246703 (v) | A cobertura varia por ilha e freguesia, e há freguesias com o mesmo nome em ilhas diferentes (Nossa Senhora da Luz em São Vicente e no Maio): confirma a ilha |
 | **Angola** | Slave Societies Digital Archive (batismos de Luanda, imagens) (c); guia do FamilySearch Wiki «Angola Genealogy» (v); arquivo nacional e diocese | Sem índice completo por nome |
 | **Moçambique, São Tomé e Príncipe, Guiné** | Guias do FamilySearch Wiki; arquivo nacional, diocese e registo civil do país | Não encontrámos índice aberto por nome |
 | **Goa, Damão, Diu** | Guia do FamilySearch Wiki «Goa, India Genealogy», que inclui processos de candidatos a padre 1724–1996 e cópias de registos paroquiais no catálogo (v); certidões civis a partir de 1914 junto do governo de Goa (v) | Muitos livros são só para folhear |
-| **Macau** | Arquivo de Macau (archives.gov.mo) (v) | Não encontrámos índice de nomes aberto |
-| **Venezuela** | Índice Genealógico (indicegenealogico.net) (v), sobretudo o leste; FamilySearch, paróquias e registo civil (c) | Um zero fora do leste não diz nada |
+| **Macau** | Arquivo de Macau (v) | Não encontrámos índice de nomes aberto |
+| **Venezuela** | Índice Genealógico (v), sobretudo o leste; FamilySearch, paróquias e registo civil (c) | Um zero fora do leste não diz nada |
 | **África do Sul** | eGGSA, batismos e casamentos transcritos (v); processos de herança nos arquivos nacionais, com a participação de óbito (c) | Cobre sobretudo congregações europeias |
 | **EUA, Havai, Guiana, Trindade, Suriname** | Ver fontes-para-conhecer-a-pessoa.md e arquivos-por-regiao.md | Nos EUA, naturalizações e listas de passageiros dão muitas vezes a terra de origem |
 

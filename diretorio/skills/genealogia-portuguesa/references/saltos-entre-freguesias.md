@@ -21,7 +21,7 @@ Pelo casal candidato no Porto: ver todos os filhos batizados lá e seguir cada u
 
 ## 4. Fontes que atravessam freguesias
 - Registos de **Governo Civil** (passaportes, termos de identidade), **recrutamento**, **notariais** e **inventários**, **confrarias**.
-- **Índices e coleções de distrito** (tombo.pt e os distritos de cada terra, ver por-distrito.md): uma pessoa pode estar no distrito de origem, no de destino ou nos dois.
+- **Índices e coleções de distrito** (site Tombo e os distritos de cada terra, ver por-distrito.md): uma pessoa pode estar no distrito de origem, no de destino ou nos dois.
 - **ADN**: no século XIX ajuda a ligar ramos de terras diferentes (matches nas duas regiões; ver adn-e-endogamia.md).
 
 ## 5. Como registar

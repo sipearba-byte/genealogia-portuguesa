@@ -9,7 +9,7 @@
 
 ## Imagens e transcrições dos arquivos
 - Lê com o acesso de cada pessoa (conta FamilySearch, site do arquivo). **Não republiques em massa imagens** de arquivos ou do FamilySearch: os termos de uso costumam proibi-lo. Citar um assento e transcrever o essencial para uso pessoal é diferente de redistribuir o arquivo.
-- Respeita os limites de pedidos dos sites; não automatizes downloads em massa.
+- Respeita os limites de pedidos dos sites; não automatizes descargas em massa.
 
 ## Agentes de IA e termos de cada plataforma (dezembro de 2026)
 | Plataforma | O agente pode navegar na conta da pessoa? |

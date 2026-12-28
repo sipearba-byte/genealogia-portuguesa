@@ -5,6 +5,8 @@
 ## Regras
 
 - NUNCA escrevas um nome que o contexto sugere mas a tinta não mostra. Marca [dúvida].
+- Se a tinta permite duas leituras, escreve as duas ([Paio|Pico]), pela ordem do que te parece mais provável. NUNCA escolhas pelo nome que a árvore espera.
+- NUNCA corrijas a grafia do assento: copia Izabel, Glz ou Joanna como estão.
 - NUNCA apliques uma leitura nova antes de uma segunda leitura cega (outro leitor, sem ver a primeira nem os nomes esperados).
 - SEMPRE lê primeiro a imagem tal como está; o realce é uma cópia, nunca a substitui.
 
@@ -56,7 +58,7 @@ Quando o que passou está tão escuro como a escrita da frente, ou mais, a ferra
 
 ### O que a limpeza do verso vale, medido em folhas reais
 
-Em cerca de 60 páginas reais da Inquisição (séculos XVI a XIX), com as costas verdadeiras da folha e transcrição conhecida, o leitor automático (kraken com TraPrInq) leu **pior** a página limpa: o erro passou de 5,9 para 6,4 em cada 100 letras, e de 5,4 para 7,4 nas páginas tratadas em modo forte. Em páginas com o verso simulado tinha melhorado muito (de 38 para 19), por isso a simulação não chega como prova. Estas páginas reais liam-se quase todas bem; não está medido o que acontece num assento quase tapado. Este leitor foi treinado em documentos da mesma coleção.
+Em cerca de 60 páginas reais da Inquisição (séculos XVI a XIX), com as costas verdadeiras da folha e transcrição conhecida, o leitor automático (kraken com TraPrInq) leu **pior** a página limpa: o erro passou de 5,9 para 6,4 em cada 100 letras, e de 5,4 para 7,4 nas páginas tratadas em modo forte. Em páginas com o verso simulado tinha melhorado muito (de 38 para 19), por isso a simulação não chega como prova. Estas páginas reais liam-se quase todas bem; não está medido o que acontece num assento quase tapado. Este leitor foi treinado em documentos da mesma coleção. Separando 43 dessas páginas pela força com que o verso aparece, em nenhum grupo a limpeza ajudou o leitor.
 
 Na prática: lê primeiro o original. Usa a página limpa só para tirar dúvidas, e nunca a entregues ao leitor automático em vez do original.
 

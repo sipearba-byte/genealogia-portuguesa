@@ -132,6 +132,16 @@ class TestAuditoriaLegivel(unittest.TestCase):
                 json.dump(pessoas, fh)
             r = correr(os.path.join(S, "auditoria_arvore.py"), j)
         self.assertIn("2x  certeza do pai ou da mãe", r.stdout)
+
+    def test_mesmo_ano_e_quase_certo_duplicado(self):
+        irmao = {"nome": "Ana", "pai": "p", "nascimento": {"data": "1800"}}
+        pessoas = [dict(irmao, id="a"), dict(irmao, id="b"), {"id": "p", "nome": "Pai"}]
+        with tempfile.TemporaryDirectory() as d:
+            j = os.path.join(d, "a.json")
+            with open(j, "w", encoding="utf-8") as fh:
+                json.dump(pessoas, fh)
+            r = correr(os.path.join(S, "auditoria_arvore.py"), j)
+        self.assertIn("quase certo a mesma pessoa", r.stdout)
         self.assertIn("O que fazer:", r.stdout)
 
 

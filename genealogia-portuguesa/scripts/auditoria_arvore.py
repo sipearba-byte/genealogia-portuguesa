@@ -140,7 +140,10 @@ def auditar(pessoas):
                 mesmos_pais = ((a.get("pai"), a.get("mae")) == (b.get("pai"), b.get("mae"))
                                and (a.get("pai") or a.get("mae")))
                 datas_perto = na and nb and abs(na - nb) <= 2
-                if mesmos_pais and (datas_perto or not (na and nb)):
+                if mesmos_pais and na and na == nb:
+                    aviso("AVISO", f"{ids[i]} / {ids[j]}",
+                          "mesmo nome, pais e ano — quase certo a mesma pessoa registada duas vezes")
+                elif mesmos_pais and (datas_perto or not (na and nb)):
                     aviso("AVISO", f"{ids[i]} / {ids[j]}",
                           "mesmo nome e mesmos pais — duplicado, ou irmão que morreu em criança?")
 
@@ -179,6 +182,7 @@ O_QUE_FAZER = (
     ("nenhum facto tem nivel", "vê a imagem e marca o facto com nivel 'imagem', ou usa 'indice'."),
     ("mesmo nome e mesmos pais", "compara as datas: um óbito em criança explica dois irmãos com o mesmo nome; "
                                  "senão, junta as duas fichas."),
+    ("quase certo a mesma pessoa", "compara a referência do documento; só ficam as duas se forem gémeos com dois assentos."),
     ("código antigo", "troca 'prov' por 'orig' (visto na imagem) ou 'indice'."),
     ("confirmar", "relê as datas no assento; se estiverem certas, pode ser outra pessoa com o mesmo nome."),
     ("falta uma geração", "procura o casamento que falta entre as duas datas."),

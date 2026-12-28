@@ -2,6 +2,7 @@
 
 ## 0.3.22 — dezembro de 2026
 - A auditoria junta os avisos do pai e da mãe, diz o que fazer com cada tipo e explica que o mesmo antepassado entrar duas vezes não é erro.
+- A auditoria distingue o duplicado quase certo (mesmo nome, pais e ano) e a skill diz como juntar listas sem repetir pessoas.
 - A história da família não cresce com secções por sessão nem leva notas de trabalho.
 
 ## 0.3.21 — dezembro de 2026

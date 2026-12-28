@@ -146,3 +146,6 @@ Lições de um teste num caso real, feito de raiz a partir de dois nomes.
 - **Lê até ao fim e a página seguinte:** um assento pode estar anulado por erro, com a versão certa depois.
 - **As datas do catálogo às vezes erram** em anos: confirma pelo livro.
 - **Arquivo da Madeira:** a ficha do casamento abre muitas vezes só as imagens desse assento, e é o atalho mais rápido. Num livro com um assento por página, o número da imagem anda perto do dobro da folha. Se o visualizador deixar de carregar, faz uma pausa e trabalha no catálogo.
+
+## Juntar listas sem repetir pessoas
+Ao juntar irmãos vindos de duas pesquisas, compara primeiro a referência do documento: a mesma referência é a mesma pessoa. O batismo de uma lista e o casamento civil de outra, com os mesmos pais e o mesmo ano de casamento, são uma só ficha com dois factos. Dois batismos em anos diferentes ficam separados (o primeiro filho pode ter morrido). Corre a auditoria antes de dizer quantas pessoas tem a árvore.

@@ -11,6 +11,8 @@ import re
 import sys
 from collections import defaultdict
 
+from gerar_arvore_html import contar_por_grau, texto_por_grau
+
 
 VALIDOS = {"orig", "indice", "prob", "hip", "duv", "refut", "prov"}
 
@@ -237,6 +239,10 @@ def main():
             print()
 
     raiz, repetidos = colapso(pessoas)
+    if raiz in pessoas:
+        contas = contar_por_grau(pessoas, raiz)
+        print(f"\nAntepassados de {raiz} ({pessoas[raiz].get('nome', '')}): {sum(contas.values())}, "
+              f"pelo elo mais fraco do caminho: {texto_por_grau(contas)}")
     if repetidos:
         print(f"\nColapso de árvore acima de {raiz} ({pessoas[raiz].get('nome', '')}) "
               "— antepassados que entram mais de uma vez (normal quando casam parentes; não é erro):")

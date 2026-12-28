@@ -88,6 +88,37 @@ def _sem_imagem_insegura(facto):
     return {k: v for k, v in facto.items() if k != "imagem"}
 
 
+GRUPOS = ["firmes", "só em índice", "em dúvida", "hipóteses", "sem grau"]
+FORCA = {"orig": 0, "prov": 0, "prob": 0, "indice": 1, "duv": 2, "hip": 3}
+
+
+def contar_por_grau(pessoas, raiz):
+    """Antepassados de `raiz` por grau. Cada um vale o elo mais fraco do caminho até à raiz
+    (o melhor caminho, se houver vários), por isso os grupos somam o total.
+    Uma ligação sem grau de quem pode estar vivo é conhecimento de família e não baixa nada."""
+    melhor = {raiz: 0}
+    fila = [raiz]
+    while fila:
+        pid = fila.pop()
+        p = pessoas[pid]
+        for campo in ("pai", "mae"):
+            ref, cert = p.get(campo), p.get(f"certeza_{campo}")
+            if ref not in pessoas or cert == "refut":
+                continue
+            elo = FORCA.get(cert, 0 if not cert and possivelmente_vivo(p, pessoas) else 4)
+            valor = max(melhor[pid], elo)
+            if valor < melhor.get(ref, 9):
+                melhor[ref] = valor
+                fila.append(ref)
+    melhor.pop(raiz)
+    valores = list(melhor.values())
+    return {nome: valores.count(i) for i, nome in enumerate(GRUPOS)}
+
+
+def texto_por_grau(contas):
+    return " · ".join(f"{n} {nome}" for nome, n in contas.items() if n or nome != "sem grau")
+
+
 def preparar(pessoas, so_falecidos):
     out = {}
     for pid, p in pessoas.items():
@@ -218,6 +249,7 @@ footer{text-align:center;color:var(--suave);font-size:.8rem;padding:20px}
 <header>
   <h1>__TITULO__</h1>
   <div class="sub" id="contagem"></div>
+  <div class="sub" title="Cada antepassado conta pelo elo mais fraco do caminho até ao ponto de partida.">__GRAUS__</div>
 </header>
 <div class="barra">
   <input id="procura" placeholder="Procurar um nome…" autocomplete="off">
@@ -584,7 +616,8 @@ def main():
         raise SystemExit(f"A raiz '{a.raiz}' não existe no ficheiro.")
     prep = preparar(pessoas, not a.incluir_vivos)
     js = json.dumps(prep, ensure_ascii=False).replace("</", "<\\/")
-    pagina = (PAGINA.replace("__DADOS__", js)
+    pagina = (PAGINA.replace("__GRAUS__", html.escape(texto_por_grau(contar_por_grau(pessoas, a.raiz))))
+              .replace("__DADOS__", js)
               .replace("__RAIZ__", PREP_IDS[a.raiz])
               .replace("__CERTEZA__", json.dumps(CERTEZA, ensure_ascii=False))
               .replace("__TITULO__", html.escape(a.titulo)))

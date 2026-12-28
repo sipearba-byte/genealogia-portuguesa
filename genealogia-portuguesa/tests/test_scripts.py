@@ -164,3 +164,23 @@ class TestFamiliaInventada(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ContagemPorGrau(unittest.TestCase):
+    def test_elo_fraco_contagia_os_de_cima_e_a_soma_da_o_total(self):
+        pessoas = {
+            "eu": {"id": "eu", "pai": "p", "mae": "m"},  # pode estar vivo: ligações sem grau são de família
+            "p": {"id": "p", "nascimento": {"data": "1880"}, "pai": "avo", "certeza_pai": "hip"},
+            "avo": {"id": "avo", "pai": "bis", "certeza_pai": "orig"},
+            "bis": {"id": "bis"},
+            "m": {"id": "m", "nascimento": {"data": "1885"}, "pai": "am", "certeza_pai": "prob",
+                  "mae": "av", "certeza_mae": "duv"},
+            "am": {"id": "am"},
+            "av": {"id": "av"},
+        }
+        contas = H.contar_por_grau(pessoas, "eu")
+        self.assertEqual(contas, {"firmes": 3, "só em índice": 0, "em dúvida": 1, "hipóteses": 2, "sem grau": 0})
+
+    def test_recusado_nao_conta(self):
+        pessoas = {"eu": {"id": "eu", "pai": "p", "certeza_pai": "refut"}, "p": {"id": "p"}}
+        self.assertEqual(sum(H.contar_por_grau(pessoas, "eu").values()), 0)

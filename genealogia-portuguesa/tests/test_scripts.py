@@ -184,3 +184,24 @@ class ContagemPorGrau(unittest.TestCase):
     def test_recusado_nao_conta(self):
         pessoas = {"eu": {"id": "eu", "pai": "p", "certeza_pai": "refut"}, "p": {"id": "p"}}
         self.assertEqual(sum(H.contar_por_grau(pessoas, "eu").values()), 0)
+
+
+class Destaques(unittest.TestCase):
+    def test_marca_o_que_nao_e_firme_e_nao_mostra_vivos(self):
+        pessoas = {
+            "eu": {"id": "eu", "nome": "Eu", "nascimento": {"data": "1990"}, "pai": "p"},
+            "p": {"id": "p", "nome": "Pai Vivo", "nascimento": {"data": "1960"}, "pai": "a", "certeza_pai": "hip"},
+            "a": {"id": "a", "nome": "Avo Antigo", "nascimento": {"data": "1800"}, "obito": {"data": "1890"},
+                  "factos": [{"texto": "fez testamento"}]},
+        }
+        saida = correr(os.path.join(S, "destaques_familia.py"), _json(pessoas), "--raiz", "eu").stdout
+        self.assertIn("Avo Antigo [hipóteses]", saida)
+        self.assertIn("testamento", saida)
+        self.assertNotIn("Pai Vivo", saida)
+
+
+def _json(pessoas):
+    f = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")
+    json.dump({"pessoas": list(pessoas.values())}, f)
+    f.close()
+    return f.name

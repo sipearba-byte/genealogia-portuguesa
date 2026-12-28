@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.31 — dezembro de 2026
+- Ferramenta nova de destaques da família (progresso por geração, filhos, idade ao casar, longevidade, bens, ofícios) e orientação sobre o que faz as pessoas continuar.
+
 ## 0.3.30 — dezembro de 2026
 - Sessões longas: perguntar tempo, foco e frequência dos pontos de situação; auditar depois de cada lote; histórias a par dos nomes.
 

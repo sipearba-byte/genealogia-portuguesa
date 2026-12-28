@@ -92,8 +92,8 @@ GRUPOS = ["firmes", "só em índice", "em dúvida", "hipóteses", "sem grau"]
 FORCA = {"orig": 0, "prov": 0, "prob": 0, "indice": 1, "duv": 2, "hip": 3}
 
 
-def contar_por_grau(pessoas, raiz):
-    """Antepassados de `raiz` por grau. Cada um vale o elo mais fraco do caminho até à raiz
+def graus_por_pessoa(pessoas, raiz):
+    """Índice de GRUPOS de cada antepassado de `raiz`. Cada um vale o elo mais fraco do caminho até à raiz
     (o melhor caminho, se houver vários), por isso os grupos somam o total.
     Uma ligação sem grau de quem pode estar vivo é conhecimento de família e não baixa nada."""
     melhor = {raiz: 0}
@@ -110,8 +110,12 @@ def contar_por_grau(pessoas, raiz):
             if valor < melhor.get(ref, 9):
                 melhor[ref] = valor
                 fila.append(ref)
-    melhor.pop(raiz)
-    valores = list(melhor.values())
+    melhor.pop(raiz, None)
+    return melhor
+
+
+def contar_por_grau(pessoas, raiz):
+    valores = list(graus_por_pessoa(pessoas, raiz).values())
     return {nome: valores.count(i) for i, nome in enumerate(GRUPOS)}
 
 

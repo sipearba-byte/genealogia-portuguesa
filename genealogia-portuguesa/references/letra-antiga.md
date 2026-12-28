@@ -34,7 +34,7 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 3. **Lê as palavras que já sabes**: data por extenso, «aos … dias do mês de», «filho de … e de sua mulher», «foram testemunhas», a assinatura do pároco.
 4. **Faz o alfabeto dele**: de cada palavra certa, anota como traça cada letra (as maiúsculas à parte). 3 a 5 assentos vizinhos chegam para começar.
 5. **Na palavra difícil**, conta as hastes (acima) e as caudas (abaixo), identifica letra a letra contra o alfabeto do passo 4 (um quadro geral é só o segundo recurso) e escreve o que se vê: `Fr[?]z`.
-6. **Só depois** compara com nomes conhecidos da freguesia. Se o nome esperado só encaixa ignorando letras, não é.
+6. **Só depois** compara com nomes conhecidos da freguesia. Se o nome esperado só encaixa ignorando letras, não é. Para um sítio difícil, faz o mesmo com a lista de sítios da freguesia (junta, câmara ou enciclopédia regional): muitos nomes de lugar mantêm-se há séculos.
 
 ## Realce: quando ajuda e quando estraga
 

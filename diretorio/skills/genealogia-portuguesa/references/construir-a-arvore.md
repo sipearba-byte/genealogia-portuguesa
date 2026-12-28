@@ -4,16 +4,16 @@ Lê isto quando a pessoa pede «guia-me», «passo a passo», quando traz achado
 
 ## 0. A ordem geral
 1. Os vivos (nomes, datas, terras, papéis em casa): os mais velhos primeiro, álbuns, caixas de papéis e o cemitério da terra. Os antepassados esperam; quem se lembra deles não.
-2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Passam para os arquivos distritais ou regionais os livros de óbitos com mais de 30 anos, de casamentos com mais de 50 e de nascimentos com mais de 100 (DL 324/2007, art. 15.º: só livros já informatizados, em lotes de cinco em cinco anos); o resto está na Conservatória do Registo Civil (certidão ao balcão ou em civilonline.mj.pt, paga). As transferências podem estar atrasadas: confirma onde está o livro.
+2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Passam para os arquivos distritais ou regionais os livros de óbitos com mais de 30 anos, de casamentos com mais de 50 e de nascimentos com mais de 100 (DL 324/2007, art. 15.º: só livros já informatizados, em lotes de cinco em cinco anos); o resto está na Conservatória do Registo Civil (certidão ao balcão ou em no portal Civil Online, paga). As transferências podem estar atrasadas: confirma onde está o livro.
 3. Livros paroquiais, antes de 1911. Quem nasceu em 1905 tem batismo na paróquia, não registo civil.
 
 **Do zero, sem anos nem freguesias:** começa pela tua própria certidão de nascimento (costuma nomear pais e avós) e pede a seguinte a partir dela, uma geração de cada vez. O arquivo distrital ou regional ajuda presencialmente a procurar; as cópias podem ser pagas. Num pedido de certidão diz o que sabes (nome, nomes dos pais, freguesia, ano aproximado), mesmo que falte parte, e pede a **cópia integral** do assento, que traz a filiação por extenso.
 
-**Poupar nas certidões:** em dezembro de 2026, a certidão custa 10 € online e 20 € em papel (justica.gov.pt). O Regulamento Emolumentar (art. 18.º, n.º 7.3) prevê também a fotocópia **não certificada**, a 1 € por página, que chega para genealogia. Pergunta à conservatória se a faz para o assento que queres e se a envia por correio ou e-mail: não está confirmado que todas o façam.
+**Poupar nas certidões:** em dezembro de 2026, a certidão custa 10 € online e 20 € em papel (portal da Justiça). O Regulamento Emolumentar (art. 18.º, n.º 7.3) prevê também a fotocópia **não certificada**, a 1 € por página, que chega para genealogia. Pergunta à conservatória se a faz para o assento que queres e se a envia por correio ou e-mail: não está confirmado que todas o façam.
 
 **Atalho:** o óbito ou o casamento civil de alguém nascido antes de 1911, mas que casou ou morreu depois, pode dar os pais e a naturalidade. É muitas vezes mais barato do que procurar o batismo.
 
-Antes de pesquisar, fixa a **freguesia**: um concelho tem várias. Vê no tombo.pt os livros de cada uma e qual o arquivo (Viseu: Arquivo Distrital de Viseu, no DigitArq; Madeira: ABM).
+Antes de pesquisar, fixa a **freguesia**: um concelho tem várias. Vê no site Tombo os livros de cada uma e qual o arquivo (Viseu: Arquivo Distrital de Viseu, no DigitArq; Madeira: ABM).
 
 ### Antes de subir muito, desce pelos primos
 Depois de saber quem são os bisavós, segue os irmãos dos avós e os filhos deles até aos vivos. Um parente encontrado num site de genealogia pode ter fotografias e certidões dos antepassados comuns: escreve-lhe e pergunta (o que vier é pista ou cópia, confirma no assento). Os parentes afastados mais velhos costumam ter álbuns sem legendas e histórias que não estão em nenhum livro.
@@ -27,7 +27,7 @@ Para subir de uma pessoa para os pais dela, repete sempre os mesmos passos:
 
 1. **Parte do que está documentado**: nome, terra e data aproximada da pessoa.
 2. **Escolhe o documento que diz os pais.** Normalmente o casamento (dá pais, naturalidades e muitas vezes idades); se não casou ou não o encontras, o batismo, o óbito ou os batismos dos filhos.
-3. **Encontra o livro** (tombo.pt, depois o arquivo ou o FamilySearch) e **vê a imagem**.
+3. **Encontra o livro** (site Tombo, depois o arquivo ou o FamilySearch) e **vê a imagem**.
 4. **Escreve logo no ficheiro**: os pais, o grau de cada ligação, a fonte com livro e imagem.
 5. **Calcula onde procurar a seguir**: ano do casamento menos a idade dá o batismo (aproximado); o casamento dos pais costuma estar antes do batismo do primeiro filho (começa pelos 1 a 2 anos antes desse filho e alarga); a naturalidade diz a freguesia.
 6. **Confirma com o batismo da pessoa** antes de subir mais: tem de bater com os pais do casamento. Se não bater, a ligação fica duv.
@@ -38,9 +38,9 @@ Se um passo falhar, do mais barato para o mais caro: variantes do nome; datas ma
 
 Quando o pedido é explícito («passo a passo»), dá os passos completos, geração a geração, com o documento e o que ele dá. A regra da resposta curta é para perguntas abertas sem pedido de guia.
 
-**Do tombo.pt à imagem** (percurso verificado a 8 de dezembro de 2026): distrito, concelho, freguesia; na página da freguesia há as séries (nascimentos, casamentos, óbitos) com os anos de cada livro; o nome do livro abre o visualizador do arquivo (no DigitArq abre sem iniciar sessão). Para citar, guarda o nome do ficheiro mostrado em baixo (por exemplo PT-ADSTR-PRQ-...-0002_m0007) e o número da imagem.
+**Do site Tombo à imagem** (percurso verificado a 8 de dezembro de 2026): distrito, concelho, freguesia; na página da freguesia há as séries (nascimentos, casamentos, óbitos) com os anos de cada livro; o nome do livro abre o visualizador do arquivo (no DigitArq abre sem iniciar sessão). Para citar, guarda o nome do ficheiro mostrado em baixo (por exemplo PT-ADSTR-PRQ-...-0002_m0007) e o número da imagem.
 
-Antes de dar um livro como perdido (incêndio, falta): vê no tombo.pt e no catálogo do FamilySearch se foi fotografado antes da perda, e se há duplicados ou extratos no arquivo diocesano.
+Antes de dar um livro como perdido (incêndio, falta): vê no site Tombo e no catálogo do FamilySearch se foi fotografado antes da perda, e se há duplicados ou extratos no arquivo diocesano.
 
 ## 2. Passar os achados para o ficheiro
 | Situação | Como registar |
@@ -91,7 +91,7 @@ No fim de cada sessão guarda a árvore, uma nota (achados, zeros, próximos tr�
 Para o MyHeritage e outros sites: o GEDCOM toma a última palavra como apelido; quando o apelido são duas ou mais palavras («da Silva», «Costa Pimenta»), acrescenta o campo apelido à pessoa.
 - **Dois casamentos com o mesmo nome:** três hipóteses a testar: o mesmo homem viúvo; um filho (também de um casamento anterior ao primeiro que conheces); um homónimo.
 - **Averbamentos:** lê sempre a margem do assento. Pode ter o casamento ou o óbito, com data e lugar, sobretudo nos assentos mais recentes.
-- **Nascidos em Angola, Moçambique e outras ex-colónias:** o tombo.pt não chega lá. Procura no FamilySearch, no arquivo nacional do país e pergunta na Conservatória dos Registos Centrais se o assento foi integrado (nem todos foram; a confirmar caso a caso). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial.
+- **Nascidos em Angola, Moçambique e outras ex-colónias:** o site Tombo não chega lá. Procura no FamilySearch, no arquivo nacional do país e pergunta na Conservatória dos Registos Centrais se o assento foi integrado (nem todos foram; a confirmar caso a caso). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial.
 - **Ultramar (Cabo Verde e outros):** do lado de lá, o arquivo nacional do país, o registo civil local e as coleções do FamilySearch dão muitas vezes a naturalidade em Portugal. Quem foi como militar, funcionário ou degredado pode não ter passaporte.
 - **Madeira no século XX:** ABM (Archeevo) primeiro: casamentos civis e batismos com averbamentos. Um item pode mostrar as folhas erradas ou um assento cortado: vê os itens vizinhos. Os perfis da árvore do FamilySearch trazem por vezes a ligação direta ao ABM.
 - **Figuras públicas e terceiros:** só antepassados falecidos; filiações incógnitas, doenças ou prisões não vão para nada que se partilhe; diz que a ponte até às pessoas vivas assenta em informação pública, se for o caso.

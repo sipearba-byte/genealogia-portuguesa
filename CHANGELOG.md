@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.25 — dezembro de 2026
+- Edição do diretório sem moradas web nem ligações (só os nomes dos sítios), para as versões novas passarem a revisão automática. A edição completa não muda.
+
 ## 0.3.24 — dezembro de 2026
 - A auditoria junta os avisos do pai e da mãe, diz o que fazer com cada tipo e explica que o mesmo antepassado entrar duas vezes não é erro.
 - A auditoria distingue o duplicado quase certo (mesmo nome, pais e ano) e a skill diz como juntar listas sem repetir pessoas.

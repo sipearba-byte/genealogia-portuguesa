@@ -1,13 +1,13 @@
 # Onde estão os livros, região a região
 
-*Verificado em dezembro de 2026. Afirmações sobre plataformas envelhecem depressa: se tiverem mais de 3 meses, confirma antes de as dar como certas. Se um endereço falhar, vai ao **tombo.pt**.*
+*Verificado em dezembro de 2026. Afirmações sobre plataformas envelhecem depressa: se tiverem mais de 3 meses, confirma antes de as dar como certas. Se um endereço falhar, vai ao **site Tombo**.*
 
 ## Como os registos chegaram aos arquivos
 
 - Os registos paroquiais foram retirados às paróquias no início do séc. XX e entregues ao Estado. Hoje estão nos arquivos distritais, na Torre do Tombo, nos arquivos regionais das ilhas e em alguns municipais e diocesanos.
 - A lei só incorporou batismos, casamentos e óbitos. Outros livros (róis de confessados, irmandades, processos de casamento, dispensas) podem estar na diocese ou na paróquia.
 - Os livros de registo civil mais recentes estão nas **conservatórias** e passam aos arquivos por lotes; o prazo depende do tipo de livro (ver «Antes de dar um livro como perdido»).
-- O tombo.pt contava 93,6% dos livros paroquiais online em junho de 2026 (https://tombo.pt/conteudo/13-anos-de-tombopt; Vila Real, Viana e Bragança abaixo da média); o tombo.pt mostra dois números por distrito sem os explicar (por exemplo Porto 41684/42081), o que sugere cobertura ainda maior, mas isso é inferência.
+- O site Tombo contava 93,6% dos livros paroquiais online em junho de 2026 (Vila Real, Viana e Bragança abaixo da média); o site Tombo mostra dois números por distrito sem os explicar (por exemplo Porto 41684/42081), o que sugere cobertura ainda maior, mas isso é inferência.
 
 ## Datas que mudam o que um assento contém
 
@@ -18,7 +18,7 @@
 | 1859 (Decreto de 19 de agosto de 1859, regulamentado pelo Decreto de 2 de abril de 1862) | O decreto uniformiza os assentos: a partir de 1860 os livros passam a ter formulário fixo e os batismos nomeiam normalmente os avós paternos e maternos. Que o decreto exija os avós pelo nome **não está confirmado no texto legal**: o que está documentado é a prática dos livros uniformizados de 1860 a 1911. Na Madeira, muitos livros já os nomeiam desde cerca de 1728 (ordem de visitação de 1732) e o costume relaxou nas décadas seguintes: ver ler-assentos.md. **Verifica cada livro** |
 | 1911 | Registo civil obrigatório para toda a gente. Há duas datas citadas: o código (fevereiro de 1911) e a aplicação a toda a população (1 de abril de 1911). Diz as duas |
 
-## Ponto de partida: tombo.pt
+## Ponto de partida: site Tombo
 
 Agregador independente: organiza por distrito → concelho → freguesia → livro todos os livros digitalizados e liga às imagens de cada arquivo. Inclui paroquiais, registo civil e passaportes (Madeira e Açores também).
 - Um título **sem ligação** = o livro existe mas não está online.
@@ -28,7 +28,7 @@ Agregador independente: organiza por distrito → concelho → freguesia → liv
 
 | Onde | O quê |
 |---|---|
-| **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. A plataforma única abrange a Torre do Tombo, 15 arquivos distritais, o Arquivo Histórico Ultramarino e o Centro Português de Fotografia (aviso oficial de 7 abril 2025). Os antigos endereços distritais (o filtro correspondente do sítio) redirecionam para lá (confirmado em vários distritos; ver por-distrito.md), mas muitos links antigos para livros deixaram de funcionar (experimenta trocar .pt por .eu no link antigo, ver arquivos.eu) |
+| **DigitArq** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. A plataforma única abrange a Torre do Tombo, 15 arquivos distritais, o Arquivo Histórico Ultramarino e o Centro Português de Fotografia (aviso oficial de 7 abril 2025). Os antigos endereços distritais (o filtro correspondente do sítio) redirecionam para lá (confirmado em vários distritos; ver por-distrito.md), mas muitas ligações antigas para livros deixaram de funcionar (experimenta trocar o final pt por eu na ligação antiga, no serviço Arquivos EU) |
 | **Lisboa** | O arquivo distrital foi extinto; o acervo está na Torre do Tombo (DigitArq) |
 | **Porto** | Parte da rede DGLAB: o catálogo antigo redireciona para o DigitArq. **Braga** (Universidade do Minho) e **Coimbra** (Arquivo da Universidade) ficam fora da rede. O caminho prático e verificável para os paroquiais destes dois distritos é o FamilySearch: «Portugal, Braga, Catholic Church Records, 1530-1912» (coleção 1913410) e «Portugal, Coimbra, Catholic Church Records, 1459-1999» (coleção 1928593), com os originais nos dois arquivos; uma plataforma própria de imagens não foi confirmada (dezembro de 2026). Ver por-distrito.md |
 | **Torre do Tombo** | Além de Lisboa: notariais de Lisboa desde o séc. XVI, fontes fiscais, habilitações (Santo Ofício, Ordens Militares, *de genere*), Chancelarias, conventos. Alguns distritos têm livros **também** na Torre do Tombo: pesquisa os dois |
@@ -40,7 +40,7 @@ Notas sobre o DigitArq:
 
 ## Madeira
 
-- **Arquivo e Biblioteca da Madeira (ABM)**. Pesquisa no **Archeevo** (arquivo-abm.madeira.gov.pt). Há também a **Travessa** (travessa-abm.madeira.gov.pt), um índice de batismos, casamentos e passaportes que serve de **mapa de casamentos** (livro e fólio), mas **não** dá os pais dos noivos nem batismos antes de 1699 (Estreito) ou 1821 (Câmara de Lobos): ver madeira-abm-por-endereco.md.
+- **Arquivo e Biblioteca da Madeira (ABM)**. Pesquisa no **Archeevo**. Há também a **Travessa**, um índice de batismos, casamentos e passaportes que serve de **mapa de casamentos** (livro e fólio), mas **não** dá os pais dos noivos nem batismos antes de 1699 (Estreito) ou 1821 (Câmara de Lobos): ver madeira-abm-por-endereco.md.
 - Pesquisa avançada: nomes no campo do título, intervalo de datas, e a freguesia em "fundos/coleções". O índice nominal dos batismos é sobretudo **a partir de 1860**; antes disso, folheia as imagens. Muitas descrições por assento já dão os pais dos noivos, os avós nos nascimentos civis e os averbamentos nos batismos (verificado em pesquisas a 8 de dezembro de 2026; nem todos os registos as têm). O próprio ABM avisa que as descrições mais recentes de batismos e casamentos ainda não foram revistas: confirma o nome e os pais na imagem. **Para a Madeira entre 1860 e 1975, começa pelo ABM** e só depois pelo texto completo do FamilySearch (nascimentos com menos de 100 anos e casamentos com menos de 50 estão na conservatória).
 - A pesquisa do Archeevo **já se mostrou instável** (a mesma pesquisa a dar milhares de resultados ou zero) e não permite leitura automática: consulta-o tu, no browser, e repete antes de concluir.
 - **Livros restritos no FamilySearch podem abrir no ABM sem sessão iniciada.** Num caso real (9 de dezembro de 2026), livros de batismos e casamentos dos séculos XVII e XVIII que o FamilySearch só mostra num centro FamilySearch abriram no Archeevo, sem conta: Guia de Fundos, a paróquia, a série e o livro, depois **Visualizar**. Antes de dar um livro como inacessível, procura-o nos dois sítios.
@@ -52,7 +52,7 @@ Notas sobre o DigitArq:
 - Os números das imagens nem sempre são seguidos e a imagem ligada a um item pode mostrar outro assento: confirma a data e os nomes no assento, e usa as setas em vez de calcular o número.
 - Alguns livros paroquiais (por exemplo de Ribeira Brava, séculos XVII-XVIII) têm no fim um **índice alfabético** com o nome da criança, os pais e o fólio. Lê-o antes de folhear o livro inteiro; a ordem é por nome próprio.
 - Os índices de batismos e casamentos da Madeira que o **MyHeritage** mostra vêm do ABM: não são uma confirmação independente do mesmo assento.
-- Pedidos de cópias e de busca são pagos e feitos com conta; se o link de download falhar, escreve ao arquivo.
+- Pedidos de cópias e de busca são pagos e feitos com conta; se a ligação para o ficheiro falhar, escreve ao arquivo.
 - **Navegar no Archeevo** (receita de um caso real; confirma se mudou): a **pesquisa avançada** tem os campos **Código de referência** e **Título**: o código de uma freguesia ou série (por exemplo PT/ABM/PMCH02/001) com um nome no título lista os assentos descritos dessa série (verificado a 8 de dezembro de 2026). Os nomes no índice podem vir deformados: se o da criança der zero, pesquisa pelos pais. Um item de casamento mostra muitas vezes as folhas vizinhas: percorre todas as imagens do item antes de concluir que o assento falta. Para folhear, abre a descrição do volume e usa o botão **Visualizar**; o endereço do visualizador tem a forma o filtro correspondente do sítio. Há painel de miniaturas, setas no fundo e «ajustar à altura» para ver a página inteira; amplia por região para ler. Em livros de batismos do fim do séc. XIX há um assento por página e a ordem das imagens nem sempre segue o número do assento: confirma pela margem.
 - **Pedido de cópias**: para um casamento civil pede a **cópia integral** e não a certidão de narrativa; a narrativa resume, a integral transcreve a filiação dos quatro pais. O balcão online também faz a procura de assentos que não localizas. No caso real havia um limite de registos por pedido e um intervalo entre pedidos; confirma as condições atuais na página do balcão. Se um ficheiro do pedido vier partido, diz ao arquivo qual (os outros costumam estar bem).
 - **Dispensas matrimoniais**: o arquivo indica que algumas séries paroquiais estão depositadas no **Arquivo da Diocese** e não no ABM. Antes de pedir um processo de dispensa, pergunta na sala de leitura onde ele está (visto num instrumento de descrição; confirma).
@@ -61,7 +61,7 @@ Notas sobre o DigitArq:
 
 ## Açores
 
-- Plataforma do Governo Regional (Cultura Açores, culturacores.azores.gov.pt/ig/): registos paroquiais e passaportes, cerca de 1541–1911, ~900 mil imagens, por ilha e freguesia. Originais em Ponta Delgada, Angra do Heroísmo e Horta. A redação dos assentos muda em três períodos.
+- Plataforma do Governo Regional (Cultura Açores): registos paroquiais e passaportes, cerca de 1541–1911, ~900 mil imagens, por ilha e freguesia. Originais em Ponta Delgada, Angra do Heroísmo e Horta. A redação dos assentos muda em três períodos.
 - No FamilySearch, a transcrição automática dos Açores é sobretudo do séc. XX.
 
 ## FamilySearch (todas as regiões)

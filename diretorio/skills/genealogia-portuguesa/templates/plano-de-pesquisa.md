@@ -18,7 +18,7 @@ Padrinhos, testemunhas, vizinhos de sítio, quem assina com ele/ela, profissão.
 4. Sala de leitura / pedidos
 
 ## 4. Registo de pesquisas
-Link para registo-de-pesquisas.md. Cada pesquisa: livro, intervalo, termos (com e sem acento), resultado, controlo.
+Ligação para registo-de-pesquisas.md. Cada pesquisa: livro, intervalo, termos (com e sem acento), resultado, controlo.
 
 ## 5. Estado para retomar (atualiza no fim de cada sessão)
 - **Última coisa feita:**

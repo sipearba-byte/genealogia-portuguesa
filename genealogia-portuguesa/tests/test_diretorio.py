@@ -29,3 +29,11 @@ def test_texto_do_diretorio_sem_comandos_nem_codigos():
     for f in (RAIZ / "diretorio").rglob("*.md"):
         achado = padrao.search(f.read_text(encoding="utf-8"))
         assert not achado, f"{f}: {achado.group(0)}"
+
+
+def test_skills_do_diretorio_sem_moradas_nem_ligacoes():
+    padrao = re.compile(r"https?:|www\.|\]\(|@[\w-]+\.|\b(links?|downloads?)\b|\.(pt|com|org|net|gov|eu|br|edu|mo)\b", re.I)
+    for f in (RAIZ / "diretorio/skills").rglob("*"):
+        if f.is_file():
+            achado = padrao.search(f.read_text(encoding="utf-8"))
+            assert not achado, f"{f}: {achado.group(0)}"

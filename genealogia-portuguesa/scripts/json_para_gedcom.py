@@ -3,7 +3,7 @@
 
 Uso: python json_para_gedcom.py arvore.json arvore.ged [--incluir-vivos]
 
-Por defeito omite pessoas possivelmente vivas (sem óbito e nascidas há menos de 100 anos, ou sem
+Por defeito, quem pode estar vivo fica como «Pessoa viva», sem dados (só as ligações): (sem óbito e nascidas há menos de 100 anos, ou sem
 datas e sem filho nascido há mais de 100 anos). --incluir-vivos desliga a proteção.
                 (para partilhar sem expor pessoas possivelmente vivas).
 Só usa a biblioteca padrão.
@@ -70,15 +70,36 @@ def _ano(p):
     return int(m.group(1)) if m else None
 
 
+def _anos_de(v):
+    m = re.search(r"(\d{4})", str((v or {}).get("data", "") if isinstance(v, dict) else v or ""))
+    return int(m.group(1)) if m else None
+
+
+def _prova_de_morte_pela_idade(p, pessoas, hoje):
+    """Datas à volta que só deixam uma leitura: a pessoa teria hoje mais de 100 anos."""
+    for c in p.get("casamento") or []:  # casou há 90 anos ou mais
+        a = _anos_de(c)
+        if a is not None and hoje - a >= 90:
+            return True
+    for ref in (p.get("pai"), p.get("mae")):  # um dos pais nasceu há 170 anos ou mais
+        a = _ano((pessoas or {}).get(ref) or {})
+        if a is not None and hoje - a >= 170:
+            return True
+    return False
+
+
 def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
-    nascimento, só é dado como falecido se tiver um descendente nascido há mais de 100 anos."""
+    nascimento, só é dado como falecido se casou há 90 anos ou mais, se um dos pais nasceu há 170
+    anos ou mais, ou se tem um descendente nascido há mais de 100 anos."""
     if p.get("obito"):
         return False
     hoje = datetime.date.today().year
     a = _ano(p)
     if a is not None:
         return hoje - a < 100
+    if _prova_de_morte_pela_idade(p, pessoas, hoje):
+        return False
     if pessoas:
         fila, vistos = [p.get("id")], set()
         while fila:  # filhos, netos, ...
@@ -116,10 +137,8 @@ def main():
         return familias[chave]
 
     for pid, p in pessoas.items():
-        if pid in omitidos:
-            continue
-        pai = p.get("pai") if p.get("pai") in pessoas and p.get("pai") not in omitidos else None
-        mae = p.get("mae") if p.get("mae") in pessoas and p.get("mae") not in omitidos else None
+        pai = p.get("pai") if p.get("pai") in pessoas else None
+        mae = p.get("mae") if p.get("mae") in pessoas else None
         if p.get("certeza_pai") == "refut":
             pai = None  # ligação refutada: fica só na nota
         if p.get("certeza_mae") == "refut":
@@ -128,10 +147,11 @@ def main():
             familia(pai, mae)["filhos"].append(pid)
         for c in p.get("casamento", []) or []:
             conj = c.get("conjuge")
-            if conj in pessoas and conj not in omitidos:
+            if conj in pessoas:
                 h, m = (pid, conj) if p.get("sexo") == "M" else (conj, pid)
                 fam = familia(h, m)
-                fam["casamento"] = fam["casamento"] or c
+                if pid not in omitidos and conj not in omitidos:
+                    fam["casamento"] = fam["casamento"] or c
 
     fams_de = {}
     famc_de = {}
@@ -146,9 +166,16 @@ def main():
            "1 CHAR UTF-8", f"1 DATE {data_ged(datetime.date.today().isoformat())}"]
 
     for pid, p in pessoas.items():
-        if pid in omitidos:
-            continue
         out.append(f"0 {ids[pid]} INDI")
+        if pid in omitidos:  # só o lugar na árvore, para os dois lados não ficarem desligados
+            out.append("1 NAME Pessoa /viva/")
+            if p.get("sexo") in ("M", "F"):
+                out.append(f"1 SEX {p['sexo']}")
+            if pid in famc_de:
+                out.append(f"1 FAMC {famc_de[pid]}")
+            for f_id in fams_de.get(pid, []):
+                out.append(f"1 FAMS {f_id}")
+            continue
         nome = p.get("nome", "?")
         proprio, apelido = separar_nome(nome, p.get("apelido"))
         out.append(f"1 NAME {proprio} /{apelido}/" if apelido else f"1 NAME {nome}")
@@ -211,9 +238,9 @@ def main():
     with open(args[1], "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
     print(f"GEDCOM escrito: {args[1]} ({len(pessoas) - len(omitidos)} pessoas, "
-          f"{len(familias)} famílias, {len(omitidos)} omitidas por privacidade)")
+          f"{len(familias)} famílias, {len(omitidos)} omitidas por privacidade: ficam como «Pessoa viva»)")
     if omitidos:
-        print(f"{len(omitidos)} pessoa(s) possivelmente viva(s) ficaram de fora. Para uso só teu, junta --incluir-vivos.")
+        print(f"{len(omitidos)} pessoa(s) possivelmente viva(s) ficaram sem nome nem dados, só com o lugar na árvore. Para uso só teu, junta --incluir-vivos.")
     print("Aviso: a proteção só omite as pessoas dadas como possivelmente vivas. Revê as notas e fontes dos falecidos (podem citar vivos) antes de partilhar.")
 
 

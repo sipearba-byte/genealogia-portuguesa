@@ -5,7 +5,9 @@
 ## Regras
 
 - NUNCA escrevas um nome que o contexto sugere mas a tinta não mostra. Marca [dúvida].
-- NUNCA apliques uma leitura nova antes de uma segunda leitura cega (outro leitor, sem ver a primeira nem os nomes esperados).
+- Se a tinta permite duas leituras, escreve as duas ([Paio|Pico]), pela ordem do que te parece mais provável. NUNCA escolhas pelo nome que a árvore espera.
+- NUNCA corrijas a grafia do assento: copia Izabel, Glz ou Joanna como estão.
+- NUNCA apliques uma leitura nova antes de uma segunda leitura cega (outro leitor, sem ver a primeira nem os nomes esperados). Se viste os nomes esperados (no pedido, nas notas, numa conversa), diz isso e NÃO contes essa leitura como segunda.
 - SEMPRE lê primeiro a imagem tal como está; o realce é uma cópia, nunca a substitui.
 
 ## Que letra é
@@ -32,27 +34,33 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 3. **Lê as palavras que já sabes**: data por extenso, «aos … dias do mês de», «filho de … e de sua mulher», «foram testemunhas», a assinatura do pároco.
 4. **Faz o alfabeto dele**: de cada palavra certa, anota como traça cada letra (as maiúsculas à parte). 3 a 5 assentos vizinhos chegam para começar.
 5. **Na palavra difícil**, conta as hastes (acima) e as caudas (abaixo), identifica letra a letra contra o alfabeto do passo 4 (um quadro geral é só o segundo recurso) e escreve o que se vê: Fr[dúvida]z.
-6. **Só depois** compara com nomes conhecidos da freguesia. Se o nome esperado só encaixa ignorando letras, não é.
+6. **Só depois** compara com nomes conhecidos da freguesia. Se o nome esperado só encaixa ignorando letras, não é. Para um sítio difícil, faz o mesmo com a lista de sítios da freguesia (junta, câmara ou enciclopédia regional): muitos nomes de lugar mantêm-se há séculos.
 
 ## Realce: quando ajuda e quando estraga
 
 | Problema | Faz | Não faças |
 |---|---|---|
 | Tinta desbotada | Subtrair o fundo (desfocagem larga) e esticar o contraste; em imagem a cores, usar os canais azul e verde | Binarizar a preto e branco |
-| Tinta que passa do verso | Ampliar sem filtros; usar o tom (a tinta da frente é em geral a mais escura e de bordo nítido) | Subir o contraste: o verso fica tão preto como a frente e os traços finos perdem-se |
+| Tinta que passa do verso | Ampliar sem filtros; tirar o verso com a ferramenta de limpeza do verso e a página de trás; usar o tom (a tinta da frente é em geral a mais escura e de bordo nítido) | Subir o contraste: o verso fica tão preto como a frente e os traços finos perdem-se |
 | Imagem pequena ou esbatida | Procurar outra digitalização (FamilySearch, ficha irmã no arquivo, outra cópia do livro) | Ampliar uma captura de ecrã: não cria detalhe |
 
 ### Tinta do verso: usar a página de trás
 
-A ferramenta de limpeza do verso espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa o filtro correspondente do sítio e o filtro correspondente do sítio (ex.: 0.5,0,1,1). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa.
+A ferramenta de limpeza do verso espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa o filtro correspondente do sítio e o filtro correspondente do sítio (ex.: 0.5,0,1,1). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa. A imagem limpa sai muitas vezes lavada: estica o contraste **dela** (nunca o do original) e compara com o original. Foi visto à vista em poucas páginas, não medido.
 
 **Limite:** testada em 4 pares reais da Madeira. Num (1769) a tinta passada quase desapareceu. Num (1728) havia pouca tinta passada e pouco mudou. Noutro (1668), em que as duas páginas passaram muito uma para a outra e a imagem é pequena, **apagou também texto da frente**. Num (1566) não conseguiu alinhar. Ler sempre ao lado do original e nunca decidir um nome só pela imagem limpa.
 
 Uma versão anterior, sem acertar a rotação, **piorava** a leitura. Se uma ferramenta de realce não for medida, não se pode assumir que ajuda.
 
-### Tinta desbotada: nivelar o fundo
+### Tinta do verso muito forte: manchas negras
 
-A ferramenta de nivelamento do fundo retira o tom do papel (canal azul) e reforça a tinta. Só ajuda quando a tinta está fraca; numa página legível quase não muda nada. Meter a imagem a preto e branco puro é pior.
+Quando o que passou está tão escuro como a escrita da frente, ou mais, a ferramenta de limpeza do verso passa sozinho a um **modo forte**: alinha pelas manchas, em blocos pequenos, e clareia mais onde o verso tem tinta. Come traços da frente onde os dois se cruzam. Serve **só para olhar**, ao lado do original.
+
+### O que a limpeza do verso vale, medido em folhas reais
+
+Em cerca de 60 páginas reais da Inquisição (séculos XVI a XIX), com as costas verdadeiras da folha e transcrição conhecida, o leitor automático (kraken com TraPrInq) leu **pior** a página limpa: o erro passou de 5,9 para 6,4 em cada 100 letras, e de 5,4 para 7,4 nas páginas tratadas em modo forte. Em páginas com o verso simulado tinha melhorado muito (de 38 para 19), por isso a simulação não chega como prova. Estas páginas reais liam-se quase todas bem; não está medido o que acontece num assento quase tapado. Este leitor foi treinado em documentos da mesma coleção. Separando 43 dessas páginas pela força com que o verso aparece, em nenhum grupo a limpeza ajudou o leitor.
+
+Na prática: lê primeiro o original. Usa a página limpa só para tirar dúvidas, e nunca a entregues ao leitor automático em vez do original.
 
 ## Quando a letra não se deixa ler
 
@@ -96,6 +104,7 @@ Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 2
 - Tinta do verso simulada, página a página (limpa → com verso → depois da ferramenta): 4,5 → 9,2 → 4,5; 30,1 → 32,3 → 30,3; na terceira (11,8 → 50,6) não conseguiu alinhar e deixou como estava. A versão anterior da ferramenta, nas três juntas, passava de 33 para 39.
 - Tinta do verso real (um casamento de 1769, Madeira): o kraken errava 61 em 100 e passou a 49, comparado com uma leitura humana-assistida do mesmo assento (não é verdade confirmada). À vista, a tinta passada quase desapareceu. O limiar de confiança do alinhamento foi afinado em apenas 6 pares certos e 6 errados.
 - **Antes de dar um assento como «ilegível», descarregar a imagem em tamanho total.** Vários assentos dados como ilegíveis a partir de capturas de ecrã leram-se na imagem inteira.
+- **Ler nomes de sítios e de pessoas num recorte ampliado, não na página inteira.** Num assento de 1785, a página inteira deu um nome de sítio errado e o recorte ampliado deu o certo.
 - **Não ler já a pensar no nome que se espera.** Num assento de 1728 quem sabia o nome esperado leu «Pereira»; uma leitura cega leu «Pires». Nas abreviaturas, olha a última letra: Piz, Pir.s = Pires; Pra, Pr.a = Pereira.
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
 - Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
@@ -148,7 +157,7 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 
 A ferramenta de leitura com dúvidas lê a página com o kraken em três tamanhos e põe «?» nas palavras que mudam. Em 24 páginas da Inquisição ao acaso, com as linhas cortadas por especialistas, as palavras de 4 ou mais letras iguais nas três leituras estavam erradas em 9 % dos casos; as que mudavam, em 78 %. Repetido em 36 outras páginas com o corte de linhas automático: 9 % e 67 %, com 18 % das palavras marcadas. Juntar as leituras por votação quase não melhora (11,4 → 11,1 letras erradas em 100): o valor está em saber onde olhar. Uma palavra sem «?» ainda pode estar errada. Só nas palavras com maiúscula (em boa parte nomes), nas mesmas 36 páginas: 10 % erradas sem marca, 72 % com marca.
 
-Num assento com tinta do verso, passa primeiro a ferramenta de limpeza do verso: sem isso o kraken parte as linhas aos bocados e o texto sai ilegível.
+Num assento com tinta do verso, corre o kraken no original. Só se ele partir as linhas aos bocados experimenta também a página limpa com a ferramenta de limpeza do verso, e compara as duas leituras.
 
 ### O corte das linhas
 

@@ -140,7 +140,10 @@ def auditar(pessoas):
                 mesmos_pais = ((a.get("pai"), a.get("mae")) == (b.get("pai"), b.get("mae"))
                                and (a.get("pai") or a.get("mae")))
                 datas_perto = na and nb and abs(na - nb) <= 2
-                if mesmos_pais and (datas_perto or not (na and nb)):
+                if mesmos_pais and na and na == nb:
+                    aviso("AVISO", f"{ids[i]} / {ids[j]}",
+                          "mesmo nome, pais e ano — quase certo a mesma pessoa registada duas vezes")
+                elif mesmos_pais and (datas_perto or not (na and nb)):
                     aviso("AVISO", f"{ids[i]} / {ids[j]}",
                           "mesmo nome e mesmos pais — duplicado, ou irmão que morreu em criança?")
 
@@ -169,6 +172,25 @@ def colapso(pessoas):
         if len(c) > len(contagem_melhor):
             melhor, contagem_melhor = pid, c
     return melhor, {pid: n for pid, n in contagem_melhor.items() if n > 1}
+
+
+# O que fazer com cada tipo de aviso: um principiante não sabe o que um aviso lhe pede.
+O_QUE_FAZER = (
+    ("menos de dois grupos", "procura um segundo documento independente (batismo de um irmão, óbito, passaporte) "
+                             "ou, se só há o assento que nomeia os pais e foi visto na imagem, marca 'orig'."),
+    ("não tem factos com fonte", "regista no campo 'factos' o documento que viste; sem ele, baixa o grau."),
+    ("nenhum facto tem nivel", "vê a imagem e marca o facto com nivel 'imagem', ou usa 'indice'."),
+    ("mesmo nome e mesmos pais", "compara as datas: um óbito em criança explica dois irmãos com o mesmo nome; "
+                                 "senão, junta as duas fichas."),
+    ("quase certo a mesma pessoa", "compara a referência do documento; só ficam as duas se forem gémeos com dois assentos."),
+    ("código antigo", "troca 'prov' por 'orig' (visto na imagem) ou 'indice'."),
+    ("confirmar", "relê as datas no assento; se estiverem certas, pode ser outra pessoa com o mesmo nome."),
+    ("falta uma geração", "procura o casamento que falta entre as duas datas."),
+)
+
+
+def o_que_fazer(msg):
+    return next((dica for trecho, dica in O_QUE_FAZER if trecho in msg), "")
 
 
 def main():
@@ -201,7 +223,8 @@ def main():
     else:
         tipos = defaultdict(list)
         for nivel, pid, msg in ordenados:
-            chave = (nivel, re.sub(r"'[^']*'", "'…'", msg))
+            # Pai e mãe pedem o mesmo trabalho: contam-se juntos.
+            chave = (nivel, re.sub(r"'[^']*'", "'…'", re.sub(r"certeza_(pai|mae)", "certeza do pai ou da mãe", msg)))
             tipos[chave].append((nivel, pid, msg))
         for (nivel, chave), itens in sorted(tipos.items(), key=lambda x: -len(x[1])):
             print(f"[{nivel}] {len(itens)}x  {chave}")
@@ -209,12 +232,14 @@ def main():
                 print("    " + linha(*a))
             if len(itens) > 3:
                 print(f"    … mais {len(itens) - 3}. Para ver todos: --todos")
+            if o_que_fazer(chave):
+                print(f"    O que fazer: {o_que_fazer(chave)}")
             print()
 
     raiz, repetidos = colapso(pessoas)
     if repetidos:
         print(f"\nColapso de árvore acima de {raiz} ({pessoas[raiz].get('nome', '')}) "
-              "— antepassados que entram mais de uma vez:")
+              "— antepassados que entram mais de uma vez (normal quando casam parentes; não é erro):")
         for pid, n in sorted(repetidos.items(), key=lambda x: -x[1]):
             print(f"  {pid} ({pessoas[pid].get('nome', '')}): {n} vezes")
     sem_pais = [pid for pid, p in pessoas.items() if not p.get("pai") and not p.get("mae")]

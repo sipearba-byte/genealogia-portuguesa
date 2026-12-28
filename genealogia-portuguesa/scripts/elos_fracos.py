@@ -100,7 +100,7 @@ def main(argv):
     for e in elos[:maximo] if maximo else elos:
         quem = pessoas[e["filho"]].get("nome", "")
         lado = "pai" if e["campo"] == "pai" else "mãe"
-        print(f"  {e['dependem']:5d} dependem de: {e['filho']} ({quem}) → {lado} {e['ref']}"
+        print(f"  {e['dependem']:5d} {'depende' if e['dependem'] == 1 else 'dependem'} de: {e['filho']} ({quem}) → {lado} {e['ref']}"
               f" [{e['certeza'] or 'sem grau'}]")
     if not elos:
         print("Nenhum elo fraco acima desta pessoa.")

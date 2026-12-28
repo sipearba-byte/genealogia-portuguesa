@@ -121,6 +121,30 @@ class TestScripts(unittest.TestCase):
         self.assertIn("erro", r.stdout.lower())
 
 
+class TestAuditoriaLegivel(unittest.TestCase):
+    def test_pai_e_mae_juntos_e_diz_o_que_fazer(self):
+        pessoas = [{"id": "f", "nome": "Filho", "pai": "p", "mae": "m",
+                    "certeza_pai": "prob", "certeza_mae": "prob"},
+                   {"id": "p", "nome": "Pai"}, {"id": "m", "nome": "Mae"}]
+        with tempfile.TemporaryDirectory() as d:
+            j = os.path.join(d, "a.json")
+            with open(j, "w", encoding="utf-8") as fh:
+                json.dump(pessoas, fh)
+            r = correr(os.path.join(S, "auditoria_arvore.py"), j)
+        self.assertIn("2x  certeza do pai ou da mãe", r.stdout)
+
+    def test_mesmo_ano_e_quase_certo_duplicado(self):
+        irmao = {"nome": "Ana", "pai": "p", "nascimento": {"data": "1800"}}
+        pessoas = [dict(irmao, id="a"), dict(irmao, id="b"), {"id": "p", "nome": "Pai"}]
+        with tempfile.TemporaryDirectory() as d:
+            j = os.path.join(d, "a.json")
+            with open(j, "w", encoding="utf-8") as fh:
+                json.dump(pessoas, fh)
+            r = correr(os.path.join(S, "auditoria_arvore.py"), j)
+        self.assertIn("quase certo a mesma pessoa", r.stdout)
+        self.assertIn("O que fazer:", r.stdout)
+
+
 class TestFamiliaInventada(unittest.TestCase):
     def test_exemplo_publico_gera_e_audita_sem_avisos(self):
         ger = os.path.join(AQUI, "..", "..", "exemplo", "gerar_familia_inventada.py")

@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.3.24 — dezembro de 2026
+- A auditoria junta os avisos do pai e da mãe, diz o que fazer com cada tipo e explica que o mesmo antepassado entrar duas vezes não é erro.
+- A auditoria distingue o duplicado quase certo (mesmo nome, pais e ano) e a skill diz como juntar listas sem repetir pessoas.
+- A história da família não cresce com secções por sessão nem leva notas de trabalho.
+
 ## 0.3.23 — dezembro de 2026
 - `remover_verso.py` ganha um modo forte para quando a tinta do verso tapa a da frente, para ver ao lado do original.
 - Guia de letra antiga: em folhas reais, o leitor automático leu pior a página limpa do que o original. A limpeza passa a ser apoio à vista.

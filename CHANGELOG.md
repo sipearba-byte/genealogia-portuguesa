@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.21 — dezembro de 2026
+- A árvore e o GEDCOM deixam de esconder antepassados antigos sem data de nascimento: um casamento com 90 anos ou mais, ou um pai nascido há 170 anos ou mais, mostram que já não estão vivos.
+- O GEDCOM guarda o lugar das pessoas vivas como «Pessoa viva», sem dados, para os dois lados da família não ficarem desligados.
+
 ## 0.3.20 — dezembro de 2026
 - Lições de um teste num caso real: o resumo do catálogo não é prova, achar irmãos e inventários pelo catálogo, pesar os elos fracos cedo, evitar homónimos nos irmãos e cuidados a ler o livro.
 

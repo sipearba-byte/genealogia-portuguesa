@@ -41,6 +41,37 @@ class TestVivos(unittest.TestCase):
 
 
 class TestScripts(unittest.TestCase):
+    def test_casamento_antigo_prova_que_ja_nao_e_vivo(self):
+        p = {"id": "x", "nome": "X", "casamento": [{"data": "1925-10-29"}]}
+        for m in (H, G):
+            self.assertFalse(m.possivelmente_vivo(p, {"x": p}))
+
+    def test_casamento_recente_continua_vivo(self):
+        p = {"id": "x", "nome": "X", "casamento": [{"data": "1960"}]}
+        for m in (H, G):
+            self.assertTrue(m.possivelmente_vivo(p, {"x": p}))
+
+    def test_pai_muito_antigo_prova_que_o_filho_ja_nao_e_vivo(self):
+        pai = {"id": "y", "nome": "Y", "nascimento": {"data": "1830"}}
+        p = {"id": "x", "nome": "X", "pai": "y"}
+        for m in (H, G):
+            self.assertFalse(m.possivelmente_vivo(p, {"x": p, "y": pai}))
+
+    def test_gedcom_mantem_o_lugar_dos_vivos_sem_dados(self):
+        dados = [{"id": "eu", "nome": "Nome Secreto", "sexo": "F", "pai": "p",
+                  "nascimento": {"data": "1999", "local": "Lugar Secreto"}},
+                 {"id": "p", "nome": "Pai Antigo", "sexo": "M", "obito": {"data": "1900"}}]
+        with tempfile.TemporaryDirectory() as d:
+            j, g = os.path.join(d, "a.json"), os.path.join(d, "a.ged")
+            with open(j, "w", encoding="utf-8") as f:
+                json.dump({"pessoas": dados}, f)
+            correr(os.path.join(S, "json_para_gedcom.py"), j, g)
+            with open(g, encoding="utf-8") as f:
+                t = f.read()
+        self.assertNotIn("Secreto", t)
+        self.assertIn("1 NAME Pessoa /viva/", t)
+        self.assertIn("1 CHIL @I1@", t)
+
     def test_html_nao_mostra_vivos_nem_ids(self):
         with tempfile.TemporaryDirectory() as d:
             out = os.path.join(d, "a.html")

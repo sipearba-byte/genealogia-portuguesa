@@ -78,7 +78,7 @@ Como subir de geração em geração, passar achados para o ficheiro e arrumar c
 Uma fonte de dados (JSON) e notas por sessão: references/provas-e-organizacao.md. Scripts:
 - A ferramenta de auditoria da árvore — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
 - A ferramenta de amostra cega — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
-- A ferramenta de exportação GEDCOM (por defeito omite pessoas possivelmente vivas) — GEDCOM para MyHeritage, FamilySearch, Ancestry.
+- A ferramenta de exportação GEDCOM (por defeito, quem pode estar vivo fica sem nome nem dados) — GEDCOM para MyHeritage, FamilySearch, Ancestry.
 
 ### 7. Quando o online acaba
 references/quando-o-online-acaba.md (sala de leitura, dispensas, testamentos, inventários, róis, fontes fiscais, habilitações, memória oral). Para a Madeira antes de 1700: references/madeira-1500-1700.md. ADN: references/adn-e-endogamia.md.

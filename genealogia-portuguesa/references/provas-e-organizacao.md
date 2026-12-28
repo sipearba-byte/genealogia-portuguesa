@@ -118,7 +118,7 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 
 - `python scripts/auditoria_arvore.py arvore.json` — verifica referências partidas; cronologia impossível; idades implausíveis; gerações em falta; possíveis duplicados (incluindo o irmão que morreu em criança); ligações `orig` sem nenhum facto com `nivel: imagem`; ligações `prob` com um só grupo de independência; códigos antigos (`prov`); e mostra o colapso de árvore.
 - `python scripts/elos_fracos.py arvore.json --raiz ID [--max N] [--incluir-sem-grau]` — para cada ligação `indice`, `hip` ou `duv` acima da raiz, quantos antepassados dependem dela (contando o colapso de árvore: quem continua ligado por outro caminho não conta); ordena do mais pesado para o mais leve. Serve para escolher o que provar primeiro.
-- `python scripts/json_para_gedcom.py arvore.json arvore.ged [--incluir-vivos]` — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito omite quem pode estar vivo (na dúvida, trata como vivo).
+- `python scripts/json_para_gedcom.py arvore.json arvore.ged [--incluir-vivos]` — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito, quem pode estar vivo fica como «Pessoa viva», sem dados, para os ramos não se desligarem (na dúvida, trata como vivo).
 - `python scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> [--incluir-vivos]` — gera a árvore interativa (ver secção 9).
 
 - `python scripts/amostra_cega.py arvore.json [--n 10] [--saida pasta]` — sorteia ligações firmes para reler às cegas: `pedido.json` vai para o leitor (sem os pais esperados), `chave.json` fica contigo. Lista também as ligações firmes sem nenhum assento visto.

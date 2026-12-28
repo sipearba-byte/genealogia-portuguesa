@@ -36,15 +36,36 @@ def _ano(p):
     return int(m.group(1)) if m else None
 
 
+def _anos_de(v):
+    m = re.search(r"(\d{4})", str((v or {}).get("data", "") if isinstance(v, dict) else v or ""))
+    return int(m.group(1)) if m else None
+
+
+def _prova_de_morte_pela_idade(p, pessoas, hoje):
+    """Datas à volta que só deixam uma leitura: a pessoa teria hoje mais de 100 anos."""
+    for c in p.get("casamento") or []:  # casou há 90 anos ou mais
+        a = _anos_de(c)
+        if a is not None and hoje - a >= 90:
+            return True
+    for ref in (p.get("pai"), p.get("mae")):  # um dos pais nasceu há 170 anos ou mais
+        a = _ano((pessoas or {}).get(ref) or {})
+        if a is not None and hoje - a >= 170:
+            return True
+    return False
+
+
 def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
-    nascimento, só é dado como falecido se tiver um descendente nascido há mais de 100 anos."""
+    nascimento, só é dado como falecido se casou há 90 anos ou mais, se um dos pais nasceu há 170
+    anos ou mais, ou se tem um descendente nascido há mais de 100 anos."""
     if p.get("obito"):
         return False
     hoje = datetime.date.today().year
     a = _ano(p)
     if a is not None:
         return hoje - a < 100
+    if _prova_de_morte_pela_idade(p, pessoas, hoje):
+        return False
     if pessoas:
         fila, vistos = [p.get("id")], set()
         while fila:  # filhos, netos, ...

@@ -1,7 +1,10 @@
 # Alterações
 
-## 0.3.28 — dezembro de 2026
+## 0.3.30 — dezembro de 2026
 - Guia de letra antiga: como separar abreviaturas e nomes parecidos que mudam uma pessoa.
+
+## 0.3.29 — dezembro de 2026
+- A árvore interativa e a auditoria mostram quantos antepassados são firmes, só em índice, em dúvida e hipóteses, contando cada um pelo elo mais fraco do caminho.
 
 ## 0.3.27 — dezembro de 2026
 - Quando um assento não se lê à primeira numa pesquisa normal, a skill passa a abrir sozinha o guia de letra antiga (imagem inteira, página de trás, recorte ampliado) antes de o dar como não lido.

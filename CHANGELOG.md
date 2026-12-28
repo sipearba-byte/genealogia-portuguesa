@@ -4,6 +4,7 @@
 - A árvore e o GEDCOM deixam de esconder antepassados antigos sem data de nascimento: um casamento com 90 anos ou mais, ou um pai nascido há 170 anos ou mais, mostram que já não estão vivos.
 - O GEDCOM guarda o lugar das pessoas vivas como «Pessoa viva», sem dados, para os dois lados da família não ficarem desligados.
 - No telemóvel, a árvore abre centrada na primeira pessoa com nome, em vez de mostrar faixas vazias.
+- A amostra cega mostra só as primeiras dez ligações sem imagem e guarda a lista toda num ficheiro.
 - Respostas para quem começa só com o nome dos pais vivos, para quem pesquisa a família de um amigo e para o passo depois do casamento dos avós.
 
 ## 0.3.20 — dezembro de 2026

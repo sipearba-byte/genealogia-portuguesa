@@ -243,8 +243,9 @@ const CERT = __CERTEZA__;
 const hist = [];
 let atual = RAIZ;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dia = d => String(d ?? "").replace(/^(\d{4})-(\d\d)(?:-(\d\d))?$/, (_, a, m, d) => d ? `${+d}-${+m}-${a}` : `${+m}-${a}`);  // 1960-01-13 → 13-1-1960
 const ano = e => { if(!e) return ""; const m = String(e.data||e).match(/\d{4}/); return m ? m[0] : ""; };
-const datas = p => { const n = ano(p.nascimento), o = ano(p.obito); return (n||o) ? `${n||"?"} – ${o||""}` : ""; };
+const datas = p => { const n = ano(p.nascimento), o = ano(p.obito); return o ? `${n||"?"} – ${o}` : n ? `${(p.nascimento||{}).tipo === "batismo" ? "bat." : "n."} ${n}` : ""; };  // sem óbito não se deixa «1874 –», que parece vivo
 const GM = ["","pai","avô","bisavô","trisavô","tetravô","pentavô","hexavô","heptavô","octavô"];
 const GF = ["","mãe","avó","bisavó","trisavó","tetravó","pentavó","hexavó","heptavó","octavó"];
 const nomeGer = (g, s) => (s === "F" ? GF : s === "M" ? GM : GM.map((m, i) => i ? m + "/" + GF[i] : ""))[g] || `antepassado da ${g}.ª geração`;
@@ -267,7 +268,7 @@ function mini(id, papel, cert){
 }
 function evento(rot, e){
   if(!e) return "";
-  const partes = [e.data, e.local].filter(Boolean).map(esc).join(", ");
+  const partes = [dia(e.data), e.local].filter(Boolean).map(esc).join(", ");
   const tipo = e.tipo === "batismo" ? "Batismo" : rot;
   return `<div class="linha"><span class="rot">${tipo}:</span> ${partes}</div>`;
 }
@@ -276,7 +277,7 @@ function fichaCorpo(p){
   if(p.privado) return `<div class="linha">Dados privados (pessoa possivelmente viva).</div>`;
   let h = evento("Nascimento", p.nascimento);
   (p.casamento||[]).forEach(c => { const cj = c.conjuge && P[c.conjuge] ? ` com ${esc(P[c.conjuge].nome)}` : "";
-    h += `<div class="linha"><span class="rot">Casamento:</span> ${esc([c.data,c.local].filter(Boolean).join(", "))}${cj}</div>`; });
+    h += `<div class="linha"><span class="rot">Casamento:</span> ${esc([dia(c.data),c.local].filter(Boolean).join(", "))}${cj}</div>`; });
   h += evento("Óbito", p.obito);
   if(p.oficio) h += `<div class="linha"><span class="rot">Ofício:</span> ${esc(p.oficio)}</div>`;
   if(p.sitio) h += `<div class="linha"><span class="rot">Onde vivia:</span> ${esc(p.sitio)}</div>`;
@@ -286,7 +287,7 @@ function fichaCorpo(p){
   if(p.notas) h += `<div class="linha"><span class="rot">Notas:</span> ${esc(p.notas)}</div>`;
   if(p.factos && p.factos.length){
     h += `<details><summary>Fontes (${p.factos.length})</summary>` + p.factos.map(f =>
-      `<div class="fonte"><b>${esc(f.tipo||"")}</b> ${esc(f.data||"")} — ${esc(f.fonte||"")}${f.nivel ? ` <i>(${esc(f.nivel)})</i>` : ""}${f.texto ? `<br><i>«${esc(f.texto)}»</i>` : ""}${f.imagem ? `<br><a href="${esc(f.imagem)}" target="_blank" rel="noopener">Ver a imagem do assento</a>` : ""}</div>`).join("") + `</details>`;
+      `<div class="fonte"><b>${esc(f.tipo||"")}</b> ${esc(dia(f.data||""))} — ${esc(f.fonte||"")}${f.nivel ? ` <i>(${esc(f.nivel)})</i>` : ""}${f.texto ? `<br><i>«${esc(f.texto)}»</i>` : ""}${f.imagem ? `<br><a href="${esc(f.imagem)}" target="_blank" rel="noopener">Ver a imagem do assento</a>` : ""}</div>`).join("") + `</details>`;
   }
   return h;
 }
@@ -313,7 +314,7 @@ document.getElementById("procura").oninput = e => {
   const q = sem(e.target.value.trim()); const r = document.getElementById("resultados");
   if(q.length < 2){ r.innerHTML = ""; return; }
   const ach = Object.values(P).filter(p => !p.privado && sem(p.nome||"").includes(q)).slice(0, 12);
-  r.innerHTML = ach.map(p => `<div onclick="buscar('${p.id}')">${esc(p.nome)} <span style="color:var(--suave)">${esc(datas(p))}</span></div>`).join("") || "<div>Sem resultados</div>";
+  r.innerHTML = ach.map(p => `<div onclick="buscar('${p.id}')">${esc(p.nome)} <span style="color:var(--suave)">${esc(datas(p) || ((p.casamento||[]).map(ano).find(Boolean) ? "casou " + (p.casamento||[]).map(ano).find(Boolean) : ""))}</span></div>`).join("") || "<div>Sem resultados</div>";
 };
 
 /* ===== Árvore de cima para baixo: tu no topo, os pais por baixo, depois os avós, e assim até ao fim ===== */

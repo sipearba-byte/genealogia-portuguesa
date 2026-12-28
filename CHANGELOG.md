@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.32 — dezembro de 2026
+- Destaques: a data mais antiga da árvore conta também casamentos e óbitos, não só nascimentos.
+
 ## 0.3.31 — dezembro de 2026
 - Ferramenta nova de destaques da família (progresso por geração, filhos, idade ao casar, longevidade, bens, ofícios) e orientação sobre o que faz as pessoas continuar.
 

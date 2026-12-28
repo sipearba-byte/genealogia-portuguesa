@@ -199,6 +199,15 @@ class Destaques(unittest.TestCase):
         self.assertIn("testamento", saida)
         self.assertNotIn("Pai Vivo", saida)
 
+    def test_data_mais_antiga_pode_ser_um_casamento(self):
+        pessoas = {
+            "eu": {"id": "eu", "pai": "a"},
+            "a": {"id": "a", "nome": "Nascido", "nascimento": {"data": "1754"}, "pai": "b"},
+            "b": {"id": "b", "nome": "Casado", "casamento": [{"data": "1702-05-01"}]},
+        }
+        saida = correr(os.path.join(S, "destaques_familia.py"), _json(pessoas), "--raiz", "eu").stdout
+        self.assertIn("casamento de Casado [sem grau], em 1702", saida)
+
 
 def _json(pessoas):
     f = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")

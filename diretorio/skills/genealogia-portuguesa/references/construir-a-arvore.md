@@ -124,3 +124,14 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Ramos em espera** (uma árvore de terceiros que talvez seja verdadeira, uma pista forte sem assento) ficam num ficheiro e numa nota, **nunca como pessoas ligadas** e fora da contagem.
 - **Vários leitores ao mesmo tempo:** cada um com um livro, no máximo dois no arquivo e três no FamilySearch. Pede-lhes que confirmem que o zoom devolve imagem (armadilha 51), que anotem só o lido e que deixem o número da imagem e da descrição. Quem coordena confirma antes de mexer na árvore.
 
+
+## O catálogo como atalho (e o que ele não prova)
+
+Lições de um teste num caso real, feito de raiz a partir de dois nomes.
+
+- **Casamentos primeiro.** Os casamentos achados pelo título no catálogo subiram duas gerações de cada vez.
+- **Um título ou resumo do catálogo é índice, não é prova.** No teste, um resumo deu a mãe errada. Até leres a imagem, a ligação fica em indice, ou em hip se assenta só nos nomes.
+- **Pai que casou duas vezes:** um assento tardio pode pôr a segunda mulher no lugar da mãe. Antes de escolher, procura o segundo casamento do pai e o batismo do filho.
+- **Irmãos pelo catálogo:** pesquisa nos títulos os nomes do pai e da mãe juntos, em casamentos, óbitos, passaportes e processos. São pistas: confirma que não são homónimos, nem o próprio antepassado registado com outro nome. O batismo de um irmão que nomeie os avós pode provar uma geração inteira.
+- **Inventários, órfãos e capelas:** procura pelo nome de cada membro do casal. Os resumos podem dar datas aproximadas de morte, irmãos que faltavam e uma ligação entre gerações. Para provar, lê ou pede o processo.
+- **Elos fracos cedo:** corre a procura de elos fracos (a ferramenta de elos fracos) logo que a árvore tenha umas gerações, e de novo sempre que cresça muito. No teste, mais de cem antepassados dependiam de um só resumo do catálogo, e duas imagens resolveram.

@@ -147,3 +147,9 @@ Um assento antigo pode dizer «freguesia de Nossa Senhora de …» em vez do nom
 
 ## Averbamentos do registo civil
 Os averbamentos à margem de um casamento civil costumam remeter para os assentos de nascimento dos noivos, com número e ano («aos assentos de nascimento n.º …»). Anota-os: levam direito ao registo de nascimento, que dá pais e avós. O mesmo averbamento pode registar a mudança de nome da mulher.
+
+## Frades, coutos e mosteiros
+
+- «Padre frei … monge de São Bernardo» é um frade cisterciense. Pode aparecer num batismo como avô do batizado (pai da mãe solteira ou do pai), por isso lê quem é pai de quem antes de o descartar como o padre que batizou.
+- «Couto de …» é a terra que pertencia à jurisdição de um mosteiro ou de um senhor (por exemplo, o Couto de Fiães, em Melgaço). Procura o lugar nas freguesias à volta do mosteiro.
+

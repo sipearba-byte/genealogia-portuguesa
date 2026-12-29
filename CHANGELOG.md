@@ -1,6 +1,5 @@
 # Alterações
 
-## 0.3.34 — dezembro de 2026
 ## 0.3.35 — dezembro de 2026
 - Edição do diretório: o LEIA-ME e o manifesto deixam de ter moradas web, fora os campos da ficha.
 

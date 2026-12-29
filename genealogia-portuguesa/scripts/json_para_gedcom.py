@@ -123,7 +123,9 @@ def main():
     with open(args[0], encoding="utf-8") as f:
         dados = json.load(f)
     if isinstance(dados, dict):
-        dados = dados.get("pessoas", [])
+        if "pessoas" not in dados:
+            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
+        dados = dados["pessoas"]
     pessoas = {p["id"]: p for p in dados}
     omitidos = {pid for pid, p in pessoas.items() if so_falecidos and possivelmente_vivo(p, pessoas)}
 

@@ -46,9 +46,15 @@ def destaques(pessoas, raiz):
 
     saida = []
     datados = [i for i in mortos if ano_de(i, "nascimento")]
-    if datados:
-        i = min(datados, key=lambda x: ano_de(x, "nascimento"))
-        saida.append(f"O antepassado mais antigo com data: {nome(i)}, por volta de {ano_de(i, 'nascimento')}.")
+    registos = []  # o registo mais antigo pode ser um casamento ou um óbito, sem data de nascimento
+    for i in mortos:
+        for tipo, a in ([("nascimento", ano_de(i, "nascimento")), ("óbito", ano_de(i, "obito"))] +
+                        [("casamento", ano(c)[0]) for c in pessoas[i].get("casamento") or []]):
+            if a:
+                registos.append((a, tipo, i))
+    if registos:
+        a, tipo, i = min(registos, key=lambda r: r[0])
+        saida.append(f"A data mais antiga da árvore: {tipo} de {nome(i)}, em {a}.")
 
     filhos = Counter()
     for q in pessoas.values():
@@ -100,8 +106,8 @@ def destaques(pessoas, raiz):
                 if isinstance(pessoas[i].get("nascimento"), dict) else None
             if v:
                 contagem[v] += 1
-        if contagem:
-            saida.append(f"{rotulo} mais frequentes: " + ", ".join(f"{k} ({n})" for k, n in contagem.most_common(5)) + ".")
+        if contagem and contagem.most_common(1)[0][1] > 1:
+            saida.append(f"{rotulo} mais frequentes: " + ", ".join(f"{k} ({n})" for k, n in contagem.most_common(5) if n > 1) + ".")
 
     com_historia = sum(1 for i in mortos if pessoas[i].get("curiosidades"))
     return saida, com_historia, len(mortos)

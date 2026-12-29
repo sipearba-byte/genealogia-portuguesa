@@ -38,7 +38,7 @@ Cada ramo de hipóteses costuma pender de **uma só ligação** (o ponto fraco):
 
 - **Tinta que vaza do verso**: a escrita da página de trás aparece espelhada e mistura-se com a da frente. Ampliação (tamanho original) e a leitura da página seguinte ajudam; se ainda não se lê, o assento fica «não lido».
 - **Imagem partida entre páginas ou colunas**: um assento pode estar na metade esquerda de uma imagem de duas páginas (caso real: o casamento procurado estava na metade esquerda de uma única imagem do FamilySearch e tinha sido dado como inexistente). Antes de dizer «não está», lê as duas metades e a imagem seguinte; um assento começa por vezes no fundo de uma página e acaba no topo da outra.
-- **Segunda leitura cega independente antes de Provado**: outra ferramenta ou outro modelo, sem ver a primeira leitura nem os nomes esperados, e depois comparação palavra a palavra (a ferramenta de comparação de leituras). Nos casos difíceis (tinta vazada, letra apertada, margens) um modelo maior leu muito melhor do que um mais pequeno: usa-o só nesses casos, para poupar.
+- **Segunda leitura cega independente antes de Provado**: outra ferramenta ou outro modelo, sem ver a primeira leitura nem os nomes esperados (dá às imagens nomes neutros, sem apelidos), e depois comparação palavra a palavra (a ferramenta de comparação de leituras). Nos casos difíceis (tinta vazada, letra apertada, margens) um modelo maior leu muito melhor do que um mais pequeno: usa-o só nesses casos, para poupar.
 - **Reconfirma sempre as leituras que decidem uma identidade**: Barbora ou Barbosa, José ou João, Paio ou Pico (de um topónimo), Ferreira ou Pereira, Martins ou Martinho, Canha ou Cunha. Uma troca destas muda a pessoa. Aceita grafias próximas **na pesquisa**, mas na ligação exige o assento.
 
 ## 5. Duplicados e gerações trocadas
@@ -102,7 +102,7 @@ Numa árvore grande, parte do ganho não pede leituras novas. Por esta ordem, nu
 4. **Lê os assentos que nomeiam os quatro avós.** Casamentos de irmãos ou netos e batismos da janela em que o livro escreve os avós (secção 3): um só assento serve várias gerações. Testa primeiro três; se o livro não escreve os avós, muda de via.
 5. **Segunda leitura cega** aos achados com uma só leitura, antes de mexer na árvore.
 
-Depois de uma ronda grande, sorteia ligações firmes e relê-as às cegas (a ferramenta de amostra cega): mede quantas estavam erradas em vez de o supor.
+Depois de uma ronda grande, sorteia ligações firmes e relê-as às cegas (a ferramenta de amostra cega): mede quantas estavam erradas em vez de o supor. Quem relê não pode ter visto a árvore nem a chave, nem sequer noutra tarefa; se viu, regista que a releitura não foi cega.
 
 ## 14. Muitas pessoas primeiro, provas depois
 

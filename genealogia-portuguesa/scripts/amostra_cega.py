@@ -58,13 +58,16 @@ def main():
     with open(a.json, encoding="utf-8") as fh:
         dados = json.load(fh)
     if isinstance(dados, dict):
-        dados = dados.get("pessoas", [])
+        if "pessoas" not in dados:
+            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
+        dados = dados["pessoas"]
     pedido, chave, sem = amostrar({p["id"]: p for p in dados}, a.n, a.semente)
     os.makedirs(a.saida, exist_ok=True)
     for nome, conteudo in (("pedido.json", pedido), ("chave.json", chave)):
         with open(os.path.join(a.saida, nome), "w", encoding="utf-8") as fh:
             json.dump(conteudo, fh, ensure_ascii=False, indent=2)
     print(f"{len(pedido)} ligações sorteadas em {a.saida}/. Entrega só o pedido.json a quem vai reler.")
+    print("Quem relê não pode ter visto a árvore nem a chave: usa um leitor que não tenha trabalhado nela.")
     if sem:
         print(f"Atenção: {len(sem)} ligações firmes sem nenhum assento visto em imagem:")
         for pid, campo in sem[:10]:

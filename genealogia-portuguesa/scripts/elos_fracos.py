@@ -22,7 +22,9 @@ def carregar(caminho):
     with open(caminho, encoding="utf-8") as f:
         dados = json.load(f)
     if isinstance(dados, dict):
-        dados = dados.get("pessoas", [])
+        if "pessoas" not in dados:
+            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
+        dados = dados["pessoas"]
     return {p["id"]: p for p in dados}
 
 

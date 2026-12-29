@@ -47,17 +47,17 @@ Esta edição é só texto: não corre programas e não tem servidores. Não pub
 
 Quando pedes uma pesquisa, o Claude pode escrever nomes, datas e lugares nestes serviços, cada um com a sua política de privacidade. When you ask for a search, Claude may type names, dates and places into:
 
-- FamilySearch (familysearch.org)
-- DigitArq e arquivos distritais (digitarq.arquivos.pt), Torre do Tombo, tombo.pt
-- Arquivo Regional da Madeira (ABM) e Cultura Açores (culturacores.azores.gov.pt)
+- FamilySearch
+- DigitArq e arquivos distritais, Torre do Tombo, site Tombo
+- Arquivo Regional da Madeira (ABM) e Cultura Açores
 - Outros arquivos, bibliotecas e sites de genealogia referidos nas skills, em Portugal e nos países de emigração / other archives and genealogy sites named in the skill
 - O motor de pesquisa do teu agente / your agent's web search
 
 Sites que proíbem agentes de IA, como o MyHeritage e o Geni, ficam para pesquisares tu. Sites that forbid AI agents, such as MyHeritage and Geni, are left for you to search yourself.
 
-Mais / More: https://github.com/sipearba-byte/genealogia-portuguesa/blob/main/PRIVACY.md
+A política de privacidade completa está na ficha do plugin. The full privacy policy is linked from the plugin listing.
 
-Edição com ferramentas e exemplo: https://github.com/sipearba-byte/genealogia-portuguesa
+A edição com ferramentas e exemplo está no GitHub, no repositório genealogia-portuguesa.
 
 Licença MIT.
 """
@@ -213,6 +213,9 @@ def gerar(destino):
             alvo.write_text(texto, encoding="utf-8")
     manifesto = json.loads((RAIZ / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
     manifesto["skills"] = "./skills/"
+    # só ficam as moradas que são campos da ficha do diretório
+    manifesto.pop("repository", None)
+    manifesto.pop("homepage", None)
     (destino / ".claude-plugin").mkdir(parents=True, exist_ok=True)
     (destino / ".claude-plugin/plugin.json").write_text(
         json.dumps(manifesto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

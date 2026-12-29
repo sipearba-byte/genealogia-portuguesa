@@ -39,6 +39,9 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 - Uma assinatura de pároco confirma-se comparando com outras assinaturas dele no mesmo livro, não por um recorte.
 - Números: 1/7 · 5/9 · 3/5. Confirma por extenso e pelos assentos vizinhos.
 - Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
+- Lê até ao fim do assento, **depois das assinaturas**: uma emenda ou um acrescento aí pode dar o nome dos avós ou corrigir os pais escritos no corpo.
+- Há escrivães que ligam o «ei» de modo que parece «u» (solteira, Copeira): confirma noutra palavra conhecida da mesma mão antes de fixar um apelido.
+- Vas.los e Vas.cos, com as últimas letras sobrescritas, são «Vasconcelos».
 
 ## Método: o alfabeto deste pároco
 

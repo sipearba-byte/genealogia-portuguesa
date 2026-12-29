@@ -206,3 +206,4 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - Antes de insistir num assento manchado, confirma no índice do livro (às vezes datilografado, no início) que o casal está mesmo nessa folha.
 - **Nomes de lugar com inicial ambígua** (P ou L, por exemplo): decide pela lista de lugares da freguesia, não pelo desenho da letra.
 - **Nota posterior à margem:** lê-a sempre, mesmo apagada. Pode corrigir o nome escrito no próprio assento (por exemplo, quem conheceu a noiva diz que se chamava de outra forma).
+- **Transcrições e traduções publicadas também erram**, sobretudo em datas por extenso («sincoenta e hum» é 51, não 61). Confirma sempre os números no original.

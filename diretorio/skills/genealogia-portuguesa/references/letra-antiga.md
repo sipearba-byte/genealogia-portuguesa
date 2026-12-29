@@ -196,3 +196,4 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - Um nome pode vir partido entre o fim de uma linha e o início da seguinte, sem hífen (J numa, eronimo na outra): junta as pontas antes de dizer que o nome falta.
 - Quando uma palavra no lugar de um nome não dá nada, testa nomes raros da época (Jordão, Lançarote, Braz, Brites) antes de dizer «ilegível»; o J maiúsculo passa facilmente por H.
 - «Em o mesmo dia (atrás)» remete para a data do assento anterior, que pode estar na página anterior: vai lá ver. Não leias «mesmo» como um número.
+- Antes de insistir num assento manchado, confirma no índice do livro (às vezes datilografado, no início) que o casal está mesmo nessa folha.

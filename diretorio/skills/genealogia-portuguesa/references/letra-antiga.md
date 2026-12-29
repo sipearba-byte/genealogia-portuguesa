@@ -218,4 +218,5 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 ## Traços que passam de uma linha para outra
 
 - Nas margens apertadas, a haste ou a cauda de uma letra da linha vizinha cola-se à palavra que se quer ler (o «f» de «faleceu» pode fazer «onze» parecer «dez»). Antes de decidir um número por extenso, segue cada traço comprido até à letra a que pertence e compara o número de letras com «dez», «onze» e «doze».
+- Um sublinhado posto num nome (por quem consultou o livro ou pelo próprio escrivão) pode cair por cima da linha seguinte e parecer um sinal de abreviatura. Se o traço começa e acaba com as palavras da linha de cima, é dela.
 

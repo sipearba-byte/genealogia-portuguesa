@@ -158,3 +158,7 @@ Os averbamentos à margem de um casamento civil costumam remeter para os assento
 - Um assento «de pais ocultos» ou «incógnitos» pode ter a mãe escrita à margem e, depois dos padrinhos, uma frase como «declaro que foi enjeitado na freguesia …» (também «engeitado»). Essa frase muda onde procurar: o livro e os registos de expostos da outra freguesia.
 - «Esta criança é filha de …» concorda com «criança», por isso aparece no feminino mesmo quando o batizado é rapaz. O sexo lê-se no corpo do assento e no nome.
 
+## Quatro avós num casamento: corta a frase nos «e materno»
+
+- A ordem habitual é «neto paterno de A e de sua mulher B, e materno de C e de sua mulher D», primeiro o noivo, depois «com» e a noiva. Os apelidos dos pais passam facilmente para o par errado numa leitura corrida: copia cada par à parte, entre «paterno»/«materno» e o nome seguinte, e não completes um apelido pelo que os pais usam.
+

@@ -109,6 +109,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Um assento cortado entre duas imagens** perde nomes (sobretudo o da mãe): lê o fim de uma e o início da seguinte.
 - **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Guarda também a imagem das costas da folha e tenta a limpeza do verso (`letra-antiga.md`). Se continuar a não se ler, marca a leitura como duvidosa e deixa o assento para a sala de leitura.
 - **Os óbitos do séc. XVIII** dão estado civil, sepultura e, por vezes, o testamento resumido (hábito, missas, acompanhantes, herdeiros, testamenteiro); os do XIX dão idade, cônjuge, pais e naturalidade dos pais. As missas «pelos pais, sogros, maridos» revelam parentescos e casamentos anteriores.
+- **Registo de «bens d'alma» de um ausente**: a data é a dos sufrágios que a família mandou fazer, não a da morte. Fórmulas como «se fizeram os bens d'alma de F., ausente, de quem não havia novas há mais de N anos» dizem só que partiu há muito (conta N para trás como estimativa) e podem nomear os pais, o lugar e o irmão que mandou fazer os ofícios. Nunca a ponhas como data de óbito.
 - **Os batismos de 1860–1910** (Madeira) nomeiam os quatro avós, com notas na margem de casamento e óbito; ler o batismo de um irmão sobe uma geração.
 
 ## Antes de dizer «ilegível»

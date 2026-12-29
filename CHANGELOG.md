@@ -1,6 +1,7 @@
 # Alterações
 
 ## Por publicar (o número sai na fusão)
+- Ler assentos: o registo de «bens d'alma» de um ausente não dá a data da morte.
 - Ler assentos: a afinidade também vem de relações fora do casamento («cópula ilícita»); como ler a dispensa sem concluir paternidade.
 - Guia de letra antiga: como separar abreviaturas e nomes parecidos que mudam uma pessoa.
 - Guia de letra antiga: «que Deus tem», apelidos abreviados, notas à margem e imagens «melhoradas» por IA.

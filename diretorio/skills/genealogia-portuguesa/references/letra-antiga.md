@@ -207,3 +207,4 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - **Nomes de lugar com inicial ambígua** (P ou L, por exemplo): decide pela lista de lugares da freguesia, não pelo desenho da letra.
 - **Nota posterior à margem:** lê-a sempre, mesmo apagada. Pode corrigir o nome escrito no próprio assento (por exemplo, quem conheceu a noiva diz que se chamava de outra forma).
 - **Transcrições e traduções publicadas também erram**, sobretudo em datas por extenso («sincoenta e hum» é 51, não 61). Confirma sempre os números no original.
+- **Naturalidade escrita longe da terra** (assentos do Brasil ou de outro bispado): o nome pode vir de ouvido, com troca de B e V ou letras trocadas de sítio. Compara com a lista de freguesias do bispado ou concelho que o assento nomeia e, se a palavra não bater certo, fica como hipótese.

@@ -67,6 +67,7 @@ def main():
         with open(os.path.join(a.saida, nome), "w", encoding="utf-8") as fh:
             json.dump(conteudo, fh, ensure_ascii=False, indent=2)
     print(f"{len(pedido)} ligações sorteadas em {a.saida}/. Entrega só o pedido.json a quem vai reler.")
+    print("Quem relê não pode ter visto a árvore nem a chave: usa um leitor que não tenha trabalhado nela.")
     if sem:
         print(f"Atenção: {len(sem)} ligações firmes sem nenhum assento visto em imagem:")
         for pid, campo in sem[:10]:

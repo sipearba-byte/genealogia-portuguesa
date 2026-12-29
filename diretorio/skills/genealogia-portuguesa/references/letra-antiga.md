@@ -194,6 +194,9 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - J. Marques, «Práticas paleográficas em Portugal no século XV»
 - Nos livros mais antigos pode haver, ao fundo ou à margem, um resumo do assento feito mais tarde noutra mão, em letra mais clara: lê-o primeiro, mas é um derivado e não substitui o assento.
 - Um nome pode vir partido entre o fim de uma linha e o início da seguinte, sem hífen (J numa, eronimo na outra): junta as pontas antes de dizer que o nome falta.
+- «Filha legítima e segunda do nome»: houve antes um irmão com o mesmo nome. Procura o batismo e o óbito dele antes de atribuir datas.
+- Repara em quem escreve e assina o assento: o cura pode ser o pai (filho natural reconhecido) ou parente de um dos noivos.
+- Lugar ilegível: compara com os lugares conhecidos da freguesia que o assento nomeia.
 - Quando uma palavra no lugar de um nome não dá nada, testa nomes raros da época (Jordão, Lançarote, Braz, Brites) antes de dizer «ilegível»; o J maiúsculo passa facilmente por H.
 - «Em o mesmo dia (atrás)» remete para a data do assento anterior, que pode estar na página anterior: vai lá ver. Não leias «mesmo» como um número.
 - Antes de insistir num assento manchado, confirma no índice do livro (às vezes datilografado, no início) que o casal está mesmo nessa folha.

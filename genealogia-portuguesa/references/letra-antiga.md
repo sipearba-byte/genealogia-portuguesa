@@ -29,6 +29,8 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 - Depois do nome do pai ou da mãe, «que Deus tem» (`q Ds tem`) quer dizer que já morreu: não o leias como apelido.
 - Um apelido abreviado com a letra final em cima (`Vr.a` = Vieira, `Frz` = Fernandes) passa facilmente por outro apelido curto (`Luís`): compara a letra subida com outras da mesma página.
 - Lê sempre a nota à margem: pode dizer que a pessoa era conhecida por outro nome e remeter para outro assento.
+- Nos séculos XVI e XVII, `Fr.co` (Francisco) e `G.lo` (Gonçalo) confundem-se: procura o traço do `r`. O patronímico `Enes` ou `Eanes` é comum e passa por `Gomes`.
+- «Mulher que foi de» quer dizer viúva: o assento pode não dizer os pais dela, procura o primeiro casamento.
 - «Filho póstumo» (também «pustumo» ou «posterno») quer dizer que o pai morreu antes de a criança nascer, não que é o mais novo.
 - Se a tinta do verso ou uma mancha tapa o corpo do assento, lê primeiro a margem: costuma estar em papel limpo e dizer o nome e os pais.
 - Não peças a uma ferramenta de imagem generativa para «melhorar» um assento: redesenha letras. Ajusta só brilho e contraste.

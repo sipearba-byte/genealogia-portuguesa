@@ -1,6 +1,10 @@
 # Alterações
 
 ## 0.3.34 — dezembro de 2026
+## 0.3.35 — dezembro de 2026
+- Edição do diretório: o LEIA-ME e o manifesto deixam de ter moradas web, fora os campos da ficha.
+
+## 0.3.34 — dezembro de 2026
 - Amostra cega: quem relê tem de ser alguém que não viu a árvore; o programa avisa.
 
 ## 0.3.33 — dezembro de 2026

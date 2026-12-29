@@ -141,3 +141,9 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 Há programas de terceiros que descarregam todas as imagens de um livro. Não confirmámos que os termos dos arquivos o permitam. O agente não os corre sem a autorização do arquivo; pede-a primeiro, ou lê as imagens uma a uma.
 - «Outro tal» a seguir a um nome: a pessoa chama-se como a anterior (por exemplo, o pai tem o mesmo nome do filho). Não é um apelido nem «outro».
 - Em depoimentos (habilitações, Inquisição, justificações), «do costume disse nada» quer dizer que a testemunha não tem parentesco nem interesse. Se disser mais do que «nada» (primo, cunhado, compadre), é prova de parentesco: procura sempre essa frase.
+
+## Freguesias chamadas pelo orago
+Um assento antigo pode dizer «freguesia de Nossa Senhora de …» em vez do nome da terra (na Madeira, Nossa Senhora da Luz é a Ponta do Sol e Nossa Senhora da Natividade é o Faial). Antes de concluir que a pessoa veio de fora, procura o orago das freguesias vizinhas e confirma-o numa fonte.
+
+## Averbamentos do registo civil
+Os averbamentos à margem de um casamento civil costumam remeter para os assentos de nascimento dos noivos, com número e ano («aos assentos de nascimento n.º …»). Anota-os: levam direito ao registo de nascimento, que dá pais e avós. O mesmo averbamento pode registar a mudança de nome da mulher.

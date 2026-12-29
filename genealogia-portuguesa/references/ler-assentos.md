@@ -162,3 +162,7 @@ Os averbamentos à margem de um casamento civil costumam remeter para os assento
 
 - A ordem habitual é «neto paterno de A e de sua mulher B, e materno de C e de sua mulher D», primeiro o noivo, depois «com» e a noiva. Os apelidos dos pais passam facilmente para o par errado numa leitura corrida: copia cada par à parte, entre «paterno»/«materno» e o nome seguinte, e não completes um apelido pelo que os pais usam.
 
+## Uma nota curta no lugar do casamento
+
+- Quando o livro tem só umas linhas como «… acham-se casados na Colegiada de … como me constou por um aviso do … Vigário», o casamento fez-se noutra igreja. A nota diz qual: procura o assento completo no livro dessa paróquia, pela data do aviso ou pouco antes.
+

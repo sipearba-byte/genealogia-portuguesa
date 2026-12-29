@@ -1,3 +1,4 @@
+import json
 import re
 import subprocess
 import sys
@@ -37,3 +38,11 @@ def test_skills_do_diretorio_sem_moradas_nem_ligacoes():
         if f.is_file():
             achado = padrao.search(f.read_text(encoding="utf-8"))
             assert not achado, f"{f}: {achado.group(0)}"
+
+
+def test_leiame_e_manifesto_do_diretorio_sem_moradas():
+    leiame = (RAIZ / "diretorio/README.md").read_text(encoding="utf-8")
+    achado = re.search(r"https?:|www\.|\]\(|\.(pt|com|org|net|gov|eu)\b", leiame, re.I)
+    assert not achado, achado.group(0)
+    manifesto = json.loads((RAIZ / "diretorio/.claude-plugin/plugin.json").read_text(encoding="utf-8"))
+    assert "repository" not in manifesto and "homepage" not in manifesto

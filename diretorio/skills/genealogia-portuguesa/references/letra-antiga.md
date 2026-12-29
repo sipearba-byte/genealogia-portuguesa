@@ -199,6 +199,7 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
 - J. Marques, «Práticas paleográficas em Portugal no século XV»
 - Nos livros mais antigos pode haver, ao fundo ou à margem, um resumo do assento feito mais tarde noutra mão, em letra mais clara: lê-o primeiro, mas é um derivado e não substitui o assento.
+- Esse resumo também serve de chave para a letra antiga: procura no corpo os nomes que ele dá e aprende como a mão velha faz aquelas letras, para leres o resto (testemunhas, pároco). O que aprendeste assim não conta como confirmação independente dos nomes do resumo.
 - Um nome pode vir partido entre o fim de uma linha e o início da seguinte, sem hífen (J numa, eronimo na outra): junta as pontas antes de dizer que o nome falta.
 - «Filha legítima e segunda do nome»: houve antes um irmão com o mesmo nome. Procura o batismo e o óbito dele antes de atribuir datas.
 - Repara em quem escreve e assina o assento: o cura pode ser o pai (filho natural reconhecido) ou parente de um dos noivos.

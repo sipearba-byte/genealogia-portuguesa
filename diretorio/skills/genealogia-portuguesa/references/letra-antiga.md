@@ -197,6 +197,8 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - «Filha legítima e segunda do nome»: houve antes um irmão com o mesmo nome. Procura o batismo e o óbito dele antes de atribuir datas.
 - Repara em quem escreve e assina o assento: o cura pode ser o pai (filho natural reconhecido) ou parente de um dos noivos.
 - Lugar ilegível: compara com os lugares conhecidos da freguesia que o assento nomeia.
+- Repasse forte: vê também o verso da mesma folha (num recto, a imagem seguinte). Espelhado e alinhado, mostra que traços são do verso. Lê sempre com o original ao lado.
+- «Impedimento por parte da primeira mulher» é afinidade: a segunda mulher é parente da primeira, não do noivo por esse impedimento. Só escreve o grau se o leres.
 - «q veyo de X» (que veio de X): a pessoa nasceu noutro lugar; procura lá o batismo dela.
 - Palavra difícil antes de «e moradores»: testa primeiro «naturais» (fórmula «naturais e moradores do lugar de»). Não proponhas um ofício sem as letras o exigirem.
 - Quando uma palavra no lugar de um nome não dá nada, testa nomes raros da época (Jordão, Lançarote, Braz, Brites) antes de dizer «ilegível»; o J maiúsculo passa facilmente por H.

@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.37 — dezembro de 2026
+- GeneaPT como fonte a usar cedo: paroquiais, passaportes, Grande Guerra, nomes, ferramentas, guias e o servidor MCP só de leitura.
+
 ## 0.3.36 — dezembro de 2026
 - Contraprova: tentar refutar as ligações acabadas de subir; um casal único no catálogo mais filhos já não chega sozinho.
 

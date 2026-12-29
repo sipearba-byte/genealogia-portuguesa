@@ -153,3 +153,8 @@ Os averbamentos à margem de um casamento civil costumam remeter para os assento
 - «Padre frei … monge de São Bernardo» é um frade cisterciense. Pode aparecer num batismo como avô do batizado (pai da mãe solteira ou do pai), por isso lê quem é pai de quem antes de o descartar como o padre que batizou.
 - «Couto de …» é a terra que pertencia à jurisdição de um mosteiro ou de um senhor (por exemplo, o Couto de Fiães, em Melgaço). Procura o lugar nas freguesias à volta do mosteiro.
 
+## Expostos e margens: ler o assento até ao fim
+
+- Um assento «de pais ocultos» ou «incógnitos» pode ter a mãe escrita à margem e, depois dos padrinhos, uma frase como «declaro que foi enjeitado na freguesia …» (também «engeitado»). Essa frase muda onde procurar: o livro e os registos de expostos da outra freguesia.
+- «Esta criança é filha de …» concorda com «criança», por isso aparece no feminino mesmo quando o batizado é rapaz. O sexo lê-se no corpo do assento e no nome.
+

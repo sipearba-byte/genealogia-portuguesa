@@ -116,3 +116,12 @@ Quando a pessoa quer uma árvore grande, trabalha em duas voltas e diz-lhe qual 
 
 **Explica sempre a contagem quando ela muda.** Diz quantas pessoas entraram, quantas subiram a firmes, quantas passaram a em dúvida ou a hipótese, e porquê. Um número de firmes que desce depois de uma ronda de provas não é trabalho perdido: são erros apanhados.
 
+## Contraprova: tenta deitar abaixo o que acabaste de subir
+
+Depois de uma série rápida de subidas de grau, faz uma passagem só para as refutar. Para cada ligação escreve primeiro **o que a faria cair** e vai procurar isso.
+
+- **Um único casal com aqueles nomes no catálogo, mais filhos desse casal, não chega.** Só chega quando o próprio antepassado aparece batizado como filho do casal, ou quando uma alcunha, um sítio ou um apelido raro o prende. O resto fica `duv`, com a reserva escrita.
+- **Procura o segundo casal:** os mesmos nomes na freguesia ao lado, ou um casamento anos antes ou depois.
+- **Procura o índice dos batismos:** dois filhos com o mesmo nome, ou uma criança que pode ter morrido, mudam a resposta.
+- **Se o livro dos anos em falta não foi visto, escreve-o:** «resiste, mas não vi de tal ano a tal ano».
+- O que resiste fica igual; o que cai desce de grau e leva consigo os antepassados que dependiam dele. Diz o número à pessoa sem o esconder.

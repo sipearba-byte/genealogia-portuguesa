@@ -34,6 +34,9 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 - «Filho póstumo» (também «pustumo» ou «posterno») quer dizer que o pai morreu antes de a criança nascer, não que é o mais novo.
 - Se a tinta do verso ou uma mancha tapa o corpo do assento, lê primeiro a margem: costuma estar em papel limpo e dizer o nome e os pais.
 - Não peças a uma ferramenta de imagem generativa para «melhorar» um assento: redesenha letras. Ajusta só brilho e contraste.
+- Antes de lutar com um original tapado, vê se o mesmo assento existe num traslado (cópia feita mais tarde do livro): pode estar em letra limpa. O traslado é uma cópia, pode ter erros de quem copiou: regista que a leitura vem dele.
+- Um `T` maiúsculo pode ter a barra num traço separado por cima e passar por `F` ou `P`. Quando o assento dá o orago («freguesia de São Vicente de…»), confere o nome contra a lista de freguesias desse orago no bispado.
+- Uma assinatura de pároco confirma-se comparando com outras assinaturas dele no mesmo livro, não por um recorte.
 - Números: 1/7 · 5/9 · 3/5. Confirma por extenso e pelos assentos vizinhos.
 - Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
 

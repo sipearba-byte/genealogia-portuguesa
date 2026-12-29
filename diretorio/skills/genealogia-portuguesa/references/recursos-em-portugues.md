@@ -46,4 +46,12 @@ Projeto pessoal, gratuito e sem fins comerciais, com várias partes. Vale a pena
 
 **Para agentes de IA:** o GeneaPT oferece um servidor MCP só de leitura, sem conta, com os paroquiais e os passaportes. O endereço está na página MCP do site. É a pessoa que decide se o liga nas definições do assistente. Tem limites (30 pedidos por minuto e máximos diários): pergunta pelo que precisas, não copies a base.
 
+Como tirar partido da pesquisa (experiência de dezembro de 2026):
+
+- Antes de concluir que não há, vê que livros da freguesia estão indexados. A cobertura muda muito: há freguesias só com casamentos ou só com batismos tardios, e na Madeira não havia óbitos nem crismas.
+- Pesquisa batismos pelo pai e pela mãe de um casal para achar os filhos. É só uma ligação por nomes: os homónimos são frequentes, por isso não entra na árvore sem segunda prova.
+- Os registos que o site sugere como relacionados são hipóteses. Uma leitura sem grau de confiança trata-se como índice.
+- A ligação para o arquivo nem sempre abre a imagem: às vezes só dá a ficha do livro no catálogo.
+- Na Grande Guerra pode aparecer só a naturalidade, sem pais: não chega para ligar um militar à família.
+
 São só índices, muitos lidos por programa: confirma sempre na imagem do arquivo. Zero resultados não quer dizer que o assento não exista.

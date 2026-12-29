@@ -2,6 +2,7 @@
 
 ## 0.3.37 — dezembro de 2026
 - GeneaPT como fonte a usar cedo: paroquiais, passaportes, Grande Guerra, nomes, ferramentas, guias e o servidor MCP só de leitura.
+- GeneaPT: como pesquisar (cobertura por freguesia, filhos por pai e mãe, hipóteses, imagem).
 - Armadilha 77: anos por extenso confundidos nas cópias; decidem os assentos vizinhos.
 
 ## 0.3.36 — dezembro de 2026

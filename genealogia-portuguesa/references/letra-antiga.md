@@ -215,3 +215,6 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - Uma nota posterior que chame ao casal «avós de Fulano» fala dos noivos, não dos pais deles; «avós» pode estar usado em sentido largo (antepassados), por isso confirma o grau noutros assentos. «Almox.e» é almoxarife (oficial da fazenda), não lojista.
 - Na letra do séc. XVI o C maiúsculo pode ter um traço de arranque muito comprido e parecer duas letras soltas (um apelido como «Camelo» pode sair «e a mello»): antes de partir a palavra, testa-a como um nome só. «Alcaide do cárcere» é o carcereiro, não um presidente de câmara.
 - Em processos da Inquisição, o vocabulário do assunto resolve palavras estranhas: nos de mouriscos aparecem «Remedão» (Ramadão), «çalá» (oração ritual), «bismila», «Mafamede», «cristão» abreviado «xpão».
+
+## Nomes de terra partidos no fim da linha
+Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen. Junta as duas metades antes de tentar ler, e procura primeiro entre as freguesias do mesmo concelho e dos concelhos vizinhos.

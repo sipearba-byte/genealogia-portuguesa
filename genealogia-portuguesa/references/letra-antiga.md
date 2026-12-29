@@ -198,3 +198,4 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - J. Marques, «Práticas paleográficas em Portugal no século XV»: https://repositorio-aberto.up.pt/bitstream/10216/8983/2/artigo3501.pdf
 - Nos livros mais antigos pode haver, ao fundo ou à margem, um resumo do assento feito mais tarde noutra mão, em letra mais clara: lê-o primeiro, mas é um derivado e não substitui o assento.
 - Um nome pode vir partido entre o fim de uma linha e o início da seguinte, sem hífen (`J` numa, `eronimo` na outra): junta as pontas antes de dizer que o nome falta.
+- Quando uma palavra no lugar de um nome não dá nada, testa nomes raros da época (Jordão, Lançarote, Braz, Brites) antes de dizer «ilegível»; o `J` maiúsculo passa facilmente por `H`.

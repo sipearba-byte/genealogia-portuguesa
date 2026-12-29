@@ -227,3 +227,9 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Nas margens apertadas, a haste ou a cauda de uma letra da linha vizinha cola-se à palavra que se quer ler (o «f» de «faleceu» pode fazer «onze» parecer «dez»). Antes de decidir um número por extenso, segue cada traço comprido até à letra a que pertence e compara o número de letras com «dez», «onze» e «doze».
 - Um sublinhado posto num nome (por quem consultou o livro ou pelo próprio escrivão) pode cair por cima da linha seguinte e parecer um sinal de abreviatura. Se o traço começa e acaba com as palavras da linha de cima, é dela.
 
+
+## Abreviaturas que mudam o apelido
+- Fr pode ser dois apelidos: com cauda que desce e sem letra elevada tende a Frz (Fernandes); com um pequeno a ou ra elevado é Fr.a / Frr.a (Ferreira). Antes de expandir, amplia o sinal elevado e compara com outro Fr da mesma página e do mesmo escrivão.
+- Nome próprio com inicial duvidosa: compara a maiúscula com um nome seguro da mesma entrada (o A de «Antonio», o M de «Maria») e conta as hastes altas antes de propor o nome.
+- Quando dois leitores discordam numa palavra de parentesco (pai/filho, irmão/genro), escreve as duas e não ligues pessoas por ela.
+- Tinta quase apagada: experimenta contraste, brilho e cores invertidas do visualizador; se mesmo assim só saem partes, diz o que se lê e procura o dado noutro assento (batismo de um filho).

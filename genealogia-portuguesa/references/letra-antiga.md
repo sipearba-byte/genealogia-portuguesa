@@ -209,3 +209,4 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - «Em o mesmo dia (atrás)» remete para a data do assento anterior, que pode estar na página anterior: vai lá ver. Não leias «mesmo» como um número.
 - Antes de insistir num assento manchado, confirma no índice do livro (às vezes datilografado, no início) que o casal está mesmo nessa folha.
 - **Nomes de lugar com inicial ambígua** (P ou L, por exemplo): decide pela lista de lugares da freguesia, não pelo desenho da letra.
+- **Nota posterior à margem:** lê-a sempre, mesmo apagada. Pode corrigir o nome escrito no próprio assento (por exemplo, quem conheceu a noiva diz que se chamava de outra forma).

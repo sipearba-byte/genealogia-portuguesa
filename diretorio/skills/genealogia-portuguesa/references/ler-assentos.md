@@ -139,3 +139,4 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 
 ## Livros inteiros para ler sem ligação
 Há programas de terceiros que descarregam todas as imagens de um livro. Não confirmámos que os termos dos arquivos o permitam. O agente não os corre sem a autorização do arquivo; pede-a primeiro, ou lê as imagens uma a uma.
+- «Outro tal» a seguir a um nome: a pessoa chama-se como a anterior (por exemplo, o pai tem o mesmo nome do filho). Não é um apelido nem «outro».

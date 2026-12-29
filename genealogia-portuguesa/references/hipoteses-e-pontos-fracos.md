@@ -102,7 +102,7 @@ Numa árvore grande, parte do ganho não pede leituras novas. Por esta ordem, nu
 4. **Lê os assentos que nomeiam os quatro avós.** Casamentos de irmãos ou netos e batismos da janela em que o livro escreve os avós (secção 3): um só assento serve várias gerações. Testa primeiro três; se o livro não escreve os avós, muda de via.
 5. **Segunda leitura cega** aos achados com uma só leitura, antes de mexer na árvore.
 
-Depois de uma ronda grande, sorteia ligações firmes e relê-as às cegas (`scripts/amostra_cega.py`): mede quantas estavam erradas em vez de o supor.
+Depois de uma ronda grande, sorteia ligações firmes e relê-as às cegas (`scripts/amostra_cega.py`): mede quantas estavam erradas em vez de o supor. Quem relê não pode ter visto a árvore nem a chave, nem sequer noutra tarefa; se viu, regista que a releitura não foi cega.
 
 ## 14. Muitas pessoas primeiro, provas depois
 

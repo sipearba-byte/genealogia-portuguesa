@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.34 — dezembro de 2026
+- Amostra cega: quem relê tem de ser alguém que não viu a árvore; o programa avisa.
+
 ## 0.3.33 — dezembro de 2026
 - Árvores grandes: procurar o casal antes de o criar, aplicar os achados confirmados à medida que chegam, testar ligações herdadas com batismos de netos, procurar filhos antes do casamento; imagens para leitura cega com nomes neutros.
 - Os programas avisam quando o ficheiro da árvore tem o formato errado, em vez de dizerem que há zero pessoas e zero erros.

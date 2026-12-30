@@ -250,3 +250,8 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Lê a fórmula inteira antes de interpretar um nome: «batizado em casa por necessidade por X» diz quem batizou, não de quem era a casa.
 - Se o assento traz o dia da semana, confere-o no calendário da época (juliano antes de outubro de 1582): ajuda a fixar o dia e o mês.
 - No séc. XVI a data pode vir em numeração romana (`xxiiij` = 24). «Pagaram a pena» e «os absolvi da excomunhão» assinalam casamento clandestino: procura estas frases feitas antes dos nomes.
+
+## Preposições e palavras coladas
+- Em «baptizei a X», o `a` pode colar-se ao nome e criar outro nome: separa a preposição e testa o que sobra, também com grafia antiga (`Ynes` = Inês).
+- Junta as palavras partidas entre linhas também nas fórmulas, antes de as completar pela frase mais habitual.
+- Nome de pai e de mãe trocados de ordem acontece: se a ordem é invulgar, não decidas o género da abreviatura pela posição; decide pela letra subida e procura o batismo.

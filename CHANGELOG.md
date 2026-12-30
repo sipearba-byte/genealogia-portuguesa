@@ -1,5 +1,8 @@
 # Alterações
 
+## Por publicar (o número sai na fusão)
+- Guia de letra antiga: preposição colada ao nome e ordem invulgar dos pais.
+
 ## 0.3.40 — dezembro de 2026
 - Guia de letra antiga: tipos de abreviatura, meses em número e ler a fórmula inteira antes do nome.
 

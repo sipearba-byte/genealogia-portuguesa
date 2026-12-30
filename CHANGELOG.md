@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.41 — dezembro de 2026
+- Guia de letra antiga: preposição colada ao nome e ordem invulgar dos pais.
+- Guia de letra antiga: números romanos antigos, dispensas em graus desiguais, apelidos femininos, margem e ofícios.
+
 ## 0.3.40 — dezembro de 2026
 - Guia de letra antiga: tipos de abreviatura, meses em número e ler a fórmula inteira antes do nome.
 

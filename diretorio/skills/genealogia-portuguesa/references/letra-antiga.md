@@ -246,3 +246,24 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Lê a fórmula inteira antes de interpretar um nome: «batizado em casa por necessidade por X» diz quem batizou, não de quem era a casa.
 - Se o assento traz o dia da semana, confere-o no calendário da época (juliano antes de outubro de 1582): ajuda a fixar o dia e o mês.
 - No séc. XVI a data pode vir em numeração romana (xxiiij = 24). «Pagaram a pena» e «os absolvi da excomunhão» assinalam casamento clandestino: procura estas frases feitas antes dos nomes.
+
+## Preposições e palavras coladas
+- Em «baptizei a X», o a pode colar-se ao nome e criar outro nome: separa a preposição e testa o que sobra, também com grafia antiga (Ynes = Inês).
+- Junta as palavras partidas entre linhas também nas fórmulas, antes de as completar pela frase mais habitual.
+- Nome de pai e de mãe trocados de ordem acontece: se a ordem é invulgar, não decidas o género da abreviatura pela posição; decide pela letra subida e procura o batismo.
+
+## Números romanos antigos
+- Um X com gancho ou traço («X aspado») vale 40, não 10.
+- O cinco escreve-se às vezes como b, u ou v: bj = 6. O último i alonga-se em j.
+- Antes de somar, procura um traço sobre ou depois de um algarismo (multiplica por mil) e um c pequeno em cima (multiplica por cem).
+
+## Outras armadilhas
+- Numa dispensa, grau «misto» ou «atingente» (3.º ao 2.º) quer dizer graus desiguais; «duplicado» quer dizer dois troncos comuns: procura os dois.
+- Em assento em latim, Iacobus pode ser Diogo ou Tiago: confirma num assento em português.
+- Uma maiúscula que sobra no fim de uma palavra estranha pode ser o início da palavra seguinte.
+- A palavra depois do nome pode ser ofício ou lugar, não apelido: vê se se repete como lugar noutros assentos.
+
+## Apelidos, margem e ofícios
+- O apelido abreviado de uma mulher pode ser o feminino do apelido do pai (Pinto, Pinta): compara-os no mesmo assento antes de expandir.
+- A margem ajuda a achar o assento mas contamina a leitura: lê o corpo letra a letra e marca [dúvida] onde só a margem dá o nome.
+- Depois de um nome, uma abreviatura com ro subido costuma ser ofício (sap.ro = sapateiro), não apelido.

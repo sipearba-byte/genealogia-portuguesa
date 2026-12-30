@@ -266,3 +266,8 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Em assento em latim, `Iacobus` pode ser Diogo ou Tiago: confirma num assento em português.
 - Uma maiúscula que sobra no fim de uma palavra estranha pode ser o início da palavra seguinte.
 - A palavra depois do nome pode ser ofício ou lugar, não apelido: vê se se repete como lugar noutros assentos.
+
+## Apelidos, margem e ofícios
+- O apelido abreviado de uma mulher pode ser o feminino do apelido do pai (Pinto, Pinta): compara-os no mesmo assento antes de expandir.
+- A margem ajuda a achar o assento mas contamina a leitura: lê o corpo letra a letra e marca [?] onde só a margem dá o nome.
+- Depois de um nome, uma abreviatura com `ro` subido costuma ser ofício (`sap.ro` = sapateiro), não apelido.

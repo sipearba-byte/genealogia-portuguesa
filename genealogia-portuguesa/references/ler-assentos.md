@@ -30,7 +30,7 @@
 | já defunto | O pai/mãe/avô já tinha morrido — dá uma janela para a data de morte |
 | viúvo que ficou de… | Casamento anterior |
 | dispensa de 3.º/4.º grau de consanguinidade | Os noivos eram parentes; há um tronco comum 3–4 gerações acima |
-| afinidade | Parentesco por casamento |
+| afinidade | Parentesco por casamento ou por relações fora dele («cópula ilícita») |
 | corridos os banhos nesta freguesia e em… | Um dos noivos viveu antes na outra freguesia |
 | morador no sítio de… | Lugar dentro da freguesia — ajuda a separar homónimos |
 | vulgo… | Alcunha ou nome por que a pessoa era conhecida |
@@ -94,7 +94,8 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 ## Datas
 
 - Confirma o ano no corpo do assento, não no título do livro.
-- "Aos vinte e nove dias…" seguido de "digo" é uma correção do pároco ("vinte e dois, digo vinte e nove").
+- "Aos vinte e nove dias…" seguido de "digo" é uma correção do pároco ("vinte e dois, digo vinte e nove"). Vale também para nomes («Ferreira digo Fernandes»): conta o que vem depois de «digo».
+- Antes de escrever «o assento não diz os pais», amplia as duas margens: às vezes o pai de um noivo está só na margem.
 - Batismos costumam ser poucos dias depois do nascimento; nem sempre (às vezes meses): se não está no ano esperado, procura nos seguintes.
 
 ## Acrescentado na versão 0.2.1
@@ -104,11 +105,13 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **A janela dos avós tem princípio e fim.** No caso real, os casamentos de uma freguesia só passaram a nomear os quatro avós por volta de 1727 e deixaram de o fazer na década de 1760. Antes de 1700, noutra freguesia vizinha, muitos assentos nem os pais davam. Mede a janela de cada livro (lê um assento por década) e concentra a leitura nela.
 - **Um casal da árvore como pais de noivos.** Na janela dos avós, procura casamentos em que um casal que já tens aparece como pais do noivo ou da noiva: cada um desses assentos dá-te os pais do outro cônjuge e confirma os teus.
 - **Certidões transcritas.** Quando um dos noivos era de outra freguesia, o pároco copiava às vezes no assento a certidão do pároco de lá (banhos, batismo), com filiação. É uma segunda fonte para a outra freguesia, mas continua a ser uma cópia.
-- **Dispensas**: o grau escrito é uma pista e um teste. Contagem canónica (gerações desde o casal comum, pela linha mais comprida): 1.º = irmãos; 2.º = primos direitos (avós comuns); 3.º = primos em segundo grau (bisavós comuns); 4.º = primos em terceiro grau (**trisavós** comuns, quatro gerações acima de cada noivo). Até ao Código de Direito Canónico de 1917 o impedimento ia até ao 4.º grau; o cân. 1076 de 1917 baixou-o para o 3.º. Em 1983 (cân. 1091) a Igreja passou à contagem romana, em que primos direitos são 4.º grau: nos teus assentos, todos anteriores a 1911, o grau escrito é sempre o canónico desta tabela. «Grau igual» = os dois à mesma distância do tronco; «uma só via» = um só tronco; «afinidade» = parentesco por casamento anterior (pode haver dispensa sem parentesco de sangue). Procura o casal comum a essa distância.
+- **Dispensas**: o grau escrito é uma pista e um teste. Contagem canónica (gerações desde o casal comum, pela linha mais comprida): 1.º = irmãos; 2.º = primos direitos (avós comuns); 3.º = primos em segundo grau (bisavós comuns); 4.º = primos em terceiro grau (**trisavós** comuns, quatro gerações acima de cada noivo). Até ao Código de Direito Canónico de 1917 o impedimento ia até ao 4.º grau; o cân. 1076 de 1917 baixou-o para o 3.º. Em 1983 (cân. 1091) a Igreja passou à contagem romana, em que primos direitos são 4.º grau: nos teus assentos, todos anteriores a 1911, o grau escrito é sempre o canónico desta tabela. «Grau igual» = os dois à mesma distância do tronco; «uma só via» = um só tronco; «afinidade» = parentesco por um casamento anterior ou por relações fora do casamento (pode haver dispensa sem parentesco de sangue). Em «1.º grau de afinidade por cópula ilícita entre o nubente e a mãe da nubente, depois do nascimento desta», o noivo teve relações com a mãe da noiva depois de a noiva nascer: não é o pai dela nem há sangue por essa via. Um assento pode juntar dois impedimentos (este e um de consanguinidade): regista cada um em separado. Procura o casal comum a essa distância.
 - **Ler ampliando**: amplia a imagem até três vezes e espera pela versão nítida; confirma números por extenso («vinte e nove» / «trinta e nove»; «oitocentos» pode ser «setecentos»). Um erro de idade inventa pessoas.
 - **Um assento cortado entre duas imagens** perde nomes (sobretudo o da mãe): lê o fim de uma e o início da seguinte.
 - **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Guarda também a imagem das costas da folha e tenta a limpeza do verso (`letra-antiga.md`). Se continuar a não se ler, marca a leitura como duvidosa e deixa o assento para a sala de leitura.
 - **Os óbitos do séc. XVIII** dão estado civil, sepultura e, por vezes, o testamento resumido (hábito, missas, acompanhantes, herdeiros, testamenteiro); os do XIX dão idade, cônjuge, pais e naturalidade dos pais. As missas «pelos pais, sogros, maridos» revelam parentescos e casamentos anteriores.
+- **Registo de «bens d'alma» de um ausente**: a data é a dos sufrágios que a família mandou fazer, não a da morte. Fórmulas como «se fizeram os bens d'alma de F., ausente, de quem não havia novas há mais de N anos» dizem só que partiu há muito (conta N para trás como estimativa) e podem nomear os pais, o lugar e o irmão que mandou fazer os ofícios. Nunca a ponhas como data de óbito.
+- **Óbito com testamento copiado** («fez testamento cujo teor é o seguinte»): pode ocupar várias páginas, com o nome à margem só na primeira; acaba na assinatura do cura. Lê até ao fim: nomeia cônjuge, filhos, netos e irmãos.
 - **Os batismos de 1860–1910** (Madeira) nomeiam os quatro avós, com notas na margem de casamento e óbito; ler o batismo de um irmão sobe uma geração.
 
 ## Antes de dizer «ilegível»
@@ -136,3 +139,30 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 
 ## Livros inteiros para ler sem ligação
 Há programas de terceiros que descarregam todas as imagens de um livro. Não confirmámos que os termos dos arquivos o permitam. O agente não os corre sem a autorização do arquivo; pede-a primeiro, ou lê as imagens uma a uma.
+- «Outro tal» a seguir a um nome: a pessoa chama-se como a anterior (por exemplo, o pai tem o mesmo nome do filho). Não é um apelido nem «outro».
+- Em depoimentos (habilitações, Inquisição, justificações), «do costume disse nada» quer dizer que a testemunha não tem parentesco nem interesse. Se disser mais do que «nada» (primo, cunhado, compadre), é prova de parentesco: procura sempre essa frase.
+
+## Freguesias chamadas pelo orago
+Um assento antigo pode dizer «freguesia de Nossa Senhora de …» em vez do nome da terra (na Madeira, Nossa Senhora da Luz é a Ponta do Sol e Nossa Senhora da Natividade é o Faial). Antes de concluir que a pessoa veio de fora, procura o orago das freguesias vizinhas e confirma-o numa fonte.
+
+## Averbamentos do registo civil
+Os averbamentos à margem de um casamento civil costumam remeter para os assentos de nascimento dos noivos, com número e ano («aos assentos de nascimento n.º …»). Anota-os: levam direito ao registo de nascimento, que dá pais e avós. O mesmo averbamento pode registar a mudança de nome da mulher.
+
+## Frades, coutos e mosteiros
+
+- «Padre frei … monge de São Bernardo» é um frade cisterciense. Pode aparecer num batismo como avô do batizado (pai da mãe solteira ou do pai), por isso lê quem é pai de quem antes de o descartar como o padre que batizou.
+- «Couto de …» é a terra que pertencia à jurisdição de um mosteiro ou de um senhor (por exemplo, o Couto de Fiães, em Melgaço). Procura o lugar nas freguesias à volta do mosteiro.
+
+## Expostos e margens: ler o assento até ao fim
+
+- Um assento «de pais ocultos» ou «incógnitos» pode ter a mãe escrita à margem e, depois dos padrinhos, uma frase como «declaro que foi enjeitado na freguesia …» (também «engeitado»). Essa frase muda onde procurar: o livro e os registos de expostos da outra freguesia.
+- «Esta criança é filha de …» concorda com «criança», por isso aparece no feminino mesmo quando o batizado é rapaz. O sexo lê-se no corpo do assento e no nome.
+
+## Quatro avós num casamento: corta a frase nos «e materno»
+
+- A ordem habitual é «neto paterno de A e de sua mulher B, e materno de C e de sua mulher D», primeiro o noivo, depois «com» e a noiva. Os apelidos dos pais passam facilmente para o par errado numa leitura corrida: copia cada par à parte, entre «paterno»/«materno» e o nome seguinte, e não completes um apelido pelo que os pais usam.
+
+## Uma nota curta no lugar do casamento
+
+- Quando o livro tem só umas linhas como «… acham-se casados na Colegiada de … como me constou por um aviso do … Vigário», o casamento fez-se noutra igreja. A nota diz qual: procura o assento completo no livro dessa paróquia, pela data do aviso ou pouco antes.
+

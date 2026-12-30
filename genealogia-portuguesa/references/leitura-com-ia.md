@@ -45,3 +45,7 @@ Se a captura diz que a imagem foi removida, está em branco ou o zoom devolve s�
 ## Usar o que a pessoa já confirmou como teste
 
 Assentos que a pessoa já leu e confirmou servem de teste: pede a leitura sem mostrar os nomes e compara. Mede duas coisas em separado, porque falham de maneiras diferentes: **encontrou o assento certo?** e **leu-o bem?** Um assento bem transcrito da criança errada é o pior erro. Onde as leituras discordam, volta à imagem: nem a primeira leitura nem a confirmada ganham sem se ver. Vê também quantos erros estavam assinalados com `[?]`.
+
+## Imagens «melhoradas» por IA generativa
+
+Nunca leias nomes numa imagem que uma IA generativa redesenhou para ficar «mais legível»: o modelo pode inventar letras com ar convincente. Usa só ampliação, contraste, escala de cinzentos ou subtração do verso, que não criam traços novos, e confirma sempre no original.

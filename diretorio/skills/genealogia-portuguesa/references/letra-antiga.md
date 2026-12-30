@@ -24,8 +24,24 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 
 - Letras: c/e · r/v · u/v/n · j/s · f/s longo (ſ). Duas letras iguais seguidas podem ter formas diferentes (ſs).
 - Nomes: Barbora/Barbosa · Paio/Pico · Ferreira/Pereira · Martins/Martinho · Canha/Cunha · José/João.
+- Abreviaturas parecidas: M.el (Manoel) e Miz (Martins) só se separam pela letra subida do fim; compara com outra certa na mesma página.
+- Nomes próprios de mulher parecidos (Marqueza/Margarida): procura a letra que os separa (o q desce abaixo da linha) no texto e na margem, sem completar pelo nome mais comum.
+- Depois do nome do pai ou da mãe, «que Deus tem» (q Ds tem) quer dizer que já morreu: não o leias como apelido.
+- Um apelido abreviado com a letra final em cima (Vr.a = Vieira, Frz = Fernandes) passa facilmente por outro apelido curto (Luís): compara a letra subida com outras da mesma página.
+- Lê sempre a nota à margem: pode dizer que a pessoa era conhecida por outro nome e remeter para outro assento.
+- Nos séculos XVI e XVII, Fr.co (Francisco) e G.lo (Gonçalo) confundem-se: procura o traço do r. O patronímico Enes ou Eanes é comum e passa por Gomes.
+- «Mulher que foi de» quer dizer viúva: o assento pode não dizer os pais dela, procura o primeiro casamento.
+- «Filho póstumo» (também «pustumo» ou «posterno») quer dizer que o pai morreu antes de a criança nascer, não que é o mais novo.
+- Se a tinta do verso ou uma mancha tapa o corpo do assento, lê primeiro a margem: costuma estar em papel limpo e dizer o nome e os pais.
+- Não peças a uma ferramenta de imagem generativa para «melhorar» um assento: redesenha letras. Ajusta só brilho e contraste.
+- Antes de lutar com um original tapado, vê se o mesmo assento existe num traslado (cópia feita mais tarde do livro): pode estar em letra limpa. O traslado é uma cópia, pode ter erros de quem copiou: regista que a leitura vem dele.
+- Um T maiúsculo pode ter a barra num traço separado por cima e passar por F ou P. Quando o assento dá o orago («freguesia de São Vicente de…»), confere o nome contra a lista de freguesias desse orago no bispado.
+- Uma assinatura de pároco confirma-se comparando com outras assinaturas dele no mesmo livro, não por um recorte.
 - Números: 1/7 · 5/9 · 3/5. Confirma por extenso e pelos assentos vizinhos.
 - Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
+- Lê até ao fim do assento, **depois das assinaturas**: uma emenda ou um acrescento aí pode dar o nome dos avós ou corrigir os pais escritos no corpo.
+- Há escrivães que ligam o «ei» de modo que parece «u» (solteira, Copeira): confirma noutra palavra conhecida da mesma mão antes de fixar um apelido.
+- Vas.los e Vas.cos, com as últimas letras sobrescritas, são «Vasconcelos».
 
 ## Método: o alfabeto deste pároco
 
@@ -182,3 +198,38 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - Dados de teste: SSamDav/portuguese-handwriting-16th-19th (Hugging Face, CC BY 4.0).
 - E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
 - J. Marques, «Práticas paleográficas em Portugal no século XV»
+- Nos livros mais antigos pode haver, ao fundo ou à margem, um resumo do assento feito mais tarde noutra mão, em letra mais clara: lê-o primeiro, mas é um derivado e não substitui o assento.
+- Esse resumo também serve de chave para a letra antiga: procura no corpo os nomes que ele dá e aprende como a mão velha faz aquelas letras, para leres o resto (testemunhas, pároco). O que aprendeste assim não conta como confirmação independente dos nomes do resumo.
+- Um nome pode vir partido entre o fim de uma linha e o início da seguinte, sem hífen (J numa, eronimo na outra): junta as pontas antes de dizer que o nome falta.
+- «Filha legítima e segunda do nome»: houve antes um irmão com o mesmo nome. Procura o batismo e o óbito dele antes de atribuir datas.
+- Repara em quem escreve e assina o assento: o cura pode ser o pai (filho natural reconhecido) ou parente de um dos noivos.
+- Lugar ilegível: compara com os lugares conhecidos da freguesia que o assento nomeia.
+- Repasse forte: vê também o verso da mesma folha (num recto, a imagem seguinte). Espelhado e alinhado, mostra que traços são do verso. Lê sempre com o original ao lado.
+- «Impedimento por parte da primeira mulher» é afinidade: a segunda mulher é parente da primeira, não do noivo por esse impedimento. Só escreve o grau se o leres.
+- «q veyo de X» (que veio de X): a pessoa nasceu noutro lugar; procura lá o batismo dela.
+- Palavra difícil antes de «e moradores»: testa primeiro «naturais» (fórmula «naturais e moradores do lugar de»). Não proponhas um ofício sem as letras o exigirem.
+- Quando uma palavra no lugar de um nome não dá nada, testa nomes raros da época (Jordão, Lançarote, Braz, Brites) antes de dizer «ilegível»; o J maiúsculo passa facilmente por H.
+- «Em o mesmo dia (atrás)» remete para a data do assento anterior, que pode estar na página anterior: vai lá ver. Não leias «mesmo» como um número.
+- Antes de insistir num assento manchado, confirma no índice do livro (às vezes datilografado, no início) que o casal está mesmo nessa folha.
+- **Nomes de lugar com inicial ambígua** (P ou L, por exemplo): decide pela lista de lugares da freguesia, não pelo desenho da letra.
+- **Nota posterior à margem:** lê-a sempre, mesmo apagada. Pode corrigir o nome escrito no próprio assento (por exemplo, quem conheceu a noiva diz que se chamava de outra forma).
+- **Transcrições e traduções publicadas também erram**, sobretudo em datas por extenso («sincoenta e hum» é 51, não 61). Confirma sempre os números no original.
+- **Naturalidade escrita longe da terra** (assentos do Brasil ou de outro bispado): o nome pode vir de ouvido, com troca de B e V ou letras trocadas de sítio. Compara com a lista de freguesias do bispado ou concelho que o assento nomeia e, se a palavra não bater certo, fica como hipótese.
+- Uma nota posterior que chame ao casal «avós de Fulano» fala dos noivos, não dos pais deles; «avós» pode estar usado em sentido largo (antepassados), por isso confirma o grau noutros assentos. «Almox.e» é almoxarife (oficial da fazenda), não lojista.
+- Na letra do séc. XVI o C maiúsculo pode ter um traço de arranque muito comprido e parecer duas letras soltas (um apelido como «Camelo» pode sair «e a mello»): antes de partir a palavra, testa-a como um nome só. «Alcaide do cárcere» é o carcereiro, não um presidente de câmara.
+- Em processos da Inquisição, o vocabulário do assunto resolve palavras estranhas: nos de mouriscos aparecem «Remedão» (Ramadão), «çalá» (oração ritual), «bismila», «Mafamede», «cristão» abreviado «xpão».
+
+## Nomes de terra partidos no fim da linha
+Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen. Junta as duas metades antes de tentar ler, e procura primeiro entre as freguesias do mesmo concelho e dos concelhos vizinhos.
+
+## Traços que passam de uma linha para outra
+
+- Nas margens apertadas, a haste ou a cauda de uma letra da linha vizinha cola-se à palavra que se quer ler (o «f» de «faleceu» pode fazer «onze» parecer «dez»). Antes de decidir um número por extenso, segue cada traço comprido até à letra a que pertence e compara o número de letras com «dez», «onze» e «doze».
+- Um sublinhado posto num nome (por quem consultou o livro ou pelo próprio escrivão) pode cair por cima da linha seguinte e parecer um sinal de abreviatura. Se o traço começa e acaba com as palavras da linha de cima, é dela.
+
+
+## Abreviaturas que mudam o apelido
+- Fr pode ser dois apelidos: com cauda que desce e sem letra elevada tende a Frz (Fernandes); com um pequeno a ou ra elevado é Fr.a / Frr.a (Ferreira). Antes de expandir, amplia o sinal elevado e compara com outro Fr da mesma página e do mesmo escrivão.
+- Nome próprio com inicial duvidosa: compara a maiúscula com um nome seguro da mesma entrada (o A de «Antonio», o M de «Maria») e conta as hastes altas antes de propor o nome.
+- Quando dois leitores discordam numa palavra de parentesco (pai/filho, irmão/genro), escreve as duas e não ligues pessoas por ela.
+- Tinta quase apagada: experimenta contraste, brilho e cores invertidas do visualizador; se mesmo assim só saem partes, diz o que se lê e procura o dado noutro assento (batismo de um filho).

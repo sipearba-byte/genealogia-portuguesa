@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.39 — dezembro de 2026
+- Letra antiga: resumos posteriores no fundo do assento e nomes partidos entre linhas.
+- Ler assentos: o registo de «bens d'alma» de um ausente não dá a data da morte.
+- Ler assentos: a afinidade também vem de relações fora do casamento («cópula ilícita»); como ler a dispensa sem concluir paternidade.
+- Guia de letra antiga: como separar abreviaturas e nomes parecidos que mudam uma pessoa.
+- Guia de letra antiga: «que Deus tem», apelidos abreviados, notas à margem e imagens «melhoradas» por IA.
+
 ## 0.3.38 — dezembro de 2026
 - Lições de 29 e 30 de dezembro: escada de casamentos, casais sem data, rever leituras antigas, subir de baixo para cima, livros inteiros, imagem pequena, filmes do FamilySearch.
 

@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.40 — dezembro de 2026
+- Guia de letra antiga: tipos de abreviatura, meses em número e ler a fórmula inteira antes do nome.
+
 ## 0.3.39 — dezembro de 2026
 - Letra antiga: resumos posteriores no fundo do assento e nomes partidos entre linhas.
 - Ler assentos: o registo de «bens d'alma» de um ausente não dá a data da morte.

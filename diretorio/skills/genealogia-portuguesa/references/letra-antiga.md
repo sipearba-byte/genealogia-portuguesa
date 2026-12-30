@@ -233,3 +233,16 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Nome próprio com inicial duvidosa: compara a maiúscula com um nome seguro da mesma entrada (o A de «Antonio», o M de «Maria») e conta as hastes altas antes de propor o nome.
 - Quando dois leitores discordam numa palavra de parentesco (pai/filho, irmão/genro), escreve as duas e não ligues pessoas por ela.
 - Tinta quase apagada: experimenta contraste, brilho e cores invertidas do visualizador; se mesmo assim só saem partes, diz o que se lê e procura o dado noutro assento (batismo de um filho).
+
+## Como se abrevia (saber o tipo ajuda a expandir)
+- Quatro tipos: letra solta que vale a palavra (D. = Dom); meio cortado (Fran.co); fim cortado (fol. = folha, q' = que); últimas letras subidas (m.to = muito, q.do = quando).
+- Meses em número: 7bro = setembro, 8bro = outubro, 9bro = novembro, 10bro ou Xbro = dezembro. 8bro e 9bro trocam-se facilmente: confirma pelos assentos vizinhos.
+- X, Xpo, Xpto valem «Cristo» (Xpóvão = Cristóvão).
+- u/v e i/j usam-se sem regra fixa na letra antiga: uieraõ e Iuizo são «vieram» e «Juízo».
+- A mesma abreviatura pode ter várias palavras (test.o = testemunho, testamento ou testamenteiro): decide pela frase, não pela lista.
+- Para abreviaturas raras: M. H. O. Flexor, *Abreviaturas: manuscritos dos séculos XVI ao XIX* (2008).
+
+## A frase antes do nome
+- Lê a fórmula inteira antes de interpretar um nome: «batizado em casa por necessidade por X» diz quem batizou, não de quem era a casa.
+- Se o assento traz o dia da semana, confere-o no calendário da época (juliano antes de outubro de 1582): ajuda a fixar o dia e o mês.
+- No séc. XVI a data pode vir em numeração romana (xxiiij = 24). «Pagaram a pena» e «os absolvi da excomunhão» assinalam casamento clandestino: procura estas frases feitas antes dos nomes.

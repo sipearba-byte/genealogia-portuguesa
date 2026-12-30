@@ -111,8 +111,8 @@ def limpar(texto):
 
 def adaptar(texto):
     # o bloco de instalação do kraken passa a uma frase
-    texto = re.sub(r"```bash\n.*?\n```", "Instala o kraken e descarrega o modelo TraPrInq "
-                   "(registo 14538271 do Zenodo) seguindo as instruções de cada projeto.",
+    texto = re.sub(r"```bash\n.*?\n```", "Usa o modelo TraPrInq (registo 14538271 do Zenodo); "
+                   "a preparação está na documentação de cada projeto.",
                    texto, flags=re.S)
 
     def nome(m):

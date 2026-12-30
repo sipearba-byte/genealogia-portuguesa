@@ -1,11 +1,20 @@
 # Alterações
 
-## Por publicar (o número sai na fusão)
+## 0.3.38 — dezembro de 2026
 - Letra antiga: resumos posteriores no fundo do assento e nomes partidos entre linhas.
 - Ler assentos: o registo de «bens d'alma» de um ausente não dá a data da morte.
 - Ler assentos: a afinidade também vem de relações fora do casamento («cópula ilícita»); como ler a dispensa sem concluir paternidade.
 - Guia de letra antiga: como separar abreviaturas e nomes parecidos que mudam uma pessoa.
 - Guia de letra antiga: «que Deus tem», apelidos abreviados, notas à margem e imagens «melhoradas» por IA.
+
+## 0.3.37 — dezembro de 2026
+- GeneaPT como fonte a usar cedo: paroquiais, passaportes, Grande Guerra, nomes, ferramentas, guias e o servidor MCP só de leitura.
+- GeneaPT: como pesquisar (cobertura por freguesia, filhos por pai e mãe, hipóteses, imagem).
+- Edição do diretório: sem a frase de instalação do leitor, sem a extensão nem o servidor MCP.
+- Armadilha 77: anos por extenso confundidos nas cópias; decidem os assentos vizinhos.
+
+## 0.3.36 — dezembro de 2026
+- Contraprova: tentar refutar as ligações acabadas de subir; um casal único no catálogo mais filhos já não chega sozinho.
 
 ## 0.3.35 — dezembro de 2026
 - Edição do diretório: o LEIA-ME e o manifesto deixam de ter moradas web, fora os campos da ficha.

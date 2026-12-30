@@ -111,8 +111,8 @@ def limpar(texto):
 
 def adaptar(texto):
     # o bloco de instalação do kraken passa a uma frase
-    texto = re.sub(r"```bash\n.*?\n```", "Instala o kraken e descarrega o modelo TraPrInq "
-                   "(registo 14538271 do Zenodo) seguindo as instruções de cada projeto.",
+    texto = re.sub(r"```bash\n.*?\n```", "Usa o modelo TraPrInq (registo 14538271 do Zenodo); "
+                   "a preparação está na documentação de cada projeto.",
                    texto, flags=re.S)
 
     def nome(m):
@@ -164,8 +164,12 @@ SEM_MORADAS = [
     (r"repositoriohistorico\.pt", "Repositório Histórico"),
     (r"; porgener\.csarmento\.uminho\.pt", ""),
     (r" \(ghp\.ics\.uminho\.pt\)", ""),
+    (r"grandeguerra\.genea\.pt:", "GeneaPT, Grande Guerra:"),
+    (r"nomes\.genea\.pt:", "GeneaPT, nomes:"),
+    (r"ferramentas\.genea\.pt:", "GeneaPT, ferramentas:"),
     (r"passaportes\.genea\.pt:", "GeneaPT, passaportes:"),
     (r"paroquiais\.genea\.pt:", "GeneaPT, paroquiais:"),
+    (r" \(paroquiais\.genea\.pt/mcp\)", ""),
     (r"arquivos\.eu", "Arquivos EU"),
     (r"\): tombo\.pt diz", "): o site Tombo diz"),
     (r"tombo\.pt", "site Tombo"),
@@ -183,7 +187,16 @@ SEM_MORADAS = [
 ]
 
 
+# Linhas que só fazem sentido na edição completa (o diretório estranha extensões e servidores).
+SO_NA_COMPLETA = [
+    r"(?m)^- Há também uma extensão de navegador GeneaPT.*\n",
+    r"(?m)^\*\*Para agentes de IA:\*\*.*\n\n?",
+]
+
+
 def sem_moradas(texto):
+    for padrao in SO_NA_COMPLETA:
+        texto = re.sub(padrao, "", texto)
     for padrao, novo in SEM_MORADAS:
         texto = re.sub(padrao, novo, texto)
     return texto

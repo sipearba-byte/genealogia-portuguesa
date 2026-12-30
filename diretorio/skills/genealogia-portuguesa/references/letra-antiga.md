@@ -138,7 +138,7 @@ Manter linhas e abreviaturas, começar pelas fórmulas e datas, e pôr entre [ ]
 
 Modelo aberto (CC BY 4.0) para manuscritos portugueses dos séc. XVI–XIX. Corre em CPU, em segundos por página, e **as imagens não saem do computador**.
 
-Instala o kraken e descarrega o modelo TraPrInq (registo 14538271 do Zenodo) seguindo as instruções de cada projeto.
+Usa o modelo TraPrInq (registo 14538271 do Zenodo); a preparação está na documentação de cada projeto.
 
 - Dá-lhe a imagem **descarregada em resolução total**, uma página de cada vez. O que conta é o tamanho das letras na imagem: um assento de letra limpa numa captura de 705 píxeis de largura saiu quase todo certo; a mesma página de 1814 em captura de ecrã inteiro, com o assento minúsculo, saiu como lixo, e recortes pequenos de um assento de 1578 também.
 - É o mais útil onde o resto falha (letra encadeada ou processual). Em letra limpa o modelo de conversa leu melhor.

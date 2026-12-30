@@ -5,6 +5,7 @@ Lições de um caso real em que semanas de pesquisa com IA gastaram muito limite
 ## Poupar tempo e limite
 - **Alvos estreitos, não pedidos abertos.** «Procura o casamento de X em Y, entre 1840 e 1860» rende; «descobre a minha família» queima o limite. Uma pesquisa sem supervisão, com um modelo caro, pode gastar o limite de horas em minutos, porque cada passo acumula contexto.
 - **Dá pontos de paragem**: «para depois de 15 pesquisas e resume». Quem pesquisa sozinho sem limite repete o que já tentou.
+- **Com vários leitores, uma só lista de alvos** que cada um consulta sozinho, sem avisos entre tarefas, e uma única tarefa a passar os achados à árvore em lotes espaçados. Cada mensagem entre tarefas também gasta limite.
 - **Começa pelas notas que já existem** (estado, becos fechados, lista de alvos) antes de pesquisar. Já aconteceu anunciar uma «descoberta» que estava registada desde há semanas.
 - **Usa o modelo certo.** O modelo mais barato serve para recolher, transcrever e formatar; reserva o mais forte para decidir identidades (este homem é aquele?), resolver contradições e rever. Um modelo caro a navegar páginas, passo a passo, é desperdício.
 - **Pesquisa de texto completo antes das imagens**, casamentos antes de batismos, índices alfabéticos antes de folhear (ver familysearch-texto-completo.md).

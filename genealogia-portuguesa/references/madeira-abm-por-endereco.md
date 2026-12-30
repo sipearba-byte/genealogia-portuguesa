@@ -37,6 +37,7 @@ Tudo o que o índice mostra é **pista até leres a imagem**. Índice nunca é p
 - **Guia de fundos** (`/staticcontent?identifier=fondsguide`): lista os fundos com datas e número de itens. Só passa com a ferramenta de leitura de páginas certa.
 - **Lista por código:** `/descriptions?filter.ReferenceCode.Like=PT/ABM/<prefixo>` funciona como «começa por». É preciso o código completo do fundo (um prefixo curto como `PT/ABM/JO` dá 0).
 - **Texto livre no âmbito e conteúdo:** `&filter.ScopeContent.ContainsAllWords=<palavras>` (não `ScopeAndContent`, que dá erro). Combina com `&filter.UnitTitle.ContainsAllWords=<nome>` e `&page=N`.
+- **Pais dos noivos escritos na ficha:** parte das fichas de casamento traz os pais dos noivos no âmbito e conteúdo, coisa que a Travessa não mostra. Procura aí por `nubente pai` junto com o nome: pode dar irmãos e um segundo assento para o mesmo casal sem abrir imagens. É uma pista até leres o assento.
 - Prefixos confirmados (freguesias do concelho de Câmara de Lobos e da Ribeira Brava, como exemplo):
 
 | Fundo | Prefixo | Datas |

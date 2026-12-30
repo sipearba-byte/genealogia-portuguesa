@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.42 — dezembro de 2026
+- Lições da tarde de 30 de dezembro: pais dos noivos nas fichas do ABM, casal novo nas leituras antigas, lista única de alvos com vários leitores.
+
 ## 0.3.41 — dezembro de 2026
 - Guia de letra antiga: preposição colada ao nome e ordem invulgar dos pais.
 - Guia de letra antiga: números romanos antigos, dispensas em graus desiguais, apelidos femininos, margem e ofícios.

@@ -7,6 +7,9 @@
 - Guia de letra antiga: como separar abreviaturas e nomes parecidos que mudam uma pessoa.
 - Guia de letra antiga: «que Deus tem», apelidos abreviados, notas à margem e imagens «melhoradas» por IA.
 
+## 0.3.38 — dezembro de 2026
+- Lições de 29 e 30 de dezembro: escada de casamentos, casais sem data, rever leituras antigas, subir de baixo para cima, livros inteiros, imagem pequena, filmes do FamilySearch.
+
 ## 0.3.37 — dezembro de 2026
 - GeneaPT como fonte a usar cedo: paroquiais, passaportes, Grande Guerra, nomes, ferramentas, guias e o servidor MCP só de leitura.
 - GeneaPT: como pesquisar (cobertura por freguesia, filhos por pai e mãe, hipóteses, imagem).

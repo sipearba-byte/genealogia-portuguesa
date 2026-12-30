@@ -42,9 +42,6 @@ Projeto pessoal, gratuito e sem fins comerciais, com várias partes. Vale a pena
 - GeneaPT, nomes: grafias antigas e abreviaturas de nomes e apelidos (Joze, Souza, Roiz). Usa-o para saber que variantes pesquisar.
 - GeneaPT, ferramentas: converte árvores entre GEDCOM, RootsMagic e Excel no próprio navegador. Fontes e citações ainda não passam: guarda o original.
 - Guias no site dos paroquiais: como ler batismos, casamentos e óbitos, abreviaturas, encontrar a paróquia certa e as invasões francesas.
-- Há também uma extensão de navegador GeneaPT para usar nas páginas dos arquivos (guardar imagens, melhorar a leitura, transcrever).
-
-**Para agentes de IA:** o GeneaPT oferece um servidor MCP só de leitura, sem conta, com os paroquiais e os passaportes. O endereço está na página MCP do site. É a pessoa que decide se o liga nas definições do assistente. Tem limites (30 pedidos por minuto e máximos diários): pergunta pelo que precisas, não copies a base.
 
 Como tirar partido da pesquisa (experiência de dezembro de 2026):
 

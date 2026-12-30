@@ -187,7 +187,16 @@ SEM_MORADAS = [
 ]
 
 
+# Linhas que só fazem sentido na edição completa (o diretório estranha extensões e servidores).
+SO_NA_COMPLETA = [
+    r"(?m)^- Há também uma extensão de navegador GeneaPT.*\n",
+    r"(?m)^\*\*Para agentes de IA:\*\*.*\n\n?",
+]
+
+
 def sem_moradas(texto):
+    for padrao in SO_NA_COMPLETA:
+        texto = re.sub(padrao, "", texto)
     for padrao, novo in SEM_MORADAS:
         texto = re.sub(padrao, novo, texto)
     return texto

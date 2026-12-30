@@ -33,7 +33,22 @@
 ## Por verificar
 Prazos de acesso do registo civil, RGPD em genealogia, preços de certidões, cobertura online de Inquisição, habilitações, notariais e Misericórdia.
 
-## Índices abertos (testados em dezembro de 2026)
-- GeneaPT, passaportes: índice de passaportes, muitas vezes com o nome dos pais. Na Madeira cobria só 1872-1890.
-- GeneaPT, paroquiais: índice de atos paroquiais, com falhas grandes em algumas freguesias e épocas.
-- São só índices: confirma sempre na imagem do arquivo. Zero resultados não quer dizer que o assento não exista.
+## GeneaPT: uma boa fonte para começar (visto em dezembro de 2026)
+Projeto pessoal, gratuito e sem fins comerciais, com várias partes. Vale a pena passar por lá logo no início, antes de folhear livros.
+
+- GeneaPT, paroquiais: batismos, casamentos e óbitos (paroquiais e do registo civil) de arquivos distritais, da Madeira e de Coimbra, com pesquisa por nome, lugar, anos, pais, cônjuge ou avós. Consulta sem conta. Cada registo leva à imagem no arquivo e muitos têm um grau de confiança. Há falhas grandes em algumas freguesias e épocas.
+- GeneaPT, passaportes: passaportes transcritos, às vezes com o nome dos pais e a naturalidade. O distrito é o que passou o passaporte. Na Madeira cobria só 1872-1890.
+- GeneaPT, Grande Guerra: militares portugueses de 1914-1918, por nome, número de chapa, naturalidade ou unidade, com as fontes de cada dado. Ligações entre fontes aparecem como possíveis, não como certas.
+- GeneaPT, nomes: grafias antigas e abreviaturas de nomes e apelidos (Joze, Souza, Roiz). Usa-o para saber que variantes pesquisar.
+- GeneaPT, ferramentas: converte árvores entre GEDCOM, RootsMagic e Excel no próprio navegador. Fontes e citações ainda não passam: guarda o original.
+- Guias no site dos paroquiais: como ler batismos, casamentos e óbitos, abreviaturas, encontrar a paróquia certa e as invasões francesas.
+
+Como tirar partido da pesquisa (experiência de dezembro de 2026):
+
+- Antes de concluir que não há, vê que livros da freguesia estão indexados. A cobertura muda muito: há freguesias só com casamentos ou só com batismos tardios, e na Madeira não havia óbitos nem crismas.
+- Pesquisa batismos pelo pai e pela mãe de um casal para achar os filhos. É só uma ligação por nomes: os homónimos são frequentes, por isso não entra na árvore sem segunda prova.
+- Os registos que o site sugere como relacionados são hipóteses. Uma leitura sem grau de confiança trata-se como índice.
+- A ligação para o arquivo nem sempre abre a imagem: às vezes só dá a ficha do livro no catálogo.
+- Na Grande Guerra pode aparecer só a naturalidade, sem pais: não chega para ligar um militar à família.
+
+São só índices, muitos lidos por programa: confirma sempre na imagem do arquivo. Zero resultados não quer dizer que o assento não exista.

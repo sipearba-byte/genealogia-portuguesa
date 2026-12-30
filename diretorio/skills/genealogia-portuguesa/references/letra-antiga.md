@@ -251,3 +251,14 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Em «baptizei a X», o a pode colar-se ao nome e criar outro nome: separa a preposição e testa o que sobra, também com grafia antiga (Ynes = Inês).
 - Junta as palavras partidas entre linhas também nas fórmulas, antes de as completar pela frase mais habitual.
 - Nome de pai e de mãe trocados de ordem acontece: se a ordem é invulgar, não decidas o género da abreviatura pela posição; decide pela letra subida e procura o batismo.
+
+## Números romanos antigos
+- Um X com gancho ou traço («X aspado») vale 40, não 10.
+- O cinco escreve-se às vezes como b, u ou v: bj = 6. O último i alonga-se em j.
+- Antes de somar, procura um traço sobre ou depois de um algarismo (multiplica por mil) e um c pequeno em cima (multiplica por cem).
+
+## Outras armadilhas
+- Numa dispensa, grau «misto» ou «atingente» (3.º ao 2.º) quer dizer graus desiguais; «duplicado» quer dizer dois troncos comuns: procura os dois.
+- Em assento em latim, Iacobus pode ser Diogo ou Tiago: confirma num assento em português.
+- Uma maiúscula que sobra no fim de uma palavra estranha pode ser o início da palavra seguinte.
+- A palavra depois do nome pode ser ofício ou lugar, não apelido: vê se se repete como lugar noutros assentos.

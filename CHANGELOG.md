@@ -1,6 +1,6 @@
 # Alterações
 
-## 0.3.38 — dezembro de 2026
+## 0.3.39 — dezembro de 2026
 - Letra antiga: resumos posteriores no fundo do assento e nomes partidos entre linhas.
 - Ler assentos: o registo de «bens d'alma» de um ausente não dá a data da morte.
 - Ler assentos: a afinidade também vem de relações fora do casamento («cópula ilícita»); como ler a dispensa sem concluir paternidade.

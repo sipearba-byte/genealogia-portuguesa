@@ -109,6 +109,13 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Guarda um recorte do assento com o trecho assinalado**, ao lado da imagem inteira, para qualquer pessoa conferir a leitura depressa.
 - **Lê o que outros anexaram à pessoa** no FamilySearch (separadores Fontes e Memórias), também ao cônjuge e aos filhos: há recortes de assentos que a pesquisa por nome não encontra. São pistas até veres o assento no livro. Se a imagem for restrita, não contornes.
 - **Os assentos de irmãos e netos valem muito:** um que nomeie os quatro avós pode confirmar várias gerações de uma vez. Cruza os que já leste com as ligações ainda em dúvida.
+- **Escada de casamentos.** Quando entra um casal novo, procura logo o casamento dele no índice ou catálogo do arquivo. Se der os pais, procura o casamento dos pais, e repete até não haver mais. Tenta várias grafias (Roiz e Rodrigues, Giz e Gonçalves), sem o apelido da mulher, e nas duas freguesias quando os noivos são de terras diferentes. Cada degrau continua a precisar de prova: um título de índice só dá nomes.
+- **Uma procura por toda a árvore não pode saltar os casais sem data.** Estima a data pelos filhos; senão ficam de fora precisamente os casais por resolver.
+- **Quando um elo de baixo sobe, volta ao que já foi lido.** Há leituras que ficaram por aplicar. E um assento que não está citado nas notas não quer dizer «nunca lido»: confirma pela imagem e pela folha.
+- **Sobe de baixo para cima.** Um casal só passa a provável se o filho que o liga à tua linha já o for.
+- **Livros inteiros com a lista na mão.** Quando há muitos pais por provar na mesma freguesia, folhear os casamentos com a lista de todos, à procura de irmãos, rende mais do que procurar casal a casal. O que bater vai logo a segunda leitura cega.
+- **Uma leitura em imagem pequena não fecha a página.** Regista como leste (ampliada ou não); um zero assim volta a ser visto.
+- **Livro sem imagem no arquivo:** antes de o pedir ou de o dar por perdido, abre o catálogo do FamilySearch dessa freguesia, que pode ter um filme antigo do mesmo livro.
 - **Antes de baixar um grau, lê todas as notas da pessoa**: a prova pode já estar lá.
 - **Procura o casal antes de o criar.** Vários leitores propõem a mesma família com grafias diferentes: compara pais, data e documento com o que já lá está, ou a árvore cresce com duplicados.
 - **Aplica os achados à medida que ficam confirmados.** Leituras guardadas em ficheiros e nunca passadas à árvore não contam, e a pessoa não vê o progresso.

@@ -30,6 +30,10 @@ Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda,
 | **África do Sul** | eGGSA, batismos e casamentos transcritos (v); processos de herança nos arquivos nacionais, com a participação de óbito (c) | Cobre sobretudo congregações europeias |
 | **EUA, Havai, Guiana, Trindade, Suriname** | Ver `fontes-para-conhecer-a-pessoa.md` e `arquivos-por-regiao.md` | Nos EUA, naturalizações e listas de passageiros dão muitas vezes a terra de origem |
 
+## Nascido no estrangeiro, filho de portugueses
+
+Muitos pais registaram os filhos no consulado. Os registos civis feitos nos consulados antes de 1968 passam para a Conservatória dos Registos Centrais, e o Arquivo Histórico Diplomático guarda os fundos dos consulados (por exemplo, o do Rio de Janeiro, de 1911 a 1971). Pede primeiro a certidão do registo civil; se não aparecer, pergunta ao Arquivo Diplomático, que pode cobrar a busca e responde devagar. Não encontrar não prova que o filho não foi registado.
+
 ## Nascidos nas ex-colónias, ainda no século XX
 Procura primeiro os documentos da própria família (cédula, certidão, passaporte, caderneta militar). Depois pergunta na Conservatória dos Registos Centrais se o assento foi integrado: nem todos foram (c). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial, não os assentos de cada pessoa.
 

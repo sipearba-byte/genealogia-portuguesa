@@ -20,6 +20,8 @@
 | **Testamentos e notariais** | Pais, irmãos, herdeiros, bens | Arquivos distritais/regionais (cartórios notariais); os óbitos do fim do séc. XVIII às vezes já os transcrevem |
 | **Inventários orfanológicos e processos judiciais** | Herdeiros e bens, com nomes e idades dos filhos | Arquivos distritais e regionais (ver abaixo); há índices em plataformas comerciais |
 | **Livros de expostos e da Misericórdia** | Data e hora da exposição, sinais, roupa, por vezes um bilhete; amas; raramente os pais | Arquivo regional/distrital, fundos da Misericórdia |
+| **Livros de entrada de doentes dos hospitais** (muitas vezes da Misericórdia; os mais antigos do séc. XVII em Lisboa) | Naturalidade, estado, pais (por vezes com alcunhas), ofício, data de entrada, alta ou morte | Arquivo da Misericórdia ou municipal; muito útil para quem morreu longe de casa |
+| **Livros de irmãos** (Misericórdia, irmandades) | Data de entrada e de morte, por vezes doações | Arquivo da própria instituição, muitas vezes só com autorização |
 | **Registos de enterramento dos cemitérios** (séc. XIX em diante) | Filiação, idade, naturalidade, estado, morada, sepultura | Arquivo municipal ou a administração do cemitério; no Funchal, o ABM descreve registos de sepultamentos de 1874 a 1953 |
 | **Recenseamentos eleitorais** (séc. XIX-XX) | Idade, estado, morada, profissão e, em alguns anos, se sabia ler: situa um homem vivo num ano | Arquivo municipal; as mulheres e muitos homens ficam de fora |
 | **Róis de confessados** | Quem vivia em cada casa, ano a ano | Fundos paroquiais e diocesanos |

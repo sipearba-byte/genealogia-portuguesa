@@ -7,6 +7,7 @@
 - Açores: AzoresGen como fonte de pistas. Plano de pesquisa com linha do tempo.
 - Quando procurar um inventário, como ler um rol de confessados, e a base de passaportes do CEPESE.
 - Fontes para conhecer a pessoa: a sessão de genealogia dos processos da Inquisição e as fichas militares do GERMIL; recenseamento militar e alunos de Coimbra verificados; entradas de doentes, livros de irmãos e registos consulares; sumários matrimoniais de Lisboa e arquivos diocesanos.
+- Nacionalidade: resumo das regras de 2026 para netos e bisnetos (em vigor a 1 de janeiro de 2027), com aviso de que não é aconselhamento jurídico.
 - Árvore em HTML no telemóvel: botões mais pequenos, sobra mais ecrã para a árvore.
 - Scripts com ficheiros imperfeitos: datas escritas só como texto já não dão erro; um id repetido ou uma volta na árvore (alguém antepassado de si próprio) param com uma mensagem clara em vez de apagar uma ficha ou ficar preso.
 - Scripts: um erro no ficheiro (JSON mal escrito, pessoa sem id) dá uma frase que diz o que corrigir, e um casamento ou facto fora de uma lista já é aceite.

@@ -10,11 +10,23 @@ Uma skill para o Claude (e outros agentes de IA) que ajuda a pesquisar antepassa
 
 [Instalar](#instalar) · [Começar](#usar) · [Ver um exemplo](#exemplo) · [Privacidade](#privacidade-e-ética)
 
+## Experimentar sem instalar nada
+
+Abre uma conversa no Claude ou no ChatGPT e cola isto:
+
+```
+Quero descobrir os meus antepassados portugueses. Abre e segue este método:
+https://raw.githubusercontent.com/sipearba-byte/genealogia-portuguesa/main/genealogia-portuguesa/SKILL.md
+Se não conseguires abrir a ligação, diz-me. Não inventes nada e faz-me uma pergunta de cada vez.
+```
+
+Se o assistente não abrir a ligação, abre-a tu, copia o texto e cola-o na conversa. Sem instalar ficas com o método; os programas (árvore interativa, livro, leque) e as referências detalhadas vêm com a instalação.
+
 ## Porque fiz isto
 
 Comecei a reconstruir a árvore da minha família, que é madeirense, e percebi que o difícil não é encontrar o livro paroquial. É lê-lo (letra dos séculos XVI a XIX, abreviaturas, transcrições automáticas com erros) e não ligar a pessoa errada (homónimos, apelidos que mudam, o irmão que herda o nome de quem morreu criança).
 
-Ao fim de várias semanas, com a ajuda do Claude, a árvore já tinha mais de 700 pessoas, algumas até ao século XVI. Esta skill junta o método que funcionou e os erros que me custaram mais tempo, para quem vier a seguir não os repetir.
+Ao fim de várias semanas, com a ajuda do Claude, a árvore já tinha mais de 700 antepassados, alguns até ao século XVI. Hoje passa dos 2000, muitos ainda por provar. Esta skill junta o método que funcionou e os erros que me custaram mais tempo, para quem vier a seguir não os repetir.
 
 ## O que faz
 

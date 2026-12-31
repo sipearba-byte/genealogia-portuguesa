@@ -8,11 +8,23 @@ An agent skill for Claude (and other AI agents) that helps research ancestors in
 
 ![Example tree, invented family](exemplo/img/1-abre-com-pais-e-avos.png)
 
+## Try it without installing anything
+
+Open a chat in Claude or ChatGPT and paste this:
+
+```
+I want to find my Portuguese ancestors. Open and follow this method:
+https://raw.githubusercontent.com/sipearba-byte/genealogia-portuguesa/main/genealogia-portuguesa/SKILL.md
+If you can't open the link, tell me. Don't make anything up and ask me one question at a time.
+```
+
+If the assistant can't open the link, open it yourself, copy the text and paste it into the chat. Without installing you get the method; the programs (interactive tree, book, fan chart) and the detailed references come with the installation.
+
 ## Why I made it
 
 I started rebuilding my Madeiran family tree and found that the hard part isn't finding the parish book. It's reading it (16th-19th century handwriting, abbreviations, error-prone automatic transcriptions) and not linking the wrong person (namesakes, shifting surnames, the sibling who inherits the name of a child who died).
 
-After several weeks with Claude's help the tree had more than 700 people, some back to the 16th century. This skill collects the method that worked and the mistakes that cost me the most time, so the next person doesn't repeat them.
+After several weeks with Claude's help the tree had more than 700 ancestors, some back to the 16th century. Today it is over 2,000, many still to be proven. This skill collects the method that worked and the mistakes that cost me the most time, so the next person doesn't repeat them.
 
 ## What it does
 

@@ -3,6 +3,7 @@
 ## 0.3.43 — dezembro de 2026
 
 - Script novo `gerar_livro.py`: faz o livro de família a partir da árvore (capa, árvores dos dois lados, capítulos por geração, o que falta descobrir, fontes, índice), sem pessoas vivas.
+- Árvore em HTML: separador novo «O que falta», com as ligações por confirmar (primeiro as que seguram mais antepassados) e os pais por descobrir, cada um com uma pista.
 
 ## 0.3.42 — dezembro de 2026
 - Lições da tarde de 30 de dezembro: pais dos noivos nas fichas do ABM, casal novo nas leituras antigas, lista única de alvos com vários leitores.

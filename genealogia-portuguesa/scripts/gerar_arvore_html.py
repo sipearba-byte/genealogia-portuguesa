@@ -289,6 +289,9 @@ main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
 .selo{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:10px;color:#fff;margin-left:6px;vertical-align:middle}
 .curios{margin:12px 0 4px;padding-left:18px}
 .curios li{margin:4px 0}
+.falta{padding-left:18px}
+.falta li{margin:10px 0}
+.falta a{color:var(--tinta)}
 details{margin-top:12px}
 summary{cursor:pointer;color:var(--acento)}
 .fonte{font-size:.85rem;margin:6px 0;padding:6px 8px;background:var(--fundo);border-radius:6px}
@@ -347,6 +350,7 @@ __CONTAR__
   <input id="procura" placeholder="Procurar um nome…" autocomplete="off">
   <button id="t-arv" class="on">🌳 Árvore</button>
   <button id="t-fic">📄 Ficha</button>
+  <button id="t-falta">🔎 O que falta</button>
   <span id="navfic" hidden><button id="voltar">← Voltar</button> <button id="inicio">Ponto de partida</button></span>
 </div>
 <div id="resultados"></div>
@@ -427,6 +431,42 @@ function fichaCorpo(p){
   }
   return h;
 }
+/* O que falta: ligações por confirmar (primeiro as que seguram mais antepassados) e pais por descobrir (primeiro os mais próximos) */
+function pista(p){
+  const onde = e => [ano(e), e && e.local].filter(Boolean).join(", ");
+  const c = (p.casamento||[])[0];
+  if(c) return `o assento do casamento${onde(c) ? " (" + onde(c) + ")" : ""} costuma dizer os pais`;
+  if(ano(p.nascimento) || (p.nascimento||{}).local) return `procurar o batismo (${onde(p.nascimento)})`;
+  if(p.obito) return `o óbito${onde(p.obito) ? " (" + onde(p.obito) + ")" : ""} pode dar o nome dos pais`;
+  return "procurar o assento de um filho, que pode nomear os avós";
+}
+const acimaDe = id => { const v = new Set(), pilha = [id];
+  while(pilha.length){ const x = pilha.pop(); if(v.has(x) || !P[x]) continue; v.add(x); pilha.push(P[x].pai, P[x].mae); }
+  return v.size; };
+function listaFalta(){
+  const ids = Object.keys(GER).filter(id => !P[id].privado).sort((a, b) => GER[a] - GER[b] || String(P[a].nome).localeCompare(String(P[b].nome), "pt"));
+  const fracas = [], faltam = [];
+  ids.forEach(id => { const p = P[id];
+    [["pai","o pai"],["mae","a mãe"]].forEach(([c, rot]) => {
+      const q = p[c], cert = p["certeza_" + c];
+      if(q && P[q] && ["hip","duv","prob","indice"].includes(cert)) fracas.push({id, q, rot, cert, peso: acimaDe(q)});
+    });
+    const sem = [["pai","o pai"],["mae","a mãe"]].filter(([c]) => !p[c] || !P[p[c]]).map(x => x[1]);
+    if(sem.length) faltam.push({id, sem});
+  });
+  fracas.sort((a, b) => b.peso - a.peso);
+  const nome = id => `<a href="#" data-id="${id}">${esc(P[id].nome)}</a>${datas(P[id]) ? ` <span class="rot">(${esc(datas(P[id]))})</span>` : ""}`;
+  const bloco = (titulo, itens, f) => itens.length ? `<h2>${titulo} (${itens.length})</h2><ul class="falta">${itens.slice(0, 100).map(f).join("")}</ul>${itens.length > 100 ? `<p class="rot">Mostro as primeiras 100.</p>` : ""}` : "";
+  return `<div class="cartao">` + (bloco("Ligações por confirmar", fracas, x =>
+      `<li>${nome(x.id)}: ${x.rot} é ${nome(x.q)} ${selo(x.cert)}<br><span class="rot">${x.peso === 1 ? "só esta pessoa depende desta ligação" : x.peso + " antepassados dependem desta ligação"}</span></li>`)
+    + bloco("Pais por descobrir", faltam, x =>
+      `<li>${nome(x.id)}: ${x.sem.length > 1 ? "faltam" : "falta"} ${x.sem.join(" e ")}<br><span class="rot">Pista: ${esc(pista(P[x.id]))}</span></li>`)
+    || "Não há nada em falta nas pessoas já falecidas.") + `</div>`;
+}
+document.getElementById("vista").addEventListener("click", e => {
+  const a = e.target.closest("a[data-id]"); if(!a) return;
+  e.preventDefault(); ARV.ficha(a.dataset.id);
+});
 function desenhar(){
   const p = P[atual]; const g = GER[atual];
   let h = `<div class="nivel">${mini(p.pai, "Pai", p.certeza_pai)}${mini(p.mae, "Mãe", p.certeza_mae)}</div><div class="seta">↑</div>`;
@@ -443,7 +483,7 @@ document.getElementById("inicio").onclick = () => { if(atual !== RAIZ){ hist.pus
 const sem = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 function buscar(id){
   document.getElementById("resultados").innerHTML = ""; document.getElementById("procura").value = "";
-  if(document.getElementById("cima").hidden) ir(id);
+  if(document.getElementById("cima").hidden) ARV.ficha(id);
   else if(!ARV.escolherId(id)){ ARV.mostrar("ficha"); ir(id); }
 }
 document.getElementById("procura").oninput = e => {
@@ -638,7 +678,7 @@ const ARV = (() => {
     if(!s){ s = lista[0]; mudar(() => { for(let a = s.par; a; a = a.par) a.aberto = true; }); }  // abre o caminho até esta pessoa
     escolher(s, true); return true;
   }
-  const ficha = id => { mostrar("ficha"); if(id !== atual){ hist.push(atual); atual = id; desenhar(); } window.scrollTo({top: 0}); };
+  const ficha = id => { if(id !== atual){ hist.push(atual); atual = id; } mostrar("ficha"); window.scrollTo({top: 0}); };
   // zoom e arrastar (rato e toque); sem "pointer capture", para os cliques nos cartões funcionarem
   const ptrs = new Map(); let ult = null, ini = null;
   svg.addEventListener("wheel", e => { e.preventDefault(); const b = svg.getBoundingClientRect(); zoom(Math.exp(-e.deltaY * 0.0015), e.clientX - b.left, e.clientY - b.top); }, {passive: false});
@@ -667,8 +707,10 @@ const ARV = (() => {
   function mostrar(modo){
     const arv = modo === "arvore";
     document.getElementById("cima").hidden = !arv; document.getElementById("vista").hidden = arv;
-    document.getElementById("navfic").hidden = arv;
-    document.getElementById("t-arv").className = arv ? "on" : ""; document.getElementById("t-fic").className = arv ? "" : "on";
+    document.getElementById("navfic").hidden = modo !== "ficha";
+    [["t-arv", "arvore"], ["t-fic", "ficha"], ["t-falta", "falta"]].forEach(([b, m]) => document.getElementById(b).className = m === modo ? "on" : "");
+    if(modo === "ficha") desenhar();
+    if(modo === "falta") document.getElementById("vista").innerHTML = listaFalta();
     if(arv && !feito){ feito = true; dados(); rotularLados(); desenhar_(); requestAnimationFrame(inicio); }
   }
   const ferr = document.getElementById("ferr");
@@ -690,6 +732,7 @@ const ARV = (() => {
   const dica = document.createElement("div"); dica.className = "dica"; dica.id = "prof"; ferr.appendChild(dica);
   document.getElementById("t-arv").onclick = () => mostrar("arvore");
   document.getElementById("t-fic").onclick = () => mostrar("ficha");
+  document.getElementById("t-falta").onclick = () => mostrar("falta");
   window.addEventListener("resize", () => { if(feito && !document.getElementById("cima").hidden) aplicar(); });
   return {mostrar, escolherId, ficha, fechar, abrirSel: () => sel && abrir(sel), recolher: () => sel && recolher(sel), centrarSel: () => sel && centrar(sel), focarSel: () => sel && focar(sel)};
 })();

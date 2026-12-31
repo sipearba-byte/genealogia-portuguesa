@@ -118,6 +118,18 @@ class TestLivro(unittest.TestCase):
             self.assertNotIn("Rita Exemplo", h)
 
 
+class TestOQueFalta(unittest.TestCase):
+    def test_a_arvore_tem_o_separador(self):
+        with tempfile.TemporaryDirectory() as d:
+            saida = os.path.join(d, "a.html")
+            r = correr(os.path.join(S, "gerar_arvore_html.py"), EXEMPLO, saida, "--raiz", "rita1990")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            with open(saida, encoding="utf-8") as f:
+                h = f.read()
+            for texto in ('id="t-falta"', "Ligações por confirmar", "Pais por descobrir"):
+                self.assertIn(texto, h)
+
+
 class TestIrmaosDemasiadoProximos(unittest.TestCase):
     def avisos(self, d1, d2):
         import auditoria_arvore as A

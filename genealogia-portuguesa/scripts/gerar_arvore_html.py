@@ -381,8 +381,20 @@ function geracoes(){
   return g;
 }
 const GER = geracoes();
+// o caminho mais longo (com primos casados, a mesma pessoa aparece a várias alturas)
+function fundo(raiz){
+  const d = {}; const pilha = [raiz];
+  while(pilha.length){
+    const id = pilha[pilha.length - 1]; const p = P[id];
+    const pais = ["pai","mae"].map(c => p && p[c]).filter(x => x && P[x]);
+    const falta = pais.filter(x => !(x in d));
+    if(falta.length){ pilha.push(...falta); continue; }
+    d[id] = pais.length ? 1 + Math.max(...pais.map(x => d[x])) : 0; pilha.pop();
+  }
+  return d[raiz];
+}
 document.getElementById("contagem").textContent =
-  `${Object.keys(GER).length - 1} antepassados registados · ${Math.max(...Object.values(GER))} gerações`;
+  `${Object.keys(GER).length - 1} antepassados registados · ${fundo(RAIZ)} gerações`;
 
 function selo(c){ if(!c || !CERT[c]) return ""; return `<span class="selo" style="background:${CERT[c][1]}">${CERT[c][0]}</span>`; }
 function mini(id, papel, cert){

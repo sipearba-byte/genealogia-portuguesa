@@ -31,6 +31,50 @@ CERTEZA = {
 }
 
 
+def indexar(dados):
+    """{id: pessoa}. Recusa ids repetidos (um apagava o outro em silêncio) e aceita datas escritas só como texto."""
+    pessoas = {}
+    for p in dados:
+        if p["id"] in pessoas:
+            raise SystemExit(f"id repetido: {p['id']}. Cada pessoa precisa de um id só seu.")
+        for campo in ("nascimento", "obito"):
+            if isinstance(p.get(campo), (str, int)) and not isinstance(p.get(campo), bool):
+                p[campo] = {"data": str(p[campo])}
+        pessoas[p["id"]] = p
+    volta = _procurar_volta(pessoas)
+    if volta:
+        raise SystemExit(f"Há uma volta na árvore: {' → '.join(map(str, volta))}. Ninguém é antepassado de si próprio; "
+                         "uma destas ligações está trocada (muitas vezes pai e filho com o mesmo nome).")
+    return pessoas
+
+
+def _pais(pessoas, pid):
+    p = pessoas[pid]
+    return [p[c] for c in ("pai", "mae") if p.get(c) in pessoas and p.get(f"certeza_{c}") != "refut"]
+
+
+def _procurar_volta(pessoas):
+    """A primeira cadeia filho → pai que regressa ao ponto de partida, ou None. Sem recursão: há árvores fundas."""
+    feitos = set()
+    for inicio in pessoas:
+        if inicio in feitos:
+            continue
+        caminho, no_caminho, pilha = [inicio], {inicio}, [iter(_pais(pessoas, inicio))]
+        while pilha:
+            seguinte = next(pilha[-1], None)
+            if seguinte is None:
+                pilha.pop()
+                feitos.add(caminho[-1])
+                no_caminho.discard(caminho.pop())
+            elif seguinte in no_caminho:
+                return caminho[caminho.index(seguinte):] + [seguinte]
+            elif seguinte not in feitos:
+                caminho.append(seguinte)
+                no_caminho.add(seguinte)
+                pilha.append(iter(_pais(pessoas, seguinte)))
+    return None
+
+
 def _ano(p):
     m = re.search(r"(\d{4})", str((p.get("nascimento") or {}).get("data", "")))
     return int(m.group(1)) if m else None
@@ -632,7 +676,7 @@ def main():
         if "pessoas" not in dados:
             raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
         dados = dados["pessoas"]
-    pessoas = {p["id"]: p for p in dados}
+    pessoas = indexar(dados)
     if a.raiz not in pessoas:
         raise SystemExit(f"A raiz '{a.raiz}' não existe no ficheiro.")
     prep = preparar(pessoas, not a.incluir_vivos)

@@ -40,6 +40,49 @@ class TestDatasCompletas(unittest.TestCase):
         self.assertFalse(self.erros({"data": "1799-01-09", "tipo": "batismo"}, mae="1799-01-01"))
 
 
+class TestFicheirosImperfeitos(unittest.TestCase):
+    def correr_com(self, pessoas, script, *extra):
+        with tempfile.TemporaryDirectory() as d:
+            f = os.path.join(d, "a.json")
+            with open(f, "w", encoding="utf-8") as h:
+                json.dump(pessoas, h)
+            saida = [os.path.join(d, "s")] if script in ("gerar_arvore_html.py", "json_para_gedcom.py") else []
+            return subprocess.run([sys.executable, os.path.join(S, script), f, *saida, *extra],
+                                  capture_output=True, text=True, timeout=30)
+
+    def test_data_escrita_como_texto_nao_rebenta(self):
+        p = [{"id": "a", "nome": "Ana", "pai": "b", "nascimento": "1900", "obito": "1980"},
+             {"id": "b", "nome": "Bento", "nascimento": "1870-01-02", "obito": "1940"}]
+        for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("json_para_gedcom.py", []),
+                              ("auditoria_arvore.py", ["--raiz", "a"]), ("destaques_familia.py", ["--raiz", "a"])):
+            r = self.correr_com(p, script, *extra)
+            self.assertNotIn("Traceback", r.stderr, script)
+
+    def test_volta_na_arvore_e_recusada_sem_ficar_preso(self):
+        p = [{"id": "a", "nome": "Ana", "pai": "b"}, {"id": "b", "nome": "Bento", "pai": "c"},
+             {"id": "c", "nome": "Caio", "pai": "a"}]
+        for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("auditoria_arvore.py", []),
+                              ("destaques_familia.py", ["--raiz", "a"])):
+            r = self.correr_com(p, script, *extra)
+            self.assertNotEqual(r.returncode, 0, script)
+            self.assertIn("antepassado de si", r.stderr, script)
+
+    def test_ligacao_refutada_nao_faz_volta(self):
+        p = [{"id": "a", "pai": "b"}, {"id": "b", "pai": "a", "certeza_pai": "refut"}]
+        r = self.correr_com(p, "auditoria_arvore.py")
+        self.assertNotIn("antepassado de si", r.stderr)
+        self.assertIn("Pessoas: 2", r.stdout)
+
+    def test_id_repetido_e_recusado(self):
+        p = [{"id": "a", "nome": "Ana"}, {"id": "a", "nome": "Outra Ana"}]
+        for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("json_para_gedcom.py", []),
+                              ("auditoria_arvore.py", []), ("elos_fracos.py", ["--raiz", "a"]),
+                              ("destaques_familia.py", ["--raiz", "a"])):
+            r = self.correr_com(p, script, *extra)
+            self.assertNotEqual(r.returncode, 0, script)
+            self.assertIn("id repetido: a", r.stderr, script)
+
+
 class TestVivos(unittest.TestCase):
     def test_sem_datas_conta_como_vivo(self):
         p = {"id": "x", "nome": "Sem datas"}

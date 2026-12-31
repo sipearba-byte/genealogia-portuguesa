@@ -13,6 +13,8 @@ import json
 import re
 import sys
 
+from gerar_arvore_html import indexar
+
 MESES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 CERTEZA = {"orig": "provada no original", "prov": "provada", "indice": "só em índice/transcrição",
            "prob": "provável", "hip": "hipótese", "duv": "em dúvida", "refut": "refutada"}
@@ -126,7 +128,7 @@ def main():
         if "pessoas" not in dados:
             raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
         dados = dados["pessoas"]
-    pessoas = {p["id"]: p for p in dados}
+    pessoas = indexar(dados)
     omitidos = {pid for pid, p in pessoas.items() if so_falecidos and possivelmente_vivo(p, pessoas)}
 
     ids = {pid: f"@I{n}@" for n, pid in enumerate(pessoas, 1)}

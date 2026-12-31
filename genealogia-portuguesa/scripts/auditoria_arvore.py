@@ -12,7 +12,7 @@ import sys
 from collections import defaultdict
 from datetime import date
 
-from gerar_arvore_html import contar_por_grau, texto_por_grau
+from gerar_arvore_html import contar_por_grau, indexar, texto_por_grau
 
 
 VALIDOS = {"orig", "indice", "prob", "hip", "duv", "refut", "prov"}
@@ -52,7 +52,7 @@ def carregar(caminho):
         if "pessoas" not in dados:
             raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
         dados = dados["pessoas"]
-    return {p["id"]: p for p in dados}
+    return indexar(dados)
 
 
 def anos_casamento(p):
@@ -184,7 +184,7 @@ def antepassados(pessoas, raiz):
         atual = pessoas[pilha.pop()]
         for campo in ("pai", "mae"):
             ref = atual.get(campo)
-            if ref in pessoas:
+            if ref in pessoas and atual.get(f"certeza_{campo}") != "refut":
                 contagem[ref] += 1
                 pilha.append(ref)
     return contagem

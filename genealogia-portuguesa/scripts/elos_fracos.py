@@ -14,6 +14,8 @@ Só usa a biblioteca padrão.
 import json
 import sys
 
+from gerar_arvore_html import indexar
+
 FRACOS = {"indice", "hip", "duv"}
 CAMPOS = ("pai", "mae")
 
@@ -25,7 +27,7 @@ def carregar(caminho):
         if "pessoas" not in dados:
             raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
         dados = dados["pessoas"]
-    return {p["id"]: p for p in dados}
+    return indexar(dados)
 
 
 def _ligacoes(pessoas, pid):

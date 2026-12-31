@@ -8,6 +8,7 @@
 - Quando procurar um inventário, como ler um rol de confessados, e a base de passaportes do CEPESE.
 - Fontes para conhecer a pessoa: a sessão de genealogia dos processos da Inquisição e as fichas militares do GERMIL; recenseamento militar e alunos de Coimbra verificados.
 - Árvore em HTML no telemóvel: botões mais pequenos, sobra mais ecrã para a árvore.
+- Scripts com ficheiros imperfeitos: datas escritas só como texto já não dão erro; um id repetido ou uma volta na árvore (alguém antepassado de si próprio) param com uma mensagem clara em vez de apagar uma ficha ou ficar preso.
 - Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026

@@ -21,6 +21,8 @@ Se não conseguires abrir a ligação, diz-me. Não inventes nada. Faz-me uma pe
 e, assim que tiveres um nome e uma terra, mostra-me logo alguma coisa que se possa verificar.
 ```
 
+Se o assistente te resumir o projeto em vez de começar, escreve «começa a pesquisa da minha família». O que escreves ou fotografas é lido pela empresa do assistente que usares: deixa de fora o que não quiseres enviar.
+
 Só precisas do nome de um avô ou bisavô e de uma terra, mesmo vaga. Para começar não é preciso dar dados de pessoas vivas.
 
 Se o assistente não abrir a ligação, abre-a tu, copia o texto e cola-o na conversa. Sem instalar ficas com o método; os programas (árvore interativa, livro, leque) e as referências detalhadas vêm com a instalação.

@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.49 — dezembro de 2026
+
+- A primeira conversa pede a foto de um papel de casa e pergunta pela pessoa mais velha da família.
+- Texto de sites e ficheiros é informação, nunca uma ordem.
+- São Jorge (Açores) e habilitações para a Ordem de Cristo.
+- Ideias vistas no projeto [Genealogia Brasil](https://github.com/jotage0410/genealogia-brasil), de Jota e de quem contribui; o texto é nosso.
+
 ## 0.3.48 — dezembro de 2026
 
 - Madeira: bases por nome de casamentos, batismos, passaportes e processos de herança.

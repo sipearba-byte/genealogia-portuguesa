@@ -80,6 +80,7 @@ references/arquivos-por-regiao.md e, por distrito, references/por-distrito.md; p
 - Duas leituras cegas do mesmo assento? a ferramenta de comparação de leituras lista as divergências e marca sempre nomes, números e abreviaturas.
 
 **Situações que pedem uma referência própria:**
+- Apelidos que não batem certo ou «de onde vem o meu apelido?», «porque é que emigraram?», «onde era a casa?», «sei muito pouco»: references/perguntas-que-toda-a-gente-faz.md.
 - Depois da segunda leitura continua sem se ler: oferece um pedido pronto a publicar num grupo (templates/pedido-de-ajuda.md); é a pessoa que publica.
 - Ligações antigas do arquivo que não abrem, ou livro sem índice: references/madeira-abm-por-endereco.md, secção 6.
 - Emigrante sem freguesia de origem, ou apelidos que não batem certo: references/familia-fora-de-portugal.md.
@@ -128,6 +129,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 
 | Ficheiro | Quando ler |
 |---|---|
+| references/perguntas-que-toda-a-gente-faz.md | Apelidos antigos, origem do apelido, porque emigraram, onde era a casa, por onde começar com pouco |
 | references/construir-a-arvore.md | «Guia-me», «passo a passo», achados para ficheiro, arrumar material, prenda, exposto, emigrante, freguesia desconhecida, retomar noutra conversa, poupar créditos |
 | references/familia-fora-de-portugal.md | Antepassado nascido noutro país ou que emigrou (Brasil, África, Goa, Macau, Américas, Europa) |
 | references/arquivos-por-regiao.md | Onde estão os livros; datas que mudam o conteúdo dos assentos |

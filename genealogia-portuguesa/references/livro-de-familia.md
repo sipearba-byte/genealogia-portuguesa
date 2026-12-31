@@ -18,7 +18,7 @@ Para quando a pessoa quer dar os antepassados à família em forma de livro. O l
 - Uma imagem: fotografia, assento ou mapa do sítio. Página meio vazia pede uma imagem, não mais texto.
 
 ## Antes de entregar
-- **Refaz cada idade com as datas completas**, não só com os anos. Nascida a 16 de outubro e casada a 13 de outubro dezasseis anos depois, tinha 15 anos, não 16.
+- **Refaz cada idade com as datas completas**, não só com os anos. Nascida a 20 de março e casada a 17 de março dezasseis anos depois, tinha 15 anos, não 16.
 - Compara cada data e cada parentesco com a árvore atual: o texto escrito há um mês pode estar ultrapassado.
 - A legenda dos graus é a mesma em todos os capítulos.
 - No índice, homónimos (pai e filho com o mesmo nome) levam o ano de nascimento.

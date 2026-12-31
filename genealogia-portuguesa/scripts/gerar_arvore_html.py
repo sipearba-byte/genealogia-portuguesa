@@ -60,6 +60,8 @@ def indexar(dados):
     for n, p in enumerate(dados, 1):
         if not isinstance(p, dict) or p.get("id") in (None, ""):
             raise SystemExit(f'A pessoa n.º {n} do ficheiro não tem "id".')
+        for campo in [c for c, v in p.items() if v is None]:  # "nome": null conta como não haver
+            del p[campo]
         if p["id"] in pessoas:
             raise SystemExit(f"id repetido: {p['id']}. Cada pessoa precisa de um id só seu.")
         for campo in ("nascimento", "obito"):
@@ -68,12 +70,21 @@ def indexar(dados):
         for campo, chave in (("casamento", "data"), ("factos", "texto")):
             if campo in p:
                 p[campo] = _como_lista(p[campo], chave)
+        _numa_linha(p, "nome")
+        for registo in [p.get("nascimento"), p.get("obito"), *p.get("casamento", [])]:
+            if isinstance(registo, dict):
+                _numa_linha(registo, "local")
         pessoas[p["id"]] = p
     volta = _procurar_volta(pessoas)
     if volta:
         raise SystemExit(f"Há uma volta na árvore: {' → '.join(map(str, volta))}. Ninguém é antepassado de si próprio; "
                          "uma destas ligações está trocada (muitas vezes pai e filho com o mesmo nome).")
     return pessoas
+
+
+def _numa_linha(registo, campo):  # uma quebra de linha num nome ou lugar estraga o GEDCOM
+    if isinstance(registo.get(campo), str):
+        registo[campo] = " ".join(registo[campo].split())
 
 
 def _pais(pessoas, pid):

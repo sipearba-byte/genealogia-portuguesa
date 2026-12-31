@@ -91,6 +91,21 @@ class TestFicheirosImperfeitos(unittest.TestCase):
             r = self.correr_com(p, script, *extra)
             self.assertNotIn("Traceback", r.stderr, script)
 
+    def test_nome_nulo_quebras_de_linha_e_barras(self):
+        p = [{"id": "a", "nome": None, "pai": "b"},
+             {"id": "b", "nome": "Bento /Barra/\nSilva", "nascimento": {"data": "1800", "local": "Aqui\nAli"}}]
+        r = self.correr_com(p, "auditoria_arvore.py")
+        self.assertNotIn("Traceback", r.stderr)
+        with tempfile.TemporaryDirectory() as d:
+            f, ged = os.path.join(d, "a.json"), os.path.join(d, "a.ged")
+            with open(f, "w", encoding="utf-8") as h:
+                json.dump(p, h)
+            correr(os.path.join(S, "json_para_gedcom.py"), f, ged)
+            with open(ged, encoding="utf-8") as h:
+                linhas = h.read().splitlines()
+        self.assertTrue(all(l.split(" ")[0].isdigit() for l in linhas), linhas)
+        self.assertIn("1 NAME Bento -Barra- /Silva/", linhas)
+
     def test_id_repetido_e_recusado(self):
         p = [{"id": "a", "nome": "Ana"}, {"id": "a", "nome": "Outra Ana"}]
         for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("json_para_gedcom.py", []),

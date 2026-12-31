@@ -173,7 +173,7 @@ def main():
             for f_id in fams_de.get(pid, []):
                 out.append(f"1 FAMS {f_id}")
             continue
-        nome = p.get("nome", "?")
+        nome = p.get("nome", "?").replace("/", "-")  # no GEDCOM a barra marca o apelido
         proprio, apelido = separar_nome(nome, p.get("apelido"))
         out.append(f"1 NAME {proprio} /{apelido}/" if apelido else f"1 NAME {nome}")
         if p.get("sexo") in ("M", "F"):

@@ -424,6 +424,30 @@ class TestFamiliaInventada(unittest.TestCase):
             self.assertIn("Só o lado", open(h, encoding="utf-8").read())
 
 
+class TestLeque(unittest.TestCase):
+    def test_vivos_de_fora_refutadas_de_fora_e_nomes_escapados(self):
+        import gerar_leque as F
+        def p(pid, ano, **mais):
+            return {"id": pid, "nome": "N<" + pid + ">", "nascimento": {"data": str(ano)}, **mais}
+        pessoas = H.indexar([p("eu", 2000, pai="v", mae="m"), p("v", 1980, pai="a", mae="r", certeza_mae="refut"),
+                             p("m", 1800, certeza_pai="orig"), p("a", 1850), p("r", 1851)])
+        h, contadas, gens = F.gerar(pessoas, "eu", "T <x>")
+        self.assertEqual((contadas, gens), (3, 3))
+        self.assertNotIn("N&lt;eu&gt;", h)
+        self.assertNotIn("N&lt;r&gt;", h)
+        self.assertIn("N&lt;a&gt;", h)
+        self.assertIn("Pessoa viva", h)
+        self.assertNotIn("<x>", h)
+
+    def test_linha_de_comandos(self):
+        with tempfile.TemporaryDirectory() as d:
+            saida = os.path.join(d, "leque.html")
+            r = correr(os.path.join(S, "gerar_leque.py"), EXEMPLO, saida, "--raiz", "rita1990", "--geracoes", "50")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            with open(saida, encoding="utf-8") as f:
+                self.assertIn("<svg", f.read())
+
+
 if __name__ == "__main__":
     unittest.main()
 

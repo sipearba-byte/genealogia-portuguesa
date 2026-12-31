@@ -91,6 +91,7 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 - A ferramenta de exportação GEDCOM — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito, quem pode estar vivo fica como «Pessoa viva», sem dados, para os ramos não se desligarem (na dúvida, trata como vivo).
 - A ferramenta da árvore interativa — gera a árvore interativa (ver secção 9).
 
+- A ferramenta da árvore em leque — árvore em leque para imprimir em A3.
 - A ferramenta do livro de família — livro de família em HTML, para imprimir ou guardar em PDF.
 - A ferramenta de amostra cega — sorteia ligações firmes para reler às cegas: pedido.json vai para o leitor (sem os pais esperados), chave.json fica contigo. Lista também as ligações firmes sem nenhum assento visto.
 
@@ -112,6 +113,9 @@ Uma família não é uma lista de nomes. No fim, entrega duas coisas:
 2. **A história da família** em capítulos (guia em templates/historia-da-familia.md): origens dos apelidos, onde viviam, ofícios, emigração, testamentos, as vidas difíceis. Sempre com a distinção entre provado e hipótese.
 
 Antes de partilhar qualquer uma: confirma que a proteção de vivos está ligada (é o padrão), e ver privacidade-e-etica.md.
+
+## Referências que não se partem
+Uma ligação sozinha deixa de servir quando o arquivo muda de sistema. Em cada fonte guarda, além da ligação: arquivo, freguesia, tipo de livro e número, anos do livro, folha (frente ou verso), número do assento, número da imagem, data do assento e o dia em que viste. Exemplo de forma: «Arquivo regional, freguesia X, batismos, liv. 12, f. 34v, n.º 18, imagem 71, 3 de maio de 1802, visto a 5 de janeiro». Com isto, qualquer pessoa volta a achar o assento, mesmo sem a ligação. Se a pessoa tem uma árvore num site com ligações soltas, oferece-te para completar estes campos antes que se partam.
 
 ## Acrescentado na versão 0.2.1
 

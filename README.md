@@ -76,6 +76,10 @@ O separador «O que falta» mostra o que ainda está por provar, começando pelo
 
 Da mesma árvore sai um [livro de família](exemplo/livro-inventado.html) pronto a imprimir ([como fica uma página](exemplo/img/6-livro.png)).
 
+Sai também uma árvore em leque para imprimir em A3, com as casas que ainda faltam descobrir:
+
+![Árvore em leque de uma família inventada](exemplo/img/7-leque.png)
+
 A tua árvore fica numa pasta tua, fora deste repositório: `python3 genealogia-portuguesa/scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id>`.
 
 ## Scripts
@@ -87,6 +91,7 @@ python genealogia-portuguesa/scripts/elos_fracos.py a-minha-arvore.json --raiz <
 python genealogia-portuguesa/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged
 python genealogia-portuguesa/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id>
 python genealogia-portuguesa/scripts/gerar_livro.py a-minha-arvore.json livro.html --raiz <id>   # livro de família para imprimir
+python genealogia-portuguesa/scripts/gerar_leque.py a-minha-arvore.json leque.html --raiz <id>   # árvore em leque (A3)
 ```
 
 Por defeito, o GEDCOM e a página escondem os dados das pessoas que possam estar vivas (`--incluir-vivos` desliga isto, para uso privado). O formato do JSON está em `genealogia-portuguesa/references/provas-e-organizacao.md`. Para experimentar, usa a família inventada em `exemplo/` (tem erros de propósito para a auditoria apanhar).

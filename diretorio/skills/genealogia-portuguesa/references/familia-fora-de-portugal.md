@@ -11,6 +11,17 @@ Para quem tem um antepassado nascido noutro país, ou um que emigrou e não volt
 
 Num casamento civil em Portugal, pede a cópia integral e pergunta na conservatória ou no arquivo pelo **processo de casamento**: os noivos entregavam documentos, às vezes a certidão de nascimento de lá (c: nem todos se conservaram).
 
+## Emigrante sem terra de origem: por esta ordem
+Quem descende de emigrantes tem muitas vezes só um nome e «veio da Madeira» ou «dos Açores». Não comeces pelos livros portugueses: sem a freguesia são milhares de páginas.
+1. **Papéis de casa:** passaporte, certidões, cartas com envelope, fotografias com o nome do fotógrafo, lápides, santinhos de funeral.
+2. **Documentos do país de chegada, do mais tardio para o mais antigo:** óbito (nomes dos pais), casamento, batismo dos filhos, naturalização (o pedido costuma dizer a terra), registo de estrangeiro, lista de passageiros, recrutamento militar.
+3. **Os outros:** irmãos, primos, padrinhos e vizinhos que vieram no mesmo barco ou casaram na mesma igreja. Um deles pode ter a freguesia escrita.
+4. **Em Portugal:** índices de passaportes do governo civil (Madeira, Açores e cada distrito), por nome e por ano.
+5. **ADN,** se a pessoa já fez o teste: matches com freguesia conhecida apontam uma zona. É pista, não prova.
+Só depois vai ao batismo, e confirma que é a mesma pessoa pelos pais ou pela data, não só pelo nome.
+
+**Porque o apelido não bate certo.** Antes de 1911 o apelido não era obrigatoriamente o do pai: irmãos podiam usar apelidos diferentes, as mulheres muitas vezes não mudavam o nome ao casar, e um assento de batismo dá só o nome próprio da criança. No destino, o nome pode ter sido escrito de ouvido, traduzido (Rocha, Rock) ou trocado por uma alcunha. Procura pelo nome próprio e pelos pais, e experimenta vários apelidos da família.
+
 ## Quem nasceu no Brasil
 As listas de imigrantes não o apanham. Procura o registo civil no cartório do lugar e o batismo na paróquia (no FamilySearch, por exemplo, os registos católicos de São Paulo, coleção 2177299) (c). Cada coleção em linha tem os seus anos: vê-os antes de dar um zero por bom. Se os pais eram portugueses, o ramo volta a Portugal pelo assento dele.
 

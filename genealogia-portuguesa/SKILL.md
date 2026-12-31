@@ -77,6 +77,12 @@ Obrigatório desde 1911. Para o século XX, as certidões completas dão pais, a
 - Regista cada pesquisa, incluindo os zeros e porquê: `templates/registo-de-pesquisas.md`. Para um problema concreto, começa por `templates/plano-de-pesquisa.md` (inclui o círculo FAN: padrinhos, testemunhas, vizinhos).
 - Duas leituras cegas do mesmo assento? `scripts/comparar_leituras.py a.txt b.txt` lista as divergências e marca sempre nomes, números e abreviaturas.
 
+**Situações que pedem uma referência própria:**
+- Depois da segunda leitura continua sem se ler: oferece um pedido pronto a publicar num grupo (`templates/pedido-de-ajuda.md`); é a pessoa que publica.
+- Ligações antigas do arquivo que não abrem, ou livro sem índice: `references/madeira-abm-por-endereco.md`, secção 6.
+- Emigrante sem freguesia de origem, ou apelidos que não batem certo: `references/familia-fora-de-portugal.md`.
+- Pai incógnito ou pai biológico: `references/adn-e-endogamia.md`. Antepassado que fez algo difícil: `references/historias-e-contexto.md`, secção 6.
+
 ### 5. Verificar antes de ligar
 Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que morre e cujo nome passa ao irmão, apelidos que mudam, alcunhas, leituras que não existem no corpus). Marca o grau, a fonte, o nível (`imagem`, `indice`…) e o grupo de independência. Para ligações que importam, escreve um argumento de prova (`templates/argumento-de-prova.md`) com o estado da conclusão: `provado`, `provável`, `possível`, `por resolver` ou `refutado`.
 
@@ -99,6 +105,7 @@ Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.
 ### 8. Entregar à família
 Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 - **A árvore interativa**: `scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> --titulo "..."` (protege pessoas possivelmente vivas por defeito). Uma página que abre sem internet: a árvore de cima para baixo (a pessoa de partida no topo, os pais por baixo, depois os avós, com a geração escrita em cada linha); carregar numa pessoa abre um painel com datas, lugares, ofício, **curiosidades**, grau de certeza e fontes; ao abrir só se veem pais e avós, as gerações mais distantes abrem-se com um «+», e dá para ver **só um ramo** («Só o lado da mãe», «Ver só este ramo») com a contagem de antepassados de cada lado. Preenche o campo `curiosidades` de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração). Para mostrar em privado à própria pessoa, com o acordo dela e dos vivos que aparecem, usa a opção que inclui os vivos (sem isso ficam só «Pessoa viva»); não publiques nem reencaminhes. Se não puderes correr o programa, entrega um esquema em texto com o que está confirmado e o que falta.
+- **A árvore em leque, para imprimir ou emoldurar**: `scripts/gerar_leque.py arvore.json leque.html --raiz <id>` (até 7 gerações, A3 ao baixo; a cor mostra quão segura é cada ligação e as casas brancas o que falta; quem pode estar vivo fica «Pessoa viva»).
 - **O livro de família**: `scripts/gerar_livro.py arvore.json livro.html --raiz <id>` faz um rascunho pronto a imprimir (capa, árvores, capítulos por geração, o que falta descobrir, índice); quem estiver vivo fica de fora. Depois enriquece-o com histórias e imagens: `references/livro-de-familia.md`.
 - **A história da família** em capítulos: `templates/historia-da-familia.md`.
 
@@ -144,5 +151,5 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/recursos-em-portugues.md` | Portais, bases, voluntários, cursos e ferramentas em português |
 | `references/condicao-social-e-escravatura.md` | Escravatura nos livros, estatuto social, perguntas sensíveis |
 | `references/privacidade-e-etica.md` | Antes de publicar ou partilhar |
-| `templates/` | Entrevista, plano de pesquisa (com círculo FAN), argumento de prova, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família |
+| `templates/` | Entrevista, plano de pesquisa (com círculo FAN), argumento de prova, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família, pedido de ajuda |
 | `evals/` | Casos de teste da skill |

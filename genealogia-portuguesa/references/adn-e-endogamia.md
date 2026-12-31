@@ -58,5 +58,12 @@ Ferramentas como a *Theory of Family Relativity* (MyHeritage) propõem caminhos 
 - **Uma hipótese de origem estrangeira numa linha de apelido (séc. XVII)**: só Y-ADN de um homem vivo da varonia ininterrupta, com testes de comparação de outras linhas documentadas.
 - **Ascendência africana**: nos madeirenses, linhagens maternas subsarianas rondam 13% (e mais no Funchal). Uma pequena percentagem é o fundo esperado, não a prova de um antepassado. A pista de pessoas escravizadas na família é documental.
 
+## Pai incógnito ou pai biológico desconhecido
+É um dos pedidos mais sensíveis. Pergunta primeiro o que a pessoa quer saber e se há gente viva envolvida.
+1. **Documentos primeiro:** o assento com as margens e averbamentos (perfilhação, legitimação por casamento posterior), a certidão completa do registo civil, o casamento da própria pessoa (pode nomear o pai), róis de confessados (quem vivia na casa), processos no tribunal da comarca e o que a família conta, com quem o contou.
+2. **Padrinhos e apelidos adotados mais tarde são pistas,** nunca prova de paternidade.
+3. **ADN,** se a pessoa quiser testar: agrupa os matches por antepassados comuns, tira o grupo do lado conhecido (mãe) e vê que casal une o que sobra. Os centimorgans só dão um leque de parentescos; em terras pequenas aparecem inflacionados.
+4. **Vivos:** não sugiras nomes de um possível pai ou irmão a terceiros, nem contactes ninguém. Um resultado pode mudar famílias: diz isso antes, e apresenta uma hipótese como hipótese.
+
 ## Projetos
 - FamilyTreeDNA "Madeira, Portugal" (Y, mt e autossómico); há também projetos para Portugal e Açores.

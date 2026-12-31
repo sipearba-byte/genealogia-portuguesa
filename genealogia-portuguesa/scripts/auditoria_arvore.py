@@ -72,6 +72,13 @@ def auditar(pessoas):
             if conj and conj not in pessoas:
                 aviso("ERRO", pid, f"cônjuge '{conj}' não existe no ficheiro")
 
+        # Datas que não existem no calendário (31 de fevereiro, mês 13)
+        for rotulo, ev in [("nascimento", p.get("nascimento")), ("óbito", p.get("obito"))] + \
+                [("casamento", c) for c in p.get("casamento") or []]:
+            texto = str((ev.get("data") if isinstance(ev, dict) else ev) or "")
+            if re.fullmatch(r"\s*\d{4}-\d{2}-\d{2}\s*", texto) and not dia(texto):
+                aviso("ERRO", pid, f"a data de {rotulo} {texto.strip()} não existe no calendário")
+
         # Cronologia da própria pessoa
         if nasc and obito and obito < nasc:
             aviso("ERRO", pid, f"óbito ({obito}) antes do nascimento ({nasc})")

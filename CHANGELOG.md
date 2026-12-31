@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.3.45 — dezembro de 2026
+
+- Auditoria: avisa quando uma data não existe no calendário (31 de fevereiro, por exemplo).
+- Árvore em HTML muito mais rápida em árvores com dezenas de milhares de pessoas.
+
 ## 0.3.44 — dezembro de 2026
 
 - Terras da família: separador novo na árvore em HTML e uma página no livro, com quantos antepassados tem cada terra e em que anos.

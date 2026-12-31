@@ -146,6 +146,15 @@ class TestOQueFalta(unittest.TestCase):
                 self.assertIn(texto, h)
 
 
+class TestDataImpossivel(unittest.TestCase):
+    def test_avisa(self):
+        import auditoria_arvore as A
+        avisos = A.auditar({"a": {"id": "a", "nome": "A", "nascimento": {"data": "1900-02-31"}},
+                            "b": {"id": "b", "nome": "B", "nascimento": {"data": "1900-02-28"}}})
+        msgs = [str(x) for x in avisos]
+        self.assertEqual(sum("não existe no calendário" in m for m in msgs), 1, msgs)
+
+
 class TestIrmaosDemasiadoProximos(unittest.TestCase):
     def avisos(self, d1, d2):
         import auditoria_arvore as A

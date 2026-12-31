@@ -56,10 +56,11 @@ def destaques(pessoas, raiz):
         a, tipo, i = min(registos, key=lambda r: r[0])
         saida.append(f"A data mais antiga da árvore: {tipo} de {nome(i)}, em {a}.")
 
+    conjunto = set(mortos)  # procurar numa lista torna-se lento em árvores muito grandes
     filhos = Counter()
     for q in pessoas.values():
         casal = (q.get("pai"), q.get("mae"))
-        if casal[0] in mortos and casal[1] in mortos and not possivelmente_vivo(q, pessoas):
+        if casal[0] in conjunto and casal[1] in conjunto and not possivelmente_vivo(q, pessoas):
             filhos[casal] += 1
     if filhos and filhos.most_common(1)[0][1] >= 3:
         (p, m), n = filhos.most_common(1)[0]

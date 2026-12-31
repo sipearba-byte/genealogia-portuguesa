@@ -84,6 +84,8 @@ Passa pelas armadilhas em references/armadilhas.md (homónimos, a criança que m
 Como subir de geração em geração, passar achados para o ficheiro e arrumar cadernos e capturas: references/construir-a-arvore.md.
 
 Uma fonte de dados (JSON) e notas por sessão: references/provas-e-organizacao.md. Scripts:
+- A ferramenta de importação de GEDCOM — se a pessoa já tem uma árvore num site ou programa, começa por aqui: os outros scripts leem o JSON.
+- A ferramenta de elos fracos — de que ligações por provar dependem mais antepassados.
 - A ferramenta de destaques da família — o que cresceu, lugares por geração e factos curiosos para contar.
 - A ferramenta de auditoria da árvore — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
 - A ferramenta de amostra cega — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.

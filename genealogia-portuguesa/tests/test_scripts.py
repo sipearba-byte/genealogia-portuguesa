@@ -40,6 +40,44 @@ class TestDatasCompletas(unittest.TestCase):
         self.assertFalse(self.erros({"data": "1799-01-09", "tipo": "batismo"}, mae="1799-01-01"))
 
 
+class TestGedcomParaJson(unittest.TestCase):
+    GED = ("0 HEAD\r\n0 @I1@ INDI\r\n1 NAME Maria /da Silva/\r\n1 SEX F\r\n1 BIRT\r\n2 DATE ABT 1850\r\n"
+           "1 DEAT Y\r\n1 NOTE @N1@\r\n0 @I2@ INDI\r\n1 NAME José /Gonçalves/\r\n1 CHR\r\n2 DATE 3 MAR 1820\r\n"
+           "1 BURI\r\n2 DATE BEF 1880\r\n0 @F1@ FAM\r\n1 HUSB @I2@\r\n1 CHIL @I1@\r\n"
+           "0 @N1@ NOTE linha um\r\n1 CONT linha dois\r\n0 TRLR\r\n")
+
+    def converter(self, codificacao):
+        with tempfile.TemporaryDirectory() as d:
+            ged, js = os.path.join(d, "a.ged"), os.path.join(d, "a.json")
+            with open(ged, "wb") as f:
+                f.write(self.GED.encode(codificacao))
+            r = correr(os.path.join(S, "gedcom_para_json.py"), ged, js)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            with open(js, encoding="utf-8") as f:
+                return {p["id"]: p for p in json.load(f)["pessoas"]}
+
+    def test_datas_nomes_notas_e_ligacoes(self):
+        for codificacao in ("utf-8-sig", "cp1252", "utf-16"):
+            p = self.converter(codificacao)
+            self.assertEqual(p["I1"]["pai"], "I2")
+            self.assertEqual(p["I1"]["nascimento"]["data"], "c. 1850")
+            self.assertEqual(p["I1"]["notas"], "linha um\nlinha dois")
+            self.assertIn("obito", p["I1"])
+            self.assertEqual(p["I2"]["nome"], "José Gonçalves")
+            self.assertEqual(p["I2"]["nascimento"], {"data": "1820-03-03", "tipo": "batismo"})
+            self.assertEqual(p["I2"]["obito"]["data"], "antes de 1880")
+            self.assertEqual(G.data_ged(p["I2"]["obito"]), "BEF 1880")
+
+    def test_ficheiro_que_nao_e_gedcom(self):
+        with tempfile.TemporaryDirectory() as d:
+            mau = os.path.join(d, "a.ged")
+            with open(mau, "w") as f:
+                f.write("olá")
+            r = correr(os.path.join(S, "gedcom_para_json.py"), mau, os.path.join(d, "a.json"))
+            self.assertNotEqual(r.returncode, 0)
+            self.assertNotIn("Traceback", r.stderr)
+
+
 class TestIrmaosDemasiadoProximos(unittest.TestCase):
     def avisos(self, d1, d2):
         import auditoria_arvore as A

@@ -20,6 +20,7 @@
 - Vila Real e Bragança: anos dos passaportes e falhas; processos da Inquisição para famílias do interior.
 - Árvore interativa: o número de gerações do cabeçalho passa a bater certo com o dos botões quando há primos casados.
 - Passaportes de Viseu, Guarda e Portalegre; o processo de passaporte pode trazer a certidão de batismo.
+- Script novo `gedcom_para_json.py`: quem já tem a árvore num site ou programa pode usar a auditoria, os elos fracos e a árvore interativa.
 - Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026

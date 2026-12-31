@@ -82,6 +82,8 @@ Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que
 Como subir de geração em geração, passar achados para o ficheiro e arrumar cadernos e capturas: `references/construir-a-arvore.md`.
 
 Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.md`. Scripts:
+- `scripts/gedcom_para_json.py arvore.ged arvore.json` — se a pessoa já tem uma árvore num site ou programa, começa por aqui: os outros scripts leem o JSON.
+- `scripts/elos_fracos.py arvore.json --raiz <id>` — de que ligações por provar dependem mais antepassados.
 - `scripts/destaques_familia.py arvore.json --raiz <id> [--anterior antes.json]` — o que cresceu, lugares por geração e factos curiosos para contar.
 - `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
 - `scripts/amostra_cega.py arvore.json` — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.

@@ -61,3 +61,6 @@ Antes de dares uma pessoa por «descrita», vê se sabes: **ofício** · **se sa
 - **Presos políticos e processos recentes**: ficam na família como história, não como etiqueta. Respeita os prazos de acesso do arquivo para documentos com dados pessoais (confirma as regras com o arquivo). Não publiques nada sobre pessoas possivelmente vivas.
 - **Homónimos** são mais perigosos aqui do que nos assentos, porque estes papéis raramente trazem filiação. Só liga quando houver filiação, idade ou lugar a bater e nada em contrário: a mesma freguesia não salva uma idade impossível (calcula o ano de nascimento e compara com o casamento).
 - Para a Madeira, diz sempre à pessoa quando uma fonte tem **índice por nome** e quando só se encontra lendo o instrumento descritivo do fundo.
+
+## Habilitações para a Ordem de Cristo
+Na Torre do Tombo (procura no DigitArq). Quem pediu o hábito teve a família investigada: nome e terra dos pais e dos quatro avós, com testemunhas. Procura também pelos irmãos do teu antepassado, porque os avós são os mesmos; que eram irmãos tem de ser provado à parte. Só para famílias em que alguém chegou a pedir o hábito.

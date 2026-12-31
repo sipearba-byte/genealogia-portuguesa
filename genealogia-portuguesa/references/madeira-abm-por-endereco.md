@@ -66,3 +66,11 @@ Tudo o que o índice mostra é **pista até leres a imagem**. Índice nunca é p
 2. Batismo do filho mais velho e dos irmãos; o casamento dos pais recua cerca de 25 anos (±5) em relação ao primeiro filho.
 3. Se o livro tem **índice manuscrito no fim**, usa-o antes de varrer o corpo (num caso real o batismo estava na imagem 186 de 482 e a hipótese inicial de ano estava errada).
 4. Só depois, fontes não paroquiais (órfãos, capelas, passaportes).
+
+## 6. Ligações antigas que deixaram de abrir, e livros sem índice
+Em 2026 há quem se queixe de que ligações para registos do ABM guardadas em árvores deixaram de abrir e de não saber achar a página num livro grande. Não apagues a ligação antiga: é uma pista.
+1. **Aproveita o que a ligação ou a nota ainda dizem:** freguesia, tipo de livro, ano, número do livro, folha, número de registo ou de imagem.
+2. **Se tens o nome e a data,** procura o casamento na Travessa: dá o livro, a folha e o número da descrição, e o endereço novo é `/descriptions/<número>`. Um número tirado de uma ligação antiga pode não ser o mesmo: abre e confirma a freguesia, o tipo e os anos antes de o usar.
+3. **Se só tens o livro e o ano,** abre uma imagem a meio, lê a data do assento, e corta ao meio o intervalo que sobra. Seis ou sete imagens chegam para um livro de 500. Livros com várias secções (batismos, casamentos, óbitos no mesmo volume) recomeçam as datas: confirma primeiro onde começa cada secção.
+4. **Índice manuscrito no fim ou no princípio do livro:** o número que indica é a folha, não a imagem. Com uma página por imagem, a imagem anda perto do dobro da folha; com duas, perto da folha. Mede a diferença numa imagem com a folha à vista e soma-a.
+5. **Quando achares,** guarda a referência completa (ver `provas-e-organizacao.md`, «Referências que não se partem»).

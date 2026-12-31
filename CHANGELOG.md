@@ -1,5 +1,14 @@
 # Alterações
 
+## 0.3.45 — dezembro de 2026
+
+- Script novo `gerar_leque.py`: árvore em leque pronta a imprimir em A3, com a cor do grau de prova e as casas por descobrir.
+- Ligações antigas do arquivo que deixaram de abrir e livros sem índice: como voltar a achar o assento, e como guardar referências que não se partem.
+- Pedido de ajuda pronto a publicar num grupo, quando um assento não se lê.
+- Emigrantes sem terra de origem (por onde começar e porque é que o apelido não bate certo), pai incógnito e antepassados difíceis.
+- Auditoria: avisa quando uma data não existe no calendário (31 de fevereiro, por exemplo).
+- Árvore em HTML muito mais rápida em árvores com dezenas de milhares de pessoas.
+
 ## 0.3.44 — dezembro de 2026
 
 - Terras da família: separador novo na árvore em HTML e uma página no livro, com quantos antepassados tem cada terra e em que anos.

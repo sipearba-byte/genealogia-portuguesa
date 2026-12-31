@@ -1,5 +1,8 @@
 # Alterações
 
+## Por publicar (o número sai na fusão)
+- Guia de letra antiga: anos com 3 e 9, «Gomes» ou «Enes», transcrições de terceiros.
+
 ## 0.3.54 — dezembro de 2026
 
 - Limpeza do README e desta lista.

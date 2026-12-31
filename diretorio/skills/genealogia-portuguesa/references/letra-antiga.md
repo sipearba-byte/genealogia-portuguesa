@@ -267,3 +267,8 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - O apelido abreviado de uma mulher pode ser o feminino do apelido do pai (Pinto, Pinta): compara-os no mesmo assento antes de expandir.
 - A margem ajuda a achar o assento mas contamina a leitura: lê o corpo letra a letra e marca [dúvida] onde só a margem dá o nome.
 - Depois de um nome, uma abreviatura com ro subido costuma ser ofício (sap.ro = sapateiro), não apelido.
+
+## Verificações antes de fechar
+- Num ano do séc. XVII, o 3 e o 9 confundem-se (1638 ou 1698): confirma no cabeçalho da visita, nos assentos vizinhos ou no batismo de um irmão.
+- Antes de escrever «Gomes», verifica de propósito se a inicial é G ou E (Enes).
+- Uma tradução ou transcrição colada por outra pessoa, com aspeto de ter sido feita por uma máquina, não serve para confirmar a tua: pode trazer nomes e freguesias inventados.

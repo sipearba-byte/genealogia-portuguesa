@@ -11,6 +11,18 @@ Tudo o que o índice mostra é **pista até leres a imagem**. Índice nunca é p
 - O FamilySearch, por endereço, só devolve «JavaScript is required»: precisa de browser com a sessão da própria pessoa (ver `familysearch-texto-completo.md`).
 - Letras com acento nos endereços: `â`=`%C3%A2`, `á`=`%C3%A1`, `ã`=`%C3%A3`, `ç`=`%C3%A7`, espaço=`%20`.
 
+## Bases por nome da direção regional (ver primeiro)
+Além da Travessa e do Archeevo, há páginas de pesquisa por nome em `drabl.madeira.gov.pt/pesquisa/` (verificadas a 31 de dezembro de 2026; antes em `abm.madeira.gov.pt`). Pesquisa-se no formulário, à mão.
+
+| Base | Cobre | Campos úteis | Atenção |
+|---|---|---|---|
+| `casamento/` | paróquias 1539–1911; conservatórias 1911–1962 | marido, mulher, paróquia, data, livro | a partir de 1860 não está conferida; os paroquiais não trazem os pais |
+| `baptismo/` | todas as freguesias, 1860–1911 | filho, pai, mãe, paróquia, ano | não está conferida |
+| `passaportes/` | 1860–1975 | requerente, cônjuge, naturalidade, destino, pais de ambos, data de batismo | o melhor atalho para um emigrante e a família dele |
+| `imp/` | imposto sobre sucessões e doações, 1860–1975 (1.ª Repartição de Finanças do Funchal) | nome, freguesia, data de óbito | o processo diz o que a pessoa deixou e a quem; com menos de 75 anos o acesso é condicionado |
+
+Um resultado é uma pista: confirma no assento ou no processo. Se escreveres ao arquivo, os pedidos de cópias de registos têm limite (30 por pedido, com 5 dias de intervalo).
+
 ## 2. Travessa (`travessa-abm.madeira.gov.pt`)
 Índice genealógico do ABM (batismos, casamentos, passaportes). Página gerada no servidor, por isso lê-se sem browser.
 
@@ -69,6 +81,7 @@ Tudo o que o índice mostra é **pista até leres a imagem**. Índice nunca é p
 
 ## 6. Ligações antigas que deixaram de abrir, e livros sem índice
 Em 2026 há quem se queixe de que ligações para registos do ABM guardadas em árvores deixaram de abrir e de não saber achar a página num livro grande. Não apagues a ligação antiga: é uma pista.
+0. **Ligação morta** (do DigitArq antigo ou de um arquivo distrital): cola o endereço no Arquivo.pt (`arquivo.pt`), que guarda cópias antigas de páginas portuguesas. Costuma servir para recuperar a descrição e a cota, não as imagens.
 1. **Aproveita o que a ligação ou a nota ainda dizem:** freguesia, tipo de livro, ano, número do livro, folha, número de registo ou de imagem.
 2. **Se tens o nome e a data,** procura o casamento na Travessa: dá o livro, a folha e o número da descrição, e o endereço novo é `/descriptions/<número>`. Um número tirado de uma ligação antiga pode não ser o mesmo: abre e confirma a freguesia, o tipo e os anos antes de o usar.
 3. **Se só tens o livro e o ano,** abre uma imagem a meio, lê a data do assento, e corta ao meio o intervalo que sobra. Seis ou sete imagens chegam para um livro de 500. Livros com várias secções (batismos, casamentos, óbitos no mesmo volume) recomeçam as datas: confirma primeiro onde começa cada secção.

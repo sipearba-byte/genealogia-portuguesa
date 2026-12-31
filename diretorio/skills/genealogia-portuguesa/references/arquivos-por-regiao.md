@@ -40,6 +40,7 @@ Notas sobre o DigitArq:
 
 ## Madeira
 
+- **Bases por nome da Madeira** (direção regional do arquivo): casamentos desde 1539, batismos 1860–1911, passaportes e heranças 1860–1975. Detalhes em madeira-abm-por-endereco.md.
 - **Arquivo e Biblioteca da Madeira (ABM)**. Pesquisa no **Archeevo**. Há também a **Travessa**, um índice de batismos, casamentos e passaportes que serve de **mapa de casamentos** (livro e fólio), mas **não** dá os pais dos noivos nem batismos antes de 1699 (Estreito) ou 1821 (Câmara de Lobos): ver madeira-abm-por-endereco.md.
 - Pesquisa avançada: nomes no campo do título, intervalo de datas, e a freguesia em "fundos/coleções". O índice nominal dos batismos é sobretudo **a partir de 1860**; antes disso, folheia as imagens. Muitas descrições por assento já dão os pais dos noivos, os avós nos nascimentos civis e os averbamentos nos batismos (verificado em pesquisas a 8 de dezembro de 2026; nem todos os registos as têm). O próprio ABM avisa que as descrições mais recentes de batismos e casamentos ainda não foram revistas: confirma o nome e os pais na imagem. **Para a Madeira entre 1860 e 1975, começa pelo ABM** e só depois pelo texto completo do FamilySearch (nascimentos com menos de 100 anos e casamentos com menos de 50 estão na conservatória).
 - A pesquisa do Archeevo **já se mostrou instável** (a mesma pesquisa a dar milhares de resultados ou zero) e não permite leitura automática: consulta-o tu, no browser, e repete antes de concluir.

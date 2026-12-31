@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descobre os teus antepassados portugueses</title>
+<meta name="description" content="Método gratuito para pesquisar a tua família com ajuda de IA, sem inventar nomes. Continente, Madeira e Açores.">
+<meta property="og:title" content="Descobre os teus antepassados portugueses">
+<meta property="og:description" content="Método gratuito para Claude e outros assistentes, com prova em cada ligação.">
+<meta property="og:image" content="https://sipearba-byte.github.io/genealogia-portuguesa/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light}
+body{margin:0;background:#f7f3ea;color:#24211c;font:18px/1.55 Georgia,serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(30px,7vw,46px);line-height:1.15;margin:0 0 12px}
+h2{font-size:24px;margin:40px 0 8px}
+pre{white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid #d8cfbc;border-radius:10px;padding:16px;font:15px/1.5 ui-monospace,monospace}
+button,.b{display:inline-block;background:#245c45;color:#fff;border:0;border-radius:8px;padding:12px 20px;font:600 16px system-ui,sans-serif;cursor:pointer;text-decoration:none}
+img{max-width:100%;height:auto;border:1px solid #d8cfbc;border-radius:10px;background:#fff}
+a{color:#245c45}
+footer{margin-top:48px;font-size:15px;color:#665f52}
+</style>
+</head>
+<body>
+<main>
+<h1>Descobre os teus antepassados portugueses</h1>
+<p>Precisas do nome de um avô ou bisavô e de uma terra, mesmo vaga. O assistente ajuda-te a encontrar os assentos, a lê-los e a não ligar a pessoa errada.</p>
+<h2>Começa agora, sem instalar nada</h2>
+<p>Copia isto e cola numa conversa nova no Claude ou no ChatGPT:</p>
+<pre id="p">Quero descobrir os meus antepassados portugueses. Abre e segue este método:
+https://raw.githubusercontent.com/sipearba-byte/genealogia-portuguesa/main/genealogia-portuguesa/SKILL.md
+Se não conseguires abrir a ligação, diz-me. Não inventes nada. Faz-me uma pergunta de cada vez e, assim que tiveres um nome e uma terra, mostra-me logo alguma coisa que se possa verificar.</pre>
+<button id="c" type="button">Copiar</button>
+<p>Para começar não precisas de dar dados de pessoas vivas.</p>
+<h2>O que podes fazer no fim</h2>
+<p>Com a versão instalada ficas com uma árvore interativa, um livro de família e um leque para imprimir, com as casas que ainda faltam descobrir.</p>
+<img src="leque.png" alt="Árvore em leque de uma família inventada">
+<p><a class="b" href="https://github.com/sipearba-byte/genealogia-portuguesa#instalar">Instalar (grátis, licença MIT)</a></p>
+<h2>A regra principal</h2>
+<p>Cada ligação diz de que documento vem e quão segura é. Um nome igual não chega para ser a mesma pessoa.</p>
+<footer>Feito a partir de um caso real na Madeira. <a href="https://github.com/sipearba-byte/genealogia-portuguesa">Código no GitHub</a> · <a href="https://github.com/sipearba-byte/genealogia-portuguesa/blob/main/README.en.md">English</a></footer>
+</main>
+<script>
+document.getElementById('c').addEventListener('click',function(){
+  var b=this;
+  navigator.clipboard.writeText(document.getElementById('p').textContent).then(function(){b.textContent='Copiado';});
+});
+</script>
+</body>
+</html>

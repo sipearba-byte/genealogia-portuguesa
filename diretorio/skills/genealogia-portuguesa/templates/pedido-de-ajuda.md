@@ -15,3 +15,20 @@ Preenche só o que sabes. Quem responde precisa disto para não te fazer pergunt
 - **Datas e lugares certos, com o documento de onde vêm:**
 - **O que a família conta, sem documento:**
 - **Onde já procurei e o que não encontrei:**
+
+## Para escrever ao arquivo
+Um pedido curto, com perguntas numeradas, tem mais resposta do que a história da família. É a pessoa que envia.
+
+**Assunto:** Pedido sobre um registo de (batismo, casamento, óbito), freguesia de (…), (ano)
+
+Exmos. Senhores,
+Procuro o registo de (tipo) de (nome), por volta de (ano), na freguesia de (…).
+Referência que encontrei: (fundo, livro, cota, folha, número), ou «não encontrei referência».
+O que já procurei: (onde, e o que não apareceu).
+
+1. O registo existe nesse livro?
+2. Há imagem disponível? Se não, pode ser consultado presencialmente?
+3. Como peço uma cópia e quanto custa?
+
+Com os melhores cumprimentos,
+(nome e contacto)

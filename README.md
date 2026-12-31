@@ -17,8 +17,11 @@ Abre uma conversa no Claude ou no ChatGPT e cola isto:
 ```
 Quero descobrir os meus antepassados portugueses. Abre e segue este método:
 https://raw.githubusercontent.com/sipearba-byte/genealogia-portuguesa/main/genealogia-portuguesa/SKILL.md
-Se não conseguires abrir a ligação, diz-me. Não inventes nada e faz-me uma pergunta de cada vez.
+Se não conseguires abrir a ligação, diz-me. Não inventes nada. Faz-me uma pergunta de cada vez
+e, assim que tiveres um nome e uma terra, mostra-me logo alguma coisa que se possa verificar.
 ```
+
+Só precisas do nome de um avô ou bisavô e de uma terra, mesmo vaga. Para começar não é preciso dar dados de pessoas vivas.
 
 Se o assistente não abrir a ligação, abre-a tu, copia o texto e cola-o na conversa. Sem instalar ficas com o método; os programas (árvore interativa, livro, leque) e as referências detalhadas vêm com a instalação.
 

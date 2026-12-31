@@ -10,13 +10,20 @@
 
 ## Bases e projetos de voluntários
 - Guia para iniciantes do tombo.pt: https://tombo.pt/conteudo/como-comecar-sua-arvore-genealogica (lido em dezembro de 2026: passos, o que cada tipo de assento dá por época, como pedir fotocópias não certificadas; os preços não têm data, confirma-os).
-- Indicados por um utilizador e **ainda não verificados**: índice de antigos estudantes da Universidade de Coimbra (Arquivo da UC, `pesquisa.auc.uc.pt`, «pesquisar no âmbito do fundo»); `repositoriohistorico.pt` (índices, habilitações de genere, Santo Ofício). Também não verificado: que os censos nominais antigos não se conservaram e que em Leiria e Santarém há muito pouco antes de 1800 (perdas nas invasões francesas); confirma no arquivo antes de desistir.
+- Indicados por um utilizador e **ainda não verificados**: `repositoriohistorico.pt` (índices, habilitações de genere, Santo Ofício). Também não verificado: que os censos nominais antigos não se conservaram e que em Leiria e Santarém há muito pouco antes de 1800. As invasões francesas destruíram de facto parte dos arquivos de Leiria, mas isso não diz o que resta em cada freguesia: confirma no arquivo antes de desistir.
+- **Índice de alunos da Universidade de Coimbra** (Arquivo da UC): antepassado padre letrado, médico ou advogado. Dá naturalidade e o nome do pai.
 - **GenealogiaFB** (blogue, índices de registos paroquiais por distrito, voluntários).
 - **Repositório Genealógico Nacional** (Casa de Sarmento, Universidade do Minho, Guimarães; `porgener.csarmento.uminho.pt`): reconstituição de paróquias pelo método de Norberta Amorim, do séc. XVI a 1911, gratuito; mais de um milhão de indivíduos (número de 2016), sobretudo no Norte e em duas ilhas dos Açores (uma é o Pico). Confirma a ligação com os assentos: é uma base derivada.
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).
+- **AzoresGen** (`azoresgen.org`): índice independente, por nome, de genealogias açorianas publicadas e de passaportes da Horta; tem conta e subscrição para as funções extra. São pistas.
 - **Biblioteca Nacional Digital** (nobiliários e a revista *Tombo Histórico e Genealógico*); **Hemeroteca Digital de Lisboa**.
-- **Fontes pagas** (2023): bases de remessas para o Brasil do CEPESE; Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.
+- **CEPESE, «A emigração de Portugal para o Brasil»** (`www.remessas.cepese.pt/remessas`): base de passaportes com pesquisa em linha por nome e naturalidade; para saber o número do passaporte e onde está o original, escreve-se ao CEPESE com o ID do registo.
+- **Fontes pagas** (2023): Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.
 - **Cautela**: sites de hobby com texto por OCR ou IA são só pistas; o Geneall é útil para nobreza e títulos, mas não tem proprietário identificado.
+
+## Para estudar o método
+- Francisco Queiroz e Cristina Moscatel, *Descubra as suas origens: manual de genealogia e história da família* (A Esfera dos Livros): fontes paroquiais, régias, notariais, militares, eleitorais e abreviaturas.
+- Revista *Etnográfica* (2008), artigos sobre as práticas de nomeação e os nomes de família em Portugal (acesso livre).
 
 ## Aprender a ler
 - **BYU Script – Português manuscrito** (script.byu.edu/portugues-manuscrito): tutorial gratuito de paleografia, galeria por século e tipo de registo.
@@ -44,7 +51,7 @@ Projeto pessoal, gratuito e sem fins comerciais, com várias partes. Vale a pena
 - Guias no site dos paroquiais: como ler batismos, casamentos e óbitos, abreviaturas, encontrar a paróquia certa e as invasões francesas.
 - Há também uma extensão de navegador GeneaPT para usar nas páginas dos arquivos (guardar imagens, melhorar a leitura, transcrever).
 
-**Para agentes de IA:** o GeneaPT oferece um servidor MCP só de leitura, sem conta, com os paroquiais e os passaportes (paroquiais.genea.pt/mcp). O endereço está na página MCP do site. É a pessoa que decide se o liga nas definições do assistente. Tem limites (30 pedidos por minuto e máximos diários): pergunta pelo que precisas, não copies a base.
+**Para agentes de IA:** o GeneaPT oferece um servidor MCP só de leitura, sem conta, com os paroquiais e os passaportes (paroquiais.genea.pt/mcp). O endereço está na página MCP do site. É a pessoa que decide se o liga nas definições do assistente. Tem limites (30 pedidos por minuto e máximos diários; o próprio site fica em pausa até à meia-noite quando os robôs esgotam o limite do dia): pergunta pelo que precisas, não copies a base.
 
 Como tirar partido da pesquisa (experiência de dezembro de 2026):
 

@@ -17,6 +17,191 @@ def correr(*args):
     return subprocess.run([sys.executable, *args], capture_output=True, text=True)
 
 
+class TestDatasCompletas(unittest.TestCase):
+    """Com datas completas, o ano sozinho deixava passar filhos impossíveis."""
+
+    def erros(self, filho, pai=None, mae=None):
+        import auditoria_arvore as A
+        pessoas = {"f": {"id": "f", "nascimento": filho, "pai": "p", "mae": "m"},
+                   "p": {"id": "p", "obito": {"data": pai} if pai else None},
+                   "m": {"id": "m", "obito": {"data": mae} if mae else None}}
+        return [m for n, _, m in A.auditar(pessoas) if n == "ERRO"]
+
+    def test_nasce_mais_de_um_ano_depois_do_pai(self):
+        self.assertTrue(self.erros({"data": "1800-10-01"}, pai="1799-01-01"))
+
+    def test_filho_postumo_passa(self):
+        self.assertFalse(self.erros({"data": "1799-08-01"}, pai="1799-01-01"))
+
+    def test_nasce_depois_da_mae_morrer(self):
+        self.assertTrue(self.erros({"data": "1799-03-01", "tipo": "nascimento"}, mae="1799-01-01"))
+
+    def test_batismo_dias_depois_da_mae_morrer_passa(self):
+        self.assertFalse(self.erros({"data": "1799-01-09", "tipo": "batismo"}, mae="1799-01-01"))
+
+
+class TestGedcomParaJson(unittest.TestCase):
+    GED = ("0 HEAD\r\n0 @I1@ INDI\r\n1 NAME Maria /da Silva/\r\n1 SEX F\r\n1 BIRT\r\n2 DATE ABT 1850\r\n"
+           "1 DEAT Y\r\n1 NOTE @N1@\r\n0 @I2@ INDI\r\n1 NAME José /Gonçalves/\r\n1 CHR\r\n2 DATE 3 MAR 1820\r\n"
+           "1 BURI\r\n2 DATE BEF 1880\r\n0 @F1@ FAM\r\n1 HUSB @I2@\r\n1 CHIL @I1@\r\n"
+           "0 @N1@ NOTE linha um\r\n1 CONT linha dois\r\n0 TRLR\r\n")
+
+    def converter(self, codificacao):
+        with tempfile.TemporaryDirectory() as d:
+            ged, js = os.path.join(d, "a.ged"), os.path.join(d, "a.json")
+            with open(ged, "wb") as f:
+                f.write(self.GED.encode(codificacao))
+            r = correr(os.path.join(S, "gedcom_para_json.py"), ged, js)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            with open(js, encoding="utf-8") as f:
+                return {p["id"]: p for p in json.load(f)["pessoas"]}
+
+    def test_datas_nomes_notas_e_ligacoes(self):
+        for codificacao in ("utf-8-sig", "cp1252", "utf-16"):
+            p = self.converter(codificacao)
+            self.assertEqual(p["I1"]["pai"], "I2")
+            self.assertEqual(p["I1"]["nascimento"]["data"], "c. 1850")
+            self.assertEqual(p["I1"]["notas"], "linha um\nlinha dois")
+            self.assertIn("obito", p["I1"])
+            self.assertEqual(p["I2"]["nome"], "José Gonçalves")
+            self.assertEqual(p["I2"]["nascimento"], {"data": "1820-03-03", "tipo": "batismo"})
+            self.assertEqual(p["I2"]["obito"]["data"], "antes de 1880")
+            self.assertEqual(G.data_ged(p["I2"]["obito"]), "BEF 1880")
+
+    def test_ficheiro_que_nao_e_gedcom(self):
+        with tempfile.TemporaryDirectory() as d:
+            mau = os.path.join(d, "a.ged")
+            with open(mau, "w") as f:
+                f.write("olá")
+            r = correr(os.path.join(S, "gedcom_para_json.py"), mau, os.path.join(d, "a.json"))
+            self.assertNotEqual(r.returncode, 0)
+            self.assertNotIn("Traceback", r.stderr)
+
+
+class TestIrmaosDemasiadoProximos(unittest.TestCase):
+    def avisos(self, d1, d2):
+        import auditoria_arvore as A
+        pessoas = {"m": {"id": "m"},
+                   "a": {"id": "a", "nome": "Ana", "mae": "m", "nascimento": {"data": d1}},
+                   "b": {"id": "b", "nome": "Bia", "mae": "m", "nascimento": {"data": d2}}}
+        return [m for _, _, m in A.auditar(pessoas) if "mesma mãe" in m]
+
+    def test_cinco_meses_de_diferenca_avisa(self):
+        self.assertTrue(self.avisos("1800-01-10", "1800-06-10"))
+
+    def test_gemeos_nao_avisam(self):
+        self.assertFalse(self.avisos("1800-01-10", "1800-01-11"))
+
+    def test_um_ano_de_diferenca_nao_avisa(self):
+        self.assertFalse(self.avisos("1800-01-10", "1801-01-10"))
+
+    def test_so_o_ano_nao_chega_para_avisar(self):
+        self.assertFalse(self.avisos("1800", "1800-06-10"))
+
+
+class TestSaidaDeArvoreGrande(unittest.TestCase):
+    def test_aviso_igual_nao_se_repete(self):
+        import auditoria_arvore as A
+        pessoas = {"p": {"id": "p", "casamento": [{"data": "1700"}]}, "m": {"id": "m", "casamento": [{"data": "1700"}]},
+                   "f": {"id": "f", "pai": "p", "mae": "m", "casamento": [{"data": "1780"}]}}
+        avisos = [a for a in A.auditar(pessoas) if "falta uma geração" in a[2]]
+        self.assertEqual(len(avisos), 1)
+
+    def test_colapso_longo_e_resumido(self):
+        # cada geração casa irmãos entre si: muitos antepassados repetidos
+        pessoas = [{"id": "r", "pai": "h0", "mae": "w0"}]
+        for g in range(30):
+            pais = {"pai": f"h{g+1}", "mae": f"w{g+1}"} if g < 8 else {}
+            pessoas += [{"id": f"h{g}", **pais}, {"id": f"w{g}", **pais}]
+            if g == 8:
+                break
+        r = TestFicheirosImperfeitos().correr_com(pessoas, "auditoria_arvore.py")
+        self.assertIn("e mais", r.stdout)
+        self.assertLess(r.stdout.count(" vezes"), 16)
+
+
+class TestFicheirosImperfeitos(unittest.TestCase):
+    def correr_com(self, pessoas, script, *extra):
+        with tempfile.TemporaryDirectory() as d:
+            f = os.path.join(d, "a.json")
+            with open(f, "w", encoding="utf-8") as h:
+                json.dump(pessoas, h)
+            saida = [os.path.join(d, "s")] if script in ("gerar_arvore_html.py", "json_para_gedcom.py") else []
+            return subprocess.run([sys.executable, os.path.join(S, script), f, *saida, *extra],
+                                  capture_output=True, text=True, timeout=30)
+
+    def test_data_escrita_como_texto_nao_rebenta(self):
+        p = [{"id": "a", "nome": "Ana", "pai": "b", "nascimento": "1900", "obito": "1980"},
+             {"id": "b", "nome": "Bento", "nascimento": "1870-01-02", "obito": "1940"}]
+        for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("json_para_gedcom.py", []),
+                              ("auditoria_arvore.py", ["--raiz", "a"]), ("destaques_familia.py", ["--raiz", "a"])):
+            r = self.correr_com(p, script, *extra)
+            self.assertNotIn("Traceback", r.stderr, script)
+
+    def test_volta_na_arvore_e_recusada_sem_ficar_preso(self):
+        p = [{"id": "a", "nome": "Ana", "pai": "b"}, {"id": "b", "nome": "Bento", "pai": "c"},
+             {"id": "c", "nome": "Caio", "pai": "a"}]
+        for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("auditoria_arvore.py", []),
+                              ("destaques_familia.py", ["--raiz", "a"])):
+            r = self.correr_com(p, script, *extra)
+            self.assertNotEqual(r.returncode, 0, script)
+            self.assertIn("antepassado de si", r.stderr, script)
+
+    def test_ligacao_refutada_nao_faz_volta(self):
+        p = [{"id": "a", "pai": "b"}, {"id": "b", "pai": "a", "certeza_pai": "refut"}]
+        r = self.correr_com(p, "auditoria_arvore.py")
+        self.assertNotIn("antepassado de si", r.stderr)
+        self.assertIn("Pessoas: 2", r.stdout)
+
+    def test_ficheiro_que_nao_existe(self):
+        for args in (["auditoria_arvore.py", "nao.json"], ["comparar_leituras.py", "nao.txt", "nao2.txt"]):
+            r = correr(os.path.join(S, args[0]), *args[1:])
+            self.assertIn("Não encontro", r.stderr, args[0])
+            self.assertNotIn("Traceback", r.stderr, args[0])
+
+    def test_erros_comuns_dao_uma_frase(self):
+        for texto, frase in (('[{"nome": "Sem id"}]', 'não tem "id"'), ('[{"id": "a",}]', "não é JSON válido")):
+            with tempfile.TemporaryDirectory() as d:
+                f = os.path.join(d, "a.json")
+                with open(f, "w", encoding="utf-8") as h:
+                    h.write(texto)
+                r = correr(os.path.join(S, "auditoria_arvore.py"), f)
+                self.assertIn(frase, r.stderr)
+                self.assertNotIn("Traceback", r.stderr)
+
+    def test_casamento_e_factos_fora_de_lista_nao_rebentam(self):
+        p = [{"id": "a", "pai": "b", "casamento": {"data": "1920"}, "factos": "nota solta", "nascimento": "1900"},
+             {"id": "b", "casamento": "1895"}]
+        for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("json_para_gedcom.py", []),
+                              ("auditoria_arvore.py", []), ("destaques_familia.py", ["--raiz", "a"])):
+            r = self.correr_com(p, script, *extra)
+            self.assertNotIn("Traceback", r.stderr, script)
+
+    def test_nome_nulo_quebras_de_linha_e_barras(self):
+        p = [{"id": "a", "nome": None, "pai": "b"},
+             {"id": "b", "nome": "Bento /Barra/\nSilva", "nascimento": {"data": "1800", "local": "Aqui\nAli"}}]
+        r = self.correr_com(p, "auditoria_arvore.py")
+        self.assertNotIn("Traceback", r.stderr)
+        with tempfile.TemporaryDirectory() as d:
+            f, ged = os.path.join(d, "a.json"), os.path.join(d, "a.ged")
+            with open(f, "w", encoding="utf-8") as h:
+                json.dump(p, h)
+            correr(os.path.join(S, "json_para_gedcom.py"), f, ged)
+            with open(ged, encoding="utf-8") as h:
+                linhas = h.read().splitlines()
+        self.assertTrue(all(l.split(" ")[0].isdigit() for l in linhas), linhas)
+        self.assertIn("1 NAME Bento -Barra- /Silva/", linhas)
+
+    def test_id_repetido_e_recusado(self):
+        p = [{"id": "a", "nome": "Ana"}, {"id": "a", "nome": "Outra Ana"}]
+        for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("json_para_gedcom.py", []),
+                              ("auditoria_arvore.py", []), ("elos_fracos.py", ["--raiz", "a"]),
+                              ("destaques_familia.py", ["--raiz", "a"])):
+            r = self.correr_com(p, script, *extra)
+            self.assertNotEqual(r.returncode, 0, script)
+            self.assertIn("id repetido: a", r.stderr, script)
+
+
 class TestVivos(unittest.TestCase):
     def test_sem_datas_conta_como_vivo(self):
         p = {"id": "x", "nome": "Sem datas"}

@@ -20,7 +20,7 @@ Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda,
 ## Fora da Europa
 | Onde | Por onde começar | Cuidado |
 |---|---|---|
-| **Brasil** | Ficheiros de estrangeiros no FamilySearch (coleção 5000160) (v); Arquivo Nacional, entradas de estrangeiros 1875–1987 (serviço no portal do governo) (v); São Paulo: livros da hospedaria no Museu da Imigração, pesquisa por apelido (v); paróquia e cartório para nascimentos, casamentos e óbitos | Não há índice nacional de nomes: procura estado a estado. O município de hoje pode não existir na data: vê de qual saiu. O registo civil obrigatório é de 1889 (c) |
+| **Brasil** | Ficheiros de estrangeiros no FamilySearch (coleção 5000160) (v); Arquivo Nacional, entradas de estrangeiros 1875–1987 (serviço no portal do governo) (v); base de entrada de portugueses 1808–1842 e listas de passageiros do Rio a partir de 1873 e de Santos a partir de 1894, no mesmo arquivo (v); São Paulo: livros da hospedaria no Museu da Imigração, pesquisa por apelido (v); paróquia e cartório para nascimentos, casamentos e óbitos | Não há índice nacional de nomes: procura estado a estado. O município de hoje pode não existir na data: vê de qual saiu. O registo civil obrigatório é de 1889 (c) |
 | **Cabo Verde** | Arquivo Nacional: batismos 1839–1914, casamentos 1848–1914, óbitos 1857–1934 (atom.arquivonacional.cv) (v); FamilySearch, registos católicos 1787–1957, 2246703 (v) | A cobertura varia por ilha e freguesia, e há freguesias com o mesmo nome em ilhas diferentes (Nossa Senhora da Luz em São Vicente e no Maio): confirma a ilha |
 | **Angola** | Slave Societies Digital Archive (batismos de Luanda, imagens) (c); guia do FamilySearch Wiki «Angola Genealogy» (v); arquivo nacional e diocese | Sem índice completo por nome |
 | **Moçambique, São Tomé e Príncipe, Guiné** | Guias do FamilySearch Wiki; arquivo nacional, diocese e registo civil do país | Não encontrámos índice aberto por nome |
@@ -29,6 +29,19 @@ Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda,
 | **Venezuela** | Índice Genealógico (v), sobretudo o leste; FamilySearch, paróquias e registo civil (c) | Um zero fora do leste não diz nada |
 | **África do Sul** | eGGSA, batismos e casamentos transcritos (v); processos de herança nos arquivos nacionais, com a participação de óbito (c) | Cobre sobretudo congregações europeias |
 | **EUA, Havai, Guiana, Trindade, Suriname** | Ver fontes-para-conhecer-a-pessoa.md e arquivos-por-regiao.md | Nos EUA, naturalizações e listas de passageiros dão muitas vezes a terra de origem |
+
+## Homens que estavam nos Estados Unidos, 1917 a 1920
+- **Cartões de recrutamento da I Guerra** (1917-1918): registaram-se os homens entre os 18 e os 45 anos, **mesmo estrangeiros**; a 5 de junho de 1917 foram os de 21 a 31. Podem dar data e lugar de nascimento, morada, patrão, descrição física e assinatura (v). No FamilySearch, coleção 1968530.
+- **Censo de 1920**: casa onde vivia, com quem, ano de imigração, se sabia ler e escrever, língua e ofício (v). No FamilySearch, coleção 1488411.
+- Procura com o nome adaptado (Francisco → Frank) e com grafias erradas do apelido.
+
+## Brasil e Venezuela no século XX
+- **Fichas de imigração de São Paulo** (1902-1980): estrangeiros com residência, às vezes com os pais e a família (v). No FamilySearch, coleção 2140223. O Arquivo Público do Estado de São Paulo tem também os livros da hospedaria e as listas do porto de Santos.
+- **Registo civil da Venezuela** (1873-2003): o óbito e o casamento podem nomear os pais (v). No FamilySearch, coleção 1823609; nem tudo está indexado, há que folhear.
+
+## Nascido no estrangeiro, filho de portugueses
+
+Muitos pais registaram os filhos no consulado. Os registos civis feitos nos consulados antes de 1968 passam para a Conservatória dos Registos Centrais, e o Arquivo Histórico Diplomático guarda os fundos dos consulados (por exemplo, o do Rio de Janeiro, de 1911 a 1971). Pede primeiro a certidão do registo civil; se não aparecer, pergunta ao Arquivo Diplomático, que pode cobrar a busca e responde devagar. Não encontrar não prova que o filho não foi registado.
 
 ## Nascidos nas ex-colónias, ainda no século XX
 Procura primeiro os documentos da própria família (cédula, certidão, passaporte, caderneta militar). Depois pergunta na Conservatória dos Registos Centrais se o assento foi integrado: nem todos foram (c). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial, não os assentos de cada pessoa.

@@ -11,21 +11,16 @@ Ligações 'refut' não entram na árvore. Prova primeiro os elos do topo da lis
 Formato: o mesmo de auditoria_arvore.py (lista de pessoas ou {"pessoas": [...]}).
 Só usa a biblioteca padrão.
 """
-import json
 import sys
+
+from gerar_arvore_html import ler
 
 FRACOS = {"indice", "hip", "duv"}
 CAMPOS = ("pai", "mae")
 
 
 def carregar(caminho):
-    with open(caminho, encoding="utf-8") as f:
-        dados = json.load(f)
-    if isinstance(dados, dict):
-        if "pessoas" not in dados:
-            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
-        dados = dados["pessoas"]
-    return {p["id"]: p for p in dados}
+    return ler(caminho)
 
 
 def _ligacoes(pessoas, pid):

@@ -16,6 +16,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SKILLS = ["genealogia-portuguesa"]
 NOMES = {
     "elos_fracos": "a ferramenta de elos fracos",
+    "gedcom_para_json": "a ferramenta de importação de GEDCOM",
     "destaques_familia": "a ferramenta de destaques da família",
     "comparar_leituras": "a ferramenta de comparação de leituras",
     "remover_verso": "a ferramenta de limpeza do verso",
@@ -138,6 +139,8 @@ def adaptar(texto):
 # O diretório não aceita sozinho uma versão nova se as skills tiverem moradas web,
 # ligações ou transferências. Aqui ficam só os nomes dos sítios; as moradas estão na edição completa.
 SEM_MORADAS = [
+    (r" \(www\.remessas\.cepese\.pt/remessas\)", ""),
+    (r" \(azoresgen\.org\)", ""),
     (r"\(https://tombo\.pt/conteudo/13-anos-de-tombopt; ", "("),
     (r": https://tombo\.pt/d/braganca", " na página de Bragança do site Tombo"),
     (r"https://… ou caminho", "endereço ou caminho"),

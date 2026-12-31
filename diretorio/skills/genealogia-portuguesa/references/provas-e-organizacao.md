@@ -33,6 +33,8 @@ Três perguntas para cada facto (método de Elizabeth Shown Mills, *Evidence Exp
 | A **informação** é… | primária / secundária / indeterminada | Num batismo, a data do batismo é primária (o pároco estava lá); a naturalidade dos avós é secundária. Num óbito, a **idade é quase sempre secundária e arredondada**. |
 | A **evidência** é… | direta / indireta / negativa | "Filho de X e Y" é direta. Uma madrinha com o nome da avó é indireta. **Negativa** é uma conclusão tirada da ausência de algo que *devia* estar lá (ex.: o filho não aparece nos batismos de 10 anos de um livro completo e bem transcrito). Não é o mesmo que "não encontrei". |
 
+**Quando dois documentos se contradizem**, só podes pôr um lado de parte com uma razão escrita: é um dado único que nada confirma, vem de fontes mais sujeitas a erro, ou há um motivo concreto para acreditar menos nele (quem informou, quando, porquê). Sem uma destas razões, a pergunta fica por resolver: não escolhas o lado que dá mais jeito à árvore.
+
 ## 3. Graus de certeza (por ligação)
 
 Regista o grau **por ligação** (pessoa → pai, pessoa → mãe), não só por pessoa.
@@ -76,13 +78,15 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 
 - nivel de cada facto: imagem (visto no original), indice, transcricao (automática), arvore (colaborativa), publicado (genealogia impressa), oral (memória da família).
 - Datas incompletas são aceites: "1781", "1781-03", "c. 1781".
+- Cada id é único e ninguém pode ser antepassado de si próprio: os scripts param e dizem onde está o erro.
 - A razão de cada ligação: uma frase por ligação a dizer que assento a sustenta. Aparece na árvore interativa.
 - imagem num facto (opcional): endereço https da imagem ou um ficheiro ao lado da árvore (imagens/…). Confirma os termos do arquivo antes de partilhar cópias de imagens.
 - curiosidades: frases curtas e verdadeiras que aparecem nos cartões da árvore interativa (ofício, se sabia escrever, alcunha, testamento, emigração).
 
 ## 7. Scripts
 
-- A ferramenta de auditoria da árvore — verifica referências partidas; cronologia impossível; idades implausíveis; gerações em falta; possíveis duplicados (incluindo o irmão que morreu em criança); ligações orig sem nenhum facto com nivel: imagem; ligações prob com um só grupo de independência; códigos antigos (prov); e mostra o colapso de árvore.
+- A ferramenta de importação de GEDCOM — para quem já tem a árvore no MyHeritage, Ancestry, FamilySearch ou Gramps: converte o GEDCOM exportado sem o alterar. As ligações importadas não trazem grau de certeza: são pistas até haver assento.
+- A ferramenta de auditoria da árvore — verifica referências partidas; cronologia impossível (com datas completas, também filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe); irmãos pela mãe nascidos com poucos meses de diferença; idades implausíveis; gerações em falta; possíveis duplicados (incluindo o irmão que morreu em criança); ligações orig sem nenhum facto com nivel: imagem; ligações prob com um só grupo de independência; códigos antigos (prov); e mostra o colapso de árvore.
 - A ferramenta de elos fracos — para cada ligação indice, hip ou duv acima da raiz, quantos antepassados dependem dela (contando o colapso de árvore: quem continua ligado por outro caminho não conta); ordena do mais pesado para o mais leve. Serve para escolher o que provar primeiro.
 - A ferramenta de exportação GEDCOM — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito, quem pode estar vivo fica como «Pessoa viva», sem dados, para os ramos não se desligarem (na dúvida, trata como vivo).
 - A ferramenta da árvore interativa — gera a árvore interativa (ver secção 9).

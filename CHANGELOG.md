@@ -1,5 +1,28 @@
 # Alterações
 
+## 0.3.42 — dezembro de 2026
+- Lições da tarde de 30 de dezembro: pais dos noivos nas fichas do ABM, casal novo nas leituras antigas, lista única de alvos com vários leitores.
+- Do que dizem estudos e manuais: quanto vale um nome igual, janelas de datas, resolver contradições, cemitérios e recenseamentos eleitorais, leituras sobre o método.
+- Dispensas de Braga, testamentos de Lisboa na Torre do Tombo, entradas de portugueses no Brasil.
+- Açores: AzoresGen como fonte de pistas. Plano de pesquisa com linha do tempo.
+- Quando procurar um inventário, como ler um rol de confessados, e a base de passaportes do CEPESE.
+- Fontes para conhecer a pessoa: a sessão de genealogia dos processos da Inquisição e as fichas militares do GERMIL; recenseamento militar e alunos de Coimbra verificados; entradas de doentes, livros de irmãos e registos consulares; sumários matrimoniais de Lisboa e arquivos diocesanos.
+- Nacionalidade: resumo das regras de 2026 para netos e bisnetos (em vigor a 1 de janeiro de 2027), com aviso de que não é aconselhamento jurídico.
+- Árvore em HTML no telemóvel: botões mais pequenos, sobra mais ecrã para a árvore.
+- Scripts com ficheiros imperfeitos: datas escritas só como texto já não dão erro; um id repetido ou uma volta na árvore (alguém antepassado de si próprio) param com uma mensagem clara em vez de apagar uma ficha ou ficar preso.
+- Scripts: um erro no ficheiro (JSON mal escrito, pessoa sem id) dá uma frase que diz o que corrigir, e um casamento ou facto fora de uma lista já é aceite.
+- `evals/`: casos novos `inquisicao-sessao-genealogia`, `inventario-orfaos-filhos-menores`, `livro-idade-ao-casar` e `emigrante-eua-1917`.
+- Auditoria: avisa quando dois filhos da mesma mãe têm datas com menos de 8 meses de diferença (sem serem gémeos).
+- Auditoria em árvores grandes: o mesmo aviso já não aparece duas vezes e a lista de antepassados repetidos mostra os 10 maiores.
+- Árvore em HTML com milhares de pessoas: «Ver tudo» já não deixa o ecrã em branco.
+- Novo guia do livro de família (ordem das páginas, verificações antes de entregar, pessoas vivas, árvore para partilhar).
+- Emigrantes: cartões de recrutamento americanos de 1917, censo de 1920, fichas de imigração de São Paulo e registo civil da Venezuela.
+- Vila Real e Bragança: anos dos passaportes e falhas; processos da Inquisição para famílias do interior.
+- Árvore interativa: o número de gerações do cabeçalho passa a bater certo com o dos botões quando há primos casados.
+- Passaportes de Viseu, Guarda e Portalegre; o processo de passaporte pode trazer a certidão de batismo.
+- Script novo `gedcom_para_json.py`: quem já tem a árvore num site ou programa pode usar a auditoria, os elos fracos e a árvore interativa.
+- Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
+
 ## 0.3.41 — dezembro de 2026
 - Guia de letra antiga: preposição colada ao nome e ordem invulgar dos pais.
 - Guia de letra antiga: números romanos antigos, dispensas em graus desiguais, apelidos femininos, margem e ofícios.

@@ -6,12 +6,12 @@ Uso: python auditoria_arvore.py arvore.json
 Formato: lista de pessoas (ou {"pessoas": [...]}) com os campos descritos em
 references/provas-e-organizacao.md. Só usa a biblioteca padrão.
 """
-import json
 import re
 import sys
 from collections import defaultdict
+from datetime import date
 
-from gerar_arvore_html import contar_por_grau, texto_por_grau
+from gerar_arvore_html import contar_por_grau, ler, texto_por_grau
 
 
 VALIDOS = {"orig", "indice", "prob", "hip", "duv", "refut", "prov"}
@@ -31,14 +31,21 @@ def ano(valor):
     return int(m.group(1)), aprox
 
 
+def dia(valor):
+    """A data completa ('1781-03-02') como date; None se faltar o mês ou o dia, ou se for aproximada."""
+    if isinstance(valor, dict):
+        valor = valor.get("data")
+    m = re.fullmatch(r"\s*(\d{4})-(\d{2})-(\d{2})\s*", str(valor or ""))
+    if not m:
+        return None
+    try:
+        return date(*map(int, m.groups()))
+    except ValueError:
+        return None
+
+
 def carregar(caminho):
-    with open(caminho, encoding="utf-8") as f:
-        dados = json.load(f)
-    if isinstance(dados, dict):
-        if "pessoas" not in dados:
-            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
-        dados = dados["pessoas"]
-    return {p["id"]: p for p in dados}
+    return ler(caminho)
 
 
 def anos_casamento(p):
@@ -95,6 +102,14 @@ def auditar(pessoas):
                 limite = pobito + (1 if campo == "pai" else 0)
                 if nasc > limite:
                     aviso("ERRO", pid, f"nasceu ({nasc}) depois da morte {'do pai' if campo == 'pai' else 'da mãe'} ({pobito})")
+                else:
+                    registo = p.get("nascimento")
+                    ndia, odia = dia(registo), dia(ref.get("obito"))
+                    batismo = isinstance(registo, dict) and registo.get("tipo") == "batismo"
+                    # Pai: até ~10 meses depois (filho póstumo). Mãe: nunca depois; um batismo pode ser dias depois.
+                    folga = 310 if campo == "pai" else (60 if batismo else 0)
+                    if ndia and odia and (ndia - odia).days > folga:
+                        aviso("ERRO", pid, f"nasceu ({ndia}) depois da morte {'do pai' if campo == 'pai' else 'da mãe'} ({odia})")
             # Gerações em falta
             pcasam = anos_casamento(ref)
             if casam and pcasam and min(casam) - min(pcasam) > 60:
@@ -127,6 +142,19 @@ def auditar(pessoas):
         if p.get("pai") == pid or p.get("mae") == pid:
             aviso("ERRO", pid, "é pai/mãe de si próprio")
 
+    # Irmãos pela mãe com datas completas: entre 10 dias e 8 meses não há segunda gravidez.
+    filhos = defaultdict(list)
+    for pid, p in pessoas.items():
+        d = dia(p.get("nascimento"))
+        if d and p.get("mae") in pessoas and p.get("certeza_mae") != "refut":
+            filhos[p["mae"]].append((d, str(pid)))
+    for irmaos in filhos.values():
+        irmaos.sort()
+        for (d1, a), (d2, b) in zip(irmaos, irmaos[1:]):
+            if 10 < (d2 - d1).days < 240:
+                aviso("AVISO", f"{a} / {b}", f"filhos da mesma mãe com {(d2 - d1).days} dias de diferença — "
+                      "um batismo tardio, outra mãe com o mesmo nome ou uma data mal lida?")
+
     # Possíveis duplicados
     por_nome = defaultdict(list)
     for pid, p in pessoas.items():
@@ -151,7 +179,7 @@ def auditar(pessoas):
                     aviso("AVISO", f"{ids[i]} / {ids[j]}",
                           "mesmo nome e mesmos pais — duplicado, ou irmão que morreu em criança?")
 
-    return avisos
+    return list(dict.fromkeys(avisos))  # o pai e a mãe podem gerar a mesma frase
 
 
 def antepassados(pessoas, raiz):
@@ -162,7 +190,7 @@ def antepassados(pessoas, raiz):
         atual = pessoas[pilha.pop()]
         for campo in ("pai", "mae"):
             ref = atual.get(campo)
-            if ref in pessoas:
+            if ref in pessoas and atual.get(f"certeza_{campo}") != "refut":
                 contagem[ref] += 1
                 pilha.append(ref)
     return contagem
@@ -248,8 +276,11 @@ def main():
     if repetidos:
         print(f"\nColapso de árvore acima de {raiz} ({pessoas[raiz].get('nome', '')}) "
               "— antepassados que entram mais de uma vez (normal quando casam parentes; não é erro):")
-        for pid, n in sorted(repetidos.items(), key=lambda x: -x[1]):
+        ordem = sorted(repetidos.items(), key=lambda x: -x[1])
+        for pid, n in ordem if todos else ordem[:10]:
             print(f"  {pid} ({pessoas[pid].get('nome', '')}): {n} vezes")
+        if not todos and len(ordem) > 10:
+            print(f"  … e mais {len(ordem) - 10}. Para ver todos: --todos")
     sem_pais = [pid for pid, p in pessoas.items() if not p.get("pai") and not p.get("mae")]
     print(f"\nPontas da árvore (sem pai nem mãe registados): {len(sem_pais)}")
     sys.exit(1 if erros else 0)

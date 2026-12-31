@@ -73,6 +73,7 @@ A tua árvore fica numa pasta tua, fora deste repositório: `python3 genealogia-
 ## Scripts
 
 ```bash
+python genealogia-portuguesa/scripts/gedcom_para_json.py exportado.ged a-minha-arvore.json   # se já tens a árvore num site
 python genealogia-portuguesa/scripts/auditoria_arvore.py a-minha-arvore.json
 python genealogia-portuguesa/scripts/elos_fracos.py a-minha-arvore.json --raiz <id>   # o que provar primeiro
 python genealogia-portuguesa/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged

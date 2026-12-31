@@ -82,6 +82,8 @@ Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que
 Como subir de geração em geração, passar achados para o ficheiro e arrumar cadernos e capturas: `references/construir-a-arvore.md`.
 
 Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.md`. Scripts:
+- `scripts/gedcom_para_json.py arvore.ged arvore.json` — se a pessoa já tem uma árvore num site ou programa, começa por aqui: os outros scripts leem o JSON.
+- `scripts/elos_fracos.py arvore.json --raiz <id>` — de que ligações por provar dependem mais antepassados.
 - `scripts/destaques_familia.py arvore.json --raiz <id> [--anterior antes.json]` — o que cresceu, lugares por geração e factos curiosos para contar.
 - `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
 - `scripts/amostra_cega.py arvore.json` — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
@@ -129,6 +131,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/madeira-1500-1700.md` | Madeira antes de 1700 (e a lógica para qualquer região) |
 | `references/madeira-abm-por-endereco.md` | Madeira: o que a Travessa e o Archeevo dão por endereço (casamentos, órfãos, capelas, notariais, padres), ordem de pesquisa por elo |
 | `references/sessoes-longas.md` | Antes de uma pesquisa de várias horas: o que perguntar, ciclos de descobrir, contar e auditar, forma do ponto de situação |
+| `references/livro-de-familia.md` | A pessoa quer um livro ou um documento para a família, ou uma árvore para partilhar |
 | `references/historias-e-contexto.md` | Contar a vida dos antepassados com FACTO/INFERÊNCIA/CONTEXTO, revisão e limites |
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
 | `references/por-distrito.md` | Quando a pessoa disser de que distrito é: por onde começar |

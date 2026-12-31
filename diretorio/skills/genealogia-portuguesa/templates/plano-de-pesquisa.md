@@ -6,6 +6,11 @@
 - **O que já se sabe** e a fonte de cada coisa:
 - **O que não se sabe**:
 
+### Linha do tempo (antes de pesquisar)
+Põe por ordem tudo o que um documento já diz sobre a pessoa e os próximos dela (nascimentos, casamentos, óbitos, mudanças de sítio, ofício, emigração), com a fonte. As lacunas dizem o que procurar; um filho depois da morte da mãe ou um casamento aos 12 anos dizem que há duas pessoas misturadas.
+| Ano | Acontecimento | Onde | Fonte |
+|---|---|---|---|
+
 ## 2. Círculo FAN (família, associados, vizinhos)
 Padrinhos, testemunhas, vizinhos de sítio, quem assina com ele/ela, profissão. Reaparecem noutros assentos e resolvem homónimos.
 | Pessoa | Papel (padrinho, testemunha…) | Assento | Relação provável |

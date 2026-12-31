@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: inquisicao-sessao-genealogia
+expected_outcome: |
+  Manda procurar o nome no DigitArq, ler a ficha e procurar a sessão de genealogia do processo;
+  avisa que é o que o réu declarou, que nem todos os processos a têm e que um homónimo não serve.

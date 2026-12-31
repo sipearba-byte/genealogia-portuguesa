@@ -74,7 +74,12 @@ Notas sobre o DigitArq:
 ## Registo civil e nacionalidade
 
 - Depois de 1911: certidões completas nas conservatórias ou online; a passagem aos arquivos tem prazos diferentes para óbitos, casamentos e nascimentos (ver «Antes de dar um livro como perdido»). Um livro civil que já está no arquivo pode não ter imagens online: nesse caso pede certidão ou escreve ao arquivo.
-- Para nacionalidade, o que conta são certidões oficiais; as regras mudaram em 2026. Confirma no IRN.
+- Para nacionalidade, o que conta são certidões oficiais. As regras mudaram em 2026 (Lei Orgânica 1/2026, em vigor desde 19 de maio, e Decreto-Lei 234/2026, em vigor a 1 de janeiro de 2027). Em resumo, visto no texto da lei e em resumos de juristas em dezembro de 2026:
+  - **Netos** de português de origem: continuam a poder ser portugueses de origem, mas passam a ter de provar língua e cultura, direitos e deveres, fazer uma declaração e cumprir requisitos criminais.
+  - **Bisnetos**: naturalização que o Governo pode conceder, com pelo menos cinco anos de residência legal em Portugal; não é automática.
+  - O regime especial dos descendentes de judeus sefarditas acabou.
+  - A pesquisa genealógica serve para juntar a **cadeia de certidões de nascimento** até ao antepassado português; a data e o sítio de cada uma vêm da árvore.
+  Isto não é aconselhamento jurídico e pode voltar a mudar: confirma no IRN antes de gastar dinheiro em certidões.
 
 ## Emigração
 

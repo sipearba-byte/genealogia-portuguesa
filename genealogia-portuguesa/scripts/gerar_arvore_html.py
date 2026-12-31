@@ -31,6 +31,91 @@ CERTEZA = {
 }
 
 
+def ler(caminho):
+    """Lê o ficheiro de pessoas; cada erro comum vira uma frase em vez de um rasto de Python."""
+    try:
+        with open(caminho, encoding="utf-8-sig") as f:
+            dados = json.load(f)
+    except FileNotFoundError:
+        raise SystemExit(f"Não encontro o ficheiro {caminho}.")
+    except json.JSONDecodeError as e:
+        raise SystemExit(f"O ficheiro não é JSON válido: linha {e.lineno}, coluna {e.colno} "
+                         "(muitas vezes uma vírgula a mais antes de «}» ou «]»).")
+    if isinstance(dados, dict):
+        dados = dados.get("pessoas")
+    if not isinstance(dados, list):
+        raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
+    return indexar(dados)
+
+
+def _como_lista(valor, chave_do_texto):
+    """'1900' ou {...} onde se esperava uma lista passam a lista com um elemento."""
+    if not valor:
+        return []
+    return [{chave_do_texto: str(v)} if isinstance(v, (str, int)) else v
+            for v in (valor if isinstance(valor, list) else [valor])]
+
+
+def indexar(dados):
+    """{id: pessoa}. Recusa ids repetidos (um apagava o outro em silêncio) e aceita datas escritas só como texto."""
+    pessoas = {}
+    for n, p in enumerate(dados, 1):
+        if not isinstance(p, dict) or p.get("id") in (None, ""):
+            raise SystemExit(f'A pessoa n.º {n} do ficheiro não tem "id".')
+        for campo in [c for c, v in p.items() if v is None]:  # "nome": null conta como não haver
+            del p[campo]
+        if p["id"] in pessoas:
+            raise SystemExit(f"id repetido: {p['id']}. Cada pessoa precisa de um id só seu.")
+        for campo in ("nascimento", "obito"):
+            if isinstance(p.get(campo), (str, int)) and not isinstance(p.get(campo), bool):
+                p[campo] = {"data": str(p[campo])}
+        for campo, chave in (("casamento", "data"), ("factos", "texto")):
+            if campo in p:
+                p[campo] = _como_lista(p[campo], chave)
+        _numa_linha(p, "nome")
+        for registo in [p.get("nascimento"), p.get("obito"), *p.get("casamento", [])]:
+            if isinstance(registo, dict):
+                _numa_linha(registo, "local")
+        pessoas[p["id"]] = p
+    volta = _procurar_volta(pessoas)
+    if volta:
+        raise SystemExit(f"Há uma volta na árvore: {' → '.join(map(str, volta))}. Ninguém é antepassado de si próprio; "
+                         "uma destas ligações está trocada (muitas vezes pai e filho com o mesmo nome).")
+    return pessoas
+
+
+def _numa_linha(registo, campo):  # uma quebra de linha num nome ou lugar estraga o GEDCOM
+    if isinstance(registo.get(campo), str):
+        registo[campo] = " ".join(registo[campo].split())
+
+
+def _pais(pessoas, pid):
+    p = pessoas[pid]
+    return [p[c] for c in ("pai", "mae") if p.get(c) in pessoas and p.get(f"certeza_{c}") != "refut"]
+
+
+def _procurar_volta(pessoas):
+    """A primeira cadeia filho → pai que regressa ao ponto de partida, ou None. Sem recursão: há árvores fundas."""
+    feitos = set()
+    for inicio in pessoas:
+        if inicio in feitos:
+            continue
+        caminho, no_caminho, pilha = [inicio], {inicio}, [iter(_pais(pessoas, inicio))]
+        while pilha:
+            seguinte = next(pilha[-1], None)
+            if seguinte is None:
+                pilha.pop()
+                feitos.add(caminho[-1])
+                no_caminho.discard(caminho.pop())
+            elif seguinte in no_caminho:
+                return caminho[caminho.index(seguinte):] + [seguinte]
+            elif seguinte not in feitos:
+                caminho.append(seguinte)
+                no_caminho.add(seguinte)
+                pilha.append(iter(_pais(pessoas, seguinte)))
+    return None
+
+
 def _ano(p):
     m = re.search(r"(\d{4})", str((p.get("nascimento") or {}).get("data", "")))
     return int(m.group(1)) if m else None
@@ -214,6 +299,8 @@ summary{cursor:pointer;color:var(--acento)}
 .ferr{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;margin:3px 0 5px}
 .ferr button{padding:5px 12px;font-size:.92rem}
 .ferr .dica{flex-basis:100%;text-align:center;font-size:.8rem;color:var(--suave);line-height:1.25}
+/* telemóvel: botões mais pequenos, para sobrar ecrã para a árvore */
+@media(max-width:599px){.ferr{gap:4px}.ferr button{padding:3px 9px;font-size:.8rem}.barra{padding:4px 8px}.barra button,input{padding:5px 11px;font-size:.88rem}}
 .barra button.on{background:var(--acento);color:#fff;border-color:var(--acento)}
 .area{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:900px){.area.com{grid-template-columns:1fr 370px}}
@@ -294,8 +381,20 @@ function geracoes(){
   return g;
 }
 const GER = geracoes();
+// o caminho mais longo (com primos casados, a mesma pessoa aparece a várias alturas)
+function fundo(raiz){
+  const d = {}; const pilha = [raiz];
+  while(pilha.length){
+    const id = pilha[pilha.length - 1]; const p = P[id];
+    const pais = ["pai","mae"].map(c => p && p[c]).filter(x => x && P[x]);
+    const falta = pais.filter(x => !(x in d));
+    if(falta.length){ pilha.push(...falta); continue; }
+    d[id] = pais.length ? 1 + Math.max(...pais.map(x => d[x])) : 0; pilha.pop();
+  }
+  return d[raiz];
+}
 document.getElementById("contagem").textContent =
-  `${Object.keys(GER).length - 1} antepassados registados · ${Math.max(...Object.values(GER))} gerações`;
+  `${Object.keys(GER).length - 1} antepassados registados · ${fundo(RAIZ)} gerações`;
 
 function selo(c){ if(!c || !CERT[c]) return ""; return `<span class="selo" style="background:${CERT[c][1]}">${CERT[c][0]}</span>`; }
 function mini(id, papel, cert){
@@ -573,7 +672,7 @@ const ARV = (() => {
     if(arv && !feito){ feito = true; dados(); rotularLados(); desenhar_(); requestAnimationFrame(inicio); }
   }
   const ferr = document.getElementById("ferr");
-  [["Ver tudo", () => ajustar()], ["Início", inicio], ["+ geração", () => geracoes(1)], ["− geração", () => geracoes(-1)], ["Abrir tudo", () => geracoes(999)], ["＋", () => zoom(1.35)], ["－", () => zoom(1 / 1.35)], ["Imprimir", () => window.print()]].forEach(([n, f]) => {
+  [["Ver tudo", () => ajustar(undefined, 0.08)], ["Início", inicio], ["+ geração", () => geracoes(1)], ["− geração", () => geracoes(-1)], ["Abrir tudo", () => geracoes(999)], ["＋", () => zoom(1.35)], ["－", () => zoom(1 / 1.35)], ["Imprimir", () => window.print()]].forEach(([n, f]) => {
     const b = document.createElement("button"); b.textContent = n; b.onclick = f; ferr.appendChild(b);
   });
   const conta = l => new Set(nos.filter(a => a.lado === l).map(a => a.id)).size;  // pessoas diferentes (um antepassado repetido conta uma vez)
@@ -624,13 +723,7 @@ def main():
     ap.add_argument("--incluir-vivos", action="store_true", help="desliga a proteção de pessoas possivelmente vivas")
     ap.add_argument("--so-falecidos", action="store_true", help=argparse.SUPPRESS)  # compatibilidade; é o comportamento por defeito
     a = ap.parse_args()
-    with open(a.json, encoding="utf-8") as f:
-        dados = json.load(f)
-    if isinstance(dados, dict):
-        if "pessoas" not in dados:
-            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
-        dados = dados["pessoas"]
-    pessoas = {p["id"]: p for p in dados}
+    pessoas = ler(a.json)
     if a.raiz not in pessoas:
         raise SystemExit(f"A raiz '{a.raiz}' não existe no ficheiro.")
     prep = preparar(pessoas, not a.incluir_vivos)

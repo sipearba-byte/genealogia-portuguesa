@@ -9,9 +9,10 @@ datas e sem filho nascido há mais de 100 anos). --incluir-vivos desliga a prote
 Só usa a biblioteca padrão.
 """
 import datetime
-import json
 import re
 import sys
+
+from gerar_arvore_html import ler
 
 MESES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 CERTEZA = {"orig": "provada no original", "prov": "provada", "indice": "só em índice/transcrição",
@@ -24,7 +25,8 @@ def data_ged(valor):
     if not valor:
         return None
     s = str(valor).strip()
-    prefixo = "ABT " if re.search(r"c\.|cerca|~", s, re.I) else ""
+    prefixo = ("BEF " if s.startswith("antes de") else "AFT " if s.startswith("depois de")
+               else "ABT " if re.search(r"c\.|cerca|~", s, re.I) else "")
     m = re.search(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", s)
     if not m:
         return None
@@ -120,13 +122,7 @@ def main():
     if len(args) != 2:
         print(__doc__)
         sys.exit(1)
-    with open(args[0], encoding="utf-8") as f:
-        dados = json.load(f)
-    if isinstance(dados, dict):
-        if "pessoas" not in dados:
-            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
-        dados = dados["pessoas"]
-    pessoas = {p["id"]: p for p in dados}
+    pessoas = ler(args[0])
     omitidos = {pid for pid, p in pessoas.items() if so_falecidos and possivelmente_vivo(p, pessoas)}
 
     ids = {pid: f"@I{n}@" for n, pid in enumerate(pessoas, 1)}
@@ -178,7 +174,7 @@ def main():
             for f_id in fams_de.get(pid, []):
                 out.append(f"1 FAMS {f_id}")
             continue
-        nome = p.get("nome", "?")
+        nome = p.get("nome", "?").replace("/", "-")  # no GEDCOM a barra marca o apelido
         proprio, apelido = separar_nome(nome, p.get("apelido"))
         out.append(f"1 NAME {proprio} /{apelido}/" if apelido else f"1 NAME {nome}")
         if p.get("sexo") in ("M", "F"):

@@ -51,3 +51,6 @@ Se o casamento não está na freguesia nem nas vizinhas e o casal (ou um deles) 
 3. Muitos processos não estão digitalizados. Confirma no catálogo que a caixa daquele ano existe e pede a reprodução ao arquivo (o pedido é feito pela pessoa e pode ter custo).
 
 A certidão diz onde procurar. Depois lê o assento no livro, como qualquer outro.
+
+## Famílias da raia
+Se um antepassado espanhol casou em Portugal, procura primeiro o processo de casamento português: pode trazer a certidão de batismo espanhola, com os pais e os avós.

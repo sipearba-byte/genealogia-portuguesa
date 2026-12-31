@@ -44,6 +44,32 @@ def _acima(pessoas, raiz, cortar=None):
     return vistos
 
 
+ASSENTOS_DA_PESSOA = {"batismo", "nascimento", "casamento", "obito", "óbito"}
+
+
+def sem_assento_proprio(pessoas, raiz):
+    """Ligações dadas como firmes a quem não tem nenhum assento seu registado nos factos.
+
+    A filiação dessas pessoas vem, quando muito, de assentos de outros (os filhos, que nomeiam
+    os avós) ou de lado nenhum. Se a árvore não tiver factos, não há nada a dizer.
+    """
+    if not any(p.get("factos") for p in pessoas.values()):
+        return []
+    todos = _acima(pessoas, raiz)
+    resultado = []
+    for pid in sorted(todos):
+        firmes = [ref for campo, ref in _ligacoes(pessoas, pid)
+                  if pessoas[pid].get(f"certeza_{campo}") in ("orig", "prob", "prov")]
+        tipos = {str(f.get("tipo", "")).lower() for f in pessoas[pid].get("factos") or [] if isinstance(f, dict)}
+        if firmes and not tipos & ASSENTOS_DA_PESSOA:
+            acima = set()
+            for ref in firmes:
+                acima |= {ref} | _acima(pessoas, ref)
+            resultado.append({"pessoa": pid, "dependem": len(acima)})
+    resultado.sort(key=lambda x: (-x["dependem"], x["pessoa"]))
+    return resultado
+
+
 def total_antepassados(pessoas, raiz):
     return len(_acima(pessoas, raiz))
 
@@ -101,6 +127,12 @@ def main(argv):
               f" [{e['certeza'] or 'sem grau'}]")
     if not elos:
         print("Nenhum elo fraco acima desta pessoa.")
+    sem = sem_assento_proprio(pessoas, raiz)
+    if sem:
+        print(f"\nDados como firmes mas sem nenhum assento da própria pessoa nos factos: {len(sem)}")
+        for e in sem[:maximo or 20]:
+            print(f"  {e['pessoa']} ({pessoas[e['pessoa']].get('nome', '')}): {e['dependem']} acima")
+        print("A filiação vem de assentos de outros, ou de nenhum: confirma no batismo ou casamento da pessoa.")
     return 0
 
 

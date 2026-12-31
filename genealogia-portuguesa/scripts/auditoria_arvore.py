@@ -155,8 +155,12 @@ def auditar(pessoas):
             # Gerações em falta
             # Se o pai ou a mãe tinha uma idade comum ao nascimento, a distância vem de um casamento tardio do filho.
             pcasam = casou_com(ref, p.get("mae" if campo == "pai" else "pai"))
-            if not idade_comum and casam and pcasam and min(casam) - min(pcasam) > 60:
-                aviso("AVISO", pid, f"casou {min(casam) - min(pcasam)} anos depois dos pais — falta uma geração?")
+            # Com o nascimento conhecido, conta esse (há quem case tarde); sem ele, o casamento.
+            if not idade_comum and pcasam:
+                if nasc and not nasc_aprox and nasc - min(pcasam) > 40:
+                    aviso("AVISO", pid, f"nasceu {nasc - min(pcasam)} anos depois do casamento dos pais — falta uma geração?")
+                elif not nasc and casam and min(casam) - min(pcasam) > 60:
+                    aviso("AVISO", pid, f"casou {min(casam) - min(pcasam)} anos depois dos pais — falta uma geração?")
             # Sexo
             sexo_esperado = "M" if campo == "pai" else "F"
             if ref.get("sexo") and ref["sexo"] != sexo_esperado:
@@ -210,6 +214,12 @@ def auditar(pessoas):
                 a, b = pessoas[ids[i]], pessoas[ids[j]]
                 na, na_aprox = ano(a.get("nascimento"))
                 nb, nb_aprox = ano(b.get("nascimento"))
+                # Duas datas de óbito diferentes: são duas pessoas (ninguém morre duas vezes).
+                oa, ob = dia(a.get("obito")), dia(b.get("obito"))
+                ya, ya_aprox = ano(a.get("obito"))
+                yb, yb_aprox = ano(b.get("obito"))
+                if (oa and ob and oa != ob) or (ya and yb and ya != yb and not (ya_aprox or yb_aprox)):
+                    continue
                 if EXPLICA_HOMONIMO.search(f"{a.get('notas') or ''} {b.get('notas') or ''}"):
                     continue  # já está explicado nas notas
                 # O primeiro morreu antes de o segundo nascer: é o nome dado outra vez a um irmão.

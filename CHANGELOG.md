@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.51 — dezembro de 2026
+
+- Casal que emigrou e casamento que não aparece: o processo do passaporte pode dizer onde casaram. Sugestão de quem leu o projeto.
+
 ## 0.3.50 — dezembro de 2026
 
 - Casamento perdido pela legitimação dos filhos, limites para a data da morte e ano borrado pelo dia da semana.

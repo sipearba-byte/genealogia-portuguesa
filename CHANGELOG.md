@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.3.52 — dezembro de 2026
+
+- Muito mais registos pesquisáveis por nome no FamilySearch desde 22 de dezembro (Porto, Santarém, Bragança, Portalegre, Viana e outros): vale a pena repetir pesquisas.
+- Quanto dos livros de Vila Real, Viana, Bragança e Guarda está online.
+
 ## 0.3.51 — dezembro de 2026
 
 - Casal que emigrou e casamento que não aparece: o processo do passaporte pode dizer onde casaram. Sugestão de quem leu o projeto.

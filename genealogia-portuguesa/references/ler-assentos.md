@@ -181,3 +181,10 @@ Para achar uma pessoa num livro que não tem índice, não transcrevas página a
 4. No óbito, o lugar, o cônjuge e os herdeiros do testamento ligam muitas vezes duas gerações: um filho já conhecido prova quem eram os pais de um irmão.
 
 Margem sem o lugar ou apagada não prova que o assento não está lá: se as margens não derem nada, lê o corpo.
+
+## O que um assento diz sem parecer
+
+- **Filhos legitimados dão o casamento perdido.** A margem do batismo de um filho nascido antes pode anotar a data em que os pais casaram. Se filhos com duas formas do nome da mãe foram legitimados pelo mesmo casamento, era a mesma mulher.
+- **Quando morreu, sem o óbito.** «Falecido» ou «defunto» no casamento de um filho, ou o cônjuge dado como viúvo, põem um limite: morreu antes dessa data. Uma assinatura como testemunha põe o limite contrário. Procura o óbito só nesse intervalo. Se o campo está em branco, não prova nada.
+- **Ano borrado.** Se o assento diz o dia da semana, vê em qual dos anos possíveis aquele dia do mês calhou nesse dia da semana. Isso escolhe entre anos próximos, não acha o ano sozinho.
+- **Uns anos de diferença não excluem.** Uma idade declarada pode falhar até uns cinco anos. Decide pelos pais, pelo cônjuge e pelas margens, e não só pela data.

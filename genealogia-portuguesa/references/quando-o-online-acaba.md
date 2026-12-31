@@ -67,3 +67,10 @@ Uma linha que fecha num exposto, num filho de pais incógnitos ou num livro perd
 - **Testamentos «de mão comum»** (casal) aprovados pelo escrivão do juiz de paz ou tabelião: ficam nos fundos locais, nomeiam herdeiros e testamenteiros.
 - **Fundos de família** (inventários, partilhas, escrituras) confirmam irmãos; verifica se a linha que deixou o fundo é mesmo a tua e não um colateral.
 - **Assentos sem imagem online** acumulam-se numa lista única de pedidos, com cota, folha e o que provam.
+
+## Quando o livro tem falhas (continente, fim do séc. XIX)
+
+- **Anos quase sem batismos.** Compara quantos há em cada ano. Um buraco não prova que a pessoa não nasceu ali. Alguns livros têm no início do ano uma lista dos registados fora do prazo, mais tarde, já no registo civil: com o número pede-se na conservatória.
+- **As datas do catálogo não mostram os buracos.** Confirma o ano folha a folha antes de dizer que não está.
+- **A mesma freguesia pode ter livros em dois arquivos** (o distrital e a Torre do Tombo), com anos diferentes. Vê os dois.
+- **Rapaz que faltou ao serviço militar.** Pode haver um processo no tribunal da comarca, com pais, freguesia e às vezes a indicação de que estava no Brasil. Procura no DigitArq pelo apelido com a freguesia, e por «refratário» ou «recrutamento».

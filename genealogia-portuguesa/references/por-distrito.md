@@ -49,6 +49,8 @@ Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 Arquivo e Biblioteca da Madeira (**ABM**, plataforma Archeevo): casamentos desde 1538/1539 até 1911 (a data de início varia entre fontes) em base de dados (muitas descrições já trazem os pais dos noivos; ver `arquivos-por-regiao.md`); antes de 1860 normalmente só descrição ao nível do livro e navegas nas imagens; pedidos de cópias limitados a 30 registos; passaportes do Funchal (1860–1975), lista de passageiros para o Havai (1883–1884). O site não permite leitura automática: consulta-o tu, no browser. FamilySearch tem coleções de índice com imagens e, para várias freguesias, texto completo pesquisável.
 
 ## Açores
+**Atalho de pistas:** o AzoresGen (`azoresgen.org`) tem pesquisa grátis por nome nas genealogias publicadas de São Miguel e Santa Maria (Rodrigo Rodrigues) e da Terceira (Ornelas Mendes e Forjaz), no Faial e nos passaportes da Horta. Os registos saíram de leitura automática de livros: cada um dá capítulo e número, confirma no livro e no assento. O manuscrito de Rodrigo Rodrigues está também no arquivo dos Açores, com imagens.
+
 Portal da Cultura Açores: registos paroquiais e passaportes (cerca de 1541–1911, ~900 mil imagens): é preciso saber a ilha e a freguesia. Originais em três arquivos: **Ponta Delgada** (São Miguel, Santa Maria), **Angra do Heroísmo** (Terceira, Graciosa, São Jorge) e **Horta** (Faial, Pico, Flores, Corvo). Os Açores ficam fora do Portal Português de Arquivos. Passaportes: séries com falhas (Angra desde cerca de 1770, Horta desde 1836, segundo um blogue; Ponta Delgada desde 1875, segundo um comentário). Para os Açores antigos, o texto completo do FamilySearch cobre sobretudo o século XX.
 
 ## Por verificar

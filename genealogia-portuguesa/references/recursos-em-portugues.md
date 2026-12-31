@@ -14,6 +14,7 @@
 - **GenealogiaFB** (blogue, índices de registos paroquiais por distrito, voluntários).
 - **Repositório Genealógico Nacional** (Casa de Sarmento, Universidade do Minho, Guimarães; `porgener.csarmento.uminho.pt`): reconstituição de paróquias pelo método de Norberta Amorim, do séc. XVI a 1911, gratuito; mais de um milhão de indivíduos (número de 2016), sobretudo no Norte e em duas ilhas dos Açores (uma é o Pico). Confirma a ligação com os assentos: é uma base derivada.
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).
+- **AzoresGen** (`azoresgen.org`): índice independente, por nome, de genealogias açorianas publicadas e de passaportes da Horta; tem conta e subscrição para as funções extra. São pistas.
 - **Biblioteca Nacional Digital** (nobiliários e a revista *Tombo Histórico e Genealógico*); **Hemeroteca Digital de Lisboa**.
 - **Fontes pagas** (2023): bases de remessas para o Brasil do CEPESE; Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.
 - **Cautela**: sites de hobby com texto por OCR ou IA são só pistas; o Geneall é útil para nobreza e títulos, mas não tem proprietário identificado.

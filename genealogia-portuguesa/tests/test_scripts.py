@@ -203,6 +203,31 @@ class TestSaidaDeArvoreGrande(unittest.TestCase):
              "f": {"id": "f", "nome": "Filho", "pai": "p", "nascimento": "1745", "casamento": [{"data": "1810"}]}}
         self.assertFalse([x for x in A.auditar(p) if "falta uma gera" in x[2]])
 
+    def test_obitos_diferentes_sao_duas_pessoas(self):
+        import auditoria_arvore as A
+        p = {"m": {"id": "m", "nome": "Ana"},
+             "a": {"id": "a", "nome": "Jose", "mae": "m", "nascimento": "1780", "obito": "1840"},
+             "b": {"id": "b", "nome": "Jose", "mae": "m", "nascimento": "1780", "obito": "1781"}}
+        self.assertFalse([x for x in A.auditar(p) if "mesmo nome" in x[2]])
+
+    def test_apelido_que_nao_esta_no_assento(self):
+        import verificar_transcricao as V
+        texto = "filho de Manoel Roiz e de Maria Fer.a, da Fon=\nseca"
+        for apelido in ("Rodrigues", "Ferreira", "Fonseca"):
+            self.assertTrue(V.aparece(apelido, texto), apelido)
+        self.assertFalse(V.aparece("Carvalho", texto))
+        p = {"p": {"id": "p", "nome": "Manoel Carvalho"},
+             "f": {"id": "f", "nome": "Jose", "pai": "p",
+                   "factos": [{"tipo": "batismo", "fonte": "x", "texto": texto}]}}
+        self.assertEqual([a[4] for a in V.verificar(p)], ["Carvalho"])
+
+    def test_firme_sem_assento_proprio(self):
+        import elos_fracos as E
+        p = {"r": {"id": "r", "pai": "a", "certeza_pai": "orig", "factos": [{"tipo": "batismo"}]},
+             "a": {"id": "a", "pai": "b", "certeza_pai": "orig"},
+             "b": {"id": "b"}}
+        self.assertEqual([x["pessoa"] for x in E.sem_assento_proprio(p, "r")], ["a"])
+
     def test_aviso_igual_nao_se_repete(self):
         import auditoria_arvore as A
         pessoas = {"p": {"id": "p", "casamento": [{"data": "1700"}]}, "m": {"id": "m", "casamento": [{"data": "1700"}]},

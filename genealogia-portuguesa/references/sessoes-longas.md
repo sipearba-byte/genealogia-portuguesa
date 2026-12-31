@@ -29,3 +29,6 @@ Curto, sempre com a mesma forma:
 
 ## Não só nomes
 Centenas de antepassados com dez histórias sabem a pouco. A cada ponto de situação compara as pessoas com assento lido com as que já têm história. Se as histórias ficarem muito para trás, o ciclo seguinte é de histórias: casamentos (idade, ofício, lugar, assinatura, testemunhas), óbitos e testamentos, passaportes, inventários e processos (ver fontes-para-conhecer-a-pessoa.md). Pergunta também à pessoa o que a família conta.
+
+## Várias sessões ao mesmo tempo
+Só uma grava o ficheiro da árvore. As outras leem uma **cópia**: uma leitura a meio de uma gravação faz o ficheiro parecer estragado.

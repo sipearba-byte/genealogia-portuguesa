@@ -62,3 +62,11 @@ Aparecem muitas vezes só com o nome próprio, em assentos, inventários, cartas
 
 ## O que dizer à pessoa
 Diz até onde as fontes em linha chegam para aquele país e época, e o que só se resolve com um pedido ao arquivo, à diocese ou ao registo civil de lá. Não envies pedidos em nome dela.
+
+## Os dois lados da viagem
+Junta o passaporte português à lista de chegada no destino. O passaporte pode dar os pais e a terra; a chegada pode dar o navio, a data e quem viajava junto. A terra escrita à chegada pode ser só a do sítio onde o passaporte foi tirado.
+- **Partida:** processos de passaporte dos Governos Civis (DigitArq). Vê também os distritos vizinhos: o passaporte nem sempre era pedido no distrito de origem.
+- **Argentina:** o Arquivo Geral da Nação tem pesquisa grátis por nome das chegadas por mar a Buenos Aires, 1882–1937.
+- **Brasil:** no FamilySearch, cartões de imigração do Rio de Janeiro (coleção 1932363) e listas de passageiros da Baía, 1855–1964 (1928179).
+- **Uruguai:** listas de passageiros 1888–1980 no FamilySearch (2691993), só em parte com índice por nome.
+- **Estados Unidos:** chegadas a Nova Iorque 1820–1957, pesquisa grátis por nome na fundação da Estátua da Liberdade.

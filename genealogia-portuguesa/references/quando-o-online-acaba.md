@@ -74,3 +74,10 @@ Uma linha que fecha num exposto, num filho de pais incógnitos ou num livro perd
 - **As datas do catálogo não mostram os buracos.** Confirma o ano folha a folha antes de dizer que não está.
 - **A mesma freguesia pode ter livros em dois arquivos** (o distrital e a Torre do Tombo), com anos diferentes. Vê os dois.
 - **Rapaz que faltou ao serviço militar.** Pode haver um processo no tribunal da comarca, com pais, freguesia e às vezes a indicação de que estava no Brasil. Procura no DigitArq pelo apelido com a freguesia, e por «refratário» ou «recrutamento».
+
+## Outras fontes que rendem (sugeridas por quem testou numa árvore grande)
+- **Câmaras Eclesiásticas** (os serviços dos bispados que tratavam de casamentos e de padres), por exemplo de Évora e de Beja, no DigitArq: há processos com imagens (casamentos, dispensas entre parentes, que explicam o parentesco, e habilitações para padre). Lê também as testemunhas.
+- **Inventários por morte** dos tribunais, no DigitArq: mesmo sem imagens, a ficha costuma dizer quem morreu, quem tratou do inventário (muitas vezes o viúvo ou a viúva) e quando começou. A data é a do processo, não a da morte.
+- **Listas de crismas** dentro dos livros paroquiais: podem mostrar o casal e os filhos juntos, com os padrinhos.
+- **Matrículas de expostos das câmaras** (algumas no FamilySearch): registam entregas e pagamentos às amas. Uma antepassada pode aparecer como ama, por vezes com o nome do marido, mesmo sem expostos na família.
+- **Jornais e estudos:** o Diário de Lisboa, no portal Casa Comum, ajuda a confirmar histórias de família; a Hemeroteca Digital do Algarve tem cerca de 320 títulos desde 1810 com pesquisa no texto. A leitura automática tem muitos erros: não encontrar não prova que não esteja lá. Teses e estudos locais citam por vezes atas e livros que não estão em linha.

@@ -1,5 +1,13 @@
 # Alterações
 
+## 0.3.58 — dezembro de 2026
+
+- Auditoria: homónimos com óbitos diferentes não são duplicados; «falta uma geração» olha primeiro para o nascimento.
+- Novo `verificar_transcricao.py`: apelidos que estão nos campos e não aparecem na transcrição.
+- Elos fracos: lista ligações firmes de quem não tem nenhum assento seu.
+- Fontes: câmaras eclesiásticas, inventários, crismas, amas de expostos, chegadas no destino, jornais; famílias da raia, contributos da família e várias sessões ao mesmo tempo.
+- Sugestões de quem testou numa árvore com mais de 3000 pessoas.
+
 ## 0.3.57 — dezembro de 2026
 
 - Guia de letra antiga: anos com 3 e 9, «Gomes» ou «Enes», transcrições de terceiros.

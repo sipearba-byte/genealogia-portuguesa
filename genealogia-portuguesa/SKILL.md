@@ -99,6 +99,7 @@ Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.
 - `scripts/elos_fracos.py arvore.json --raiz <id>` — de que ligações por provar dependem mais antepassados.
 - `scripts/destaques_familia.py arvore.json --raiz <id> [--anterior antes.json]` — o que cresceu, lugares por geração e factos curiosos para contar.
 - `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
+- `scripts/verificar_transcricao.py arvore.json` — apelidos que estão nos campos e não aparecem na transcrição do assento (para rever na imagem).
 - `scripts/amostra_cega.py arvore.json` — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
 - `scripts/json_para_gedcom.py arvore.json arvore.ged` (por defeito, quem pode estar vivo fica sem nome nem dados; `--incluir-vivos` desliga) — GEDCOM para MyHeritage, FamilySearch, Ancestry.
 

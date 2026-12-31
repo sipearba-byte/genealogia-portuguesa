@@ -142,6 +142,19 @@ def auditar(pessoas):
         if p.get("pai") == pid or p.get("mae") == pid:
             aviso("ERRO", pid, "é pai/mãe de si próprio")
 
+    # Irmãos pela mãe com datas completas: entre 10 dias e 8 meses não há segunda gravidez.
+    filhos = defaultdict(list)
+    for pid, p in pessoas.items():
+        d = dia(p.get("nascimento"))
+        if d and p.get("mae") in pessoas and p.get("certeza_mae") != "refut":
+            filhos[p["mae"]].append((d, str(pid)))
+    for irmaos in filhos.values():
+        irmaos.sort()
+        for (d1, a), (d2, b) in zip(irmaos, irmaos[1:]):
+            if 10 < (d2 - d1).days < 240:
+                aviso("AVISO", f"{a} / {b}", f"filhos da mesma mãe com {(d2 - d1).days} dias de diferença — "
+                      "um batismo tardio, outra mãe com o mesmo nome ou uma data mal lida?")
+
     # Possíveis duplicados
     por_nome = defaultdict(list)
     for pid, p in pessoas.items():

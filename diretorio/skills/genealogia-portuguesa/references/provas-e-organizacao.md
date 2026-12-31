@@ -85,7 +85,7 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 
 ## 7. Scripts
 
-- A ferramenta de auditoria da árvore — verifica referências partidas; cronologia impossível (com datas completas, também filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe); idades implausíveis; gerações em falta; possíveis duplicados (incluindo o irmão que morreu em criança); ligações orig sem nenhum facto com nivel: imagem; ligações prob com um só grupo de independência; códigos antigos (prov); e mostra o colapso de árvore.
+- A ferramenta de auditoria da árvore — verifica referências partidas; cronologia impossível (com datas completas, também filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe); irmãos pela mãe nascidos com poucos meses de diferença; idades implausíveis; gerações em falta; possíveis duplicados (incluindo o irmão que morreu em criança); ligações orig sem nenhum facto com nivel: imagem; ligações prob com um só grupo de independência; códigos antigos (prov); e mostra o colapso de árvore.
 - A ferramenta de elos fracos — para cada ligação indice, hip ou duv acima da raiz, quantos antepassados dependem dela (contando o colapso de árvore: quem continua ligado por outro caminho não conta); ordena do mais pesado para o mais leve. Serve para escolher o que provar primeiro.
 - A ferramenta de exportação GEDCOM — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito, quem pode estar vivo fica como «Pessoa viva», sem dados, para os ramos não se desligarem (na dúvida, trata como vivo).
 - A ferramenta da árvore interativa — gera a árvore interativa (ver secção 9).

@@ -40,6 +40,27 @@ class TestDatasCompletas(unittest.TestCase):
         self.assertFalse(self.erros({"data": "1799-01-09", "tipo": "batismo"}, mae="1799-01-01"))
 
 
+class TestIrmaosDemasiadoProximos(unittest.TestCase):
+    def avisos(self, d1, d2):
+        import auditoria_arvore as A
+        pessoas = {"m": {"id": "m"},
+                   "a": {"id": "a", "nome": "Ana", "mae": "m", "nascimento": {"data": d1}},
+                   "b": {"id": "b", "nome": "Bia", "mae": "m", "nascimento": {"data": d2}}}
+        return [m for _, _, m in A.auditar(pessoas) if "mesma mãe" in m]
+
+    def test_cinco_meses_de_diferenca_avisa(self):
+        self.assertTrue(self.avisos("1800-01-10", "1800-06-10"))
+
+    def test_gemeos_nao_avisam(self):
+        self.assertFalse(self.avisos("1800-01-10", "1800-01-11"))
+
+    def test_um_ano_de_diferenca_nao_avisa(self):
+        self.assertFalse(self.avisos("1800-01-10", "1801-01-10"))
+
+    def test_so_o_ano_nao_chega_para_avisar(self):
+        self.assertFalse(self.avisos("1800", "1800-06-10"))
+
+
 class TestFicheirosImperfeitos(unittest.TestCase):
     def correr_com(self, pessoas, script, *extra):
         with tempfile.TemporaryDirectory() as d:

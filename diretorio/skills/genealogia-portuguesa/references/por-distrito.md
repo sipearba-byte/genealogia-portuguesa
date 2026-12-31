@@ -13,7 +13,7 @@
 ## Norte
 | Distrito | Onde começar | Notas |
 |---|---|---|
-| **Porto** | DigitArq (catálogo antigo redireciona); FamilySearch ~1,2 M imagens | Arquivo Histórico Municipal e Biblioteca Pública Municipal do Porto (endereços de fonte secundária); passaportes da Companhia do Alto Douro 1805–1832, 91% para o Brasil |
+| **Porto** | DigitArq (catálogo antigo redireciona); FamilySearch ~1,2 M imagens; Arquivo Episcopal, só com marcação | Arquivo Histórico Municipal e Biblioteca Pública Municipal do Porto (endereços de fonte secundária); passaportes da Companhia do Alto Douro 1805–1832, 91% para o Brasil |
 | **Braga** | Arquivo da Universidade do Minho (catálogo próprio); FamilySearch ~857 mil imagens 1530–1912 | Habilitações «de genere et moribus» (sacerdotes) 1596–1911, 970 mil imagens no FS, com genealogia até aos avós; passaportes 1800–1946; fundo do Cabido da Sé. **Dispensas matrimoniais** 1698–1870 (série PT/UM-ADB/DIO/MAB/052, todo o arcebispado): trazem árvores dos noivos, testemunhas e certidões; só parte está descrita por noivo, o resto está em imagens no FamilySearch. Processos de banhos 1814–1900 (MAB/014) |
 | **Viana do Castelo** | DigitArq; FS ~786 mil imagens, 1537–1912 | Coleção «miscellaneous» 1636–1962 no FS (passaportes, testamentos, tutelas, inventários) |
 | **Vila Real** | DigitArq; FS ~396 mil imagens | Registos diocesanos 1575–1992 no FS (processos de casamento e dispensas que citam os pais); alguns livros do sistema antigo ainda não foram repostos no DigitArq |
@@ -25,12 +25,14 @@ Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 |---|---|---|
 | **Coimbra** | Arquivo da Universidade de Coimbra (Rua de São Pedro 2; incorporou o fundo do arquivo distrital); FS ~491 mil imagens | Fora da rede DGLAB; os paroquiais das freguesias do distrito (por exemplo de Penela) procuram-se no Arquivo da Universidade (confirmar no site Tombo); passaportes 1835–1938; arquivo municipal sobretudo administrativo |
 | **Aveiro** | DigitArq; FS ~572 mil imagens | Recebeu livros de Coimbra em 1976; rodas de expostos de Águeda, Paus, Aveiro e Feira (1839–1870); blogue GenealogiaFB com índices (março 2026) |
-| **Viseu** | DigitArq; FS ~1,03 M imagens (inclui paróquias vizinhas) | Norte do distrito (Lamego) tem arquivo diocesano local; passaportes desde 1854 |
+| **Viseu** | DigitArq; FS ~1,03 M imagens (inclui paróquias vizinhas) | Norte do distrito (Lamego) tem arquivo diocesano local, aberto nos dias úteis, com pesquisa paga (visto em dezembro de 2026: até meia hora de pesquisa pelo arquivo é gratuita; confirma os preços); passaportes desde 1854 |
 | **Guarda** | DigitArq + Torre do Tombo; FS ~816 mil imagens | Arquivo da diocese depositado no distrital em 2021 (consulta online prevista não confirmada) |
 | **Castelo Branco** | DigitArq + Torre do Tombo; FS ~334 mil imagens | Passaportes desde 1881 |
 | **Leiria** | DigitArq; FS ~639 mil imagens | Passaportes desde 1861 |
 
 ## Lisboa e Vale do Tejo
+**Noivo ou noiva de fora que casou em Lisboa:** procura nos **Sumários matrimoniais da Câmara Eclesiástica de Lisboa** (Torre do Tombo, PT/TT/CEL/002). Quem vinha de fora do patriarcado, ou tinha estado ausente, tinha de se justificar: o processo pode dar filiação, naturalidade, moradas anteriores e ofício. O patriarcado incluía grande parte dos atuais distritos de Setúbal e Santarém. Há um índice dos processos do século XVIII feito por António Forjó.
+
 | Distrito | Onde começar | Notas |
 |---|---|---|
 | **Lisboa** | **Torre do Tombo** (livros paroquiais de Lisboa acrescentados em lotes ao DigitArq; acesso livre a partir dos 16 anos, pedidos online); FS >3 M registos | Biblioteca Nacional (BNDigital, com OCR); Arquivo Histórico Militar (livros mestres, GERMIL); Arquivo Histórico da Marinha (processos individuais fechados 50 anos após a morte ou 75 após o documento; pedidos remotos com 15 dias úteis); arquivo histórico da Santa Casa da Misericórdia (senhas da roda dos expostos; marcação por e-mail); Arquivo Municipal de Lisboa e Arquivo do Patriarcado: não confirmados |
@@ -40,7 +42,7 @@ Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 ## Sul
 | Distrito | Onde começar | Notas |
 |---|---|---|
-| **Évora** | DigitArq; FS 1533–1912, ~700 mil imagens | Paróquias acrescentadas aos poucos online: cobertura desigual |
+| **Évora** | DigitArq; FS 1533–1912, ~700 mil imagens | Paróquias acrescentadas aos poucos online: cobertura desigual. Segundo um guia, o DigitArq tem processos de dispensa de casamento (1602–1911) e róis de confessados (1753–1885) |
 | **Beja** | DigitArq; FS 1550–1913 | |
 | **Portalegre** | DigitArq; FS ~179 mil imagens (muitos registos indexados) | |
 | **Faro** | DigitArq; FS 1544–1911 | Cerca de 95% dos livros paroquiais online (site Tombo, junho de 2026); arquivo municipal de Faro inativo após ciberataque de 2022; só 7 de 16 municípios têm portal próprio; Genealogia do Algarve (voluntários) |

@@ -14,7 +14,7 @@
 | Distrito | Onde começar | Notas |
 |---|---|---|
 | **Porto** | DigitArq (catálogo antigo redireciona); FamilySearch ~1,2 M imagens | Arquivo Histórico Municipal e Biblioteca Pública Municipal do Porto (endereços de fonte secundária); passaportes da Companhia do Alto Douro 1805–1832, 91% para o Brasil |
-| **Braga** | Arquivo da Universidade do Minho (catálogo próprio); FamilySearch ~857 mil imagens 1530–1912 | Habilitações «de genere et moribus» (sacerdotes) 1596–1911, 970 mil imagens no FS, com genealogia até aos avós; passaportes 1800–1946; fundo do Cabido da Sé |
+| **Braga** | Arquivo da Universidade do Minho (catálogo próprio); FamilySearch ~857 mil imagens 1530–1912 | Habilitações «de genere et moribus» (sacerdotes) 1596–1911, 970 mil imagens no FS, com genealogia até aos avós; passaportes 1800–1946; fundo do Cabido da Sé. **Dispensas matrimoniais** 1698–1870 (série PT/UM-ADB/DIO/MAB/052, todo o arcebispado): trazem árvores dos noivos, testemunhas e certidões; só parte está descrita por noivo, o resto está em imagens no FamilySearch. Processos de banhos 1814–1900 (MAB/014) |
 | **Viana do Castelo** | DigitArq; FS ~786 mil imagens, 1537–1912 | Coleção «miscellaneous» 1636–1962 no FS (passaportes, testamentos, tutelas, inventários) |
 | **Vila Real** | DigitArq; FS ~396 mil imagens | Registos diocesanos 1575–1992 no FS (processos de casamento e dispensas que citam os pais); alguns livros do sistema antigo ainda não foram repostos no DigitArq |
 | **Bragança** | FS ~960 mil imagens; arquivo publicou imagens de paroquiais 2018–2022 | Livros da diocese Bragança-Miranda (142 mil imagens); o resto não confirmado. Lista de livros por concelho e freguesia na página de Bragança do site Tombo |

@@ -28,6 +28,8 @@
 | **Passaportes e listas de passageiros** | Idade, estado, destino, parente mais próximo | Arquivos distritais, plataforma dos Açores, arquivos estrangeiros |
 | **Registo civil (após 1911)** | Pais, avós, idades | Conservatórias e arquivos |
 
+**Lisboa antes de 1834:** a Torre do Tombo tem um Registo Geral de Testamentos (1566-1834, com índices digitalizados) e, na Câmara Eclesiástica de Lisboa, dispensas, sumários matrimoniais e habilitações *de genere*.
+
 **Pistas dentro do que já leste** (confirma sempre no documento a que apontam):
 - **Óbito:** lê o texto e a margem à procura de testamento, testamenteiro e tabelião; é o caminho para encontrar o testamento.
 - **Habilitação de um descendente** (padre, familiar do Santo Ofício): pode trazer naturalidades e cópias de assentos de antepassados cujo livro se perdeu. A cópia cita-se à parte do original.

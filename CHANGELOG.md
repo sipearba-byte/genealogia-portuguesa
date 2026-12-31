@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.48 — dezembro de 2026
+
+- Madeira: bases por nome de casamentos, batismos, passaportes e processos de herança.
+- A primeira conversa mostra um resultado cedo, em vez de só fazer perguntas.
+- Modelo de pedido ao arquivo e forma de recuperar ligações mortas no Arquivo.pt.
+- Ideias de pontos a cobrir vistas no projeto [Raízes](https://github.com/TomasVSantos/genealogia-pt), de Tomás Santos; o texto é nosso e as bases foram confirmadas nos próprios sítios.
+
 ## 0.3.47 — dezembro de 2026
 
 - Livro sem índice: como achar um assento lendo primeiro as margens.

@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.46 — dezembro de 2026
+
+- Perguntas que quase toda a gente faz: como funcionavam os apelidos, de onde vem um apelido, porque é que se emigrava da Madeira, onde era a casa dos antepassados.
+
 ## 0.3.45 — dezembro de 2026
 
 - Script novo `gerar_leque.py`: árvore em leque pronta a imprimir em A3, com a cor do grau de prova e as casas por descobrir.

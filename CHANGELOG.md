@@ -12,6 +12,7 @@
 - Scripts: um erro no ficheiro (JSON mal escrito, pessoa sem id) dá uma frase que diz o que corrigir, e um casamento ou facto fora de uma lista já é aceite.
 - `evals/`: casos novos `inquisicao-sessao-genealogia` e `inventario-orfaos-filhos-menores`.
 - Auditoria: avisa quando dois filhos da mesma mãe têm datas com menos de 8 meses de diferença (sem serem gémeos).
+- Auditoria em árvores grandes: o mesmo aviso já não aparece duas vezes e a lista de antepassados repetidos mostra os 10 maiores.
 - Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026

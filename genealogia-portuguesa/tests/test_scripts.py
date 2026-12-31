@@ -61,6 +61,27 @@ class TestIrmaosDemasiadoProximos(unittest.TestCase):
         self.assertFalse(self.avisos("1800", "1800-06-10"))
 
 
+class TestSaidaDeArvoreGrande(unittest.TestCase):
+    def test_aviso_igual_nao_se_repete(self):
+        import auditoria_arvore as A
+        pessoas = {"p": {"id": "p", "casamento": [{"data": "1700"}]}, "m": {"id": "m", "casamento": [{"data": "1700"}]},
+                   "f": {"id": "f", "pai": "p", "mae": "m", "casamento": [{"data": "1780"}]}}
+        avisos = [a for a in A.auditar(pessoas) if "falta uma geração" in a[2]]
+        self.assertEqual(len(avisos), 1)
+
+    def test_colapso_longo_e_resumido(self):
+        # cada geração casa irmãos entre si: muitos antepassados repetidos
+        pessoas = [{"id": "r", "pai": "h0", "mae": "w0"}]
+        for g in range(30):
+            pais = {"pai": f"h{g+1}", "mae": f"w{g+1}"} if g < 8 else {}
+            pessoas += [{"id": f"h{g}", **pais}, {"id": f"w{g}", **pais}]
+            if g == 8:
+                break
+        r = TestFicheirosImperfeitos().correr_com(pessoas, "auditoria_arvore.py")
+        self.assertIn("e mais", r.stdout)
+        self.assertLess(r.stdout.count(" vezes"), 16)
+
+
 class TestFicheirosImperfeitos(unittest.TestCase):
     def correr_com(self, pessoas, script, *extra):
         with tempfile.TemporaryDirectory() as d:

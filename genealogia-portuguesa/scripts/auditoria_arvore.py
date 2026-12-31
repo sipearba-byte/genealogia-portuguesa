@@ -179,7 +179,7 @@ def auditar(pessoas):
                     aviso("AVISO", f"{ids[i]} / {ids[j]}",
                           "mesmo nome e mesmos pais — duplicado, ou irmão que morreu em criança?")
 
-    return avisos
+    return list(dict.fromkeys(avisos))  # o pai e a mãe podem gerar a mesma frase
 
 
 def antepassados(pessoas, raiz):
@@ -276,8 +276,11 @@ def main():
     if repetidos:
         print(f"\nColapso de árvore acima de {raiz} ({pessoas[raiz].get('nome', '')}) "
               "— antepassados que entram mais de uma vez (normal quando casam parentes; não é erro):")
-        for pid, n in sorted(repetidos.items(), key=lambda x: -x[1]):
+        ordem = sorted(repetidos.items(), key=lambda x: -x[1])
+        for pid, n in ordem if todos else ordem[:10]:
             print(f"  {pid} ({pessoas[pid].get('nome', '')}): {n} vezes")
+        if not todos and len(ordem) > 10:
+            print(f"  … e mais {len(ordem) - 10}. Para ver todos: --todos")
     sem_pais = [pid for pid, p in pessoas.items() if not p.get("pai") and not p.get("mae")]
     print(f"\nPontas da árvore (sem pai nem mãe registados): {len(sem_pais)}")
     sys.exit(1 if erros else 0)

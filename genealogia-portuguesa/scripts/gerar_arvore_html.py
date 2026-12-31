@@ -214,6 +214,8 @@ summary{cursor:pointer;color:var(--acento)}
 .ferr{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;margin:3px 0 5px}
 .ferr button{padding:5px 12px;font-size:.92rem}
 .ferr .dica{flex-basis:100%;text-align:center;font-size:.8rem;color:var(--suave);line-height:1.25}
+/* telemóvel: botões mais pequenos, para sobrar ecrã para a árvore */
+@media(max-width:599px){.ferr{gap:4px}.ferr button{padding:3px 9px;font-size:.8rem}.barra{padding:4px 8px}.barra button,input{padding:5px 11px;font-size:.88rem}}
 .barra button.on{background:var(--acento);color:#fff;border-color:var(--acento)}
 .area{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:900px){.area.com{grid-template-columns:1fr 370px}}

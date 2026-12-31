@@ -116,6 +116,13 @@ class TestLivro(unittest.TestCase):
         self.assertIn("Lugar &lt;Velho&gt;", h)
         self.assertNotIn("Lugar Novo", h)
 
+    def test_lado_com_tres_geracoes_vivas_aparece(self):
+        def p(pid, ano, **mais):
+            return {"id": pid, "nome": "N " + pid, "nascimento": {"data": str(ano)}, **mais}
+        h = self.livro([p("eu", 2000, pai="p"), p("p", 1970, pai="a"), p("a", 1945, pai="b"),
+                        p("b", 1910, obito={"data": "1980"})])
+        self.assertIn("Pelo lado do pai", h)
+
     def test_exemplo_completo(self):
         with tempfile.TemporaryDirectory() as d:
             saida = os.path.join(d, "l.html")

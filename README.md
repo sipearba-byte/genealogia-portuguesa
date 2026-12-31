@@ -26,6 +26,8 @@ Ao fim de várias semanas, com a ajuda do Claude, a árvore já tinha mais de 70
 - Tem um guia da Madeira entre 1500 e 1700 e um guia de ADN para famílias endogâmicas.
 - Inclui scripts em Python, sem dependências: auditoria da árvore, exportação para GEDCOM e uma árvore interativa em HTML, que mostra os antepassados de cima para baixo (tu no topo, depois os pais, os avós…), com clique em cada pessoa para ver os detalhes.
 - Ajuda a contar o que se descobriu: curiosidades, progresso por geração e a história da família em capítulos.
+- Faz um livro de família para imprimir, e na árvore mostra o que falta provar, a vida de cada pessoa em datas e as terras da família.
+- Lembra-se de onde ficaram: guarda uma nota curta com o próximo passo.
 
 ## E fora de Portugal?
 
@@ -67,6 +69,12 @@ Para veres o que esperar no fim da pesquisa (ou a meio dela), há uma **família
 - O que a árvore mostra: antepassados repetidos (famílias que se cruzam), linhas que páram e porquê.
 
 ![Só um ramo](exemplo/img/3-so-um-ramo.png)
+
+O separador «O que falta» mostra o que ainda está por provar, começando pelo que mais pesa:
+
+![O que falta](exemplo/img/5-o-que-falta.png)
+
+Da mesma árvore sai um [livro de família](exemplo/livro-inventado.html) pronto a imprimir ([como fica uma página](exemplo/img/6-livro.png)).
 
 A tua árvore fica numa pasta tua, fora deste repositório: `python3 genealogia-portuguesa/scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id>`.
 

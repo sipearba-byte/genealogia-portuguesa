@@ -3,6 +3,8 @@
 ## 0.3.44 — dezembro de 2026
 
 - Terras da família: separador novo na árvore em HTML e uma página no livro, com quantos antepassados tem cada terra e em que anos.
+- Livro de família: a árvore de cada lado cabe em menos páginas, e um lado com três gerações vivas já não fica de fora.
+- Exemplo: livro de uma família inventada e imagens novas no README.
 
 ## 0.3.43 — dezembro de 2026
 

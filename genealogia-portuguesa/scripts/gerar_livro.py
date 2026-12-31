@@ -278,6 +278,7 @@ h1{font-size:34pt;margin:0}h2{font-size:21pt;margin:0 0 5mm}h3{font-size:14pt;ma
 table{border-collapse:collapse;width:100%;font-size:10pt}td{border-bottom:1px solid #e6e8e5;padding:1.5mm 2mm;vertical-align:top}
 ul.arv,ul.arv ul{list-style:none;padding-left:7mm;margin:0;border-left:1px solid #c9ccc9}ul.arv{border:0;padding-left:0}
 .rep{color:#888}
+.arv .cartao{padding:.3mm 2.5mm;margin-bottom:1mm;font-size:9.5pt}.arv .cartao b,.arv .cartao small{display:inline;margin-right:2mm}
 @media screen{section{border-bottom:1px solid #e6e8e5;padding-bottom:10mm}}
 """
 
@@ -306,7 +307,7 @@ def gerar(pessoas, raiz, titulo, maximo=5, so_falecidos=True, contexto=None):
     for x in pais_raiz or [raiz]:
         lado = "Pelo lado do pai" if x == pessoas[raiz].get("pai") else "Pelo lado da mãe" \
             if x == pessoas[raiz].get("mae") else "A árvore"
-        if not any(y in visiveis for y in [x] + [pessoas[x].get("pai"), pessoas[x].get("mae")]):
+        if not any(y in visiveis for nivel in geracoes(pessoas, x, maximo - 1) for y in nivel):
             continue  # um lado só com pessoas vivas não dá uma página
         s.append(f'<section><h2>{lado}</h2><ul class="arv">'
                  f'{arvore_html(x, pessoas, visiveis, g, 1, maximo, set())}</ul></section>')

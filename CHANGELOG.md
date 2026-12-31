@@ -17,6 +17,7 @@
 - Árvore em HTML com milhares de pessoas: «Ver tudo» já não deixa o ecrã em branco.
 - Novo guia do livro de família (ordem das páginas, verificações antes de entregar, pessoas vivas, árvore para partilhar).
 - Emigrantes: cartões de recrutamento americanos de 1917, censo de 1920, fichas de imigração de São Paulo e registo civil da Venezuela.
+- Vila Real e Bragança: anos dos passaportes e falhas; processos da Inquisição para famílias do interior.
 - Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026

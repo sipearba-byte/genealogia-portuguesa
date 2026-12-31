@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.44 — dezembro de 2026
+
+- Terras da família: separador novo na árvore em HTML e uma página no livro, com quantos antepassados tem cada terra e em que anos.
+
 ## 0.3.43 — dezembro de 2026
 
 - Script novo `gerar_livro.py`: faz o livro de família a partir da árvore (capa, árvores dos dois lados, capítulos por geração, o que falta descobrir, fontes, índice), sem pessoas vivas.

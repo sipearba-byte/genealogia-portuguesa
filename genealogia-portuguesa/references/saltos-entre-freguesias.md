@@ -41,3 +41,13 @@ Quando o batismo não está na freguesia onde os pais casaram, nem nas do pai e 
 1. Lista os irmãos com o ano e a freguesia de batismo de cada um.
 2. Procura primeiro na freguesia do irmão de idade mais próxima, mais velho ou mais novo.
 3. Lê pelas margens, mês a mês, e confirma pais e avós: os mesmos nomes repetem-se muito.
+
+## Onde casou um casal que emigrou
+
+Se o casamento não está na freguesia nem nas vizinhas e o casal (ou um deles) emigrou, pára de folhear livro a livro e procura o **passaporte**.
+
+1. **Registo de passaportes** (governo civil, no arquivo distrital ou regional): dá o número, a data, a naturalidade e quem viajava junto.
+2. **Processo do passaporte**, com o mesmo número: pode juntar certidão de casamento e certidões de idade, que dizem a freguesia. Não é regra: o que lá está varia de processo para processo.
+3. Muitos processos não estão digitalizados. Confirma no catálogo que a caixa daquele ano existe e pede a reprodução ao arquivo (o pedido é feito pela pessoa e pode ter custo).
+
+A certidão diz onde procurar. Depois lê o assento no livro, como qualquer outro.

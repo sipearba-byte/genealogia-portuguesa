@@ -127,3 +127,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 76. **Assentos e «scans» falsos.** Nunca geres uma imagem de um documento que pareça um assento ou um «documento perdido», nem como ilustração. Desconfia dos que aparecem online sem arquivo, cota e imagem que se possa abrir no próprio arquivo: se não está lá, não conta.
 
 77. **«Sessenta» e «setenta», «dez» e «dois».** Em cópias antigas estas palavras confundem-se: já houve três leitores a dar três anos diferentes ao mesmo assento. Não escolhas pela maioria: decide o ano pelos assentos vizinhos e pela ordem do livro, e se não bastar deixa-o por confirmar.
+
+78. **Meio-irmãos.** Um irmão e um filho em comum mostram a mesma mãe ou o mesmo pai, não os dois. Antes de dar o casal aos dois irmãos, lê os pais no assento de cada um.
+79. **Um zero de um site avariado.** Antes de anotar «não está», pesquisa no mesmo formulário um nome muito comum. Se também der zero, foi o site que falhou.
+80. **Um zero sem lista.** «Não há» só vale se disseres que livros e que anos foram vistos e se, no mesmo livro, se lê um assento vizinho que sabias que lá estava.

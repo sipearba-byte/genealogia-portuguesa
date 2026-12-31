@@ -33,3 +33,11 @@ Pelo casal candidato no Porto: ver todos os filhos batizados lá e seguir cada u
 ## Os padrinhos dizem que papéis procurar
 
 Se os padrinhos ou as testemunhas de uma família são pessoas com título, patente, cargo ou ordens («Dom», capitão, licenciado, padre), é uma pista sobre o meio em que a família vivia: experimenta testamentos, notariais, capelas, habilitações e dispensas. Se são vizinhos sem título, rendem mais os assentos de irmãos, os róis e os livros de expostos e da Misericórdia. É só uma ordem de pesquisa. Um padrinho não prova parentesco nem posição social.
+
+## Segue os irmãos
+
+Quando o batismo não está na freguesia onde os pais casaram, nem nas do pai e da mãe, a família pode ter-se mudado (jornaleiros e caseiros mudavam muito).
+
+1. Lista os irmãos com o ano e a freguesia de batismo de cada um.
+2. Procura primeiro na freguesia do irmão de idade mais próxima, mais velho ou mais novo.
+3. Lê pelas margens, mês a mês, e confirma pais e avós: os mesmos nomes repetem-se muito.

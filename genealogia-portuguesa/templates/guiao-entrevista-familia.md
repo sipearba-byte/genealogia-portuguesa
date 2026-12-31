@@ -37,3 +37,7 @@ Temas como crianças abandonadas, filhos fora do casamento, pobreza, doenças ou
 
 ## Depois
 Passa as notas a limpo no mesmo dia, com a data da conversa. Marca tudo como "memória oral" — é uma pista preciosa, que se confirma depois nos documentos.
+
+## Pede os papéis pelo nome
+
+Quem ouve «um documento» pensa só em certidões. Pergunta também pela **caderneta militar**, a cédula pessoal, o passaporte, o cartão de sócio e o verso das fotografias. Pede foto de tudo, frente e verso, e anota quem guardava cada papel. De pessoas vivas, guarda só o que a família quiser contar.

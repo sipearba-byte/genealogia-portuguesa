@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.50 — dezembro de 2026
+
+- Casamento perdido pela legitimação dos filhos, limites para a data da morte e ano borrado pelo dia da semana.
+- Procurar pela freguesia dos irmãos, buracos nos livros, dois arquivos e rapazes que faltaram ao serviço militar.
+- Meio-irmãos, zeros que não valem e que papéis pedir à família.
+- Pontos a cobrir vistos no projeto [Genealogia Brasil](https://github.com/jotage0410/genealogia-brasil), de Jota e de quem contribui; o texto é nosso e os pormenores ainda não foram confirmados em caso real nosso.
+
 ## 0.3.49 — dezembro de 2026
 
 - A primeira conversa pede a foto de um papel de casa e pergunta pela pessoa mais velha da família.

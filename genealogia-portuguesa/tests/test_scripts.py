@@ -78,6 +78,58 @@ class TestGedcomParaJson(unittest.TestCase):
             self.assertNotIn("Traceback", r.stderr)
 
 
+class TestLivro(unittest.TestCase):
+    def livro(self, pessoas, *extra):
+        import gerar_livro as L
+        return L.gerar({p["id"]: p for p in pessoas}, "eu", "Livro", *extra)[0]
+
+    def familia(self, **certeza):
+        return [{"id": "eu", "nome": "Eu Viva", "nascimento": {"data": "2000"}, "pai": "p"},
+                {"id": "p", "nome": "Pai Vivo", "nascimento": {"data": "1970"}, "pai": "a", "mae": "b"},
+                {"id": "a", "nome": "Abel <b>", "sexo": "M", "nascimento": {"data": "1900-10-16"},
+                 "obito": {"data": "1980"}, **certeza},
+                {"id": "b", "nome": "Berta", "sexo": "F", "nascimento": {"data": "1894-10-16"},
+                 "casamento": [{"data": "1910-10-13", "conjuge": "a"}], "obito": {"data": "1971-03-31"}}]
+
+    def test_vivos_ficam_de_fora_e_o_texto_e_escapado(self):
+        h = self.livro(self.familia())
+        self.assertNotIn("Pai Vivo", h)
+        self.assertNotIn("Eu Viva", h)
+        self.assertIn("Abel &lt;b&gt;", h)
+
+    def test_idade_so_com_datas_completas(self):
+        h = self.livro(self.familia())
+        self.assertIn("Berta tinha 15 anos", h)  # faz 16 três dias depois do casamento
+        self.assertNotIn("quando casou", h)  # o casamento está só na ficha dela e conta para os dois
+
+    def test_arvore_sem_graus_avisa_uma_vez(self):
+        h = self.livro(self.familia())
+        self.assertIn("por confirmar", h)
+        self.assertNotIn("Sem grau", h)
+
+    def test_exemplo_completo(self):
+        with tempfile.TemporaryDirectory() as d:
+            saida = os.path.join(d, "l.html")
+            r = correr(os.path.join(S, "gerar_livro.py"), EXEMPLO, saida, "--raiz", "rita1990")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            with open(saida, encoding="utf-8") as f:
+                h = f.read()
+            self.assertIn("Índice de nomes", h)
+            self.assertNotIn("Rita Exemplo", h)
+
+
+class TestOQueFalta(unittest.TestCase):
+    def test_a_arvore_tem_o_separador(self):
+        with tempfile.TemporaryDirectory() as d:
+            saida = os.path.join(d, "a.html")
+            r = correr(os.path.join(S, "gerar_arvore_html.py"), EXEMPLO, saida, "--raiz", "rita1990")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            with open(saida, encoding="utf-8") as f:
+                h = f.read()
+            for texto in ('id="t-falta"', "Ligações por confirmar", "Pais por descobrir"):
+                self.assertIn(texto, h)
+
+
 class TestIrmaosDemasiadoProximos(unittest.TestCase):
     def avisos(self, d1, d2):
         import auditoria_arvore as A

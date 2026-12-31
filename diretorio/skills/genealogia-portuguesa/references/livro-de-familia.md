@@ -2,6 +2,8 @@
 
 Para quando a pessoa quer dar os antepassados à família em forma de livro. O livro é a entrega que a família lê: vale a pena perder tempo nele.
 
+Começa pelo rascunho automático (a ferramenta do livro de família, com o filtro correspondente do sítio para acontecimentos que confirmaste) e melhora a partir daí.
+
 ## Ordem das páginas
 1. Capa: título, anos, terras.
 2. Como este livro foi feito: fontes, o que quer dizer cada grau de certeza, como se escrevem os nomes.

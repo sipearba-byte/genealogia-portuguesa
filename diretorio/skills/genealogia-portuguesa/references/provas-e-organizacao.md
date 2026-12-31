@@ -91,6 +91,7 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 - A ferramenta de exportação GEDCOM — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito, quem pode estar vivo fica como «Pessoa viva», sem dados, para os ramos não se desligarem (na dúvida, trata como vivo).
 - A ferramenta da árvore interativa — gera a árvore interativa (ver secção 9).
 
+- A ferramenta do livro de família — livro de família em HTML, para imprimir ou guardar em PDF.
 - A ferramenta de amostra cega — sorteia ligações firmes para reler às cegas: pedido.json vai para o leitor (sem os pais esperados), chave.json fica contigo. Lista também as ligações firmes sem nenhum assento visto.
 
 Corre a auditoria depois de cada sessão grande.

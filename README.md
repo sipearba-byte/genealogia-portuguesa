@@ -78,6 +78,7 @@ python genealogia-portuguesa/scripts/auditoria_arvore.py a-minha-arvore.json
 python genealogia-portuguesa/scripts/elos_fracos.py a-minha-arvore.json --raiz <id>   # o que provar primeiro
 python genealogia-portuguesa/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged
 python genealogia-portuguesa/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id>
+python genealogia-portuguesa/scripts/gerar_livro.py a-minha-arvore.json livro.html --raiz <id>   # livro de família para imprimir
 ```
 
 Por defeito, o GEDCOM e a página escondem os dados das pessoas que possam estar vivas (`--incluir-vivos` desliga isto, para uso privado). O formato do JSON está em `genealogia-portuguesa/references/provas-e-organizacao.md`. Para experimentar, usa a família inventada em `exemplo/` (tem erros de propósito para a auditoria apanhar).

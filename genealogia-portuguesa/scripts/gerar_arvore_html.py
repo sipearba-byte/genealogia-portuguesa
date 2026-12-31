@@ -660,7 +660,7 @@ const ARV = (() => {
     if(arv && !feito){ feito = true; dados(); rotularLados(); desenhar_(); requestAnimationFrame(inicio); }
   }
   const ferr = document.getElementById("ferr");
-  [["Ver tudo", () => ajustar()], ["Início", inicio], ["+ geração", () => geracoes(1)], ["− geração", () => geracoes(-1)], ["Abrir tudo", () => geracoes(999)], ["＋", () => zoom(1.35)], ["－", () => zoom(1 / 1.35)], ["Imprimir", () => window.print()]].forEach(([n, f]) => {
+  [["Ver tudo", () => ajustar(undefined, 0.08)], ["Início", inicio], ["+ geração", () => geracoes(1)], ["− geração", () => geracoes(-1)], ["Abrir tudo", () => geracoes(999)], ["＋", () => zoom(1.35)], ["－", () => zoom(1 / 1.35)], ["Imprimir", () => window.print()]].forEach(([n, f]) => {
     const b = document.createElement("button"); b.textContent = n; b.onclick = f; ferr.appendChild(b);
   });
   const conta = l => new Set(nos.filter(a => a.lado === l).map(a => a.id)).size;  // pessoas diferentes (um antepassado repetido conta uma vez)

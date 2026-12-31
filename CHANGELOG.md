@@ -13,6 +13,7 @@
 - `evals/`: casos novos `inquisicao-sessao-genealogia` e `inventario-orfaos-filhos-menores`.
 - Auditoria: avisa quando dois filhos da mesma mãe têm datas com menos de 8 meses de diferença (sem serem gémeos).
 - Auditoria em árvores grandes: o mesmo aviso já não aparece duas vezes e a lista de antepassados repetidos mostra os 10 maiores.
+- Árvore em HTML com milhares de pessoas: «Ver tudo» já não deixa o ecrã em branco.
 - Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026

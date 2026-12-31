@@ -33,12 +33,14 @@ CERTEZA = {
 
 def ler(caminho):
     """Lê o ficheiro de pessoas; cada erro comum vira uma frase em vez de um rasto de Python."""
-    with open(caminho, encoding="utf-8-sig") as f:
-        try:
+    try:
+        with open(caminho, encoding="utf-8-sig") as f:
             dados = json.load(f)
-        except json.JSONDecodeError as e:
-            raise SystemExit(f"O ficheiro não é JSON válido: linha {e.lineno}, coluna {e.colno} "
-                             "(muitas vezes uma vírgula a mais antes de «}» ou «]»).")
+    except FileNotFoundError:
+        raise SystemExit(f"Não encontro o ficheiro {caminho}.")
+    except json.JSONDecodeError as e:
+        raise SystemExit(f"O ficheiro não é JSON válido: linha {e.lineno}, coluna {e.colno} "
+                         "(muitas vezes uma vírgula a mais antes de «}» ou «]»).")
     if isinstance(dados, dict):
         dados = dados.get("pessoas")
     if not isinstance(dados, list):

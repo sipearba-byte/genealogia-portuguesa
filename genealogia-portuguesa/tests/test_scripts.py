@@ -73,6 +73,12 @@ class TestFicheirosImperfeitos(unittest.TestCase):
         self.assertNotIn("antepassado de si", r.stderr)
         self.assertIn("Pessoas: 2", r.stdout)
 
+    def test_ficheiro_que_nao_existe(self):
+        for args in (["auditoria_arvore.py", "nao.json"], ["comparar_leituras.py", "nao.txt", "nao2.txt"]):
+            r = correr(os.path.join(S, args[0]), *args[1:])
+            self.assertIn("Não encontro", r.stderr, args[0])
+            self.assertNotIn("Traceback", r.stderr, args[0])
+
     def test_erros_comuns_dao_uma_frase(self):
         for texto, frase in (('[{"nome": "Sem id"}]', 'não tem "id"'), ('[{"id": "a",}]', "não é JSON válido")):
             with tempfile.TemporaryDirectory() as d:

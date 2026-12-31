@@ -63,8 +63,11 @@ def main(argv):
     if len(argv) != 3:
         print(__doc__)
         return 2
-    ta = open(argv[1], encoding="utf-8").read()
-    tb = open(argv[2], encoding="utf-8").read()
+    try:
+        ta, tb = (open(c, encoding="utf-8-sig").read() for c in argv[1:3])
+    except FileNotFoundError as e:
+        print(f"Não encontro o ficheiro {e.filename}.", file=sys.stderr)
+        return 2
     div, att = comparar(ta, tb)
     print(f"Divergências: {len(div)}")
     for op, x, y in div:

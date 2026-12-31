@@ -16,7 +16,8 @@
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).
 - **AzoresGen**: índice independente, por nome, de genealogias açorianas publicadas e de passaportes da Horta; tem conta e subscrição para as funções extra. São pistas.
 - **Biblioteca Nacional Digital** (nobiliários e a revista *Tombo Histórico e Genealógico*); **Hemeroteca Digital de Lisboa**.
-- **Fontes pagas** (2023): bases de remessas para o Brasil do CEPESE; Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.
+- **CEPESE, «A emigração de Portugal para o Brasil»**: base de passaportes com pesquisa em linha por nome e naturalidade; para saber o número do passaporte e onde está o original, escreve-se ao CEPESE com o ID do registo.
+- **Fontes pagas** (2023): Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.
 - **Cautela**: sites de hobby com texto por OCR ou IA são só pistas; o Geneall é útil para nobreza e títulos, mas não tem proprietário identificado.
 
 ## Para estudar o método

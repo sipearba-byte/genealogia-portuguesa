@@ -5,6 +5,7 @@
 - Do que dizem estudos e manuais: quanto vale um nome igual, janelas de datas, resolver contradições, cemitérios e recenseamentos eleitorais, leituras sobre o método.
 - Dispensas de Braga, testamentos de Lisboa na Torre do Tombo, entradas de portugueses no Brasil.
 - Açores: AzoresGen como fonte de pistas. Plano de pesquisa com linha do tempo.
+- Quando procurar um inventário, como ler um rol de confessados, e a base de passaportes do CEPESE.
 
 ## 0.3.41 — dezembro de 2026
 - Guia de letra antiga: preposição colada ao nome e ordem invulgar dos pais.

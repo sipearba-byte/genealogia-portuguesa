@@ -138,6 +138,7 @@ def adaptar(texto):
 # O diretório não aceita sozinho uma versão nova se as skills tiverem moradas web,
 # ligações ou transferências. Aqui ficam só os nomes dos sítios; as moradas estão na edição completa.
 SEM_MORADAS = [
+    (r" \(remessas\.cepese\.pt\)", ""),
     (r" \(azoresgen\.org\)", ""),
     (r"\(https://tombo\.pt/conteudo/13-anos-de-tombopt; ", "("),
     (r": https://tombo\.pt/d/braganca", " na página de Bragança do site Tombo"),

@@ -18,7 +18,7 @@
 |---|---|---|
 | **Processos de dispensa matrimonial** e **processos de casamento** | Para casamentos entre parentes: uma árvore de parentesco desenhada até ao antepassado comum; testemunhos que nomeiam gerações anteriores | Arquivo da diocese (câmara eclesiástica), na maioria **não digitalizados**; alguns livros de casamentos têm a árvore no verso — pesquisa «árvore de parentesco» ou «dispensa» no catálogo do arquivo |
 | **Testamentos e notariais** | Pais, irmãos, herdeiros, bens | Arquivos distritais/regionais (cartórios notariais); os óbitos do fim do séc. XVIII às vezes já os transcrevem |
-| **Inventários orfanológicos e processos judiciais** | Herdeiros e bens | Arquivos distritais; há índices em plataformas comerciais |
+| **Inventários orfanológicos e processos judiciais** | Herdeiros e bens, com nomes e idades dos filhos | Arquivos distritais e regionais (ver abaixo); há índices em plataformas comerciais |
 | **Livros de expostos e da Misericórdia** | Data e hora da exposição, sinais, roupa, por vezes um bilhete; amas; raramente os pais | Arquivo regional/distrital, fundos da Misericórdia |
 | **Registos de enterramento dos cemitérios** (séc. XIX em diante) | Filiação, idade, naturalidade, estado, morada, sepultura | Arquivo municipal ou a administração do cemitério; no Funchal, o ABM descreve registos de sepultamentos de 1874 a 1953 |
 | **Recenseamentos eleitorais** (séc. XIX-XX) | Idade, estado, morada, profissão e, em alguns anos, se sabia ler: situa um homem vivo num ano | Arquivo municipal; as mulheres e muitos homens ficam de fora |
@@ -27,6 +27,10 @@
 | **Habilitações** (*de genere et moribus*, Santo Ofício, Ordens Militares) | Ascendência 3–4 gerações com naturalidades | Torre do Tombo e arquivos diocesanos; só para quem pediu ordens ou hábito |
 | **Passaportes e listas de passageiros** | Idade, estado, destino, parente mais próximo | Arquivos distritais, plataforma dos Açores, arquivos estrangeiros |
 | **Registo civil (após 1911)** | Pais, avós, idades | Conservatórias e arquivos |
+
+**Quando procurar um inventário:** se o pai ou a mãe morreu deixando filhos menores de 25 anos, a lei mandava inventariar os bens. Até às reformas de 1832-1834 tratava disso o Juízo dos Órfãos; depois, os tribunais, quando havia menores ou ausentes. Procura pelo nome do falecido e do cabeça de casal, no ano do óbito e nos seguintes. Na Madeira, o ABM tem uma base própria de processos judiciais com milhares de inventários obrigatórios até 1834.
+
+**Como ler um rol de confessados:** fazia-se todos os anos pela Quaresma, casa a casa e por lugar ou rua, com as pessoas a partir dos 7 anos. Uma criança mais nova não aparecer não prova que não existia. Dois ou três anos seguidos mostram quem saiu, casou ou morreu.
 
 **Lisboa antes de 1834:** a Torre do Tombo tem um Registo Geral de Testamentos (1566-1834, com índices digitalizados) e, na Câmara Eclesiástica de Lisboa, dispensas, sumários matrimoniais e habilitações *de genere*.
 

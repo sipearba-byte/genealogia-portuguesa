@@ -229,6 +229,23 @@ def cronologia(ids, pessoas, contexto):
     return sorted(set(eventos))
 
 
+def terras(ids, pessoas):
+    """[(lugar, quantas pessoas, primeiro ano, último ano)], da terra com mais gente para a com menos."""
+    t = {}
+    for pid in ids:
+        p = pessoas[pid]
+        casamentos = [c for c in p.get("casamento") or [] if isinstance(c, dict)]
+        for ev in [campo(p, "nascimento"), campo(p, "obito"), *casamentos]:
+            lugar = str(ev.get("local") or "").strip()
+            if lugar:
+                r = t.setdefault(lugar.casefold(), [lugar, set(), []])
+                r[1].add(pid)
+                if ano(ev):
+                    r[2].append(ano(ev))
+    return sorted(((n, len(g), min(a, default=None), max(a, default=None)) for n, g, a in t.values()),
+                  key=lambda x: (-x[1], x[0].casefold()))
+
+
 def arvore_html(pid, pessoas, visiveis, g, nivel, maximo, vistos):
     p = pessoas[pid]
     pais = [p.get(c) for c in ("pai", "mae") if p.get(c) in pessoas and p.get(f"certeza_{c}") != "refut"]
@@ -261,6 +278,7 @@ h1{font-size:34pt;margin:0}h2{font-size:21pt;margin:0 0 5mm}h3{font-size:14pt;ma
 table{border-collapse:collapse;width:100%;font-size:10pt}td{border-bottom:1px solid #e6e8e5;padding:1.5mm 2mm;vertical-align:top}
 ul.arv,ul.arv ul{list-style:none;padding-left:7mm;margin:0;border-left:1px solid #c9ccc9}ul.arv{border:0;padding-left:0}
 .rep{color:#888}
+.arv .cartao{padding:.3mm 2.5mm;margin-bottom:1mm;font-size:9.5pt}.arv .cartao b,.arv .cartao small{display:inline;margin-right:2mm}
 @media screen{section{border-bottom:1px solid #e6e8e5;padding-bottom:10mm}}
 """
 
@@ -289,7 +307,7 @@ def gerar(pessoas, raiz, titulo, maximo=5, so_falecidos=True, contexto=None):
     for x in pais_raiz or [raiz]:
         lado = "Pelo lado do pai" if x == pessoas[raiz].get("pai") else "Pelo lado da mãe" \
             if x == pessoas[raiz].get("mae") else "A árvore"
-        if not any(y in visiveis for y in [x] + [pessoas[x].get("pai"), pessoas[x].get("mae")]):
+        if not any(y in visiveis for nivel in geracoes(pessoas, x, maximo - 1) for y in nivel):
             continue  # um lado só com pessoas vivas não dá uma página
         s.append(f'<section><h2>{lado}</h2><ul class="arv">'
                  f'{arvore_html(x, pessoas, visiveis, g, 1, maximo, set())}</ul></section>')
@@ -328,6 +346,12 @@ def gerar(pessoas, raiz, titulo, maximo=5, so_falecidos=True, contexto=None):
                     bloco.append(f'<p class="fontes">Fontes ({e(nome(pessoas[x]).split()[0])}): {e("; ".join(fontes))}</p>')
             bloco.append("</div>")
         s.append("".join(bloco) + "</section>")
+    lugares = terras(sorted(visiveis - {raiz}), pessoas)
+    if lugares:
+        s.append('<section><h2>Terras da família</h2><table>' + "".join(
+            f"<tr><td><b>{e(n)}</b></td><td>{q} {'pessoa' if q == 1 else 'pessoas'}</td>"
+            f"<td>{'' if a is None else a if a == b else f'{a} a {b}'}</td></tr>" for n, q, a, b in lugares)
+            + "</table></section>")
     s.append('<section><h2>Palavras antigas</h2><table>'
              + "".join(f"<tr><td><b>{a}</b></td><td>{b}</td></tr>" for a, b in PALAVRAS) + "</table></section>")
     indice = sorted((x for x in visiveis if x != raiz), key=lambda x: nome(pessoas[x]).casefold())

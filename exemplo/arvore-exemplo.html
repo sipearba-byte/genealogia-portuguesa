@@ -8,10 +8,10 @@
 :root{--fundo:#f6f1e7;--papel:#fffdf8;--tinta:#2b2118;--suave:#7a6a58;--linha:#d9cdb8;--acento:#8a5a2b}
 *{box-sizing:border-box}
 body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--fundo);color:var(--tinta)}
-header{padding:18px 16px 8px;text-align:center}
-h1{margin:0;font-size:1.5rem;font-weight:normal;letter-spacing:.02em}
-.sub{color:var(--suave);font-size:.9rem;margin-top:4px}
-.barra{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:8px 16px}
+header{padding:10px 16px 0;text-align:center}
+h1{margin:0;font-size:1.3rem;font-weight:normal;letter-spacing:.02em}
+.sub{color:var(--suave);font-size:.85rem;margin-top:2px}
+.barra{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:6px 16px}
 input{font:inherit;padding:8px 12px;border:1px solid var(--linha);border-radius:20px;width:min(360px,90vw);background:var(--papel)}
 button{font:inherit;padding:7px 14px;border:1px solid var(--linha);border-radius:20px;background:var(--papel);cursor:pointer;color:var(--tinta)}
 button:hover{border-color:var(--acento)}
@@ -35,23 +35,55 @@ main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
 .selo{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:10px;color:#fff;margin-left:6px;vertical-align:middle}
 .curios{margin:12px 0 4px;padding-left:18px}
 .curios li{margin:4px 0}
+.falta{padding-left:18px}
+.falta li{margin:10px 0}
+.falta a{color:var(--tinta)}
+.vida{list-style:none;padding-left:0;border-left:2px solid var(--linha);margin-left:4px}
+.vida li{padding-left:12px;margin:5px 0}
 details{margin-top:12px}
 summary{cursor:pointer;color:var(--acento)}
 .fonte{font-size:.85rem;margin:6px 0;padding:6px 8px;background:var(--fundo);border-radius:6px}
 .fonte i{color:var(--suave)}
 
-#leque{max-width:1100px;margin:0 auto;padding:0 8px 30px}
-#leque[hidden]{display:none}
-.ferr{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:4px 0 8px}
-.ferr button.on{background:var(--acento);color:#fff;border-color:var(--acento)}
-#lq{width:100%;height:min(78vh,820px);background:var(--papel);border:1px solid var(--linha);border-radius:12px;touch-action:none;cursor:grab}
-#lq text{pointer-events:none;font-family:Georgia,serif;fill:#2b2118}
-#lq path{stroke:#fffdf8;stroke-width:.6;vector-effect:non-scaling-stroke}
-#lq path.dup{stroke:#b8860b;stroke-width:.9}
-#lq path.sel{stroke:#000;stroke-width:2.4}
-#lq path.hl{stroke:#b8860b;stroke-width:2.6}
-#lqinfo{margin:8px auto;max-width:640px;background:var(--papel);border:1px solid var(--linha);border-radius:10px;padding:10px 14px;min-height:48px;font-size:.95rem}
-#leg{font-size:.8rem;color:var(--suave);text-align:center;margin-top:4px}
+#cima{max-width:1400px;margin:0 auto;padding:0 8px 30px}
+#cima[hidden]{display:none}
+.ferr{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;margin:3px 0 5px}
+.ferr button{padding:5px 12px;font-size:.92rem}
+.ferr .dica{flex-basis:100%;text-align:center;font-size:.8rem;color:var(--suave);line-height:1.25}
+/* telemóvel: botões mais pequenos, para sobrar ecrã para a árvore */
+@media(max-width:599px){.ferr{gap:4px}.ferr button{padding:3px 9px;font-size:.8rem}.barra{padding:4px 8px}.barra button,input{padding:5px 11px;font-size:.88rem}}
+.barra button.on{background:var(--acento);color:#fff;border-color:var(--acento)}
+.area{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:900px){.area.com{grid-template-columns:1fr 370px}}
+#arv{width:100%;height:clamp(420px,calc(100vh - 215px),900px);display:block;background:var(--papel);border:1px solid var(--linha);border-radius:12px;touch-action:none;cursor:grab}
+#arv:active{cursor:grabbing}
+#arv .banda{fill:#f3ecdd;opacity:.55}
+#arv .ed{fill:none;stroke:#cbbfa8;stroke-width:1.6}
+#arv .ed.cam{stroke:#8a5a2b;stroke-width:3.2}
+#arv .no{cursor:pointer}
+#arv .no text{font-family:Georgia,"Times New Roman",serif;fill:#2b2118;pointer-events:none}
+#arv .no .d{fill:#7a6a58}
+#arv .no rect.f{stroke:#cdbfa6;stroke-width:1.3}
+#arv .no:hover rect.f{stroke:#8a5a2b;stroke-width:2}
+#arv .no.cam rect.f{stroke:#8a5a2b;stroke-width:2.6}
+#arv .no.hl rect.f{stroke:#b8860b;stroke-width:3}
+#arv .no.sel rect.f{stroke:#000;stroke-width:3.4}
+#arv .no.priv rect.f{stroke-dasharray:5 4}
+#arv .mais{cursor:pointer}
+#arv .mais:hover circle{fill:#5c3a18}
+#arv .gl text{font-family:Georgia,serif;fill:#5a4a38;paint-order:stroke;stroke:#fffdf8;stroke-width:5px;stroke-linejoin:round;pointer-events:none}
+#arv .gl .t{font-size:12px;font-weight:bold}
+#arv .gl .s{font-size:11px;fill:#8a7a68}
+#painel{background:var(--papel);border:2px solid var(--acento);border-radius:14px;padding:14px 18px 16px;overflow:auto;max-height:78vh;box-shadow:0 2px 10px rgba(80,50,20,.12)}
+#painel[hidden]{display:none}
+#painel h2{margin:0 26px 4px 0;font-weight:normal;font-size:1.35rem}
+#painel .fecha{float:right;border:none;background:none;font-size:1.5rem;line-height:1;padding:0 4px;color:var(--suave)}
+#painel .acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+@media(max-width:899px){#painel{position:fixed;left:8px;right:8px;bottom:8px;max-height:50vh;z-index:5;box-shadow:0 4px 24px rgba(0,0,0,.28)}}
+#arvleg{display:flex;gap:6px 16px;flex-wrap:wrap;justify-content:center;font-size:.82rem;color:var(--suave);margin-top:8px}
+#arvleg span{display:inline-flex;align-items:center;gap:6px}
+#arvleg i{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid #cdbfa6}
+@media print{header,.barra,#resultados,footer,.ferr,#painel,#arvleg{display:none!important}#arv{height:95vh;border:none}}
 footer{text-align:center;color:var(--suave);font-size:.8rem;padding:20px}
 </style>
 </head>
@@ -59,31 +91,38 @@ footer{text-align:center;color:var(--suave);font-size:.8rem;padding:20px}
 <header>
   <h1>Família exemplo (inventada)</h1>
   <div class="sub" id="contagem"></div>
+  <div class="sub" title="Cada antepassado conta pelo elo mais fraco do caminho até ao ponto de partida.">11 firmes · 0 só em índice · 1 em dúvida · 0 hipóteses</div>
+<details class="contar"><summary>✨ Para contar à família</summary><ul style="display:inline-block;text-align:left;margin:8px 0"><li>A data mais antiga da árvore: nascimento de Domingos Exemplo [em dúvida], em 1760.</li><li>O casal com mais filhos registados na árvore: Francisco Exemplo e Luísa Teste, 3 filhos.</li><li>Casou mais cedo: Domingos Exemplo [em dúvida], com cerca de 22 anos.</li><li>Casou mais tarde pela primeira vez: Manuel Exemplo, com cerca de 28 anos.</li><li>Viveu mais tempo: Maria da Conceição, cerca de 87 anos.</li><li>Parentes casaram entre si: Pedro Gomes aparece 2 vezes na árvore.</li><li>Terras de nascimento mais frequentes: Santa Maria do Exemplo (2).</li></ul><div class="sub">Só o que está no ficheiro. O que aparece entre [ ] ainda não está provado.</div></details>
 </header>
 <div class="barra">
   <input id="procura" placeholder="Procurar um nome…" autocomplete="off">
-  <button id="voltar">← Voltar</button>
-  <button id="inicio">Início</button>
-  <button id="alterna">🌳 Vista de cima</button>
+  <button id="t-arv" class="on">🌳 Árvore</button>
+  <button id="t-fic">📄 Ficha</button>
+  <button id="t-falta">🔎 O que falta</button>
+  <button id="t-terras">📍 Terras</button>
+  <span id="navfic" hidden><button id="voltar">← Voltar</button> <button id="inicio">Ponto de partida</button></span>
 </div>
 <div id="resultados"></div>
-<main id="vista"></main>
-<section id="leque" hidden>
+<main id="vista" hidden></main>
+<section id="cima">
   <div class="ferr" id="ferr"></div>
-  <svg id="lq" xmlns="http://www.w3.org/2000/svg"><g id="lqg"></g></svg>
-  <div id="lqinfo">Carrega numa pessoa para a ver. Roda para ampliar, arrasta para mover. Contorno dourado = o mesmo antepassado aparece por mais de um caminho.</div>
-  <div id="leg"></div>
+  <div class="area" id="area">
+    <svg id="arv" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Árvore de antepassados"><g id="arvg"></g><g id="arvlab"></g></svg>
+    <aside id="painel" hidden></aside>
+  </div>
+  <div id="arvleg"></div>
 </section>
-<footer>Carrega no pai ou na mãe para subir uma geração. Cada facto indica a fonte e o grau de certeza.<br>Gerado com a skill genealogia-portuguesa.</footer>
+<footer>Carrega numa pessoa para ver os detalhes. Cada facto indica a fonte e o grau de certeza.<br>Gerado com a skill genealogia-portuguesa.</footer>
 <script>
-const P = {"p1": {"id": "p1", "nome": "Rita Exemplo", "sexo": "F", "nascimento": {"data": "1990"}, "notas": "Pessoa viva: os scripts omitem-na por defeito.", "pai": "p2", "mae": "p3"}, "p2": {"id": "p2", "nome": "João Exemplo", "sexo": "M", "nascimento": {"data": "1960"}, "pai": "p4", "mae": "p5", "filhos": ["p1"]}, "p3": {"id": "p3", "nome": "Ana Teste", "sexo": "F", "nascimento": {"data": "1962"}, "filhos": ["p1"]}, "p4": {"id": "p4", "nome": "José Exemplo", "sexo": "M", "nascimento": {"data": "1925-04-12", "local": "Santa Maria do Exemplo"}, "obito": {"data": "2001"}, "curiosidades": ["Emigrou para o Brasil em 1952 e voltou dez anos depois (exemplo inventado)"], "factos": [{"tipo": "nascimento", "data": "1925-04-12", "fonte": "Conservatória (fictícia), assento n.º 123/1925", "nivel": "imagem", "grupo": "Nasc. 1925 José"}], "certeza_pai": "orig", "certeza_mae": "orig", "pai": "p6", "mae": "p7", "filhos": ["p2"]}, "p5": {"id": "p5", "nome": "Maria da Conceição", "sexo": "F", "nascimento": {"data": "1928"}, "obito": {"data": "2015"}, "filhos": ["p2"]}, "p6": {"id": "p6", "nome": "Manuel Exemplo", "sexo": "M", "nascimento": {"data": "1890-02-01", "local": "Santa Maria do Exemplo", "tipo": "batismo"}, "obito": {"data": "1960"}, "casamento": [{"data": "1918-05-20", "conjuge": "p7", "local": "Santa Maria do Exemplo"}], "oficio": "lavrador", "sitio": "Lombo do Exemplo", "curiosidades": ["Assinava pelo próprio punho, quando quase todos faziam uma cruz", "Morava no Lombo do Exemplo, onde a família viveu quatro gerações"], "factos": [{"tipo": "batismo", "data": "1890-02-01", "fonte": "Santa Maria do Exemplo, Batismos 1885-1895, imagem 41 (fictício)", "texto": "baptizei a Manuel, filho legítimo de António Exemplo e de sua mulher Joana Rosa, neto paterno de Francisco Exemplo e materno de Pedro Gomes", "nivel": "transcricao", "grupo": "Bat. 1890 Manuel"}], "certeza_pai": "prob", "certeza_mae": "prob", "pai": "p9", "mae": "p10", "filhos": ["p4"]}, "p7": {"id": "p7", "nome": "Rosa de Jesus", "sexo": "F", "nascimento": {"data": "1895"}, "obito": {"data": "1970"}, "notas": "Filiação lida numa cópia borrada; confirmar no original.", "certeza_pai": "duv", "pai": "p15", "filhos": ["p4"]}, "p8": {"id": "p8", "nome": "António Exemplo", "sexo": "M", "nascimento": {"data": "1856-12-25", "tipo": "batismo"}, "obito": {"data": "1857-01-10"}, "notas": "Morreu em criança. Nota marginal: 'este morreu, tem outro do mesmo nome adiante'.", "factos": [{"tipo": "batismo", "data": "1856-12-25", "fonte": "Santa Maria do Exemplo, Batismos 1850-1865 (fictício)", "nivel": "imagem", "grupo": "Bat. 1856 António"}], "certeza_pai": "orig", "certeza_mae": "orig", "pai": "p11", "mae": "p12"}, "p9": {"id": "p9", "nome": "António Exemplo", "sexo": "M", "nascimento": {"data": "1858-02-22", "tipo": "batismo"}, "obito": {"data": "1920"}, "casamento": [{"data": "1884-06-10", "conjuge": "p10"}], "curiosidades": ["Recebeu o nome do irmão mais velho, que morreu com duas semanas"], "notas": "O SEGUNDO António do casal; é este o antepassado.", "factos": [{"tipo": "batismo", "data": "1858-02-22", "fonte": "Santa Maria do Exemplo, Batismos 1850-1865 (fictício)", "nivel": "imagem", "grupo": "Bat. 1858 António"}], "certeza_pai": "orig", "certeza_mae": "orig", "pai": "p11", "mae": "p12", "filhos": ["p6", "p17"]}, "p10": {"id": "p10", "nome": "Joana Rosa", "sexo": "F", "nascimento": {"data": "c. 1860"}, "obito": {"data": "1925"}, "factos": [{"tipo": "casamento", "data": "1884-06-10", "fonte": "Santa Maria do Exemplo, Casamentos 1880-1890 (fictício)", "nivel": "imagem", "grupo": "Cas. 1884"}], "certeza_pai": "prob", "pai": "p15", "filhos": ["p6"]}, "p11": {"id": "p11", "nome": "Francisco Exemplo", "sexo": "M", "nascimento": {"data": "1825"}, "obito": {"data": "1890"}, "casamento": [{"data": "1852", "conjuge": "p12"}], "notas": "ERRO DE PROPÓSITO: o pai casou ~70 anos antes; deve faltar uma geração.", "certeza_pai": "duv", "pai": "p13", "filhos": ["p8", "p9", "p16"]}, "p12": {"id": "p12", "nome": "Luísa Teste", "sexo": "F", "nascimento": {"data": "1830"}, "obito": {"data": "1899"}, "curiosidades": ["O testamento pediu trinta missas pela alma da mãe (exemplo inventado)"], "filhos": ["p8", "p9", "p16"]}, "p13": {"id": "p13", "nome": "Domingos Exemplo", "sexo": "M", "nascimento": {"data": "1760"}, "obito": {"data": "1830"}, "casamento": [{"data": "1782", "conjuge": "p14"}], "certeza_pai": "refut", "filhos": ["p11"]}, "p14": {"id": "p14", "nome": "Teresa Gomes", "sexo": "F", "nascimento": {"data": "1762"}}, "p15": {"id": "p15", "nome": "Pedro Gomes", "sexo": "M", "nascimento": {"data": "1835"}, "obito": {"data": "1885"}, "notas": "Entra duas vezes: pai da Joana Rosa e da Rosa de Jesus (colapso de árvore).", "filhos": ["p7", "p10"]}, "p16": {"id": "p16", "nome": "Clara Exemplo", "sexo": "F", "nascimento": {"data": "1850"}, "notas": "Nasceu antes do casamento dos pais: possível filha natural, legitimada depois. A auditoria não o marca como erro — confirma no assento.", "certeza_pai": "hip", "pai": "p11", "mae": "p12"}, "p17": {"id": "p17", "nome": "Bento Exemplo", "sexo": "M", "nascimento": {"data": "1880"}, "notas": "ERRO DE PROPÓSITO: a mãe referida não existe no ficheiro.", "pai": "p9"}, "p18": {"id": "p18", "nome": "Gaspar Exemplo", "sexo": "M", "nascimento": {"data": "c. 1720"}, "notas": "Ligação refutada de propósito: um homónimo de outra freguesia que uma árvore colaborativa ligava aqui."}};
+const P = {"p1": {"id": "p1", "nome": "Pessoa viva", "privado": true, "sexo": "F", "pai": "p2", "mae": "p3"}, "p2": {"id": "p2", "nome": "Pessoa viva", "privado": true, "sexo": "M", "pai": "p4", "mae": "p5", "filhos": ["p1"]}, "p3": {"id": "p3", "nome": "Pessoa viva", "privado": true, "sexo": "F", "filhos": ["p1"]}, "p4": {"id": "p4", "nome": "José Exemplo", "sexo": "M", "nascimento": {"data": "1925-04-12", "local": "Santa Maria do Exemplo"}, "obito": {"data": "2001"}, "curiosidades": ["Emigrou para o Brasil em 1952 e voltou dez anos depois (exemplo inventado)"], "factos": [{"tipo": "nascimento", "data": "1925-04-12", "fonte": "Conservatória (fictícia), assento n.º 123/1925", "nivel": "imagem", "grupo": "Nasc. 1925 José"}], "certeza_pai": "orig", "certeza_mae": "orig", "pai": "p6", "mae": "p7", "filhos": ["p2"]}, "p5": {"id": "p5", "nome": "Maria da Conceição", "sexo": "F", "nascimento": {"data": "1928"}, "obito": {"data": "2015"}, "filhos": ["p2"]}, "p6": {"id": "p6", "nome": "Manuel Exemplo", "sexo": "M", "nascimento": {"data": "1890-02-01", "local": "Santa Maria do Exemplo", "tipo": "batismo"}, "obito": {"data": "1960"}, "casamento": [{"data": "1918-05-20", "conjuge": "p7", "local": "Santa Maria do Exemplo"}], "oficio": "lavrador", "sitio": "Lombo do Exemplo", "curiosidades": ["Assinava pelo próprio punho, quando quase todos faziam uma cruz", "Morava no Lombo do Exemplo, onde a família viveu quatro gerações"], "factos": [{"tipo": "batismo", "data": "1890-02-01", "fonte": "Santa Maria do Exemplo, Batismos 1885-1895, imagem 41 (fictício)", "texto": "baptizei a Manuel, filho legítimo de António Exemplo e de sua mulher Joana Rosa, neto paterno de Francisco Exemplo e materno de Pedro Gomes", "nivel": "transcricao", "grupo": "Bat. 1890 Manuel"}], "certeza_pai": "prob", "certeza_mae": "prob", "pai": "p9", "mae": "p10", "filhos": ["p4"]}, "p7": {"id": "p7", "nome": "Rosa de Jesus", "sexo": "F", "nascimento": {"data": "1895"}, "obito": {"data": "1970"}, "notas": "Filiação lida numa cópia borrada; confirmar no original.", "certeza_pai": "duv", "pai": "p15", "filhos": ["p4"]}, "p8": {"id": "p8", "nome": "António Exemplo", "sexo": "M", "nascimento": {"data": "1856-12-25", "tipo": "batismo"}, "obito": {"data": "1857-01-10"}, "notas": "Morreu em criança. Nota marginal: 'este morreu, tem outro do mesmo nome adiante'.", "factos": [{"tipo": "batismo", "data": "1856-12-25", "fonte": "Santa Maria do Exemplo, Batismos 1850-1865 (fictício)", "nivel": "imagem", "grupo": "Bat. 1856 António"}], "certeza_pai": "orig", "certeza_mae": "orig", "pai": "p11", "mae": "p12"}, "p9": {"id": "p9", "nome": "António Exemplo", "sexo": "M", "nascimento": {"data": "1858-02-22", "tipo": "batismo"}, "obito": {"data": "1920"}, "casamento": [{"data": "1884-06-10", "conjuge": "p10"}], "curiosidades": ["Recebeu o nome do irmão mais velho, que morreu com duas semanas"], "notas": "O SEGUNDO António do casal; é este o antepassado.", "factos": [{"tipo": "batismo", "data": "1858-02-22", "fonte": "Santa Maria do Exemplo, Batismos 1850-1865 (fictício)", "nivel": "imagem", "grupo": "Bat. 1858 António"}], "certeza_pai": "orig", "certeza_mae": "orig", "pai": "p11", "mae": "p12", "filhos": ["p6", "p17"]}, "p10": {"id": "p10", "nome": "Joana Rosa", "sexo": "F", "nascimento": {"data": "c. 1860"}, "obito": {"data": "1925"}, "factos": [{"tipo": "casamento", "data": "1884-06-10", "fonte": "Santa Maria do Exemplo, Casamentos 1880-1890 (fictício)", "nivel": "imagem", "grupo": "Cas. 1884"}], "certeza_pai": "prob", "pai": "p15", "filhos": ["p6"]}, "p11": {"id": "p11", "nome": "Francisco Exemplo", "sexo": "M", "nascimento": {"data": "1825"}, "obito": {"data": "1890"}, "casamento": [{"data": "1852", "conjuge": "p12"}], "notas": "ERRO DE PROPÓSITO: o pai casou ~70 anos antes; deve faltar uma geração.", "certeza_pai": "duv", "pai": "p13", "filhos": ["p8", "p9", "p16"]}, "p12": {"id": "p12", "nome": "Luísa Teste", "sexo": "F", "nascimento": {"data": "1830"}, "obito": {"data": "1899"}, "curiosidades": ["O testamento pediu trinta missas pela alma da mãe (exemplo inventado)"], "filhos": ["p8", "p9", "p16"]}, "p13": {"id": "p13", "nome": "Domingos Exemplo", "sexo": "M", "nascimento": {"data": "1760"}, "obito": {"data": "1830"}, "casamento": [{"data": "1782", "conjuge": "p14"}], "certeza_pai": "refut", "filhos": ["p11"]}, "p14": {"id": "p14", "nome": "Teresa Gomes", "sexo": "F", "nascimento": {"data": "1762"}}, "p15": {"id": "p15", "nome": "Pedro Gomes", "sexo": "M", "nascimento": {"data": "1835"}, "obito": {"data": "1885"}, "notas": "Entra duas vezes: pai da Joana Rosa e da Rosa de Jesus (colapso de árvore).", "filhos": ["p7", "p10"]}, "p16": {"id": "p16", "nome": "Clara Exemplo", "sexo": "F", "nascimento": {"data": "1850"}, "notas": "Nasceu antes do casamento dos pais: possível filha natural, legitimada depois. A auditoria não o marca como erro — confirma no assento.", "certeza_pai": "hip", "pai": "p11", "mae": "p12"}, "p17": {"id": "p17", "nome": "Bento Exemplo", "sexo": "M", "nascimento": {"data": "1880"}, "notas": "ERRO DE PROPÓSITO: a mãe referida não existe no ficheiro.", "pai": "p9"}, "p18": {"id": "p18", "nome": "Gaspar Exemplo", "sexo": "M", "nascimento": {"data": "c. 1720"}, "notas": "Ligação refutada de propósito: um homónimo de outra freguesia que uma árvore colaborativa ligava aqui."}};
 const RAIZ = "p1";
-const CERT = {"orig": ["Provada no original", "#2e7d32"], "prov": ["Provada", "#2e7d32"], "indice": ["Só em índice", "#558b2f"], "prob": ["Provável", "#f9a825"], "hip": ["Hipótese", "#8e24aa"], "duv": ["Em dúvida", "#e65100"]};
+const CERT = {"orig": ["Provada no original", "#2e7d32"], "prov": ["Provada", "#2e7d32"], "indice": ["Só em índice", "#1565c0"], "prob": ["Provável", "#f9a825"], "hip": ["Hipótese", "#8e24aa"], "duv": ["Em dúvida", "#e65100"]};
 const hist = [];
 let atual = RAIZ;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dia = d => String(d ?? "").replace(/^(\d{4})-(\d\d)(?:-(\d\d))?$/, (_, a, m, d) => d ? `${+d}-${+m}-${a}` : `${+m}-${a}`);  // 1960-01-13 → 13-1-1960
 const ano = e => { if(!e) return ""; const m = String(e.data||e).match(/\d{4}/); return m ? m[0] : ""; };
-const datas = p => { const n = ano(p.nascimento), o = ano(p.obito); return (n||o) ? `${n||"?"} – ${o||""}` : ""; };
+const datas = p => { const n = ano(p.nascimento), o = ano(p.obito); return o ? `${n||"?"} – ${o}` : n ? `${(p.nascimento||{}).tipo === "batismo" ? "bat." : "n."} ${n}` : ""; };  // sem óbito não se deixa «1874 –», que parece vivo
 const GM = ["","pai","avô","bisavô","trisavô","tetravô","pentavô","hexavô","heptavô","octavô"];
 const GF = ["","mãe","avó","bisavó","trisavó","tetravó","pentavó","hexavó","heptavó","octavó"];
 const nomeGer = (g, s) => (s === "F" ? GF : s === "M" ? GM : GM.map((m, i) => i ? m + "/" + GF[i] : ""))[g] || `antepassado da ${g}.ª geração`;
@@ -95,8 +134,20 @@ function geracoes(){
   return g;
 }
 const GER = geracoes();
+// o caminho mais longo (com primos casados, a mesma pessoa aparece a várias alturas)
+function fundo(raiz){
+  const d = {}; const pilha = [raiz];
+  while(pilha.length){
+    const id = pilha[pilha.length - 1]; const p = P[id];
+    const pais = ["pai","mae"].map(c => p && p[c]).filter(x => x && P[x]);
+    const falta = pais.filter(x => !(x in d));
+    if(falta.length){ pilha.push(...falta); continue; }
+    d[id] = pais.length ? 1 + Math.max(...pais.map(x => d[x])) : 0; pilha.pop();
+  }
+  return d[raiz];
+}
 document.getElementById("contagem").textContent =
-  `${Object.keys(GER).length - 1} antepassados registados · ${Math.max(...Object.values(GER))} gerações`;
+  `${Object.keys(GER).length - 1} antepassados registados · ${fundo(RAIZ)} gerações`;
 
 function selo(c){ if(!c || !CERT[c]) return ""; return `<span class="selo" style="background:${CERT[c][1]}">${CERT[c][0]}</span>`; }
 function mini(id, papel, cert){
@@ -106,32 +157,103 @@ function mini(id, papel, cert){
 }
 function evento(rot, e){
   if(!e) return "";
-  const partes = [e.data, e.local].filter(Boolean).map(esc).join(", ");
+  const partes = [dia(e.data), e.local].filter(Boolean).map(esc).join(", ");
   const tipo = e.tipo === "batismo" ? "Batismo" : rot;
   return `<div class="linha"><span class="rot">${tipo}:</span> ${partes}</div>`;
 }
+/* linha do tempo de uma vida: os factos da ficha e o nascimento dos filhos, por ordem; idades só com datas completas */
+function linhaDoTempo(p){
+  const completa = d => /^\d{4}-\d\d-\d\d$/.test(String(d||""));
+  const n = (p.nascimento||{}).data;
+  const idade = d => completa(n) && completa(d) && d >= n ? ` <span class="rot">(${d.slice(0,4) - n.slice(0,4) - (d.slice(5) < n.slice(5) ? 1 : 0)} anos)</span>` : "";
+  const ev = [];
+  const junta = (e, texto, comIdade) => { if(e && ano(e)) ev.push({ano: ano(e), d: String(e.data||e), h: `<li><b>${ano(e)}</b> ${esc(texto)}${comIdade ? idade(e.data) : ""}</li>`}); };
+  junta(p.nascimento, (p.nascimento||{}).tipo === "batismo" ? "Batismo" : "Nasce");
+  (p.casamento||[]).forEach(c => junta(c, "Casa" + (c.conjuge && P[c.conjuge] && !P[c.conjuge].privado ? " com " + P[c.conjuge].nome : ""), true));
+  (p.filhos||[]).forEach(f => { const q = P[f]; if(q && !q.privado) junta(q.nascimento, ((q.nascimento||{}).tipo === "batismo" ? "Batiza " : "Nasce ") + (q.sexo === "F" ? "a filha " : q.sexo === "M" ? "o filho " : "") + q.nome, true); });
+  junta(p.obito, "Morre", true);
+  ev.sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : 0);
+  return ev.length < 3 ? "" : `<details open><summary>A vida em datas</summary><ul class="vida">${ev.map(x => x.h).join("")}</ul></details>`;
+}
 function ir(id){ if(id === atual) return; hist.push(atual); atual = id; desenhar(); window.scrollTo({top:0,behavior:"smooth"}); }
+function fichaCorpo(p){
+  if(p.privado) return `<div class="linha">Dados privados (pessoa possivelmente viva).</div>`;
+  let h = evento("Nascimento", p.nascimento);
+  (p.casamento||[]).forEach(c => { const cj = c.conjuge && P[c.conjuge] ? ` com ${esc(P[c.conjuge].nome)}` : "";
+    h += `<div class="linha"><span class="rot">Casamento:</span> ${esc([dia(c.data),c.local].filter(Boolean).join(", "))}${cj}</div>`; });
+  h += evento("Óbito", p.obito);
+  if(p.oficio) h += `<div class="linha"><span class="rot">Ofício:</span> ${esc(p.oficio)}</div>`;
+  if(p.sitio) h += `<div class="linha"><span class="rot">Onde vivia:</span> ${esc(p.sitio)}</div>`;
+  if(p.curiosidades && p.curiosidades.length) h += `<ul class="curios">${p.curiosidades.map(c => `<li>${esc(c)}</li>`).join("")}</ul>`;
+  h += linhaDoTempo(p);
+  if(p.porque_pai) h += `<div class="linha"><span class="rot">Porque é este o pai:</span> ${esc(p.porque_pai)}</div>`;
+  if(p.porque_mae) h += `<div class="linha"><span class="rot">Porque é esta a mãe:</span> ${esc(p.porque_mae)}</div>`;
+  if(p.notas) h += `<div class="linha"><span class="rot">Notas:</span> ${esc(p.notas)}</div>`;
+  if(p.factos && p.factos.length){
+    h += `<details><summary>Fontes (${p.factos.length})</summary>` + p.factos.map(f =>
+      `<div class="fonte"><b>${esc(f.tipo||"")}</b> ${esc(dia(f.data||""))} — ${esc(f.fonte||"")}${f.nivel ? ` <i>(${esc(f.nivel)})</i>` : ""}${f.texto ? `<br><i>«${esc(f.texto)}»</i>` : ""}${f.imagem ? `<br><a href="${esc(f.imagem)}" target="_blank" rel="noopener">Ver a imagem do assento</a>` : ""}</div>`).join("") + `</details>`;
+  }
+  return h;
+}
+/* O que falta: ligações por confirmar (primeiro as que seguram mais antepassados) e pais por descobrir (primeiro os mais próximos) */
+function pista(p){
+  const onde = e => [ano(e), e && e.local].filter(Boolean).join(", ");
+  const c = (p.casamento||[])[0];
+  if(c) return `o assento do casamento${onde(c) ? " (" + onde(c) + ")" : ""} costuma dizer os pais`;
+  if(ano(p.nascimento) || (p.nascimento||{}).local) return `procurar o batismo (${onde(p.nascimento)})`;
+  if(p.obito) return `o óbito${onde(p.obito) ? " (" + onde(p.obito) + ")" : ""} pode dar o nome dos pais`;
+  return "procurar o assento de um filho, que pode nomear os avós";
+}
+const acimaDe = id => { const v = new Set(), pilha = [id];
+  while(pilha.length){ const x = pilha.pop(); if(v.has(x) || !P[x]) continue; v.add(x); pilha.push(P[x].pai, P[x].mae); }
+  return v.size; };
+function listaFalta(){
+  const ids = Object.keys(GER).filter(id => !P[id].privado).sort((a, b) => GER[a] - GER[b] || String(P[a].nome).localeCompare(String(P[b].nome), "pt"));
+  const fracas = [], faltam = [];
+  ids.forEach(id => { const p = P[id];
+    [["pai","o pai"],["mae","a mãe"]].forEach(([c, rot]) => {
+      const q = p[c], cert = p["certeza_" + c];
+      if(q && P[q] && ["hip","duv","prob","indice"].includes(cert)) fracas.push({id, q, rot, cert, peso: acimaDe(q)});
+    });
+    const sem = [["pai","o pai"],["mae","a mãe"]].filter(([c]) => !p[c] || !P[p[c]]).map(x => x[1]);
+    if(sem.length) faltam.push({id, sem});
+  });
+  fracas.sort((a, b) => b.peso - a.peso);
+  const nome = id => `<a href="#" data-id="${id}">${esc(P[id].nome)}</a>${datas(P[id]) ? ` <span class="rot">(${esc(datas(P[id]))})</span>` : ""}`;
+  const bloco = (titulo, itens, f) => itens.length ? `<h2>${titulo} (${itens.length})</h2><ul class="falta">${itens.slice(0, 100).map(f).join("")}</ul>${itens.length > 100 ? `<p class="rot">Mostro as primeiras 100.</p>` : ""}` : "";
+  return `<div class="cartao">` + (bloco("Ligações por confirmar", fracas, x =>
+      `<li>${nome(x.id)}: ${x.rot} é ${nome(x.q)} ${selo(x.cert)}<br><span class="rot">${x.peso === 1 ? "só esta pessoa depende desta ligação" : x.peso + " antepassados dependem desta ligação"}</span></li>`)
+    + bloco("Pais por descobrir", faltam, x =>
+      `<li>${nome(x.id)}: ${x.sem.length > 1 ? "faltam" : "falta"} ${x.sem.join(" e ")}<br><span class="rot">Pista: ${esc(pista(P[x.id]))}</span></li>`)
+    || "Não há nada em falta nas pessoas já falecidas.") + `</div>`;
+}
+document.getElementById("vista").addEventListener("click", e => {
+  const a = e.target.closest("a[data-id]"); if(!a) return;
+  e.preventDefault(); ARV.ficha(a.dataset.id);
+});
+/* As terras da família: onde nasceram, casaram e morreram, da terra com mais gente para a com menos */
+function listaTerras(){
+  const terras = {};
+  Object.keys(GER).forEach(id => { const p = P[id]; if(p.privado) return;
+    [p.nascimento, p.obito, ...(p.casamento || [])].forEach(e => {
+      const nome = e && e.local && String(e.local).trim(); if(!nome) return;
+      const t = terras[sem(nome)] = terras[sem(nome)] || {nome, gente: new Set(), anos: []};
+      t.gente.add(id); if(ano(e)) t.anos.push(+ano(e));
+    }); });
+  const l = Object.values(terras).sort((a, b) => b.gente.size - a.gente.size || a.nome.localeCompare(b.nome, "pt"));
+  if(!l.length) return `<div class="cartao">Ainda não há lugares registados.</div>`;
+  return `<div class="cartao"><h2>Terras da família (${l.length})</h2>` + l.map(t => {
+    const quem = [...t.gente].sort((a, b) => GER[a] - GER[b]).map(id => `<a href="#" data-id="${id}">${esc(P[id].nome)}</a>`).join(", ");
+    const de = t.anos.length ? ` · ${Math.min(...t.anos)}${Math.max(...t.anos) > Math.min(...t.anos) ? " a " + Math.max(...t.anos) : ""}` : "";
+    return `<details class="terra"><summary>${esc(t.nome)} <span class="rot">${t.gente.size} ${t.gente.size === 1 ? "antepassado" : "antepassados"}${de}</span></summary><p class="falta">${quem}</p></details>`;
+  }).join("") + `</div>`;
+}
 function desenhar(){
   const p = P[atual]; const g = GER[atual];
   let h = `<div class="nivel">${mini(p.pai, "Pai", p.certeza_pai)}${mini(p.mae, "Mãe", p.certeza_mae)}</div><div class="seta">↑</div>`;
   h += `<div class="cartao"><h2>${esc(p.nome)}</h2>`;
   if(g !== undefined) h += `<div class="ger">${g === 0 ? "Ponto de partida" : nomeGer(g, p.sexo) + " · geração " + g}</div>`;
-  if(p.privado){ h += `<div class="linha">Dados privados (pessoa possivelmente viva).</div>`; }
-  else {
-    h += evento("Nascimento", p.nascimento);
-    (p.casamento||[]).forEach(c => { const cj = c.conjuge && P[c.conjuge] ? ` com <a href="#" onclick="ir('${c.conjuge}');return false">${esc(P[c.conjuge].nome)}</a>` : "";
-      h += `<div class="linha"><span class="rot">Casamento:</span> ${esc([c.data,c.local].filter(Boolean).join(", "))}${cj}</div>`; });
-    h += evento("Óbito", p.obito);
-    if(p.oficio) h += `<div class="linha"><span class="rot">Ofício:</span> ${esc(p.oficio)}</div>`;
-    if(p.sitio) h += `<div class="linha"><span class="rot">Onde vivia:</span> ${esc(p.sitio)}</div>`;
-    if(p.curiosidades && p.curiosidades.length) h += `<ul class="curios">${p.curiosidades.map(c => `<li>${esc(c)}</li>`).join("")}</ul>`;
-    if(p.notas) h += `<div class="linha"><span class="rot">Notas:</span> ${esc(p.notas)}</div>`;
-    if(p.factos && p.factos.length){
-      h += `<details><summary>Fontes (${p.factos.length})</summary>` + p.factos.map(f =>
-        `<div class="fonte"><b>${esc(f.tipo||"")}</b> ${esc(f.data||"")} — ${esc(f.fonte||"")}${f.nivel ? ` <i>(${esc(f.nivel)})</i>` : ""}${f.texto ? `<br><i>«${esc(f.texto)}»</i>` : ""}</div>`).join("") + `</details>`;
-    }
-  }
-  h += `</div>`;
+  h += fichaCorpo(p) + `</div>`;
   if(p.filhos && p.filhos.length){
     h += `<div class="seta">↓</div><div class="nivel">` + p.filhos.map(f => mini(f, P[f].sexo === "F" ? "Filha" : "Filho")).join("") + `</div>`;
   }
@@ -140,147 +262,266 @@ function desenhar(){
 document.getElementById("voltar").onclick = () => { if(hist.length){ atual = hist.pop(); desenhar(); } };
 document.getElementById("inicio").onclick = () => { if(atual !== RAIZ){ hist.push(atual); atual = RAIZ; desenhar(); } };
 const sem = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+function buscar(id){
+  document.getElementById("resultados").innerHTML = ""; document.getElementById("procura").value = "";
+  if(document.getElementById("cima").hidden) ARV.ficha(id);
+  else if(!ARV.escolherId(id)){ ARV.mostrar("ficha"); ir(id); }
+}
 document.getElementById("procura").oninput = e => {
   const q = sem(e.target.value.trim()); const r = document.getElementById("resultados");
   if(q.length < 2){ r.innerHTML = ""; return; }
   const ach = Object.values(P).filter(p => !p.privado && sem(p.nome||"").includes(q)).slice(0, 12);
-  r.innerHTML = ach.map(p => `<div onclick="ir('${p.id}');document.getElementById('resultados').innerHTML='';document.getElementById('procura').value=''">${esc(p.nome)} <span style="color:var(--suave)">${esc(datas(p))}</span></div>`).join("") || "<div>Sem resultados</div>";
+  r.innerHTML = ach.map(p => `<div onclick="buscar('${p.id}')">${esc(p.nome)} <span style="color:var(--suave)">${esc(datas(p) || ((p.casamento||[]).map(ano).find(Boolean) ? "casou " + (p.casamento||[]).map(ano).find(Boolean) : ""))}</span></div>`).join("") || "<div>Sem resultados</div>";
 };
 
-/* ===== Vista de cima (leque de todos os antepassados) ===== */
-const LQ = (() => {
-  const svg = document.getElementById("lq"), g = document.getElementById("lqg");
+/* ===== Árvore de cima para baixo: tu no topo, os pais por baixo, depois os avós, e assim até ao fim ===== */
+const ARV = (() => {
   const NS = "http://www.w3.org/2000/svg";
-  const R0 = 60, W = 86, TAU = Math.PI * 2;
-  const slots = [], porId = {};
-  let modo = "ramo", construido = false, sel = null;
-  let T = {x: 0, y: 0, k: 1};
-  const pt = (r, a) => [r * Math.sin(a), -r * Math.cos(a)];
-  function setor(r1, r2, a0, a1){
-    const [x1, y1] = pt(r2, a0), [x2, y2] = pt(r2, a1), [x3, y3] = pt(r1, a1), [x4, y4] = pt(r1, a0);
-    const grande = (a1 - a0) > Math.PI ? 1 : 0;
-    return `M${x1} ${y1}A${r2} ${r2} 0 ${grande} 1 ${x2} ${y2}L${x3} ${y3}A${r1} ${r1} 0 ${grande} 0 ${x4} ${y4}Z`;
-  }
-  function construir(){
-    const fila = [{id: RAIZ, g: 0, a0: 0, a1: TAU, cert: null, ramo: 0}];
-    while(fila.length){
-      const s = fila.shift(), p = P[s.id]; if(!p) continue;
-      slots.push(s); (porId[s.id] = porId[s.id] || []).push(s);
-      const meio = (s.a0 + s.a1) / 2;
-      [["pai", s.a0, meio, "certeza_pai"], ["mae", meio, s.a1, "certeza_mae"]].forEach(([c, a0, a1, cc], i) => {
-        if(p[c] && P[p[c]]){
-          const ng = s.g + 1;
-          const ramo = ng === 1 ? i : (ng === 2 ? s.ramo * 2 + i : (ng === 3 ? s.ramo * 2 + i : s.ramo));
-          fila.push({id: p[c], g: ng, a0, a1, cert: p[cc] || null, ramo});
-        }
+  const svg = document.getElementById("arv"), g = document.getElementById("arvg"), gl = document.getElementById("arvlab");
+  const NW = 186, NH = 60, GX = 18, PITCH = NH + 66, LAB = 12;
+  const GL = ["Ponto de partida", "Pais", "Avós", "Bisavós", "Trisavós", "Tetravós", "Pentavós", "Hexavós", "Heptavós", "Octavós"];
+  const nos = [], porId = {};
+  let notaLados = "", vis = [], rotulos = [], maxG = 0, prof = 0, foco = null, profF = 2, sel = null, T = {x: 0, y: 0, k: 1}, arrastou = false, feito = false;
+  const el = (tag, at, pai) => { const e = document.createElementNS(NS, tag); for(const k in at) e.setAttribute(k, at[k]); if(pai) pai.appendChild(e); return e; };
+  const linhas = nome => {  // até 2 linhas de ~24 caracteres
+    const pal = String(nome || "?").split(/\s+/), out = [""]; const M = 24;
+    pal.forEach(w => { const l = out[out.length - 1];
+      if((l + " " + w).trim().length <= M) out[out.length - 1] = (l + " " + w).trim();
+      else if(out.length < 2) out.push(w); else out[1] = (out[1] + " " + w); });
+    return out.map(l => l.length > M ? l.slice(0, M - 1) + "…" : l);
+  };
+  function dados(){
+    const raiz = {id: RAIZ, g: 0, par: null, kids: [], cert: null, lado: null};
+    nos.push(raiz); const pilha = [raiz];
+    while(pilha.length){
+      const s = pilha.pop(), p = P[s.id];
+      [["pai", "certeza_pai", "p"], ["mae", "certeza_mae", "m"]].forEach(([c, cc, l]) => {
+        const id = p[c]; if(!id || !P[id]) return;
+        for(let a = s; a; a = a.par) if(a.id === id) return;  // protege contra ciclos nos dados
+        const k = {id, g: s.g + 1, par: s, kids: [], cert: p[cc] || null, lado: s.g === 0 ? l : s.lado};
+        s.kids.push(k); nos.push(k); pilha.push(k);
       });
     }
-    slots.forEach(s => {
-      const p = P[s.id];
-      s.fim = !(p.pai && P[p.pai]) && !(p.mae && P[p.mae]);
-      s.r1 = s.g === 0 ? 0 : R0 + (s.g - 1) * W; s.r2 = R0 + s.g * W;
-      s.dup = porId[s.id].length > 1;
-      const el = document.createElementNS(NS, "path");
-      el.setAttribute("d", s.g === 0 ? `M${-R0} 0A${R0} ${R0} 0 1 1 ${R0} 0A${R0} ${R0} 0 1 1 ${-R0} 0Z` : setor(s.r1, s.r2, s.a0, s.a1));
-      if(s.dup) el.setAttribute("class", "dup");
-      el.onclick = ev => { ev.stopPropagation(); escolher(s); };
-      el.onmouseenter = () => realcar(s.id, true); el.onmouseleave = () => realcar(s.id, false);
-      s.el = el; g.appendChild(el);
-    });
-    slots.forEach(s => {
-      const t = document.createElementNS(NS, "text");
-      t.setAttribute("text-anchor", "middle"); t.style.display = "none";
-      const nome = P[s.id].nome || "?";
-      t.textContent = nome; s.tx = t; s.nome = nome; g.appendChild(t);
-    });
-    construido = true;
+    nos.forEach(s => { (porId[s.id] = porId[s.id] || []).push(s); maxG = Math.max(maxG, s.g); const p = P[s.id]; s.fim = !(p.pai && P[p.pai]) && !(p.mae && P[p.mae]); });
+    for(let i = nos.length - 1; i >= 0; i--){ const s = nos[i]; s.total = s.kids.reduce((a, k) => a + 1 + k.total, 0); }  // nos está em pré-ordem: filhos vêm depois
+    let ocultas = 0; while(ocultas < maxG && nos.every(s => s.g !== ocultas || P[s.id].privado)) ocultas++;  // gerações só com pessoas vivas ocultas
+    prof = Math.min(2 + ocultas, maxG);  // ao abrir: duas gerações com nomes à vista; o resto abre-se a pedido
+    nos.forEach(s => s.aberto = s.g < prof);
   }
-  const cor = s => {
-    if(modo === "ger") return `hsl(${(30 + s.g * 24) % 360},48%,${86 - Math.min(s.g, 10) * 2}%)`;
-    if(modo === "cert") return s.g === 0 ? "#e8dcc4" : (s.cert && CERT[s.cert] ? CERT[s.cert][1] : "#2e7d32");
-    if(modo === "pontas") return s.fim ? "#d9692f" : "#e6dfd0";
-    const OI = ["#E69F00", "#56B4E9", "#009E73", "#D55E00", "#0072B2", "#CC79A7", "#F0E442", "#8c8c8c"];
-    return s.g === 0 ? "#e8dcc4" : OI[s.ramo % 8];
-  };
-  function pintar(){ slots.forEach(s => { s.el.setAttribute("fill", cor(s)); s.el.setAttribute("fill-opacity", modo === "ramo" ? Math.max(0.45, 0.95 - s.g * 0.04) : 1); }); legenda(); }
+  const filhos = s => !s.aberto ? [] : (foco && s.emCam && s !== foco ? s.kids.filter(k => k.emCam) : s.kids);  // com um ramo em foco, só se vê esse caminho
+  const sub = (n, f) => { f(n); n.kids.forEach(k => sub(k, f)); };
+  function desenhar_(){
+    g.textContent = ""; gl.textContent = ""; vis = []; rotulos = [];
+    (function ver(s){ vis.push(s); filhos(s).forEach(ver); })(nos[0]);
+    let cursor = 0;
+    (function lay(s){
+      const k = filhos(s);
+      if(!k.length){ s.x = cursor; cursor += NW + GX; } else { k.forEach(lay); s.x = k.reduce((a, c) => a + c.x, 0) / k.length; }
+      s.y = s.g * PITCH;
+    })(nos[0]);
+    const topo = Math.max(...vis.map(s => s.g));
+    const minx = Math.min(...vis.map(s => s.x)), maxx = Math.max(...vis.map(s => s.x)) + NW;
+    for(let i = 0; i <= topo; i += 2) el("rect", {class: "banda", x: minx - 4000, y: i * PITCH - 33, width: maxx - minx + 8000, height: PITCH}, g);
+    vis.forEach(s => { if(s.par){
+      const x1 = s.par.x + NW / 2, y1 = s.par.y + NH, x2 = s.x + NW / 2, y2 = s.y, m = (y1 + y2) / 2;
+      s.ed = el("path", {class: "ed", d: `M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}`}, g);
+    } });
+    vis.forEach(s => {
+      const p = P[s.id], priv = !!p.privado, dup = porId[s.id].length > 1, escondidos = !s.aberto ? s.total : 0;
+      const gr = el("g", {class: "no" + (priv ? " priv" : ""), transform: `translate(${s.x} ${s.y})`}, g);
+      el("rect", {class: "f", width: NW, height: NH, rx: 10, fill: s.g === 0 ? "#fff6e0" : (s.lado === "p" ? "#e6eef7" : "#f8ead6")}, gr);
+      const cor = s.cert && CERT[s.cert] ? CERT[s.cert][1] : (s.g === 0 ? "#8a5a2b" : "#2e7d32");
+      el("rect", {x: 0, y: 8, width: 5, height: NH - 16, rx: 2.5, fill: cor}, gr);
+      const nl = linhas(p.nome), d = datas(p), ys = nl.length === 2 ? [20, 35] : [d ? 24 : 35];
+      nl.forEach((t, i) => { el("text", {x: 16, y: ys[i], "font-size": 14}, gr).textContent = t; });
+      if(d) el("text", {class: "d", x: 16, y: nl.length === 2 ? 51 : 45, "font-size": 12}, gr).textContent = d;
+      if(dup){ el("circle", {cx: NW - 6, cy: 6, r: 9, fill: "#b8860b"}, gr);
+        el("text", {x: NW - 6, y: 10, "font-size": 10, "text-anchor": "middle", style: "fill:#fff;font-weight:bold"}, gr).textContent = porId[s.id].length + "×"; }
+      if(escondidos){  // há antepassados escondidos: botão para os mostrar
+        const b = el("g", {class: "mais", transform: `translate(${s.x + NW / 2} ${s.y + NH + 20})`}, g);
+        el("circle", {r: 15, fill: "#8a5a2b"}, b); el("text", {y: 4, "text-anchor": "middle", "font-size": 12, style: "fill:#fff;font-family:Georgia,serif"}, b).textContent = "+" + escondidos;
+        b.addEventListener("click", ev => { ev.stopPropagation(); if(!arrastou) abrir(s); });
+        el("path", {d: `M${NW / 2} ${NH}v3`, stroke: "#8a5a2b", "stroke-width": 2}, gr);
+      } else if(s.fim){
+        el("path", {d: `M${NW / 2} ${NH}v16`, stroke: "#d9692f", "stroke-width": 2, "stroke-dasharray": "3 3"}, gr);
+        el("circle", {cx: NW / 2, cy: NH + 20, r: 4, fill: "#d9692f"}, gr);
+      }
+      gr.addEventListener("click", () => { if(!arrastou) escolher(s); });
+      gr.addEventListener("mouseenter", () => realcar(s.id, true)); gr.addEventListener("mouseleave", () => realcar(s.id, false));
+      s.gr = gr;
+    });
+    for(let i = 0; i <= topo; i++){
+      const n = nos.filter(s => s.g === i).length, nv = vis.filter(s => s.g === i).length;
+      const t = el("text", {x: 10, class: "gl"}, gl);
+      el("tspan", {class: "t"}, t).textContent = i === 0 ? "Ponto de partida" : (GL[i] || i + ".ª geração");
+      el("tspan", {class: "s"}, t).textContent = (i === 0 || !GL[i] ? "" : " · " + i + ".ª geração") + " · " + n + (n === 1 ? " pessoa" : " pessoas") + (nv < n ? ` (${nv} à vista)` : "");
+      rotulos.push(t);
+    }
+    legenda(); estado();
+    if(sel){ if(vis.includes(sel)) marcar(sel); else fechar(); }
+    aplicar();
+  }
+  function estado(){
+    if(foco){ const n = new Set(); sub(foco, a => { if(a !== foco) n.add(a.id); });
+      document.getElementById("prof").textContent = `A ver só o ramo de ${P[foco.id].nome} (${n.size} antepassado${n.size === 1 ? "" : "s"} conhecido${n.size === 1 ? "" : "s"}). Carrega em «Os dois lados» para voltar.`; return; }
+    document.getElementById("prof").textContent = prof >= maxG ? `A mostrar todas as ${maxG} gerações.${nos.length > 150 ? " São muitas pessoas de uma vez: usa «Só o lado…» ou «Ver só este ramo», ou «Início» para voltar." : ""}` : `A mostrar ${prof} de ${maxG} gerações (carrega em «+» por baixo de um cartão para ver os pais dessa pessoa).`;
+  }
   function legenda(){
-    const m = {ramo: "Cada cor é um ramo (os 8 bisavós; paleta segura para daltónicos); quanto mais longe, mais clara.",
-               ger: "Cor por geração, do centro para fora.",
-               cert: "Verde: provada · amarelo: provável · roxo: hipótese · laranja: em dúvida.",
-               pontas: "Laranja: onde a linha pára (sem pais conhecidos). O espaço em branco é o que falta descobrir."};
-    document.getElementById("leg").textContent = m[modo] + ` ${slots.length} lugares no leque; ${Object.keys(porId).length} pessoas diferentes.`;
+    const v = new Set(nos.map(s => s.cert).filter(Boolean)), l = [];
+    l.push(`<span><i style="background:#e6eef7"></i>linha do pai</span><span><i style="background:#f8ead6"></i>linha da mãe</span>`);
+    Object.keys(CERT).filter(c => v.has(c)).forEach(c => l.push(`<span><i style="background:${CERT[c][1]}"></i>${CERT[c][0]}</span>`));
+    l.push(`<span style="flex-basis:100%;justify-content:center">A barra colorida à esquerda de cada cartão mostra a certeza da ligação ao filho/filha por cima.</span>`);
+    if(nos.some(s => s.fim)) l.push(`<span><i style="background:#d9692f;border-radius:50%"></i>aqui a linha pára (pais por descobrir)</span>`);
+    if(Object.values(porId).some(a => a.length > 1)) l.push(`<span><i style="background:#b8860b;border-radius:50%"></i>2× = o mesmo antepassado por mais de um caminho</span>`);
+    if(notaLados) l.push(`<span style="flex-basis:100%;justify-content:center">${esc(notaLados)}</span>`);
+    l.push(`<span style="flex-basis:100%;justify-content:center">Carrega numa pessoa para ver os detalhes · arrasta para mover · roda ou aperta com dois dedos para ampliar.</span>`);
+    document.getElementById("arvleg").innerHTML = l.join("");
   }
   function aplicar(){
     g.setAttribute("transform", `translate(${T.x} ${T.y}) scale(${T.k})`);
-    if(!construido) return;
-    slots.forEach(s => {
-      const arco = ((s.a1 - s.a0) * (s.r1 + s.r2) / 2);
-      const fs = Math.min(arco * 0.62, W * 0.2, (W - 6) / (s.nome.length * 0.52));
-      const ver = s.g > 0 && fs * T.k >= 6.5;
-      if(!ver){ s.tx.style.display = "none"; return; }
-      const ang = (s.a0 + s.a1) / 2, rm = (s.r1 + s.r2) / 2, [cx, cy] = pt(rm, ang);
-      let rot = ang * 180 / Math.PI - 90; if(Math.cos(ang - Math.PI / 2) < 0 && Math.sin(ang) < 0) rot += 180;
-      if(Math.sin(ang) < 0) rot += 180;
-      s.tx.setAttribute("font-size", fs); s.tx.setAttribute("transform", `translate(${cx} ${cy}) rotate(${rot}) translate(0 ${fs * 0.35})`);
-      s.tx.style.display = "";
-    });
+    const h = svg.getBoundingClientRect().height;
+    rotulos.forEach((t, i) => { const y = T.y + i * PITCH * T.k - 7; t.style.display = (y < -20 || y > h + 20 || T.k < 0.3) ? "none" : ""; /* muito afastado: as etiquetas empilham-se */ t.setAttribute("transform", `translate(0 ${y})`); });
   }
   let pend = false; const agendar = () => { if(!pend){ pend = true; requestAnimationFrame(() => { pend = false; aplicar(); }); } };
-  function ajustar(){
-    const b = svg.getBoundingClientRect(); const maxR = R0 + (Math.max(...slots.map(s => s.g))) * W + 10;
-    T.k = Math.min(b.width, b.height) / (2 * maxR); T.x = b.width / 2; T.y = b.height / 2; aplicar();
+  function ajustar(ate, minK){
+    const b = svg.getBoundingClientRect(), lim = ate === undefined ? Math.max(...vis.map(s => s.g)) : ate;
+    const sub = vis.filter(s => s.g <= lim);
+    const x0 = Math.min(...sub.map(s => s.x)), x1 = Math.max(...sub.map(s => s.x)) + NW, y1 = lim * PITCH + NH + 40;
+    let k = Math.min(1.1, (b.width - LAB - 16) / (x1 - x0), (b.height - 40) / y1);
+    if(minK && k < minK){ k = minK; T.k = k; const alvo = vis.find(s => !P[s.id].privado && s.g <= lim) ? [...vis].sort((a, b) => a.g - b.g).find(s => !P[s.id].privado) : nos[0]; T.x = (b.width + LAB) / 2 - (alvo.x + NW / 2) * k; T.y = 30; aplicar(); return; }  // pequeno demais: aproxima e centra na primeira pessoa com nome
+    T.k = k; T.x = LAB + (b.width - LAB - 8 - (x1 - x0) * k) / 2 - x0 * k; T.y = 30; aplicar();
   }
-  function realcar(id, on){ (porId[id] || []).forEach(s => s.el.classList.toggle("hl", on)); }
-  function escolher(s){
-    if(sel) sel.el.classList.remove("sel");
-    sel = s; s.el.classList.add("sel");
-    const p = P[s.id], gg = GER[s.id];
-    const rep = s.dup ? ` · aparece ${porId[s.id].length}× na árvore (mesmo antepassado por vários caminhos)` : "";
-    document.getElementById("lqinfo").innerHTML = `<b>${esc(p.nome)}</b> <span style="color:var(--suave)">${esc(datas(p))}</span><br>` +
-      `${s.g === 0 ? "Ponto de partida" : nomeGer(s.g, p.sexo) + " · geração " + s.g}${rep}${s.fim && s.g > 0 ? " · aqui a linha pára" : ""}` +
-      `<br><button onclick="LQ.abrir('${s.id}')">Abrir a ficha</button>`;
+  function inicio(){
+    const b = svg.getBoundingClientRect(), minK = b.width < 600 ? 0.7 : 0.55, topo = Math.max(...vis.map(s => s.g));
+    const x0 = Math.min(...vis.map(s => s.x)), x1 = Math.max(...vis.map(s => s.x)) + NW;
+    const kTudo = Math.min((b.width - LAB - 16) / (x1 - x0), (b.height - 40) / (topo * PITCH + NH + 40));
+    if(kTudo >= minK || topo <= 3) ajustar(); else ajustar(3, minK);
   }
-  function abrir(id){ mostrar(false); if(id !== atual){ hist.push(atual); atual = id; desenhar(); } window.scrollTo({top: 0}); }
-  // zoom e arrastar (rato e toque)
-  const ptrs = new Map(); let ult = null;
-  svg.addEventListener("wheel", e => {
-    e.preventDefault(); const b = svg.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
-    const f = Math.exp(-e.deltaY * 0.0015), k = Math.min(60, Math.max(0.05, T.k * f));
+  function zoom(f, mx, my){
+    const b = svg.getBoundingClientRect(); if(mx === undefined){ mx = b.width / 2; my = b.height / 2; }
+    const k = Math.min(4, Math.max(0.02, T.k * f));
     T.x = mx - (mx - T.x) * (k / T.k); T.y = my - (my - T.y) * (k / T.k); T.k = k; agendar();
-  }, {passive: false});
-  svg.addEventListener("pointerdown", e => { svg.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]); ult = null; });
-  svg.addEventListener("pointermove", e => {
+  }
+  function centrar(s){
+    const b = svg.getBoundingClientRect(), k = Math.max(T.k, 0.8);
+    T.k = k; T.x = (b.width + LAB) / 2 - (s.x + NW / 2) * k; T.y = (window.innerWidth < 900 ? b.height * 0.18 : b.height / 3) - (s.y + NH / 2) * k; aplicar();
+  }
+  function realcar(id, on){ (porId[id] || []).forEach(s => { if(s.gr) s.gr.classList.toggle("hl", on && porId[id].length > 1); }); }
+  function mudar(fn, ancora){  // refaz a disposição mantendo um cartão no mesmo sítio do ecrã
+    const ax = ancora ? T.x + ancora.x * T.k : 0, ay = ancora ? T.y + ancora.y * T.k : 0;
+    fn(); desenhar_();
+    if(ancora && vis.includes(ancora)){ T.x = ax - ancora.x * T.k; T.y = ay - ancora.y * T.k; aplicar(); }
+  }
+  function abrir(s){ mudar(() => { s.aberto = true; }, s); if(sel === s) escolher(s); }
+  function recolher(s){ mudar(() => { s.aberto = false; }, s); if(sel === s) escolher(s); }
+  function focar(n){
+    mudar(() => {
+      nos.forEach(a => a.emCam = false);
+      if(!n || n === nos[0]){ foco = null; nos.forEach(a => a.aberto = a.g < prof); return; }
+      foco = n; profF = 2; for(let a = n; a; a = a.par){ a.emCam = true; a.aberto = true; }
+      sub(n, a => { a.aberto = a.g - n.g < profF; });
+    }); inicio();
+  }
+  function geracoes(d){
+    if(foco){ mudar(() => { profF = Math.max(1, Math.min(maxG - foco.g + 1, profF + d)); sub(foco, a => { a.aberto = a.g - foco.g < profF; }); }); if(d > 0) inicio(); return; }
+    mudar(() => { prof = Math.max(1, Math.min(maxG, prof + d)); nos.forEach(s => s.aberto = s.g < prof); }); if(d > 0) inicio(); }
+  function marcar(s){
+    nos.forEach(a => { if(a.gr) a.gr.classList.remove("sel", "cam"); if(a.ed) a.ed.classList.remove("cam"); });
+    s.gr.classList.add("sel");
+    for(let a = s; a; a = a.par){ if(!a.gr) continue; a.gr.classList.add("cam"); if(a.ed){ a.ed.classList.add("cam"); g.appendChild(a.ed); } g.appendChild(a.gr); }
+  }
+  function escolher(s, ccentrar){
+    sel = s; marcar(s);
+    const p = P[s.id], rep = porId[s.id].length;
+    const sub = s.g === 0 ? "Ponto de partida" : (s.g < GM.length ? `${nomeGer(s.g, p.sexo)} · ${s.g}.ª geração` : `${s.g}.ª geração`);
+    let h = `<button class="fecha" aria-label="Fechar" onclick="ARV.fechar()">×</button><h2>${esc(p.nome)}</h2><div class="ger">${esc(sub)}${s.cert && CERT[s.cert] ? selo(s.cert) : ""}</div>`;
+    if(datas(p)) h += `<div class="linha">${esc(datas(p))}</div>`; else if(!p.privado) h += `<div class="linha rot">Ainda sem datas conhecidas.</div>`;
+    h += fichaCorpo(p);
+    if(rep > 1) h += `<div class="linha" style="color:#8a5a00">Este antepassado aparece ${rep}× na árvore (famílias que se cruzam).</div>`;
+    if(s.fim && s.g > 0) h += `<div class="linha" style="color:#b04a12">Aqui a linha pára: ainda não se conhecem os pais.</div>`;
+    else if(s.total) h += `<div class="linha rot">${s.total} antepassado${s.total > 1 ? "s" : ""} por cima desta pessoa.</div>`;
+    h += `<div class="acoes">${p.privado ? "" : `<button onclick="ARV.ficha('${s.id}')">Ver a ficha completa</button>`}` +
+      (s.kids.length && s.g > 0 && s !== foco ? `<button onclick="ARV.focarSel()">Ver só este ramo</button>` : "") +
+      (s.kids.length ? (s.aberto ? `<button onclick="ARV.recolher()">Esconder os antepassados</button>` : `<button onclick="ARV.abrirSel()">Mostrar os antepassados (+${s.total})</button>`) : "") +
+      `<button onclick="ARV.centrarSel()">Centrar</button></div>`;
+    document.getElementById("painel").innerHTML = h; document.getElementById("painel").hidden = false;
+    document.getElementById("area").classList.add("com");
+    if(ccentrar) centrar(s);
+  }
+  function fechar(){
+    sel = null; nos.forEach(a => { if(a.gr) a.gr.classList.remove("sel"); });
+    document.getElementById("painel").hidden = true; document.getElementById("area").classList.remove("com");
+  }
+  function escolherId(id){
+    const lista = porId[id]; if(!lista) return false; mostrar("arvore");
+    if(foco && !lista.some(a => vis.includes(a))) focar(null);  // a pessoa procurada pode estar fora do ramo em foco
+    let s = lista.find(a => vis.includes(a));
+    if(!s){ s = lista[0]; mudar(() => { for(let a = s.par; a; a = a.par) a.aberto = true; }); }  // abre o caminho até esta pessoa
+    escolher(s, true); return true;
+  }
+  const ficha = id => { if(id !== atual){ hist.push(atual); atual = id; } mostrar("ficha"); window.scrollTo({top: 0}); };
+  // zoom e arrastar (rato e toque); sem "pointer capture", para os cliques nos cartões funcionarem
+  const ptrs = new Map(); let ult = null, ini = null;
+  svg.addEventListener("wheel", e => { e.preventDefault(); const b = svg.getBoundingClientRect(); zoom(Math.exp(-e.deltaY * 0.0015), e.clientX - b.left, e.clientY - b.top); }, {passive: false});
+  svg.addEventListener("pointerdown", e => { ptrs.set(e.pointerId, [e.clientX, e.clientY]); if(ptrs.size === 1){ ini = [e.clientX, e.clientY]; arrastou = false; } ult = null; });
+  window.addEventListener("pointermove", e => {
     if(!ptrs.has(e.pointerId)) return;
-    const antes = ptrs.get(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
-    if(ptrs.size === 1){ T.x += e.clientX - antes[0]; T.y += e.clientY - antes[1]; agendar(); }
-    else if(ptrs.size === 2){
-      const [a, b2] = [...ptrs.values()], d = Math.hypot(a[0] - b2[0], a[1] - b2[1]), cx = (a[0] + b2[0]) / 2, cy = (a[1] + b2[1]) / 2;
-      if(ult){ const bb = svg.getBoundingClientRect(), mx = cx - bb.left, my = cy - bb.top, k = Math.min(60, Math.max(0.05, T.k * d / ult.d));
-        T.x = mx - (mx - T.x) * (k / T.k) + (cx - ult.cx); T.y = my - (my - T.y) * (k / T.k) + (cy - ult.cy); T.k = k; agendar(); }
-      ult = {d, cx, cy};
+    const antes = ptrs.get(e.pointerId);
+    if(ptrs.size === 1){
+      if(!arrastou && Math.hypot(e.clientX - ini[0], e.clientY - ini[1]) < 6) return;
+      arrastou = true; ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+      T.x += e.clientX - antes[0]; T.y += e.clientY - antes[1]; agendar();
+    } else {
+      ptrs.set(e.pointerId, [e.clientX, e.clientY]); arrastou = true;
+      if(ptrs.size === 2){
+        const [a, b2] = [...ptrs.values()], d = Math.hypot(a[0] - b2[0], a[1] - b2[1]), cx = (a[0] + b2[0]) / 2, cy = (a[1] + b2[1]) / 2;
+        if(ult){ const bb = svg.getBoundingClientRect(), mx = cx - bb.left, my = cy - bb.top, k = Math.min(4, Math.max(0.02, T.k * d / ult.d));
+          T.x = mx - (mx - T.x) * (k / T.k) + (cx - ult.cx); T.y = my - (my - T.y) * (k / T.k) + (cy - ult.cy); T.k = k; agendar(); }
+        ult = {d, cx, cy};
+      }
     }
   });
   const fim = e => { ptrs.delete(e.pointerId); ult = null; };
-  svg.addEventListener("pointerup", fim); svg.addEventListener("pointercancel", fim);
-  function mostrar(sim){
-    document.getElementById("leque").hidden = !sim; document.getElementById("vista").hidden = sim;
-    document.getElementById("alterna").textContent = sim ? "← Voltar à ficha" : "🌳 Vista de cima";
-    if(sim){ if(!construido){ construir(); pintar(); } setTimeout(ajustar, 30); }
+  window.addEventListener("pointerup", fim); window.addEventListener("pointercancel", fim);
+  let larg = 0;  // ao abrir/fechar o painel a tela muda de largura: mantém o centro onde estava
+  new ResizeObserver(() => { const w = svg.getBoundingClientRect().width; if(larg && Math.abs(w - larg) > 1){ T.x += (w - larg) / 2; agendar(); } larg = w; }).observe(svg);
+  function mostrar(modo){
+    const arv = modo === "arvore";
+    document.getElementById("cima").hidden = !arv; document.getElementById("vista").hidden = arv;
+    document.getElementById("navfic").hidden = modo !== "ficha";
+    [["t-arv", "arvore"], ["t-fic", "ficha"], ["t-falta", "falta"], ["t-terras", "terras"]].forEach(([b, m]) => document.getElementById(b).className = m === modo ? "on" : "");
+    if(modo === "ficha") desenhar();
+    if(modo === "falta") document.getElementById("vista").innerHTML = listaFalta();
+    if(modo === "terras") document.getElementById("vista").innerHTML = listaTerras();
+    if(arv && !feito){ feito = true; dados(); rotularLados(); desenhar_(); requestAnimationFrame(inicio); }
   }
   const ferr = document.getElementById("ferr");
-  [["ramo", "Ramos"], ["ger", "Gerações"], ["cert", "Certeza"], ["pontas", "Onde pára"]].forEach(([k, n]) => {
-    const b = document.createElement("button"); b.textContent = n; if(k === modo) b.className = "on";
-    b.onclick = () => { modo = k; [...ferr.children].forEach(x => x.className = ""); b.className = "on"; if(construido) pintar(); };
-    ferr.appendChild(b);
+  [["Ver tudo", () => ajustar(undefined, 0.08)], ["Início", inicio], ["+ geração", () => geracoes(1)], ["− geração", () => geracoes(-1)], ["Abrir tudo", () => geracoes(999)], ["＋", () => zoom(1.35)], ["－", () => zoom(1 / 1.35)], ["Imprimir", () => window.print()]].forEach(([n, f]) => {
+    const b = document.createElement("button"); b.textContent = n; b.onclick = f; ferr.appendChild(b);
   });
-  const rb = document.createElement("button"); rb.textContent = "Ver tudo"; rb.onclick = ajustar; ferr.appendChild(rb);
-  const zm = document.createElement("button"); zm.textContent = "Imprimir"; zm.onclick = () => window.print(); ferr.appendChild(zm);
-  document.getElementById("alterna").onclick = () => mostrar(document.getElementById("leque").hidden);
-  window.addEventListener("resize", () => { if(!document.getElementById("leque").hidden) ajustar(); });
-  return {abrir, mostrar};
+  const conta = l => new Set(nos.filter(a => a.lado === l).map(a => a.id)).size;  // pessoas diferentes (um antepassado repetido conta uma vez)
+  const lados = document.createElement("div"); lados.className = "ferr"; lados.id = "lados"; ferr.parentNode.insertBefore(lados, ferr);
+  const botLado = [["Os dois lados", null], ["", "p"], ["", "m"]].map(([n, l]) => {
+    const b = document.createElement("button"); b.textContent = n; b.dataset.lado = l || "";
+    b.onclick = () => focar(l ? nos[0].kids.find(k => k.lado === l) : null); lados.appendChild(b); return b;
+  });
+  function rotularLados(){  // depois de dados(): só então se sabe quantos antepassados tem cada lado
+    botLado.forEach(b => { const l = b.dataset.lado; if(!l) return; const tem = nos[0].kids.some(k => k.lado === l);
+      b.hidden = !tem; b.textContent = `Só o lado ${l === "p" ? "do pai" : "da mãe"} (${conta(l)})`; });
+    const t = new Set(nos.map(x => x.id)).size - 1, soma = conta("p") + conta("m");
+    if(soma > t){ notaLados = `Alguns antepassados estão nos dois lados (famílias que se cruzam), por isso ${conta("p")} + ${conta("m")} passa dos ${t}.`; }
+  }
+  const dica = document.createElement("div"); dica.className = "dica"; dica.id = "prof"; ferr.appendChild(dica);
+  document.getElementById("t-arv").onclick = () => mostrar("arvore");
+  document.getElementById("t-fic").onclick = () => mostrar("ficha");
+  document.getElementById("t-falta").onclick = () => mostrar("falta");
+  document.getElementById("t-terras").onclick = () => mostrar("terras");
+  window.addEventListener("resize", () => { if(feito && !document.getElementById("cima").hidden) aplicar(); });
+  return {mostrar, escolherId, ficha, fechar, abrirSel: () => sel && abrir(sel), recolher: () => sel && recolher(sel), centrarSel: () => sel && centrar(sel), focarSel: () => sel && focar(sel)};
 })();
 
 desenhar();
+ARV.mostrar("arvore");
 </script>
 </body>
 </html>

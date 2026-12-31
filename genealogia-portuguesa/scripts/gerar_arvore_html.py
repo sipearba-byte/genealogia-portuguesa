@@ -353,6 +353,7 @@ __CONTAR__
   <button id="t-arv" class="on">🌳 Árvore</button>
   <button id="t-fic">📄 Ficha</button>
   <button id="t-falta">🔎 O que falta</button>
+  <button id="t-terras">📍 Terras</button>
   <span id="navfic" hidden><button id="voltar">← Voltar</button> <button id="inicio">Ponto de partida</button></span>
 </div>
 <div id="resultados"></div>
@@ -484,6 +485,23 @@ document.getElementById("vista").addEventListener("click", e => {
   const a = e.target.closest("a[data-id]"); if(!a) return;
   e.preventDefault(); ARV.ficha(a.dataset.id);
 });
+/* As terras da família: onde nasceram, casaram e morreram, da terra com mais gente para a com menos */
+function listaTerras(){
+  const terras = {};
+  Object.keys(GER).forEach(id => { const p = P[id]; if(p.privado) return;
+    [p.nascimento, p.obito, ...(p.casamento || [])].forEach(e => {
+      const nome = e && e.local && String(e.local).trim(); if(!nome) return;
+      const t = terras[sem(nome)] = terras[sem(nome)] || {nome, gente: new Set(), anos: []};
+      t.gente.add(id); if(ano(e)) t.anos.push(+ano(e));
+    }); });
+  const l = Object.values(terras).sort((a, b) => b.gente.size - a.gente.size || a.nome.localeCompare(b.nome, "pt"));
+  if(!l.length) return `<div class="cartao">Ainda não há lugares registados.</div>`;
+  return `<div class="cartao"><h2>Terras da família (${l.length})</h2>` + l.map(t => {
+    const quem = [...t.gente].sort((a, b) => GER[a] - GER[b]).map(id => `<a href="#" data-id="${id}">${esc(P[id].nome)}</a>`).join(", ");
+    const de = t.anos.length ? ` · ${Math.min(...t.anos)}${Math.max(...t.anos) > Math.min(...t.anos) ? " a " + Math.max(...t.anos) : ""}` : "";
+    return `<details class="terra"><summary>${esc(t.nome)} <span class="rot">${t.gente.size} ${t.gente.size === 1 ? "antepassado" : "antepassados"}${de}</span></summary><p class="falta">${quem}</p></details>`;
+  }).join("") + `</div>`;
+}
 function desenhar(){
   const p = P[atual]; const g = GER[atual];
   let h = `<div class="nivel">${mini(p.pai, "Pai", p.certeza_pai)}${mini(p.mae, "Mãe", p.certeza_mae)}</div><div class="seta">↑</div>`;
@@ -725,9 +743,10 @@ const ARV = (() => {
     const arv = modo === "arvore";
     document.getElementById("cima").hidden = !arv; document.getElementById("vista").hidden = arv;
     document.getElementById("navfic").hidden = modo !== "ficha";
-    [["t-arv", "arvore"], ["t-fic", "ficha"], ["t-falta", "falta"]].forEach(([b, m]) => document.getElementById(b).className = m === modo ? "on" : "");
+    [["t-arv", "arvore"], ["t-fic", "ficha"], ["t-falta", "falta"], ["t-terras", "terras"]].forEach(([b, m]) => document.getElementById(b).className = m === modo ? "on" : "");
     if(modo === "ficha") desenhar();
     if(modo === "falta") document.getElementById("vista").innerHTML = listaFalta();
+    if(modo === "terras") document.getElementById("vista").innerHTML = listaTerras();
     if(arv && !feito){ feito = true; dados(); rotularLados(); desenhar_(); requestAnimationFrame(inicio); }
   }
   const ferr = document.getElementById("ferr");
@@ -750,6 +769,7 @@ const ARV = (() => {
   document.getElementById("t-arv").onclick = () => mostrar("arvore");
   document.getElementById("t-fic").onclick = () => mostrar("ficha");
   document.getElementById("t-falta").onclick = () => mostrar("falta");
+  document.getElementById("t-terras").onclick = () => mostrar("terras");
   window.addEventListener("resize", () => { if(feito && !document.getElementById("cima").hidden) aplicar(); });
   return {mostrar, escolherId, ficha, fechar, abrirSel: () => sel && abrir(sel), recolher: () => sel && recolher(sel), centrarSel: () => sel && centrar(sel), focarSel: () => sel && focar(sel)};
 })();

@@ -107,6 +107,22 @@ class TestLivro(unittest.TestCase):
         self.assertIn("por confirmar", h)
         self.assertNotIn("Sem grau", h)
 
+    def test_terras_sem_os_vivos(self):
+        f = self.familia()
+        f[2]["nascimento"]["local"] = "Lugar <Velho>"
+        f[1]["nascimento"]["local"] = "Lugar Novo"
+        h = self.livro(f)
+        self.assertIn("Terras da família", h)
+        self.assertIn("Lugar &lt;Velho&gt;", h)
+        self.assertNotIn("Lugar Novo", h)
+
+    def test_lado_com_tres_geracoes_vivas_aparece(self):
+        def p(pid, ano, **mais):
+            return {"id": pid, "nome": "N " + pid, "nascimento": {"data": str(ano)}, **mais}
+        h = self.livro([p("eu", 2000, pai="p"), p("p", 1970, pai="a"), p("a", 1945, pai="b"),
+                        p("b", 1910, obito={"data": "1980"})])
+        self.assertIn("Pelo lado do pai", h)
+
     def test_exemplo_completo(self):
         with tempfile.TemporaryDirectory() as d:
             saida = os.path.join(d, "l.html")
@@ -126,7 +142,7 @@ class TestOQueFalta(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             with open(saida, encoding="utf-8") as f:
                 h = f.read()
-            for texto in ('id="t-falta"', "Ligações por confirmar", "Pais por descobrir"):
+            for texto in ('id="t-falta"', 'id="t-terras"', "Terras da família", "Ligações por confirmar", "Pais por descobrir"):
                 self.assertIn(texto, h)
 
 

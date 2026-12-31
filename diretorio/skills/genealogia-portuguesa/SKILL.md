@@ -159,4 +159,4 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | references/recursos-em-portugues.md | Portais, bases, voluntários, cursos e ferramentas em português |
 | references/condicao-social-e-escravatura.md | Escravatura nos livros, estatuto social, perguntas sensíveis |
 | references/privacidade-e-etica.md | Antes de publicar ou partilhar |
-| templates/ | Entrevista, plano de pesquisa (com círculo FAN), argumento de prova, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família, pedido de ajuda |
+| templates/ | Entrevista, plano de pesquisa (com círculo FAN), argumento de prova, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família, pedido de ajuda, pedido ao arquivo |

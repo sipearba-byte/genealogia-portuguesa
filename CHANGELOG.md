@@ -1,5 +1,11 @@
 # Alterações
 
+## 0.3.53 — dezembro de 2026
+
+- Mais voltas antes de desistir de uma linha, e um modelo de pedido a um arquivo.
+- Açores bloqueados a quem está fora de Portugal; conservatórias de Lisboa, Porto e Gaia; memória de familiar não é prova.
+- Pontos a cobrir vistos nos projetos [Raízes](https://github.com/TomasVSantos/genealogia-pt), [Genealogia Brasil](https://github.com/jotage0410/genealogia-brasil) e [stemfast](https://github.com/OrenSegal/stemfast), todos com licença MIT; o texto é nosso.
+
 ## 0.3.52 — dezembro de 2026
 
 - Muito mais registos pesquisáveis por nome no FamilySearch desde 22 de dezembro (Porto, Santarém, Bragança, Portalegre, Viana e outros): vale a pena repetir pesquisas.

@@ -59,4 +59,14 @@ Primeiro verifica que é mesmo um muro (pesquisa de controlo, outra plataforma, 
 5. **ADN** para o século XIX em diante (`adn-e-endogamia.md`).
 6. **Sabe parar.** Uma linha que fecha num exposto ou num livro perdido é um resultado: regista onde fecha e o que a poderia reabrir.
 
+## Mais voltas antes de desistir
+- **Ficha sem imagem não quer dizer documento sem imagem.** No DigitArq, sobe ao maço ou ao livro e procura lá. Numa ficha diz «catálogo», não «li».
+- **Viúvo que casa sem dizer os pais:** volta pelos casamentos anteriores, um a um.
+- **Óbito com a idade em anos e meses:** faz a conta e procura o batismo nesse mês. A idade declarada pode errar.
+- **Índice com a data trocada:** se o dia vai de 1 a 12, experimenta trocar o dia pelo mês.
+- **Criança indexada sem nome ou com o nome errado:** procura pelos dois pais, sem o nome dela.
+- **Quem assina a rogo, testamenteiros e credores** que se repetem são muitas vezes gente da casa. Procura os casamentos deles.
+- **Livro que o catálogo anuncia com muitos anos e tem poucas imagens:** abre uma folha do princípio, uma do meio e uma do fim e confirma as datas.
+- **Sem resposta online:** pede ao arquivo com `templates/pedido-ao-arquivo.md`.
+
 Quem instala ferramentas (extensões, MCP) és tu, não o agente: o agente pode sugerir, mas deves tu decidir e conferir o que instalas.

@@ -10,6 +10,7 @@ import json
 import re
 import sys
 from collections import defaultdict
+from datetime import date
 
 from gerar_arvore_html import contar_por_grau, texto_por_grau
 
@@ -29,6 +30,19 @@ def ano(valor):
         return None, False
     aprox = bool(re.search(r"c\.|cerca|~|\?|ant|dep", s, re.I))
     return int(m.group(1)), aprox
+
+
+def dia(valor):
+    """A data completa ('1781-03-02') como date; None se faltar o mês ou o dia, ou se for aproximada."""
+    if isinstance(valor, dict):
+        valor = valor.get("data")
+    m = re.fullmatch(r"\s*(\d{4})-(\d{2})-(\d{2})\s*", str(valor or ""))
+    if not m:
+        return None
+    try:
+        return date(*map(int, m.groups()))
+    except ValueError:
+        return None
 
 
 def carregar(caminho):
@@ -95,6 +109,14 @@ def auditar(pessoas):
                 limite = pobito + (1 if campo == "pai" else 0)
                 if nasc > limite:
                     aviso("ERRO", pid, f"nasceu ({nasc}) depois da morte {'do pai' if campo == 'pai' else 'da mãe'} ({pobito})")
+                else:
+                    registo = p.get("nascimento")
+                    ndia, odia = dia(registo), dia(ref.get("obito"))
+                    batismo = isinstance(registo, dict) and registo.get("tipo") == "batismo"
+                    # Pai: até ~10 meses depois (filho póstumo). Mãe: nunca depois; um batismo pode ser dias depois.
+                    folga = 310 if campo == "pai" else (60 if batismo else 0)
+                    if ndia and odia and (ndia - odia).days > folga:
+                        aviso("ERRO", pid, f"nasceu ({ndia}) depois da morte {'do pai' if campo == 'pai' else 'da mãe'} ({odia})")
             # Gerações em falta
             pcasam = anos_casamento(ref)
             if casam and pcasam and min(casam) - min(pcasam) > 60:

@@ -17,6 +17,29 @@ def correr(*args):
     return subprocess.run([sys.executable, *args], capture_output=True, text=True)
 
 
+class TestDatasCompletas(unittest.TestCase):
+    """Com datas completas, o ano sozinho deixava passar filhos impossíveis."""
+
+    def erros(self, filho, pai=None, mae=None):
+        import auditoria_arvore as A
+        pessoas = {"f": {"id": "f", "nascimento": filho, "pai": "p", "mae": "m"},
+                   "p": {"id": "p", "obito": {"data": pai} if pai else None},
+                   "m": {"id": "m", "obito": {"data": mae} if mae else None}}
+        return [m for n, _, m in A.auditar(pessoas) if n == "ERRO"]
+
+    def test_nasce_mais_de_um_ano_depois_do_pai(self):
+        self.assertTrue(self.erros({"data": "1800-10-01"}, pai="1799-01-01"))
+
+    def test_filho_postumo_passa(self):
+        self.assertFalse(self.erros({"data": "1799-08-01"}, pai="1799-01-01"))
+
+    def test_nasce_depois_da_mae_morrer(self):
+        self.assertTrue(self.erros({"data": "1799-03-01", "tipo": "nascimento"}, mae="1799-01-01"))
+
+    def test_batismo_dias_depois_da_mae_morrer_passa(self):
+        self.assertFalse(self.erros({"data": "1799-01-09", "tipo": "batismo"}, mae="1799-01-01"))
+
+
 class TestVivos(unittest.TestCase):
     def test_sem_datas_conta_como_vivo(self):
         p = {"id": "x", "nome": "Sem datas"}

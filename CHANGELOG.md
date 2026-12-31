@@ -6,6 +6,7 @@
 - Dispensas de Braga, testamentos de Lisboa na Torre do Tombo, entradas de portugueses no Brasil.
 - Açores: AzoresGen como fonte de pistas. Plano de pesquisa com linha do tempo.
 - Quando procurar um inventário, como ler um rol de confessados, e a base de passaportes do CEPESE.
+- Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026
 - Guia de letra antiga: preposição colada ao nome e ordem invulgar dos pais.

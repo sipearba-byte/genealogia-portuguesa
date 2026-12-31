@@ -83,8 +83,6 @@ By default the GEDCOM and the page leave out anyone who may be alive (`--incluir
 
 I wrote it with help from Claude (Anthropic) from a real case and tested it with 16 cases in Portuguese (two more, about how the conversation opens and about sources for getting to know each person, have not been run yet). Some parts are unverified (legal access periods, many archive rules); those are marked in the files. If you find a mistake, open an issue.
 
-Good genealogy skills already exist, for example [sliday/genealogy-research](https://github.com/sliday/genealogy-research), the [Kinprove Portuguese recipe](https://github.com/Kinprove/genealogy-research-recipes) and [isaac-familysearch](https://github.com/desouzawizard/isaac-familysearch). This one doesn't try to replace them: it focuses on reading Portuguese records, Madeira and the Azores in depth, and giving the result back to the family.
-
 ## Privacy and ethics
 
 Don't publish living people. Don't mass-republish archive or FamilySearch images, and respect each site's terms (don't automate collection). Records reveal foundlings, illegitimacy, slavery and poverty: handle them with care. This is not legal advice; for citizenship, only official certificates count.

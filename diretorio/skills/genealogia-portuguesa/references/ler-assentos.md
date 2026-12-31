@@ -173,3 +173,11 @@ Os averbamentos à margem de um casamento civil costumam remeter para os assento
 
 - Quando o livro tem só umas linhas como «… acham-se casados na Colegiada de … como me constou por um aviso do … Vigário», o casamento fez-se noutra igreja. A nota diz qual: procura o assento completo no livro dessa paróquia, pela data do aviso ou pouco antes.
 
+## Livro sem índice: ler só as margens primeiro
+Para achar uma pessoa num livro que não tem índice, não transcrevas página a página. A margem traz muitas vezes o nome e o lugar.
+1. Parte de uma data que já sabes (o casamento, o batismo de um filho) e anda para trás, no caso de um batismo ou casamento, ou para a frente, no caso de um óbito.
+2. Em cada imagem lê só as margens. Anota o número de cada imagem vista, também as que não deram nada, para não repetir.
+3. Quando a margem promete, amplia o assento inteiro e lê-o. Procura homónimos no mesmo livro antes de o ligar.
+4. No óbito, o lugar, o cônjuge e os herdeiros do testamento ligam muitas vezes duas gerações: um filho já conhecido prova quem eram os pais de um irmão.
+
+Margem sem o lugar ou apagada não prova que o assento não está lá: se as margens não derem nada, lê o corpo.

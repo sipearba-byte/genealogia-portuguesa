@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.57 — dezembro de 2026
+
+- Guia de letra antiga: anos com 3 e 9, «Gomes» ou «Enes», transcrições de terceiros.
+
 ## 0.3.56 — dezembro de 2026
 
 - Auditoria com menos avisos falsos: irmãos com o mesmo nome em que o primeiro morreu, casos explicados nas notas, casamentos tardios.

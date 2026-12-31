@@ -1,7 +1,7 @@
 {
   "name": "genealogia-portuguesa",
   "description": "Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova, leitura de assentos com IA, ADN em famílias endogâmicas e árvore interativa. Portuguese genealogy: find, read and prove parish and civil records.",
-  "version": "0.3.56",
+  "version": "0.3.57",
   "author": {
     "name": "Simão Barros"
   },

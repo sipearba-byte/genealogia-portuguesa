@@ -15,6 +15,10 @@ from gerar_arvore_html import contar_por_grau, ler, texto_por_grau
 
 
 VALIDOS = {"orig", "indice", "prob", "hip", "duv", "refut", "prov"}
+MARGEM = 5  # anos de folga quando uma das datas é aproximada («c. 1829»)
+# «bat. 1716-09-16» tem dia certo: o prefixo diz o acontecimento, não que a data é duvidosa.
+DATA_COMPLETA = re.compile(r"\s*(?:(bat|batismo|b|nasc|n|fal|f|[oó]b|sep|cas)\.?\s+)?(\d{4})-(\d{2})-(\d{2})\s*", re.I)
+EXPLICA_HOMONIMO = re.compile(r"hom[oó]nim|outra pessoa|pessoa diferente|morreu (em )?(crian|beb|pequen)|g[eé]meo", re.I)
 
 
 def ano(valor):
@@ -35,17 +39,40 @@ def dia(valor):
     """A data completa ('1781-03-02') como date; None se faltar o mês ou o dia, ou se for aproximada."""
     if isinstance(valor, dict):
         valor = valor.get("data")
-    m = re.fullmatch(r"\s*(\d{4})-(\d{2})-(\d{2})\s*", str(valor or ""))
+    m = DATA_COMPLETA.fullmatch(str(valor or ""))
     if not m:
         return None
     try:
-        return date(*map(int, m.groups()))
+        return date(*map(int, m.groups()[1:]))
     except ValueError:
         return None
 
 
 def carregar(caminho):
     return ler(caminho)
+
+
+def de_batismo(registo):
+    """True se o nascimento registado é a data do batismo."""
+    texto = registo.get("data") if isinstance(registo, dict) else registo
+    m = DATA_COMPLETA.fullmatch(str(texto or ""))
+    return bool((isinstance(registo, dict) and registo.get("tipo") == "batismo")
+                or (m and (m.group(1) or "").lower() in ("bat", "batismo", "b")))
+
+
+def aproximada(*valores):
+    return any(ano(v)[1] for v in valores)
+
+
+def nivel_de(diferenca, folga):
+    """Uma impossibilidade dentro da folga das datas aproximadas é só um aviso."""
+    return "AVISO" if diferenca <= folga else "ERRO"
+
+
+def casou_com(p, outro):
+    """Anos dos casamentos de `p`; se algum for com `outro`, só esses (há quem case duas vezes)."""
+    com = [a for a, _ in (ano(c) for c in p.get("casamento", []) or [] if outro and c.get("conjuge") == outro) if a]
+    return com or anos_casamento(p)
 
 
 def anos_casamento(p):
@@ -59,8 +86,9 @@ def auditar(pessoas):
 
     for pid, p in pessoas.items():
         nasc, nasc_aprox = ano(p.get("nascimento"))
-        obito, _ = ano(p.get("obito"))
+        obito, obito_aprox = ano(p.get("obito"))
         casam = anos_casamento(p)
+        casam_aprox = aproximada(*(p.get("casamento") or []))
 
         # Referências partidas
         for campo in ("pai", "mae"):
@@ -76,50 +104,58 @@ def auditar(pessoas):
         for rotulo, ev in [("nascimento", p.get("nascimento")), ("óbito", p.get("obito"))] + \
                 [("casamento", c) for c in p.get("casamento") or []]:
             texto = str((ev.get("data") if isinstance(ev, dict) else ev) or "")
-            if re.fullmatch(r"\s*\d{4}-\d{2}-\d{2}\s*", texto) and not dia(texto):
+            if DATA_COMPLETA.fullmatch(texto) and not dia(texto):
                 aviso("ERRO", pid, f"a data de {rotulo} {texto.strip()} não existe no calendário")
 
         # Cronologia da própria pessoa
         if nasc and obito and obito < nasc:
-            aviso("ERRO", pid, f"óbito ({obito}) antes do nascimento ({nasc})")
+            folga = MARGEM if nasc_aprox or obito_aprox else 0
+            aviso(nivel_de(nasc - obito, folga), pid, f"óbito ({obito}) antes do nascimento ({nasc})")
         for a in casam:
             if nasc and a < nasc:
-                aviso("ERRO", pid, f"casamento ({a}) antes do nascimento ({nasc})")
-            elif nasc and a - nasc < 12:
+                folga = MARGEM if nasc_aprox or casam_aprox else 0
+                aviso(nivel_de(nasc - a, folga), pid, f"casamento ({a}) antes do nascimento ({nasc})")
+            elif nasc and a - nasc < 12 - (MARGEM if nasc_aprox or casam_aprox else 0):
                 aviso("AVISO", pid, f"casou com {a - nasc} anos")
             if obito and a > obito:
-                aviso("ERRO", pid, f"casamento ({a}) depois do óbito ({obito})")
-        if nasc and obito and obito - nasc > 105:
+                folga = MARGEM if obito_aprox or casam_aprox else 0
+                aviso(nivel_de(a - obito, folga), pid, f"casamento ({a}) depois do óbito ({obito})")
+        if nasc and obito and obito - nasc > 105 + (MARGEM if nasc_aprox or obito_aprox else 0):
             aviso("AVISO", pid, f"viveu {obito - nasc} anos — confirmar")
 
         # Relação com os pais
-        for campo, minimo, maximo in (("pai", 14, 75), ("mae", 13, 52)):
+        for campo, minimo, maximo, comum in (("pai", 14, 75, 50), ("mae", 13, 52, 45)):
             ref = pessoas.get(p.get(campo) or "")
             if not ref or p.get(f"certeza_{campo}") == "refut":
                 continue
-            pnasc, _ = ano(ref.get("nascimento"))
-            pobito, _ = ano(ref.get("obito"))
+            pnasc, pnasc_aprox = ano(ref.get("nascimento"))
+            pobito, pobito_aprox = ano(ref.get("obito"))
+            idade_comum = False
             if nasc and pnasc:
                 idade = nasc - pnasc
+                folga = MARGEM if nasc_aprox or pnasc_aprox else 0
+                idade_comum = minimo <= idade <= comum
                 if idade < 0:
-                    aviso("ERRO", pid, f"{campo} ({ref['id']}) nasceu depois do filho")
-                elif idade < minimo or idade > maximo:
+                    aviso(nivel_de(-idade, folga), pid, f"{campo} ({ref['id']}) nasceu depois do filho")
+                elif idade < minimo - folga or idade > maximo + folga:
                     aviso("AVISO", pid, f"{campo} tinha {idade} anos ao nascimento — confirmar")
             if nasc and pobito:
                 limite = pobito + (1 if campo == "pai" else 0)
                 if nasc > limite:
-                    aviso("ERRO", pid, f"nasceu ({nasc}) depois da morte {'do pai' if campo == 'pai' else 'da mãe'} ({pobito})")
+                    folga_morte = MARGEM if nasc_aprox or pobito_aprox else 0
+                    aviso(nivel_de(nasc - limite, folga_morte), pid, f"nasceu ({nasc}) depois da morte {'do pai' if campo == 'pai' else 'da mãe'} ({pobito})")
                 else:
                     registo = p.get("nascimento")
                     ndia, odia = dia(registo), dia(ref.get("obito"))
-                    batismo = isinstance(registo, dict) and registo.get("tipo") == "batismo"
+                    batismo = de_batismo(registo)
                     # Pai: até ~10 meses depois (filho póstumo). Mãe: nunca depois; um batismo pode ser dias depois.
                     folga = 310 if campo == "pai" else (60 if batismo else 0)
                     if ndia and odia and (ndia - odia).days > folga:
                         aviso("ERRO", pid, f"nasceu ({ndia}) depois da morte {'do pai' if campo == 'pai' else 'da mãe'} ({odia})")
             # Gerações em falta
-            pcasam = anos_casamento(ref)
-            if casam and pcasam and min(casam) - min(pcasam) > 60:
+            # Se o pai ou a mãe tinha uma idade comum ao nascimento, a distância vem de um casamento tardio do filho.
+            pcasam = casou_com(ref, p.get("mae" if campo == "pai" else "pai"))
+            if not idade_comum and casam and pcasam and min(casam) - min(pcasam) > 60:
                 aviso("AVISO", pid, f"casou {min(casam) - min(pcasam)} anos depois dos pais — falta uma geração?")
             # Sexo
             sexo_esperado = "M" if campo == "pai" else "F"
@@ -172,8 +208,15 @@ def auditar(pessoas):
         for i in range(len(ids)):
             for j in range(i + 1, len(ids)):
                 a, b = pessoas[ids[i]], pessoas[ids[j]]
-                na, _ = ano(a.get("nascimento"))
-                nb, _ = ano(b.get("nascimento"))
+                na, na_aprox = ano(a.get("nascimento"))
+                nb, nb_aprox = ano(b.get("nascimento"))
+                if EXPLICA_HOMONIMO.search(f"{a.get('notas') or ''} {b.get('notas') or ''}"):
+                    continue  # já está explicado nas notas
+                # O primeiro morreu antes de o segundo nascer: é o nome dado outra vez a um irmão.
+                if na and nb and na != nb and not (na_aprox or nb_aprox):
+                    morte, morte_aprox = ano((a if na < nb else b).get("obito"))
+                    if morte and not morte_aprox and morte <= max(na, nb):
+                        continue
                 # Dois homónimos sem pais registados não são "os mesmos pais": numa árvore real
                 # isso dava dezenas de falsos duplicados. Exige-se pelo menos um pai conhecido.
                 mesmos_pais = ((a.get("pai"), a.get("mae")) == (b.get("pai"), b.get("mae"))

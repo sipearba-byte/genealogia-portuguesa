@@ -96,6 +96,10 @@ Antes de concluir que um assento ou um livro não existe, verifica cada uma dest
 
 **Limitar a um filme.** Há quem relate que se consegue limitar a pesquisa a um só filme (não testado por nós).
 
+**Zero ou página por carregar?** «Results (0)» só é um zero verdadeiro quando a página também diz «No Results Found». Sem essa frase, pode estar ainda a carregar ou ter falhado: repete.
+
+**Nem todos os livros estão transcritos.** Em dezembro de 2026, quem testou não encontrou no texto completo os livros paroquiais de Sabugal, Olhão, Lagos nem Albufeira (confirma, pode ter mudado). Encontrou livros da Marinha e de expostos, que renderam: vale a pena pesquisar fora dos paroquiais.
+
 Quando nada disto explica o zero, a conclusão honesta é "não encontrado por esta via", não "não existe".
 
 ### Citar uma imagem de forma que se consiga seguir

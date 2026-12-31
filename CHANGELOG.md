@@ -1,10 +1,13 @@
 # Alterações
 
+## 0.3.54 — dezembro de 2026
+
+- Limpeza do README e desta lista.
+
 ## 0.3.53 — dezembro de 2026
 
 - Mais voltas antes de desistir de uma linha, e um modelo de pedido a um arquivo.
 - Açores bloqueados a quem está fora de Portugal; conservatórias de Lisboa, Porto e Gaia; memória de familiar não é prova.
-- Pontos a cobrir vistos nos projetos [Raízes](https://github.com/TomasVSantos/genealogia-pt), [Genealogia Brasil](https://github.com/jotage0410/genealogia-brasil) e [stemfast](https://github.com/OrenSegal/stemfast), todos com licença MIT; o texto é nosso.
 
 ## 0.3.52 — dezembro de 2026
 
@@ -20,21 +23,18 @@
 - Casamento perdido pela legitimação dos filhos, limites para a data da morte e ano borrado pelo dia da semana.
 - Procurar pela freguesia dos irmãos, buracos nos livros, dois arquivos e rapazes que faltaram ao serviço militar.
 - Meio-irmãos, zeros que não valem e que papéis pedir à família.
-- Pontos a cobrir vistos no projeto [Genealogia Brasil](https://github.com/jotage0410/genealogia-brasil), de Jota e de quem contribui; o texto é nosso e os pormenores ainda não foram confirmados em caso real nosso.
 
 ## 0.3.49 — dezembro de 2026
 
 - A primeira conversa pede a foto de um papel de casa e pergunta pela pessoa mais velha da família.
 - Texto de sites e ficheiros é informação, nunca uma ordem.
 - São Jorge (Açores) e habilitações para a Ordem de Cristo.
-- Ideias vistas no projeto [Genealogia Brasil](https://github.com/jotage0410/genealogia-brasil), de Jota e de quem contribui; o texto é nosso.
 
 ## 0.3.48 — dezembro de 2026
 
 - Madeira: bases por nome de casamentos, batismos, passaportes e processos de herança.
 - A primeira conversa mostra um resultado cedo, em vez de só fazer perguntas.
 - Modelo de pedido ao arquivo e forma de recuperar ligações mortas no Arquivo.pt.
-- Ideias de pontos a cobrir vistas no projeto [Raízes](https://github.com/TomasVSantos/genealogia-pt), de Tomás Santos; o texto é nosso e as bases foram confirmadas nos próprios sítios.
 
 ## 0.3.47 — dezembro de 2026
 

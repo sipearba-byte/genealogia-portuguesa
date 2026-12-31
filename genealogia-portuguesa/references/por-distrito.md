@@ -6,7 +6,7 @@
 1. **DigitArq** (digitarq.arquivos.pt, nova versão desde 7 abril 2025): uma só pesquisa para a Torre do Tombo, os arquivos distritais da DGLAB, o AHU e o CPF. Os endereços antigos de vários distritos (`digitarq.<sigla>.arquivos.pt`) redirecionam para lá (confirmado para Setúbal, Faro, Évora, Beja, Portalegre, Porto, Viana do Castelo e Vila Real). Muitos links antigos para livros deixaram de funcionar; guarda a cota e o nome do fundo, não só o endereço.
 2. **Onde estão os livros**: os arquivos distritais (criados sobretudo em 1965) guardam em geral os livros paroquiais do distrito, incluindo muito antigos; a **Torre do Tombo** tem sobretudo Lisboa e parte de alguns distritos (por exemplo, na Guarda e em Castelo Branco convém pesquisar nos dois sítios). Alguns arquivos ficam fora da rede: **Braga** (Universidade do Minho, catálogo próprio), **Coimbra** (Arquivo da Universidade de Coimbra), **Lamego** (arquivo diocesano local).
 3. **FamilySearch** tem uma coleção por distrito (cada uma com centenas de milhares de imagens). Serve para descobrir a paróquia e o ano; as datas e os arquivos de origem indicados nas páginas contradizem-se, e algumas coleções incluem paróquias de distritos vizinhos: se uma freguesia não aparecer, procura na coleção do vizinho. A fonte principal continua a ser o arquivo.
-4. **Passaportes do Governo Civil** são o melhor caminho para emigrantes (séries com falhas de anos): Aveiro 1882–1966; Viseu desde 1854; Guarda desde 1871; Castelo Branco desde 1881; Leiria desde 1861; Vila Real 1834–1989; Bragança 1844–1969 (faltam os registos de dezembro de 1903 a outubro de 1904 e de abril de 1905 a março de 1906); Coimbra 1835–1938 (coleção FS, originais no AUC); Braga 1800–1946 (FS); ABM (Funchal) 1860–1975. Confirma as datas no tombo.pt.
+4. **Passaportes do Governo Civil** são o melhor caminho para emigrantes (séries com falhas de anos). Pede também o **processo** do passaporte, quando existe: pode trazer a certidão de batismo. Anos: Aveiro 1882–1966; Viseu desde 1854; Guarda desde 1871; Castelo Branco desde 1881; Leiria desde 1861; Vila Real 1834–1989; Bragança 1844–1969 (faltam os registos de dezembro de 1903 a outubro de 1904 e de abril de 1905 a março de 1906); Coimbra 1835–1938 (coleção FS, originais no AUC); Braga 1800–1946 (FS); ABM (Funchal) 1860–1975. Confirma as datas no tombo.pt.
 5. **Registo civil desde 1911** em conservatórias; certidões pedem-se pelos canais oficiais (gov.pt; Instituto dos Registos e do Notariado).
 6. **Não verificado em lado nenhum**: horários e taxas de salas de leitura, se o DigitArq pede conta para ver imagens, arquivos diocesanos de quase todas as dioceses, grupos de Facebook.
 
@@ -27,8 +27,8 @@ Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 |---|---|---|
 | **Coimbra** | Arquivo da Universidade de Coimbra (Rua de São Pedro 2; auc-geral@auc.uc.pt; incorporou o fundo do arquivo distrital); FS ~491 mil imagens | Fora da rede DGLAB; os paroquiais das freguesias do distrito (por exemplo de Penela) procuram-se no Arquivo da Universidade (confirmar no tombo.pt); passaportes 1835–1938; arquivo municipal sobretudo administrativo |
 | **Aveiro** | DigitArq; FS ~572 mil imagens | Recebeu livros de Coimbra em 1976; rodas de expostos de Águeda, Paus, Aveiro e Feira (1839–1870); blogue GenealogiaFB com índices (março 2026) |
-| **Viseu** | DigitArq; FS ~1,03 M imagens (inclui paróquias vizinhas) | Norte do distrito (Lamego) tem arquivo diocesano local, aberto nos dias úteis, com pesquisa paga (visto em dezembro de 2026: até meia hora de pesquisa pelo arquivo é gratuita; confirma os preços); passaportes desde 1854 |
-| **Guarda** | DigitArq + Torre do Tombo; FS ~816 mil imagens | Arquivo da diocese depositado no distrital em 2021 (consulta online prevista não confirmada) |
+| **Viseu** | DigitArq; FS ~1,03 M imagens (inclui paróquias vizinhas) | Norte do distrito (Lamego) tem arquivo diocesano local, aberto nos dias úteis, com pesquisa paga (visto em dezembro de 2026: até meia hora de pesquisa pelo arquivo é gratuita; confirma os preços); registos de passaporte 1854–1983 (muitos descritos um a um, com os pais) e **processos de passaporte** 1859–1960, que em regra juntam uma certidão de batismo |
+| **Guarda** | DigitArq + Torre do Tombo; FS ~816 mil imagens | Arquivo da diocese depositado no distrital em 2021 (consulta online prevista não confirmada). Registos de passaporte 1871–1937, com filiação e naturalidade; declarações de identidade 1879–1907, com descrição física e quem viajava junto |
 | **Castelo Branco** | DigitArq + Torre do Tombo; FS ~334 mil imagens | Passaportes desde 1881 |
 | **Leiria** | DigitArq; FS ~639 mil imagens | Passaportes desde 1861 |
 
@@ -46,7 +46,7 @@ Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 |---|---|---|
 | **Évora** | DigitArq; FS 1533–1912, ~700 mil imagens | Paróquias acrescentadas aos poucos online: cobertura desigual. Segundo um guia, o DigitArq tem processos de dispensa de casamento (1602–1911) e róis de confessados (1753–1885) |
 | **Beja** | DigitArq; FS 1550–1913 | |
-| **Portalegre** | DigitArq; FS ~179 mil imagens (muitos registos indexados) | |
+| **Portalegre** | DigitArq; FS ~179 mil imagens (muitos registos indexados). No distrito há poucos registos de passaportes (um livro, 1904–1926); a câmara de Elvas tem-nos de 1831 a 1892 | |
 | **Faro** | DigitArq; FS 1544–1911 | Cerca de 95% dos livros paroquiais online (tombo.pt, junho de 2026); arquivo municipal de Faro inativo após ciberataque de 2022; só 7 de 16 municípios têm portal próprio; Genealogia do Algarve (voluntários) |
 
 ## Madeira

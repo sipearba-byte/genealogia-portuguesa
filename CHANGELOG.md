@@ -11,7 +11,7 @@
 - Árvore em HTML no telemóvel: botões mais pequenos, sobra mais ecrã para a árvore.
 - Scripts com ficheiros imperfeitos: datas escritas só como texto já não dão erro; um id repetido ou uma volta na árvore (alguém antepassado de si próprio) param com uma mensagem clara em vez de apagar uma ficha ou ficar preso.
 - Scripts: um erro no ficheiro (JSON mal escrito, pessoa sem id) dá uma frase que diz o que corrigir, e um casamento ou facto fora de uma lista já é aceite.
-- `evals/`: casos novos `inquisicao-sessao-genealogia` e `inventario-orfaos-filhos-menores`.
+- `evals/`: casos novos `inquisicao-sessao-genealogia`, `inventario-orfaos-filhos-menores`, `livro-idade-ao-casar` e `emigrante-eua-1917`.
 - Auditoria: avisa quando dois filhos da mesma mãe têm datas com menos de 8 meses de diferença (sem serem gémeos).
 - Auditoria em árvores grandes: o mesmo aviso já não aparece duas vezes e a lista de antepassados repetidos mostra os 10 maiores.
 - Árvore em HTML com milhares de pessoas: «Ver tudo» já não deixa o ecrã em branco.
@@ -19,6 +19,7 @@
 - Emigrantes: cartões de recrutamento americanos de 1917, censo de 1920, fichas de imigração de São Paulo e registo civil da Venezuela.
 - Vila Real e Bragança: anos dos passaportes e falhas; processos da Inquisição para famílias do interior.
 - Árvore interativa: o número de gerações do cabeçalho passa a bater certo com o dos botões quando há primos casados.
+- Passaportes de Viseu, Guarda e Portalegre; o processo de passaporte pode trazer a certidão de batismo.
 - Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026

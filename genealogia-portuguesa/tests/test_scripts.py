@@ -73,6 +73,24 @@ class TestFicheirosImperfeitos(unittest.TestCase):
         self.assertNotIn("antepassado de si", r.stderr)
         self.assertIn("Pessoas: 2", r.stdout)
 
+    def test_erros_comuns_dao_uma_frase(self):
+        for texto, frase in (('[{"nome": "Sem id"}]', 'não tem "id"'), ('[{"id": "a",}]', "não é JSON válido")):
+            with tempfile.TemporaryDirectory() as d:
+                f = os.path.join(d, "a.json")
+                with open(f, "w", encoding="utf-8") as h:
+                    h.write(texto)
+                r = correr(os.path.join(S, "auditoria_arvore.py"), f)
+                self.assertIn(frase, r.stderr)
+                self.assertNotIn("Traceback", r.stderr)
+
+    def test_casamento_e_factos_fora_de_lista_nao_rebentam(self):
+        p = [{"id": "a", "pai": "b", "casamento": {"data": "1920"}, "factos": "nota solta", "nascimento": "1900"},
+             {"id": "b", "casamento": "1895"}]
+        for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("json_para_gedcom.py", []),
+                              ("auditoria_arvore.py", []), ("destaques_familia.py", ["--raiz", "a"])):
+            r = self.correr_com(p, script, *extra)
+            self.assertNotIn("Traceback", r.stderr, script)
+
     def test_id_repetido_e_recusado(self):
         p = [{"id": "a", "nome": "Ana"}, {"id": "a", "nome": "Outra Ana"}]
         for script, extra in (("gerar_arvore_html.py", ["--raiz", "a"]), ("json_para_gedcom.py", []),

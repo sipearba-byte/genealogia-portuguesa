@@ -6,13 +6,12 @@ Uso: python auditoria_arvore.py arvore.json
 Formato: lista de pessoas (ou {"pessoas": [...]}) com os campos descritos em
 references/provas-e-organizacao.md. Só usa a biblioteca padrão.
 """
-import json
 import re
 import sys
 from collections import defaultdict
 from datetime import date
 
-from gerar_arvore_html import contar_por_grau, indexar, texto_por_grau
+from gerar_arvore_html import contar_por_grau, ler, texto_por_grau
 
 
 VALIDOS = {"orig", "indice", "prob", "hip", "duv", "refut", "prov"}
@@ -46,13 +45,7 @@ def dia(valor):
 
 
 def carregar(caminho):
-    with open(caminho, encoding="utf-8") as f:
-        dados = json.load(f)
-    if isinstance(dados, dict):
-        if "pessoas" not in dados:
-            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
-        dados = dados["pessoas"]
-    return indexar(dados)
+    return ler(caminho)
 
 
 def anos_casamento(p):

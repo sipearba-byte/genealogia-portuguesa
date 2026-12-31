@@ -14,7 +14,7 @@ import json
 import os
 import random
 
-from gerar_arvore_html import indexar, possivelmente_vivo
+from gerar_arvore_html import ler, possivelmente_vivo
 
 FIRMES = {"orig", "prov", "prob"}
 
@@ -55,13 +55,7 @@ def main():
     ap.add_argument("--semente", type=int)
     ap.add_argument("--saida", default="amostra")
     a = ap.parse_args()
-    with open(a.json, encoding="utf-8") as fh:
-        dados = json.load(fh)
-    if isinstance(dados, dict):
-        if "pessoas" not in dados:
-            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
-        dados = dados["pessoas"]
-    pedido, chave, sem = amostrar(indexar(dados), a.n, a.semente)
+    pedido, chave, sem = amostrar(ler(a.json), a.n, a.semente)
     os.makedirs(a.saida, exist_ok=True)
     for nome, conteudo in (("pedido.json", pedido), ("chave.json", chave)):
         with open(os.path.join(a.saida, nome), "w", encoding="utf-8") as fh:

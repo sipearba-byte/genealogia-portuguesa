@@ -31,15 +31,43 @@ CERTEZA = {
 }
 
 
+def ler(caminho):
+    """Lê o ficheiro de pessoas; cada erro comum vira uma frase em vez de um rasto de Python."""
+    with open(caminho, encoding="utf-8-sig") as f:
+        try:
+            dados = json.load(f)
+        except json.JSONDecodeError as e:
+            raise SystemExit(f"O ficheiro não é JSON válido: linha {e.lineno}, coluna {e.colno} "
+                             "(muitas vezes uma vírgula a mais antes de «}» ou «]»).")
+    if isinstance(dados, dict):
+        dados = dados.get("pessoas")
+    if not isinstance(dados, list):
+        raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
+    return indexar(dados)
+
+
+def _como_lista(valor, chave_do_texto):
+    """'1900' ou {...} onde se esperava uma lista passam a lista com um elemento."""
+    if not valor:
+        return []
+    return [{chave_do_texto: str(v)} if isinstance(v, (str, int)) else v
+            for v in (valor if isinstance(valor, list) else [valor])]
+
+
 def indexar(dados):
     """{id: pessoa}. Recusa ids repetidos (um apagava o outro em silêncio) e aceita datas escritas só como texto."""
     pessoas = {}
-    for p in dados:
+    for n, p in enumerate(dados, 1):
+        if not isinstance(p, dict) or p.get("id") in (None, ""):
+            raise SystemExit(f'A pessoa n.º {n} do ficheiro não tem "id".')
         if p["id"] in pessoas:
             raise SystemExit(f"id repetido: {p['id']}. Cada pessoa precisa de um id só seu.")
         for campo in ("nascimento", "obito"):
             if isinstance(p.get(campo), (str, int)) and not isinstance(p.get(campo), bool):
                 p[campo] = {"data": str(p[campo])}
+        for campo, chave in (("casamento", "data"), ("factos", "texto")):
+            if campo in p:
+                p[campo] = _como_lista(p[campo], chave)
         pessoas[p["id"]] = p
     volta = _procurar_volta(pessoas)
     if volta:
@@ -670,13 +698,7 @@ def main():
     ap.add_argument("--incluir-vivos", action="store_true", help="desliga a proteção de pessoas possivelmente vivas")
     ap.add_argument("--so-falecidos", action="store_true", help=argparse.SUPPRESS)  # compatibilidade; é o comportamento por defeito
     a = ap.parse_args()
-    with open(a.json, encoding="utf-8") as f:
-        dados = json.load(f)
-    if isinstance(dados, dict):
-        if "pessoas" not in dados:
-            raise SystemExit('O ficheiro tem de ser uma lista de pessoas ou {"pessoas": [...]}; cada pessoa com "id".')
-        dados = dados["pessoas"]
-    pessoas = indexar(dados)
+    pessoas = ler(a.json)
     if a.raiz not in pessoas:
         raise SystemExit(f"A raiz '{a.raiz}' não existe no ficheiro.")
     prep = preparar(pessoas, not a.incluir_vivos)

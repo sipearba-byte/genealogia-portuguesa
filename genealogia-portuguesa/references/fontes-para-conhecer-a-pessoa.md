@@ -21,6 +21,7 @@ Estado de cada fonte: **verificado** = vi a página ou a descrição em dezembro
 | Processos-crime e cíveis | Fundos de tribunais | Réus, testemunhas, bens | Arquivos distritais e Torre do Tombo. Alguns índices de processos-crime ordenam pelo **primeiro nome do réu**, não pelo apelido: pesquisa pelo nome próprio | verificado (exemplo documentado pela Torre do Tombo) |
 | Séculos XVI–XVIII: heresia, denúncias | Processos da Inquisição | Nome, estatuto social, acusação, depoimentos | Torre do Tombo (DigitArq), pesquisa por nome. Para a Madeira, as visitações começam em 1550 e há estudos sobre os processos (Farinha, 1989, «A Madeira nos Arquivos da Inquisição») | verificado. Um processo não é culpa; também havia denunciantes e testemunhas |
 | Serviço militar, Grande Guerra | Boletins individuais de militares do CEP (1914–1918) | Nome, posto, localidade | Arquivo Histórico Militar (Exército), catálogo online com pesquisa por nome e localidade; projeto GERMIL (genealogia em registos militares); GeneaPT, secção Grande Guerra, que junta várias fontes por militar | verificado |
+| Soldado no Exército (1763–1908) | Livros Mestres ou de matrícula, projeto GERMIL | Filiação, data e lugar de nascimento, altura, olhos, cabelo, sinais, ofício (nem todas as fichas têm tudo) | Catálogo GERMIL do Arquivo Histórico Militar, pesquisa por nome. A ficha é uma descrição feita pelo arquivo: confirma na imagem quando houver. Serviço na Marinha: matrículas no Arquivo Histórico da Marinha | verificado em fichas do catálogo |
 | Recrutamento e inspeção de mancebos | Livros de recrutamento | Idade, altura, sinais, isenção | Arquivos distritais e Arquivo Geral do Exército | por verificar |
 | Emigração para o Brasil, EUA | Passaportes dos governos civis | Filiação, idade, ofício, destino, aspeto físico | ABM, Governo Civil do Funchal, processos de passaportes (Cx. 737–740) | verificado |
 | Emigração para o Havai (1878–1913) | Registos do consulado e do porto | Nome, idade, família, navio | FamilySearch: «Hawaii, Passport Records, 1874-1898» (inclui registos de emigração da Madeira para o Havai, 1878–1884; extrato em inglês, documentos em português) e «Hawaii, Collector of Customs, Ships' Passenger Manifests, 1843-1900» (índice próprio de portugueses); microfilme «Ship passenger lists, 1878-1913» do consulado em Honolulu; lista de mais de 20 000 imigrantes em portuguesecollections.org (pesquisa a pedido) | verificado |
@@ -30,6 +31,16 @@ Estado de cada fonte: **verificado** = vi a página ou a descrição em dezembro
 | Sócios, mutualidades, confrarias | Estatutos de associações | Fins, datas, às vezes dirigentes | ABM, IDD 39 (estatutos). São estatutos, não listas de sócios | verificado |
 | Expostos, assistência, testamentos, inventários | Ver `quando-o-online-acaba.md` | | | |
 | O que a família sabe | Memória oral, fotografias, cartas, medalhas, papéis guardados | Alcunhas, ofícios, histórias | `templates/guiao-entrevista-familia.md` | |
+
+## Processo da Inquisição: procura a sessão de genealogia
+
+Muitos processos têm uma sessão chamada «Genealogia», em que o réu declara a família. Pelo Regimento de 1640 a ordem era: o próprio, os pais, os avós paternos, os avós maternos, os tios dos dois lados e os filhos deles, os irmãos e os filhos deles, o cônjuge e os descendentes. Um só documento pode dar três ou quatro gerações, mesmo onde o livro paroquial já não existe.
+
+1. No DigitArq, pesquisa o nome. A ficha do catálogo traz muitas vezes naturalidade, morada, pais e cônjuge: lê-a antes de abrir as imagens.
+2. Nas imagens, procura o título «Genealogia», muitas vezes depois do inventário dos bens.
+3. Nem todos os processos têm esta sessão. A família pode aparecer só nas perguntas ao preso ou nos depoimentos («sua tia», «seu cunhado»).
+4. É o que o réu declarou sob pressão: pode omitir ou errar. Confirma com assentos e com os processos dos parentes.
+5. Um homónimo não é o teu antepassado. Só ligas com pais, cônjuge ou lugar a bater com um assento.
 
 ## Morreu a trabalhar? Como o encontrar sem lista
 

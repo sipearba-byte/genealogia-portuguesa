@@ -17,7 +17,7 @@
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).
 - **AzoresGen** (`azoresgen.org`): índice independente, por nome, de genealogias açorianas publicadas e de passaportes da Horta; tem conta e subscrição para as funções extra. São pistas.
 - **Biblioteca Nacional Digital** (nobiliários e a revista *Tombo Histórico e Genealógico*); **Hemeroteca Digital de Lisboa**.
-- **CEPESE, «A emigração de Portugal para o Brasil»** (`remessas.cepese.pt`): base de passaportes com pesquisa em linha por nome e naturalidade; para saber o número do passaporte e onde está o original, escreve-se ao CEPESE com o ID do registo.
+- **CEPESE, «A emigração de Portugal para o Brasil»** (`www.remessas.cepese.pt/remessas`): base de passaportes com pesquisa em linha por nome e naturalidade; para saber o número do passaporte e onde está o original, escreve-se ao CEPESE com o ID do registo.
 - **Fontes pagas** (2023): Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.
 - **Cautela**: sites de hobby com texto por OCR ou IA são só pistas; o Geneall é útil para nobreza e títulos, mas não tem proprietário identificado.
 
@@ -51,7 +51,7 @@ Projeto pessoal, gratuito e sem fins comerciais, com várias partes. Vale a pena
 - Guias no site dos paroquiais: como ler batismos, casamentos e óbitos, abreviaturas, encontrar a paróquia certa e as invasões francesas.
 - Há também uma extensão de navegador GeneaPT para usar nas páginas dos arquivos (guardar imagens, melhorar a leitura, transcrever).
 
-**Para agentes de IA:** o GeneaPT oferece um servidor MCP só de leitura, sem conta, com os paroquiais e os passaportes (paroquiais.genea.pt/mcp). O endereço está na página MCP do site. É a pessoa que decide se o liga nas definições do assistente. Tem limites (30 pedidos por minuto e máximos diários): pergunta pelo que precisas, não copies a base.
+**Para agentes de IA:** o GeneaPT oferece um servidor MCP só de leitura, sem conta, com os paroquiais e os passaportes (paroquiais.genea.pt/mcp). O endereço está na página MCP do site. É a pessoa que decide se o liga nas definições do assistente. Tem limites (30 pedidos por minuto e máximos diários; o próprio site fica em pausa até à meia-noite quando os robôs esgotam o limite do dia): pergunta pelo que precisas, não copies a base.
 
 Como tirar partido da pesquisa (experiência de dezembro de 2026):
 

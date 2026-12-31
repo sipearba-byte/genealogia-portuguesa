@@ -15,6 +15,8 @@
 - Auditoria: avisa quando dois filhos da mesma mãe têm datas com menos de 8 meses de diferença (sem serem gémeos).
 - Auditoria em árvores grandes: o mesmo aviso já não aparece duas vezes e a lista de antepassados repetidos mostra os 10 maiores.
 - Árvore em HTML com milhares de pessoas: «Ver tudo» já não deixa o ecrã em branco.
+- Novo guia do livro de família (ordem das páginas, verificações antes de entregar, pessoas vivas, árvore para partilhar).
+- Emigrantes: cartões de recrutamento americanos de 1917, censo de 1920, fichas de imigração de São Paulo e registo civil da Venezuela.
 - Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026

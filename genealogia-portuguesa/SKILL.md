@@ -129,6 +129,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/madeira-1500-1700.md` | Madeira antes de 1700 (e a lógica para qualquer região) |
 | `references/madeira-abm-por-endereco.md` | Madeira: o que a Travessa e o Archeevo dão por endereço (casamentos, órfãos, capelas, notariais, padres), ordem de pesquisa por elo |
 | `references/sessoes-longas.md` | Antes de uma pesquisa de várias horas: o que perguntar, ciclos de descobrir, contar e auditar, forma do ponto de situação |
+| `references/livro-de-familia.md` | A pessoa quer um livro ou um documento para a família, ou uma árvore para partilhar |
 | `references/historias-e-contexto.md` | Contar a vida dos antepassados com FACTO/INFERÊNCIA/CONTEXTO, revisão e limites |
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
 | `references/por-distrito.md` | Quando a pessoa disser de que distrito é: por onde começar |

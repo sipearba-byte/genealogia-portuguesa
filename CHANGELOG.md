@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.56 — dezembro de 2026
+
+- Auditoria com menos avisos falsos: irmãos com o mesmo nome em que o primeiro morreu, casos explicados nas notas, casamentos tardios.
+- Datas aproximadas («c. 1829») já têm folga, e «bat. 1716-09-16» conta com o dia.
+- «Casado» como apelido; zeros do FamilySearch; livros que podem faltar no texto completo.
+- Sugestões de quem testou numa árvore com cerca de 3500 pessoas.
+
 ## 0.3.55 — dezembro de 2026
 
 - Porto com 996 livros paroquiais novos; catálogo de Coimbra em manutenção; como abrir os arquivos dos Açores a partir do estrangeiro.

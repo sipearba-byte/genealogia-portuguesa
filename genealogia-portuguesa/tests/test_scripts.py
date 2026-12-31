@@ -177,6 +177,32 @@ class TestIrmaosDemasiadoProximos(unittest.TestCase):
 
 
 class TestSaidaDeArvoreGrande(unittest.TestCase):
+    def test_irmao_com_o_nome_de_outro_que_morreu_nao_avisa(self):
+        import auditoria_arvore as A
+        def arvore(**extra):
+            p = [{"id": "m", "nome": "Ana"},
+                 {"id": "a", "nome": "Jose", "mae": "m", "nascimento": "1780", "obito": "1781"},
+                 {"id": "b", "nome": "Jose", "mae": "m", "nascimento": "1782"}]
+            p[1].update(extra)
+            return [x for x in A.auditar({q["id"]: q for q in p}) if "mesmo nome" in x[2]]
+        self.assertEqual(arvore(), [])
+        self.assertEqual(len(arvore(obito=None)), 1)
+        self.assertEqual(arvore(obito=None, notas="Morreu em criança."), [])
+
+    def test_datas_aproximadas_tem_folga_e_bat_conta_o_dia(self):
+        import auditoria_arvore as A
+        p = {"a": {"id": "a", "nome": "Rui", "nascimento": "c. 1830", "casamento": [{"data": "1828"}]}}
+        self.assertEqual([x[0] for x in A.auditar(p)], ["AVISO"])
+        self.assertEqual(str(A.dia("bat. 1716-09-16")), "1716-09-16")
+        self.assertIsNone(A.dia("c. 1716-09-16"))
+        self.assertTrue(A.de_batismo("bat. 1716-09-16"))
+
+    def test_casamento_tardio_do_filho_nao_e_geracao_em_falta(self):
+        import auditoria_arvore as A
+        p = {"p": {"id": "p", "nome": "Pai", "sexo": "M", "nascimento": "1700", "casamento": [{"data": "1720"}]},
+             "f": {"id": "f", "nome": "Filho", "pai": "p", "nascimento": "1745", "casamento": [{"data": "1810"}]}}
+        self.assertFalse([x for x in A.auditar(p) if "falta uma gera" in x[2]])
+
     def test_aviso_igual_nao_se_repete(self):
         import auditoria_arvore as A
         pessoas = {"p": {"id": "p", "casamento": [{"data": "1700"}]}, "m": {"id": "m", "casamento": [{"data": "1700"}]},

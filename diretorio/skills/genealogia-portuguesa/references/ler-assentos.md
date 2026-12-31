@@ -91,12 +91,19 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **O casamento faz-se em geral na freguesia da noiva**: procura lá primeiro.
 - **Grafias variam** (Rosa/Roza, Diogo/Diago, Simão/Simam): pesquisa variantes.
 
+**Quanto vale um nome igual** (números de dois estudos sobre a nomeação em Portugal, revista *Etnográfica*, 2008; são amostras, não a tua freguesia):
+- Numa amostra de processados da Inquisição de Lisboa, os cinco nomes próprios masculinos mais comuns cobriam 40 % dos homens no séc. XVI, 45 % no XVII e 58 % nos séculos XVIII e XIX; os femininos, entre 45 % e 55 %. Nome próprio e patronímico iguais quase não identificam ninguém.
+- Os nomes passam de moda, e isso ajuda a desconfiar de uma leitura: na mesma amostra, Filipa e Guiomar saem dos mais frequentes depois do séc. XVI, Branca, Violante e Inês depois do XVII, e Josefa, Mariana e Antónia só entram nos séculos XVIII e XIX.
+- Entre irmãos, apelidos diferentes são normais até ao séc. XVIII, mesmo na nobreza. Não recuses um irmão só pelo apelido, nem o aceites só por ele.
+
 ## Datas
 
 - Confirma o ano no corpo do assento, não no título do livro.
 - "Aos vinte e nove dias…" seguido de "digo" é uma correção do pároco ("vinte e dois, digo vinte e nove"). Vale também para nomes («Ferreira digo Fernandes»): conta o que vem depois de «digo».
 - Antes de escrever «o assento não diz os pais», amplia as duas margens: às vezes o pai de um noivo está só na margem.
 - Batismos costumam ser poucos dias depois do nascimento; nem sempre (às vezes meses): se não está no ano esperado, procura nos seguintes.
+
+**Janelas de datas (só para escolher onde procurar, nunca para ligar):** num estudo de uma paróquia de Lisboa (1620-1755), o primeiro casamento era em média aos 26 anos nos homens e aos 21 nas mulheres, e o último filho nascia por volta dos 40 anos da mãe. Noutras regiões e épocas as idades mudam muito: alarga a janela e, se um zero não se explica, alarga outra vez. Um filho atribuído a uma mãe com muito mais de 45 anos pede revisão.
 
 ## Acrescentado na versão 0.2.1
 

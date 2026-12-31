@@ -20,6 +20,8 @@
 | **Testamentos e notariais** | Pais, irmãos, herdeiros, bens | Arquivos distritais/regionais (cartórios notariais); os óbitos do fim do séc. XVIII às vezes já os transcrevem |
 | **Inventários orfanológicos e processos judiciais** | Herdeiros e bens | Arquivos distritais; há índices em plataformas comerciais |
 | **Livros de expostos e da Misericórdia** | Data e hora da exposição, sinais, roupa, por vezes um bilhete; amas; raramente os pais | Arquivo regional/distrital, fundos da Misericórdia |
+| **Registos de enterramento dos cemitérios** (séc. XIX em diante) | Filiação, idade, naturalidade, estado, morada, sepultura | Arquivo municipal ou a administração do cemitério; no Funchal, o ABM descreve registos de sepultamentos de 1874 a 1953 |
+| **Recenseamentos eleitorais** (séc. XIX-XX) | Idade, estado, morada, profissão e, em alguns anos, se sabia ler: situa um homem vivo num ano | Arquivo municipal; as mulheres e muitos homens ficam de fora |
 | **Róis de confessados** | Quem vivia em cada casa, ano a ano | Fundos paroquiais e diocesanos |
 | **Fontes fiscais** (manifestos, décimas, subsídio literário) | Quem tinha terra e quem era rendeiro; o rasto económico | Torre do Tombo e arquivos distritais |
 | **Habilitações** (*de genere et moribus*, Santo Ofício, Ordens Militares) | Ascendência 3–4 gerações com naturalidades | Torre do Tombo e arquivos diocesanos; só para quem pediu ordens ou hábito |
@@ -29,7 +31,7 @@
 **Pistas dentro do que já leste** (confirma sempre no documento a que apontam):
 - **Óbito:** lê o texto e a margem à procura de testamento, testamenteiro e tabelião; é o caminho para encontrar o testamento.
 - **Habilitação de um descendente** (padre, familiar do Santo Ofício): pode trazer naturalidades e cópias de assentos de antepassados cujo livro se perdeu. A cópia cita-se à parte do original.
-- **Recrutamento militar:** as listas do recenseamento costumam estar no arquivo do município, por ano. Estar recenseado não prova que serviu.
+- **Recrutamento militar:** as listas do recenseamento costumam estar no arquivo do município, por ano, e podem dar pais, naturalidade, morada, data de nascimento, profissão e altura. Estar recenseado não prova que serviu.
 - **Passaporte e carta de chamada:** mostram a intenção de viajar e quem chamou a pessoa. A chegada prova-se com um registo do país de destino.
 
 Para saber **como era a pessoa** (preso, soldado, emigrante, morto em obra), vê `fontes-para-conhecer-a-pessoa.md`.

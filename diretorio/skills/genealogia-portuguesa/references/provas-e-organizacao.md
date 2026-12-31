@@ -33,6 +33,8 @@ Três perguntas para cada facto (método de Elizabeth Shown Mills, *Evidence Exp
 | A **informação** é… | primária / secundária / indeterminada | Num batismo, a data do batismo é primária (o pároco estava lá); a naturalidade dos avós é secundária. Num óbito, a **idade é quase sempre secundária e arredondada**. |
 | A **evidência** é… | direta / indireta / negativa | "Filho de X e Y" é direta. Uma madrinha com o nome da avó é indireta. **Negativa** é uma conclusão tirada da ausência de algo que *devia* estar lá (ex.: o filho não aparece nos batismos de 10 anos de um livro completo e bem transcrito). Não é o mesmo que "não encontrei". |
 
+**Quando dois documentos se contradizem**, só podes pôr um lado de parte com uma razão escrita: é um dado único que nada confirma, vem de fontes mais sujeitas a erro, ou há um motivo concreto para acreditar menos nele (quem informou, quando, porquê). Sem uma destas razões, a pergunta fica por resolver: não escolhas o lado que dá mais jeito à árvore.
+
 ## 3. Graus de certeza (por ligação)
 
 Regista o grau **por ligação** (pessoa → pai, pessoa → mãe), não só por pessoa.

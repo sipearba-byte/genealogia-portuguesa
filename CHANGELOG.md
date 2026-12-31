@@ -2,6 +2,7 @@
 
 ## 0.3.42 — dezembro de 2026
 - Lições da tarde de 30 de dezembro: pais dos noivos nas fichas do ABM, casal novo nas leituras antigas, lista única de alvos com vários leitores.
+- Do que dizem estudos e manuais: quanto vale um nome igual, janelas de datas, resolver contradições, cemitérios e recenseamentos eleitorais, leituras sobre o método.
 
 ## 0.3.41 — dezembro de 2026
 - Guia de letra antiga: preposição colada ao nome e ordem invulgar dos pais.

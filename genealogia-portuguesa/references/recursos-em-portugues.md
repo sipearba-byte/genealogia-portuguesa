@@ -18,6 +18,10 @@
 - **Fontes pagas** (2023): bases de remessas para o Brasil do CEPESE; Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.
 - **Cautela**: sites de hobby com texto por OCR ou IA são só pistas; o Geneall é útil para nobreza e títulos, mas não tem proprietário identificado.
 
+## Para estudar o método
+- Francisco Queiroz e Cristina Moscatel, *Descubra as suas origens: manual de genealogia e história da família* (A Esfera dos Livros): fontes paroquiais, régias, notariais, militares, eleitorais e abreviaturas.
+- Revista *Etnográfica* (2008), artigos sobre as práticas de nomeação e os nomes de família em Portugal (acesso livre).
+
 ## Aprender a ler
 - **BYU Script – Português manuscrito** (script.byu.edu/portugues-manuscrito): tutorial gratuito de paleografia, galeria por século e tipo de registo.
 - Cursos pagos já realizados (CIDEHUS/Évora 2025; UMinho 2025): sem edição de 2026 encontrada.

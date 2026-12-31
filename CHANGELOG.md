@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.55 — dezembro de 2026
+
+- Porto com 996 livros paroquiais novos; catálogo de Coimbra em manutenção; como abrir os arquivos dos Açores a partir do estrangeiro.
+
 ## 0.3.54 — dezembro de 2026
 
 - Limpeza do README e desta lista.

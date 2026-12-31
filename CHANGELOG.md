@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.47 — dezembro de 2026
+
+- Livro sem índice: como achar um assento lendo primeiro as margens.
+
 ## 0.3.46 — dezembro de 2026
 
 - Perguntas que quase toda a gente faz: como funcionavam os apelidos, de onde vem um apelido, porque é que se emigrava da Madeira, onde era a casa dos antepassados.

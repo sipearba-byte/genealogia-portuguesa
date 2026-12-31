@@ -18,7 +18,7 @@ Os limites de sempre mantêm-se numa sessão longa: ritmo humano, sem descargas 
 3. **Auditar** a árvore (a ferramenta de auditoria da árvore), corrigir o que aparecer e baixar o grau ao que não aguenta. Faz isto depois de cada lote, não só no fim.
 4. Escolher o alvo seguinte pelos elos fracos.
 
-Guarda a árvore e as notas em ficheiros a cada ciclo, para uma interrupção não perder trabalho.
+Guarda a árvore e as notas em ficheiros a cada ciclo, para uma interrupção não perder trabalho. Mantém um RETOMA.md curto no topo da pasta (última coisa feita, livro e imagem onde paraste, próximo passo único, becos): é o que outra conversa lê primeiro.
 
 ## O ponto de situação
 Curto, sempre com a mesma forma:

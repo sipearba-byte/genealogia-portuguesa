@@ -292,6 +292,8 @@ main{max-width:860px;margin:0 auto;padding:8px 16px 40px}
 .falta{padding-left:18px}
 .falta li{margin:10px 0}
 .falta a{color:var(--tinta)}
+.vida{list-style:none;padding-left:0;border-left:2px solid var(--linha);margin-left:4px}
+.vida li{padding-left:12px;margin:5px 0}
 details{margin-top:12px}
 summary{cursor:pointer;color:var(--acento)}
 .fonte{font-size:.85rem;margin:6px 0;padding:6px 8px;background:var(--fundo);border-radius:6px}
@@ -412,6 +414,20 @@ function evento(rot, e){
   const tipo = e.tipo === "batismo" ? "Batismo" : rot;
   return `<div class="linha"><span class="rot">${tipo}:</span> ${partes}</div>`;
 }
+/* linha do tempo de uma vida: os factos da ficha e o nascimento dos filhos, por ordem; idades só com datas completas */
+function linhaDoTempo(p){
+  const completa = d => /^\d{4}-\d\d-\d\d$/.test(String(d||""));
+  const n = (p.nascimento||{}).data;
+  const idade = d => completa(n) && completa(d) && d >= n ? ` <span class="rot">(${d.slice(0,4) - n.slice(0,4) - (d.slice(5) < n.slice(5) ? 1 : 0)} anos)</span>` : "";
+  const ev = [];
+  const junta = (e, texto, comIdade) => { if(e && ano(e)) ev.push({ano: ano(e), d: String(e.data||e), h: `<li><b>${ano(e)}</b> ${esc(texto)}${comIdade ? idade(e.data) : ""}</li>`}); };
+  junta(p.nascimento, (p.nascimento||{}).tipo === "batismo" ? "Batismo" : "Nasce");
+  (p.casamento||[]).forEach(c => junta(c, "Casa" + (c.conjuge && P[c.conjuge] && !P[c.conjuge].privado ? " com " + P[c.conjuge].nome : ""), true));
+  (p.filhos||[]).forEach(f => { const q = P[f]; if(q && !q.privado) junta(q.nascimento, ((q.nascimento||{}).tipo === "batismo" ? "Batiza " : "Nasce ") + (q.sexo === "F" ? "a filha " : q.sexo === "M" ? "o filho " : "") + q.nome, true); });
+  junta(p.obito, "Morre", true);
+  ev.sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : 0);
+  return ev.length < 3 ? "" : `<details open><summary>A vida em datas</summary><ul class="vida">${ev.map(x => x.h).join("")}</ul></details>`;
+}
 function ir(id){ if(id === atual) return; hist.push(atual); atual = id; desenhar(); window.scrollTo({top:0,behavior:"smooth"}); }
 function fichaCorpo(p){
   if(p.privado) return `<div class="linha">Dados privados (pessoa possivelmente viva).</div>`;
@@ -422,6 +438,7 @@ function fichaCorpo(p){
   if(p.oficio) h += `<div class="linha"><span class="rot">Ofício:</span> ${esc(p.oficio)}</div>`;
   if(p.sitio) h += `<div class="linha"><span class="rot">Onde vivia:</span> ${esc(p.sitio)}</div>`;
   if(p.curiosidades && p.curiosidades.length) h += `<ul class="curios">${p.curiosidades.map(c => `<li>${esc(c)}</li>`).join("")}</ul>`;
+  h += linhaDoTempo(p);
   if(p.porque_pai) h += `<div class="linha"><span class="rot">Porque é este o pai:</span> ${esc(p.porque_pai)}</div>`;
   if(p.porque_mae) h += `<div class="linha"><span class="rot">Porque é esta a mãe:</span> ${esc(p.porque_mae)}</div>`;
   if(p.notas) h += `<div class="linha"><span class="rot">Notas:</span> ${esc(p.notas)}</div>`;

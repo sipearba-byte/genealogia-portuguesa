@@ -57,6 +57,8 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 
 ## Fluxo de trabalho
 
+**Retomar:** se há ficheiros de sessões anteriores, lê primeiro o RETOMA.md e começa pelo próximo passo que lá está, sem voltar a perguntar o que já se sabe. No fim de cada sessão (ou quando a pessoa disser que vai parar), escreve-o ou atualiza-o: última coisa feita, livro e imagem onde paraste, **um** próximo passo, o que só a pessoa pode fazer e os becos a não repetir. Cabe num ecrã.
+
 ### 1. Começar pelos vivos
 Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou. Sugere que fale com os mais velhos **agora** — a memória oral é o que nenhum arquivo tem para o século XX. Guião em templates/guiao-entrevista-familia.md.
 

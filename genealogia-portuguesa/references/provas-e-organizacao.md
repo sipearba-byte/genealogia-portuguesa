@@ -125,6 +125,7 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 - `python scripts/json_para_gedcom.py arvore.json arvore.ged [--incluir-vivos]` — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito, quem pode estar vivo fica como «Pessoa viva», sem dados, para os ramos não se desligarem (na dúvida, trata como vivo).
 - `python scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> [--incluir-vivos]` — gera a árvore interativa (ver secção 9).
 
+- `python scripts/gerar_livro.py arvore.json livro.html --raiz <id> [--geracoes 5] [--contexto acontecimentos.json]` — livro de família em HTML, para imprimir ou guardar em PDF.
 - `python scripts/amostra_cega.py arvore.json [--n 10] [--saida pasta]` — sorteia ligações firmes para reler às cegas: `pedido.json` vai para o leitor (sem os pais esperados), `chave.json` fica contigo. Lista também as ligações firmes sem nenhum assento visto.
 
 Corre a auditoria depois de cada sessão grande.

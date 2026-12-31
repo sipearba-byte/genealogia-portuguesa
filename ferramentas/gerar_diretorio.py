@@ -26,6 +26,7 @@ NOMES = {
     "amostra_cega": "a ferramenta de amostra cega",
     "json_para_gedcom": "a ferramenta de exportação GEDCOM",
     "gerar_arvore_html": "a ferramenta da árvore interativa",
+    "gerar_livro": "a ferramenta do livro de família",
     "conv_calendario": "a ferramenta de conversão de calendários",
     "verificar_ligacoes": "a ferramenta de verificação de ligações",
 }

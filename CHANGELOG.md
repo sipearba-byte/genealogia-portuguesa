@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.43 — dezembro de 2026
+
+- Script novo `gerar_livro.py`: faz o livro de família a partir da árvore (capa, árvores dos dois lados, capítulos por geração, o que falta descobrir, fontes, índice), sem pessoas vivas.
+
 ## 0.3.42 — dezembro de 2026
 - Lições da tarde de 30 de dezembro: pais dos noivos nas fichas do ABM, casal novo nas leituras antigas, lista única de alvos com vários leitores.
 - Do que dizem estudos e manuais: quanto vale um nome igual, janelas de datas, resolver contradições, cemitérios e recenseamentos eleitorais, leituras sobre o método.

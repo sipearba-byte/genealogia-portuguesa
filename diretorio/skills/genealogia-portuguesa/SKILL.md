@@ -99,6 +99,7 @@ references/quando-o-online-acaba.md (sala de leitura, dispensas, testamentos, in
 ### 8. Entregar à família
 Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 - **A árvore interativa**: a ferramenta da árvore interativa (protege pessoas possivelmente vivas por defeito). Uma página que abre sem internet: a árvore de cima para baixo (a pessoa de partida no topo, os pais por baixo, depois os avós, com a geração escrita em cada linha); carregar numa pessoa abre um painel com datas, lugares, ofício, **curiosidades**, grau de certeza e fontes; ao abrir só se veem pais e avós, as gerações mais distantes abrem-se com um «+», e dá para ver **só um ramo** («Só o lado da mãe», «Ver só este ramo») com a contagem de antepassados de cada lado. Preenche o campo curiosidades de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração). Para mostrar em privado à própria pessoa, com o acordo dela e dos vivos que aparecem, usa a opção que inclui os vivos (sem isso ficam só «Pessoa viva»); não publiques nem reencaminhes. Se não puderes correr o programa, entrega um esquema em texto com o que está confirmado e o que falta.
+- **O livro de família**: a ferramenta do livro de família faz um rascunho pronto a imprimir (capa, árvores, capítulos por geração, o que falta descobrir, índice); quem estiver vivo fica de fora. Depois enriquece-o com histórias e imagens: references/livro-de-familia.md.
 - **A história da família** em capítulos: templates/historia-da-familia.md.
 
 ## Como responder à pessoa

@@ -6,7 +6,7 @@
 - Dispensas de Braga, testamentos de Lisboa na Torre do Tombo, entradas de portugueses no Brasil.
 - Açores: AzoresGen como fonte de pistas. Plano de pesquisa com linha do tempo.
 - Quando procurar um inventário, como ler um rol de confessados, e a base de passaportes do CEPESE.
-- Fontes para conhecer a pessoa: a sessão de genealogia dos processos da Inquisição e as fichas militares do GERMIL.
+- Fontes para conhecer a pessoa: a sessão de genealogia dos processos da Inquisição e as fichas militares do GERMIL; recenseamento militar e alunos de Coimbra verificados.
 - Auditoria da árvore: com datas completas, apanha filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe.
 
 ## 0.3.41 — dezembro de 2026

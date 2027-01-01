@@ -56,6 +56,8 @@ Duas regras que evitam graus inflacionados:
 
 Regra prática: só `orig` e `prob` podem aparecer como "facto" na história da família, e o `prob` sempre com a palavra "provavelmente".
 
+**A linha vale o que vale o elo mais fraco.** Se um bisavô é `orig` mas a ligação do filho dele é `hip`, tudo o que está acima desse elo é hipótese em relação a ti. Diz isso ao contar gerações.
+
 Antes de somar provas, pergunta **quem informou** cada facto. Dois assentos com o mesmo informante (o mesmo pai a declarar, o mesmo padre a copiar) valem como uma só testemunha. Um resumo feito por IA não é fonte, e três resumos não são três fontes.
 
 O que um familiar sabe **dos próprios pais ou avós** é uma pista forte e vale a pena subir por ela, mas fica marcado como memória até um documento o dizer.

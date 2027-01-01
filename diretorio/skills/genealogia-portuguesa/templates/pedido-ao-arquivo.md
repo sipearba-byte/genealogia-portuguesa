@@ -20,6 +20,7 @@ Perguntas:
 2. O que diz sobre [a dúvida concreta, por exemplo os pais]?
 3. Tem averbamentos?
 4. Há reprodução digital ou posso pedi-la? Com que custo e prazo?
+5. Se não encontrarem, que livros e que anos foram vistos?
 
 Com os melhores cumprimentos,
 [nome e contacto]

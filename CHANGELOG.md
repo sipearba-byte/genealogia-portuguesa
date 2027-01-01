@@ -8,7 +8,8 @@
 - Apelidos com partícula: «Maria /da Conceição/», «João /de Sousa/».
 - Aviso quando o texto de um falecido fala de alguém que pode estar vivo.
 - Auditoria: «depois de 1950» no óbito do pai já não dá erro.
-
+- Importar um GEDCOM com dois pais ou duas mães já não apaga o segundo em silêncio: fica nas notas e é avisado.
+- Três armadilhas novas (índices incompletos, folhas em falta, listas cortadas), elo mais fraco, como perguntar à família, o que pedir ao arquivo, inventário dos registos paroquiais e regras para publicar imagens.
 ## 0.3.61 — janeiro de 2027
 
 - Poupar o tombo.pt: uma consulta por freguesia, guardar a ligação e não insistir se bloquear.

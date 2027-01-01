@@ -191,10 +191,12 @@ def converter(texto):
             f = pessoas.get(c[1].strip())
             if not f or adotado.get((c[1], r[3])):
                 continue
-            if marido in pessoas:
-                f.setdefault("pai", chave(marido))
-            if mulher in pessoas:
-                f.setdefault("mae", chave(mulher))
+            for ref_p, campo, rotulo in ((marido, "pai", "pai"), (mulher, "mae", "mãe")):
+                if ref_p in pessoas and f.setdefault(campo, chave(ref_p)) != chave(ref_p):
+                    # Duas filiações no GEDCOM: fica a primeira, a outra não se perde.
+                    aviso = f"Outra filiação no GEDCOM (por resolver): {rotulo} {pessoas[ref_p].get('nome', chave(ref_p))}."
+                    if aviso not in f.get("notas", ""):
+                        f["notas"] = "\n".join(filter(None, [f.get("notas"), aviso]))
         casamento = evento(r, "MARR")
         if casamento is not None and marido in pessoas and mulher in pessoas:
             for a, b in ((marido, mulher), (mulher, marido)):
@@ -216,6 +218,9 @@ def main():
     print(f"Escrito {args[1]}: {len(pessoas)} pessoas.")
     if sem_grau:
         print(f"{sem_grau} ligações a pai ou mãe vêm sem grau de certeza: trata-as como por provar.")
+    duplas = sum(1 for p in pessoas if "Outra filiação no GEDCOM" in p.get("notas", ""))
+    if duplas:
+        print(f"{duplas} pessoas têm dois pais ou duas mães no GEDCOM: ficou o primeiro, vê as notas.")
 
 
 if __name__ == "__main__":

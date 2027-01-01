@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.68 — janeiro de 2027
+
+- Mapa refeito: abre sem internet, com contornos, cidades de referência e botões para Madeira, continente, Açores e mundo.
+
 ## 0.3.67 — janeiro de 2027
 
 - Mapa dos lugares dos antepassados.

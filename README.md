@@ -27,9 +27,11 @@ Só precisas do nome de um avô ou bisavô e de uma terra, mesmo vaga. Para come
 
 Se o assistente não abrir a ligação, abre-a tu, copia o texto e cola-o na conversa. Sem instalar ficas com o método; os programas (árvore interativa, livro, leque) e as referências detalhadas vêm com a instalação.
 
+**Se o assistente não abre ligações** (acontece em contas grátis), copia antes [este texto](genealogia-portuguesa/templates/prompt-para-qualquer-ia.md): leva as regras principais lá dentro e serve para qualquer IA.
+
 ## Perguntas frequentes
 
-**Preciso de pagar?** Para colar o texto acima não se instala nada. Não testámos contas gratuitas; se a tua tiver limites curtos, pede uma pessoa ou um assento de cada vez.
+**Preciso de pagar?** Não para começar. Segundo a [ajuda do Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude), as skills também funcionam no plano grátis: comprime a pasta `genealogia-portuguesa/` em zip, liga a execução de código nas definições e carrega o zip em **Customize → Skills**. O que pede plano pago é o Claude navegar sozinho nos arquivos; sem isso, abres tu a imagem e mandas-lha. Não testámos contas gratuitas: se os limites forem curtos, pede um assento de cada vez.
 
 **Funciona no ChatGPT ou no Gemini?** Em parte. Vê [o que testámos](#no-chatgpt-e-no-gemini).
 
@@ -37,7 +39,9 @@ Se o assistente não abrir a ligação, abre-a tu, copia o texto e cola-o na con
 
 **Não encontro nada.** Nem tudo está na internet, há livros perdidos e nomes escritos de várias maneiras. Um zero numa pesquisa não prova que a pessoa não existiu ali. Vê [quando o online acaba](genealogia-portuguesa/references/quando-o-online-acaba.md).
 
-**Estou no Brasil (ou noutro país).** Serve para o lado português. Primeiro é preciso saber a freguesia de origem: vê [família fora de Portugal](genealogia-portuguesa/references/familia-fora-de-portugal.md). Não cobre arquivos de outros países.
+**Estou no Brasil (ou noutro país).** Sim. Há um guia para [Brasil, Venezuela, Estados Unidos e Havai](genealogia-portuguesa/references/destinos-brasil-venezuela-eua.md) e outro para [o resto](genealogia-portuguesa/references/familia-fora-de-portugal.md). O objetivo continua a ser chegar à freguesia de origem.
+
+**Há fotografias dos meus antepassados?** Às vezes. Vê [onde procurar](genealogia-portuguesa/references/fotografias.md).
 
 ## Porque fiz isto
 

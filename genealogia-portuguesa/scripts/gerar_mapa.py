@@ -6,7 +6,7 @@ Uso: gerar_mapa.py arvore.json mapa.html --raiz <id> [--lugares lugares.json]
 Na primeira vez cria lugares.json com os nomes dos lugares e «null». Preenche cada um com
 [latitude, longitude], à mão ou com a ajuda do assistente (confirma no arquivo qual é a freguesia,
 porque há nomes repetidos), e corre outra vez. Quem pode estar vivo fica de fora.
-O mapa de fundo precisa de internet (OpenStreetMap); a tabela lê-se sem ela.
+O mapa é um só ficheiro e abre sem internet (contornos de contornos.json, Natural Earth).
 """
 import argparse
 import html
@@ -17,6 +17,94 @@ import re
 from gerar_arvore_html import ler, possivelmente_vivo
 
 INCERTO = {"hip", "duv"}
+
+
+# Tudo dentro do ficheiro: abre sem internet e em pré-visualizações que bloqueiam pedidos de fora.
+MODELO = '''<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Os lugares da família</title>
+<style>body{font-family:Georgia,serif;margin:0;background:#f7f2e8;color:#3a2a1a}
+#caixa{position:relative}svg{display:block;width:100%;height:72vh;background:#cfe0ea;touch-action:none;cursor:grab}
+.terra{fill:#e6e0d0;stroke:#b3a88e;stroke-width:1;vector-effect:non-scaling-stroke}
+.pt{fill:#fbf3dc;stroke:#8a7650}.cidade{fill:#6d6455;font-style:italic}
+circle{fill:#b4531f;fill-opacity:.75;stroke:#fff;cursor:pointer;vector-effect:non-scaling-stroke}
+text{paint-order:stroke;stroke:#fff;stroke-linejoin:round;pointer-events:none;fill:#2b1b0e}
+#botoes{display:flex;flex-wrap:wrap;gap:8px;margin:12px}button{font:inherit;padding:6px 14px;border:1px solid #8a3b12;border-radius:20px;background:#fff;color:#8a3b12;cursor:pointer}
+#quem{position:absolute;top:10px;right:10px;width:min(340px,80%);max-height:90%;overflow:auto;background:#fffdf8;border-radius:10px;box-shadow:0 2px 12px #0004;padding:0 14px 8px;display:none}
+h1,table,p.nota{margin:12px}h3{margin:10px 0 4px;font-size:1rem}td,th{padding:3px 10px;text-align:left}</style></head><body>
+<h1>Os lugares da família</h1>
+<div id="botoes"></div>
+<div id="caixa"><svg id="mapa" preserveAspectRatio="xMidYMid meet"></svg><div id="quem"></div></div>
+<p class="nota">Arrasta para andar, usa a roda ou os botões + e − para aproximar, carrega num círculo para ver quem.
+Círculos próximos juntam-se e separam-se ao aproximar. Contornos: Natural Earth.</p>
+<table><tr><th>Lugar</th><th>Factos</th><th>No mapa</th></tr>__LINHAS__</table>
+<script>
+const P=__PONTOS__, C=__CONTORNOS__, K=0.8, svg=document.getElementById('mapa'), quem=document.getElementById('quem');
+const NS='http://www.w3.org/2000/svg';
+const novo=(nome,atr,pai)=>{const x=document.createElementNS(NS,nome);for(const a in atr)x.setAttribute(a,atr[a]);pai.appendChild(x);return x};
+const fundo=novo('g',{},svg), frente=novo('g',{},svg);
+for(const [aneis,classe] of [[C.mundo,'terra'],[C.vizinhos,'terra'],[C.pt,'terra pt']])for(const r of aneis)novo('path',{d:'M'+r.map(p=>(p[0]*K).toFixed(3)+' '+(-p[1]).toFixed(3)).join('L')+'Z',class:classe},fundo);
+// cidades de referência para a pessoa se orientar
+const CIDADES=[['Lisboa',38.72,-9.14],['Porto',41.15,-8.61],['Braga',41.55,-8.42],['Bragança',41.81,-6.76],['Vila Real',41.30,-7.74],['Viseu',40.66,-7.91],['Aveiro',40.64,-8.65],['Guarda',40.54,-7.27],['Coimbra',40.21,-8.43],['Leiria',39.74,-8.81],['Castelo Branco',39.82,-7.49],['Santarém',39.24,-8.69],['Portalegre',39.29,-7.43],['Setúbal',38.52,-8.89],['Évora',38.57,-7.91],['Beja',38.02,-7.86],['Faro',37.02,-7.93],['Funchal',32.65,-16.91],['Santana',32.80,-16.88],['Calheta',32.72,-17.18],['Ponta Delgada',37.74,-25.67],['Angra do Heroísmo',38.66,-27.22],['Horta',38.53,-28.63]];
+let v={x:0,y:0,l:1};  // centro e largura da vista, em graus
+const escala=()=>{const r=svg.getBoundingClientRect();return {r,px:v.l/r.width}};
+function desenhar(){
+ const {r,px}=escala(), alt=r.height*px;
+ svg.setAttribute('viewBox',[v.x-v.l/2,v.y-alt/2,v.l,alt].join(' '));
+ frente.textContent='';
+ const grupos=[];
+ for(const p of [...P].sort((a,b)=>b.n-a.n)){
+  const x=p.c[1]*K,y=-p.c[0];
+  const g=grupos.find(g=>Math.hypot(g.x-x,g.y-y)<22*px);
+  if(g){g.n+=p.n;g.t+=p.t}else grupos.push({x,y,n:p.n,t:p.t,nome:p.nome});
+ }
+ const caixas=[];
+ if(v.l<14)for(const [nome,lat,lon] of CIDADES){
+  const x=lon*K,y=-lat,w=nome.length*7*px,b=[x,y-12*px,x+w+6*px,y+4*px];
+  if(caixas.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1])||grupos.some(g=>Math.hypot(g.x-x,g.y-y)<30*px))continue;
+  caixas.push(b);
+  novo('text',{x,y,class:'cidade','font-size':12*px,'stroke-width':3*px},frente).textContent='· '+nome;
+ }
+ for(const g of grupos){const m=Math.min(6+1.6*Math.sqrt(g.n),22)*px*.8;caixas.push([g.x-m,g.y-m,g.x+m,g.y+m])}
+ for(const g of grupos){
+  const raio=Math.min(6+1.6*Math.sqrt(g.n),22);
+  const c=novo('circle',{cx:g.x,cy:g.y,r:raio*px},frente);
+  c.addEventListener('click',()=>{quem.innerHTML='<p><button>fechar</button></p>'+g.t;quem.style.display='block';quem.querySelector('button').onclick=()=>quem.style.display='none'});
+  const nome=g.nome.split(',')[0]+' ('+g.n+')', w=nome.length*7*px, h=16*px;
+  for(const [dx,dy] of [[raio*px+3*px,5*px],[-raio*px-3*px-w,5*px],[-w/2,-raio*px-5*px],[-w/2,raio*px+15*px]]){
+   const b=[g.x+dx,g.y+dy-h*.8,g.x+dx+w,g.y+dy+h*.2];
+   if(caixas.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;
+   caixas.push(b);
+   novo('text',{x:g.x+dx,y:g.y+dy,'font-size':13*px,'stroke-width':3*px},frente).textContent=nome;break;
+  }
+ }
+}
+function ver(lon1,lat1,lon2,lat2){
+ const r=svg.getBoundingClientRect();
+ v={x:(lon1+lon2)/2*K,y:-(lat1+lat2)/2,l:Math.max((lon2-lon1)*K,(lat2-lat1)*r.width/r.height)};desenhar();
+}
+function familia(){
+ if(!P.length)return ver(-9.7,36.9,-6.1,42.2);
+ // enquadra onde estão 98% dos factos: um emigrante isolado não encolhe o resto (está no «Mundo»)
+ const total=P.reduce((s,p)=>s+p.n,0);
+ const limites=i=>{const o=[...P].sort((a,b)=>a.c[i]-b.c[i]);let soma=0,min=null,max=null;
+  for(const p of o){soma+=p.n;if(min===null&&soma>=total*.01)min=p.c[i];if(max===null&&soma>=total*.99)max=p.c[i]}return [min,max]};
+ const [a1,a2]=limites(0),[o1,o2]=limites(1), m=Math.max(.04,(o2-o1)*.15);
+ ver(o1-m,a1-m,o2+m,a2+m);
+}
+const zoom=f=>{v.l=Math.min(320,Math.max(.03,v.l*f));desenhar()};
+for(const [nome,faz] of [['A família',familia],['Madeira',()=>ver(-17.3,32.6,-16.6,32.9)],['Continente',()=>ver(-9.7,36.9,-6.1,42.2)],
+ ['Açores',()=>ver(-31.4,36.8,-24.9,39.8)],['Mundo',()=>ver(-130,-45,60,65)],['+',()=>zoom(.6)],['−',()=>zoom(1.7)]]){
+ const b=document.createElement('button');b.textContent=nome;b.onclick=faz;document.getElementById('botoes').appendChild(b);
+}
+svg.addEventListener('wheel',ev=>{ev.preventDefault();zoom(ev.deltaY>0?1.25:.8)},{passive:false});
+let de=null;
+svg.addEventListener('pointerdown',ev=>{if(ev.target.tagName!=='circle'){de=[ev.clientX,ev.clientY];svg.setPointerCapture(ev.pointerId)}});
+svg.addEventListener('pointermove',ev=>{if(!de)return;const {px}=escala();v.x-=(ev.clientX-de[0])*px;v.y-=(ev.clientY-de[1])*px;de=[ev.clientX,ev.clientY];desenhar()});
+svg.addEventListener('pointerup',()=>de=null);
+addEventListener('resize',desenhar);
+familia();
+</script></body></html>'''
 
 
 def lugares_dos_antepassados(pessoas, raiz):
@@ -72,37 +160,21 @@ def coordenadas(lugares, caminho):
 
 def gerar(lugares, coords):
     ordem = sorted(lugares, key=lambda n: (-len(lugares[n]), n))
-    juntos = {}  # um só círculo por coordenada
+    juntos = {}  # um só ponto por coordenada
     for n in ordem:
         if n in coords:
             juntos.setdefault(tuple(coords[n]), []).append(n)
-    pontos = [{"c": list(c), "n": sum(len(lugares[n]) for n in nomes),
-               "t": "".join("<b>" + html.escape(n) + "</b><br>" + "<br>".join(map(html.escape, lugares[n])) + "<br>"
+    pontos = [{"c": list(c), "n": sum(len(lugares[n]) for n in nomes), "nome": nomes[0],
+               "t": "".join("<h3>" + html.escape(n) + "</h3><p>" + "<br>".join(map(html.escape, lugares[n])) + "</p>"
                             for n in nomes)}
               for c, nomes in juntos.items()]
     linhas = "".join(
         f"<tr><td>{html.escape(n)}</td><td>{len(lugares[n])}</td>"
         f"<td>{'sim' if n in coords else 'falta a coordenada'}</td></tr>" for n in ordem)
     dados = json.dumps(pontos, ensure_ascii=False).replace("<", "\\u003c")
-    return f"""<!doctype html>
-<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Os lugares da família</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<style>body{{font-family:Georgia,serif;margin:0;background:#f7f2e8}}#mapa{{height:70vh}}
-h1,table,p{{margin:12px}}td,th{{padding:3px 10px;text-align:left}}</style></head><body>
-<h1>Os lugares da família</h1><div id="mapa"></div>
-<p>Cada círculo é um lugar; quanto maior, mais factos há lá. Carrega para ver quem.</p>
-<table><tr><th>Lugar</th><th>Factos</th><th>No mapa</th></tr>{linhas}</table>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script>
-const P={dados};
-if(window.L&&P.length){{
-const m=L.map('mapa');
-L.tileLayer('https://tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png',{{attribution:'&copy; OpenStreetMap'}}).addTo(m);
-for(const p of P)L.circleMarker(p.c,{{radius:6+3*Math.sqrt(p.n),color:'#8a3b12'}}).bindPopup(p.t,{{maxHeight:240}}).addTo(m);
-m.fitBounds(P.map(p=>p.c),{{padding:[30,30],maxZoom:13}});
-}}else document.getElementById('mapa').style.display='none';
-</script></body></html>"""
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "contornos.json"), encoding="utf-8") as f:
+        contornos = f.read()
+    return MODELO.replace("__LINHAS__", linhas).replace("__CONTORNOS__", contornos).replace("__PONTOS__", dados)
 
 
 def main():

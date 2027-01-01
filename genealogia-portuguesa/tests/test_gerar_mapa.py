@@ -69,3 +69,9 @@ def test_data_aproximada_mostra_o_ano_inteiro(tmp_path):
     subprocess.run([sys.executable, str(SCRIPT), str(tmp_path / "a.json"), str(tmp_path / "m.html"), "--raiz", "eu",
                     "--lugares", str(tmp_path / "l.json")], check=True)
     assert "nasceu 1650" in (tmp_path / "m.html").read_text(encoding="utf-8")
+
+
+def test_o_mapa_nao_pede_nada_a_internet(tmp_path):
+    _, html = correr(tmp_path, {"Vila <Um>": [32.66, -16.98]})
+    assert "src=" not in html and "href=" not in html and "https://" not in html
+    assert "Continente" in html and "Madeira" in html

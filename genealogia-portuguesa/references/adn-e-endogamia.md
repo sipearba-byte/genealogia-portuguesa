@@ -1,6 +1,6 @@
 # ADN e endogamia (ilhas e terras pequenas)
 
-*Verificado em dezembro de 2026. As empresas mudam regras com frequência: confirma antes de decidir.*
+*Verificado em dezembro de 2026 e janeiro de 2027. As empresas mudam regras com frequência: confirma antes de decidir.*
 
 ## O que o ADN faz e não faz
 - **Complementa** os documentos; não os substitui. A prova de cada antepassado continua documental.
@@ -9,6 +9,23 @@
 - As percentagens de origem não dizem quem foram os antepassados: para nomes e datas, começa pelos assentos (os antigos estão online e são gratuitos).
 - **Privacidade**: confirma onde a empresa guarda os dados, se os podes apagar e quem lhes pode aceder. Bases de ADN já foram usadas pela polícia para identificar pessoas através de parentes afastados (caso «Golden State Killer», EUA, 2018).
 - Para perguntas antigas numa só linha: **Y-ADN** (linha paterna direta) e **ADNmt** (linha materna direta).
+
+## Que teste fazer (preços vistos a 1 de janeiro de 2027)
+**Primeiro a pergunta, depois o teste.** Para achar parentes e confirmar pais e avós, um teste **autossómico** chega. Y-ADN e ADNmt só respondem a perguntas sobre uma linha e custam mais.
+
+| Objetivo | Escolha sensata | O que saber antes de pagar |
+|---|---|---|
+| Começar, com árvore no mesmo sítio e parentes na Europa | **MyHeritage** | O kit custa cerca de 89 € (há promoções perto de 20) mais portes. Ver os parentes é grátis; parentes em comum, árvores dos *matches* e outras ferramentas avançadas pedem subscrição |
+| A maior base de dados, útil se há família nos EUA, Reino Unido ou antigas colónias britânicas | **AncestryDNA** (envia para Portugal) | Cerca de 45 € mais portes; não tem navegador de cromossomas |
+| Um ficheiro aceite em mais sítios | **23andMe** (loja internacional) | Cerca de 99 dólares; a base é menos virada para árvores. Os relatórios de saúde podem assustar: podem ser recusados |
+| Linha paterna direta de um apelido | **FamilyTreeDNA Y-37** ou mais (só homens) | 119 dólares o Y-37, 249 o Y-111, 449 o Big Y-700. Só vale com uma pergunta concreta e outro homem para comparar |
+| Linha materna direta | **FamilyTreeDNA mtFull** | 159 dólares; raramente resolve uma pergunta dos últimos 200 anos |
+
+- **Madeira, Açores e aldeias pequenas:** com endogamia, testar **mais pessoas das gerações antigas** vale mais do que um teste mais caro numa só.
+- **A regra que mais pesa:** testa primeiro a pessoa viva mais velha de cada lado (avó antes do neto), com o consentimento dela.
+- **Vários sítios:** não há hoje um teste que entre em todos. A FamilyTreeDNA recusa os ficheiros novos da MyHeritage e da AncestryDNA (desde o outono de 2025). No GEDmatch e na Living DNA confirma na altura se aceitam o teu ficheiro. Guarda sempre o ficheiro original.
+- **Ao ativar o kit:** ativa antes de enviar a amostra; liga cada kit à pessoa certa na árvore; os consentimentos de investigação e de partilha de dados são opcionais.
+- **Antes de comprar**, confirma o preço, os portes e se há renovação automática de subscrição.
 
 ## Quanto ADN se espera (total partilhado, sem endogamia)
 São as médias teóricas; o valor real varia muito, e quanto mais longe o parentesco mais as faixas se sobrepõem. Para um valor concreto usa o *Shared cM Project* (ferramenta no DNA Painter).

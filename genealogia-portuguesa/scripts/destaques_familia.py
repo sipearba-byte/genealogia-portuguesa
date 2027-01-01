@@ -66,14 +66,19 @@ def destaques(pessoas, raiz):
         (p, m), n = filhos.most_common(1)[0]
         saida.append(f"O casal com mais filhos registados na árvore: {nome(p)} e {nome(m)}, {n} filhos.")
 
+    def certo(pid, campo):  # «depois de 2001» ou «c. 1900» não dão uma idade
+        a, aproximado = ano(pessoas[pid].get(campo))
+        return None if aproximado else a
+
     idades, vidas = {}, {}
     for i in datados:
         n = ano_de(i, "nascimento")
         casamentos = [a for a in (ano(c)[0] for c in pessoas[i].get("casamento") or []) if a]
         if casamentos and 12 <= min(casamentos) - n <= 80:
             idades[i] = min(casamentos) - n
-        if ano_de(i, "obito") and 0 <= ano_de(i, "obito") - n <= 110:
-            vidas[i] = ano_de(i, "obito") - n
+        o = certo(i, "obito")
+        if o and certo(i, "nascimento") and 0 <= o - n <= 110:
+            vidas[i] = o - n
     if idades:
         a, b = min(idades, key=idades.get), max(idades, key=idades.get)
         saida.append(f"Casou mais cedo: {nome(a)}, com cerca de {idades[a]} anos.")

@@ -17,7 +17,8 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 - **Um papel vale mais que dez perguntas.** Convida logo a mandar a foto de um papel de casa (certidão, santinho, caderneta, passaporte, foto com data no verso) e a dizer quem é a pessoa mais velha da família com quem se pode falar. Com a foto, lê, anota o que lá está escrito e diz o que falta. Prepara três a cinco perguntas para essa pessoa (`templates/guiao-entrevista-familia.md`), sem parar a pesquisa à espera da resposta.
 - Se o objetivo da pessoa ainda não é claro, a pergunta é sobre o objetivo: provar a linha direta o mais longe possível, conhecer as histórias das pessoas, ou preparar algo para a família (livro, árvore, nacionalidade). Com opção por defeito: «se não souberes, começamos pelo registo de nascimento da tua avó e vamos contando as histórias».
 - Se o objetivo já é claro, a pergunta é sobre o dado de partida mais útil (nome e freguesia da avó, por exemplo), também com opção por defeito. Se a pessoa não souber nem o nome, o ponto de partida é a certidão de nascimento dela própria ou a do pai ou da mãe.
-- Se a terra for fora de Portugal, vê `references/familia-fora-de-portugal.md` (o tombo.pt não serve lá).
+- Se a terra for fora de Portugal, vê `references/familia-fora-de-portugal.md` (o tombo.pt não serve lá). Se um antepassado passou pelo Brasil, Venezuela, Estados Unidos ou Havai, segue `references/destinos-brasil-venezuela-eua.md` sem sair do método: a pessoa não precisa de trocar de ferramenta.
+- Se perguntar por fotografias dos antepassados, vê `references/fotografias.md`.
 - Se a pessoa falar de uma terra portuguesa, a resposta curta leva sempre uma linha sobre os livros: o tombo.pt mostra quais existem; uma aldeia pode pertencer a uma freguesia maior; pode haver livros perdidos ou sem pesquisa por texto (folheiam-se as imagens).
 - Se pedir «passo a passo» ou trouxer achados para registar, segue `references/construir-a-arvore.md`.
 - Se disser «encontrei o casamento dos avós, e agora?»: primeiro confirma a ligação (a certidão de nascimento do pai ou da mãe nomeia este casal?); sem isso é `hip`. Depois anota do assento os bisavós, as naturalidades e as idades, e dá um só passo seguinte: o nascimento ou batismo de um dos avós (antes de 1911, livro paroquial).
@@ -62,7 +63,7 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 **Retomar:** se há ficheiros de sessões anteriores, lê primeiro o `RETOMA.md` e começa pelo próximo passo que lá está, sem voltar a perguntar o que já se sabe. No fim de cada sessão (ou quando a pessoa disser que vai parar), escreve-o ou atualiza-o: última coisa feita, livro e imagem onde paraste, **um** próximo passo, o que só a pessoa pode fazer e os becos a não repetir. Cabe num ecrã.
 
 ### 1. Começar pelos vivos
-Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou. Sugere que fale com os mais velhos **agora** — a memória oral é o que nenhum arquivo tem para o século XX. Guião em `templates/guiao-entrevista-familia.md`.
+Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou. Pergunta também o que já tem guardado (pesquisas antigas, certidões, fotos, digitalizações) e lê isso antes de pedires ou pesquisares de novo. Sugere que fale com os mais velhos **agora** — a memória oral é o que nenhum arquivo tem para o século XX. Guião em `templates/guiao-entrevista-familia.md`.
 
 Nunca peças números de documentos (cartão de cidadão, NIF, CPF) nem palavras-passe: não fazem falta para pesquisar antepassados.
 
@@ -105,7 +106,10 @@ Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.
 - `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
 - `scripts/verificar_transcricao.py arvore.json` — apelidos que estão nos campos e não aparecem na transcrição do assento (para rever na imagem).
 - `scripts/amostra_cega.py arvore.json` — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
-- `scripts/json_para_gedcom.py arvore.json arvore.ged` (por defeito, quem pode estar vivo fica sem nome nem dados; `--incluir-vivos` desliga) — GEDCOM para MyHeritage, FamilySearch, Ancestry.
+- `scripts/parentesco.py arvore.json ID_A ID_B` — grau de parentesco entre duas pessoas, para conferir uma dispensa.
+- `scripts/pessoas_repetidas.py pasta_dos_assentos` — padrinhos, testemunhas e pais que aparecem em mais de um assento.
+- `scripts/tiras.py folha.jpg img1.jpg img2.jpg --caixa 0,0,0.25,1` — o mesmo recorte de várias imagens numa folha, para folhear mais depressa.
+- `scripts/json_para_gedcom.py arvore.json arvore.ged` (as hipóteses ficam na nota e não como pais; `--incluir-hipoteses` muda isso; por defeito, quem pode estar vivo fica sem nome nem dados; `--incluir-vivos` desliga) — GEDCOM para MyHeritage, FamilySearch, Ancestry.
 
 ### 7. Quando o online acaba
 `references/quando-o-online-acaba.md` (sala de leitura, dispensas, testamentos, inventários, róis, fontes fiscais, habilitações, memória oral). Para a Madeira antes de 1700: `references/madeira-1500-1700.md`. ADN: `references/adn-e-endogamia.md`.
@@ -141,9 +145,13 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/perguntas-que-toda-a-gente-faz.md` | Apelidos antigos, origem do apelido, porque emigraram, onde era a casa, por onde começar com pouco |
 | `references/construir-a-arvore.md` | «Guia-me», «passo a passo», achados para ficheiro, arrumar material, prenda, exposto, emigrante, freguesia desconhecida, retomar noutra conversa, poupar créditos |
 | `references/familia-fora-de-portugal.md` | Antepassado nascido noutro país ou que emigrou (Brasil, África, Goa, Macau, Américas, Europa) |
+| `references/destinos-brasil-venezuela-eua.md` | Antepassado que emigrou, nasceu ou viveu no Brasil, na Venezuela, nos Estados Unidos ou no Havai |
+| `references/fotografias.md` | Procurar retratos e fotografias de antepassados |
+| `templates/prompt-para-qualquer-ia.md` | A pessoa quer passar o método a alguém que não paga ou usa outro assistente |
 | `references/arquivos-por-regiao.md` | Onde estão os livros; datas que mudam o conteúdo dos assentos |
 | `references/familysearch-texto-completo.md` | Antes de pesquisar no FamilySearch; quando uma pesquisa dá zero |
 | `references/ler-assentos.md` | Para ler e interpretar um assento |
+| `references/latim-nos-assentos.md` | Assento ou dispensa em latim, parentescos antigos, meses abreviados (7bris, 8bris) |
 | `references/leitura-com-ia.md` | Antes de transcrever imagens com IA |
 | `references/letra-antiga.md` | Assento dado como ilegível, letra dos séculos XVI–XVIII, tinta desbotada ou que passa do verso |
 | `references/armadilhas.md` | Antes de ligar duas pessoas |

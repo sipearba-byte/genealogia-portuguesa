@@ -153,13 +153,105 @@ def _prova_de_morte_pela_idade(p, pessoas, hoje):
     return False
 
 
+_DIZ_VIVO = re.compile(r"\bviv(?:[oae]s?|ia[m]?|endo)\b|sem\s+(?:data\s+de\s+)?[oó]bito|"
+                       r"n[aã]o\s+(?:faleceu|morreu|encontrad|achad)|por\s+(?:encontrar|procurar)", re.I)
+_DIZ_MORTO = re.compile(r"falec|morreu|morrid|enterr|sepult|\bmort[oa]\b|defunt|†", re.I)
+
+
+def _prova_de_obito(obito):
+    """O campo do óbito diz mesmo que a pessoa morreu? «Desconhecido», «não sei» ou campos vazios não dizem."""
+    if isinstance(obito, dict):
+        if _DIZ_VIVO.search(" ".join(str(v) for v in obito.values() if v)):
+            return False
+        data = obito.get("data")
+        if not data:  # só o lugar (da morte ou do enterro) também serve
+            return bool(str(obito.get("local") or "").strip())
+        obito = data
+    if obito is None or obito is False:
+        return False
+    if obito is True:
+        return True
+    s = str(obito).strip()
+    negado = re.search(r"n[aã]o\s+(?:faleceu|morreu)|sem\s+(?:data\s+de\s+)?[oó]bito", s, re.I)
+    if negado:
+        return False
+    if _DIZ_MORTO.search(s):
+        return True
+    if _DIZ_VIVO.search(s):
+        return False
+    return s == "?" or bool(re.search(r"\d{4}", s))
+
+
+TEXTOS = ("notas", "curiosidades", "factos", "casamento", "oficio", "sitio", "porque_pai", "porque_mae")
+
+
+def _formas(p):
+    partes = str(p.get("nome", "")).split()
+    return {" ".join(partes).lower(), f"{partes[0]} {partes[-1]}".lower()} if len(partes) > 1 else set()
+
+
+def mencoes_de_vivos(pessoas, ocultos):
+    """(falecido, vivo) sempre que um texto de um falecido traz o nome de alguém que ficou oculto."""
+    nomes = {pid: f for pid in ocultos if (f := _formas(pessoas[pid]))}
+
+    def textos(v):
+        if isinstance(v, str):
+            yield v
+        elif isinstance(v, dict):
+            for x in v.values():
+                yield from textos(x)
+        elif isinstance(v, list):
+            for x in v:
+                yield from textos(x)
+
+    achados = []
+    for pid, p in pessoas.items():
+        if pid in ocultos:
+            continue
+        campos = [p.get(c) for c in TEXTOS]
+        corpo = " ".join(" ".join(textos(campos)).split()).lower()
+        for vivo, formas in nomes.items():
+            if any(re.search(rf"\b{re.escape(n)}\b", corpo) for n in formas):
+                achados.append((p.get("nome", pid), pessoas[vivo].get("nome", vivo)))
+    return achados
+
+
+def sem_mencoes(pessoas, ocultos):
+    """Cópia para partilhar: dos textos dos falecidos sai cada frase que traz o nome de um vivo. Avisa o que tirou."""
+    achados = mencoes_de_vivos(pessoas, ocultos)
+    if not achados:
+        return pessoas
+    out = dict(pessoas)
+    for morto, vivo in achados:
+        print(f"AVISO: o texto de {morto} fala de {vivo}, que pode estar vivo. Tirei essa parte da versão partilhada.")
+    nomes = [n for pid in ocultos for n in _formas(pessoas[pid])]
+
+    def fala(s):
+        s = " ".join(s.split()).lower()
+        return any(re.search(rf"\b{re.escape(n)}\b", s) for n in nomes)
+
+    def limpar(v):
+        if isinstance(v, str):
+            pedacos = re.split(r"(\n|(?<=[.!?;]) +)", v)  # frases e separadores, alternados
+            resto = "".join(x + s for x, s in zip(pedacos[::2], pedacos[1::2] + [""]) if not fala(x)).strip()
+            return "" if fala(resto) else resto
+        if isinstance(v, dict):
+            return {k: y for k, x in v.items() if (y := limpar(x)) not in ("", [], {})}
+        if isinstance(v, list):
+            return [y for x in v if (y := limpar(x)) not in ("", [], {})]
+        return v
+
+    for pid, p in pessoas.items():
+        if pid not in ocultos:
+            out[pid] = {k: limpar(v) if k in TEXTOS else v for k, v in p.items()}
+    return out
+
+
 def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
     nascimento, só é dado como falecido se casou há 90 anos ou mais, se um dos pais nasceu há 170
     anos ou mais, ou se tem um descendente nascido há mais de 100 anos."""
-    obito = p.get("obito")
-    # «ainda viva» escrito no campo do óbito não é um óbito
-    if obito and not re.search(r"\bviv[oa]\b", str(obito), re.I):
+    if _prova_de_obito(p.get("obito")):
         return False
     hoje = datetime.date.today().year
     a = _ano(p)
@@ -225,6 +317,8 @@ def texto_por_grau(contas):
 
 
 def preparar(pessoas, so_falecidos):
+    if so_falecidos:
+        pessoas = sem_mencoes(pessoas, {pid for pid, p in pessoas.items() if possivelmente_vivo(p, pessoas)})
     out = {}
     for pid, p in pessoas.items():
         vivo = so_falecidos and possivelmente_vivo(p, pessoas)
@@ -382,7 +476,7 @@ __CONTAR__
   </div>
   <div id="arvleg"></div>
 </section>
-<footer>Carrega numa pessoa para ver os detalhes. Cada facto indica a fonte e o grau de certeza.<br>Gerado com a skill genealogia-portuguesa.</footer>
+<footer>Carrega numa pessoa para ver os detalhes. As fontes e o grau de certeza aparecem quando foram registados.<br>Gerado com a skill genealogia-portuguesa.</footer>
 <script>
 const P = __DADOS__;
 const RAIZ = "__RAIZ__";
@@ -600,7 +694,7 @@ const ARV = (() => {
       const p = P[s.id], priv = !!p.privado, dup = porId[s.id].length > 1, escondidos = !s.aberto ? s.total : 0;
       const gr = el("g", {class: "no" + (priv ? " priv" : ""), transform: `translate(${s.x} ${s.y})`}, g);
       el("rect", {class: "f", width: NW, height: NH, rx: 10, fill: s.g === 0 ? "#fff6e0" : (s.lado === "p" ? "#e6eef7" : "#f8ead6")}, gr);
-      const cor = s.cert && CERT[s.cert] ? CERT[s.cert][1] : (s.g === 0 ? "#8a5a2b" : "#2e7d32");
+      const cor = s.cert && CERT[s.cert] ? CERT[s.cert][1] : (s.g === 0 ? "#8a5a2b" : "#b9b0a0");
       el("rect", {x: 0, y: 8, width: 5, height: NH - 16, rx: 2.5, fill: cor}, gr);
       const nl = linhas(p.nome), d = datas(p), ys = nl.length === 2 ? [20, 35] : [d ? 24 : 35];
       nl.forEach((t, i) => { el("text", {x: 16, y: ys[i], "font-size": 14}, gr).textContent = t; });
@@ -640,6 +734,7 @@ const ARV = (() => {
     const v = new Set(nos.map(s => s.cert).filter(Boolean)), l = [];
     l.push(`<span><i style="background:#e6eef7"></i>linha do pai</span><span><i style="background:#f8ead6"></i>linha da mãe</span>`);
     Object.keys(CERT).filter(c => v.has(c)).forEach(c => l.push(`<span><i style="background:${CERT[c][1]}"></i>${CERT[c][0]}</span>`));
+    if(nos.some(s => s.g > 0 && !CERT[s.cert])) l.push(`<span><i style="background:#b9b0a0"></i>sem grau indicado</span>`);
     l.push(`<span style="flex-basis:100%;justify-content:center">A barra colorida à esquerda de cada cartão mostra a certeza da ligação ao filho/filha por cima.</span>`);
     if(nos.some(s => s.fim)) l.push(`<span><i style="background:#d9692f;border-radius:50%"></i>aqui a linha pára (pais por descobrir)</span>`);
     if(Object.values(porId).some(a => a.length > 1)) l.push(`<span><i style="background:#b8860b;border-radius:50%"></i>2× = o mesmo antepassado por mais de um caminho</span>`);

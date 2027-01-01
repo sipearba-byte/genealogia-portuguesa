@@ -1,5 +1,7 @@
 # Ler assentos paroquiais portugueses
 
+**Idades ditas:** quem tem N anos no ano A nasceu, em princípio, em A−N−1 ou A−N. Com várias idades, vê onde os intervalos se cruzam em vez de fazeres a média; se não se cruzam, as idades estão erradas ou são duas pessoas.
+
 ## O que cada tipo de assento costuma dar
 
 | Assento | Dá quase sempre | Dá às vezes |

@@ -25,10 +25,15 @@ Só depois vai ao batismo, e confirma que é a mesma pessoa pelos pais ou pela d
 ## Quem nasceu no Brasil
 As listas de imigrantes não o apanham. Procura o registo civil no cartório do lugar e o batismo na paróquia (no FamilySearch, por exemplo, os registos católicos de São Paulo, coleção 2177299) (c). Cada coleção em linha tem os seus anos: vê-os antes de dar um zero por bom. Se os pais eram portugueses, o ramo volta a Portugal pelo assento dele.
 
+## Quem morreu no Brasil ou no Ultramar antes de 1833
+Na Torre do Tombo, o **Juízo da Índia e Mina, Justificações Ultramarinas** (série do Brasil, 1700 a 1833) guarda os processos de herdeiros de quem morreu fora. Podem dizer a naturalidade, quem eram os pais, irmãos e sobrinhos, e às vezes juntam o testamento. Procura no DigitArq pelo nome do falecido e pelos apelidos dos herdeiros.
+
 ## Países europeus
 Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia: usa a skill `genealogia-europeia`.
 
 ## Fora da Europa
+Brasil, Venezuela, Estados Unidos e Havai têm um guia próprio: `destinos-brasil-venezuela-eua.md`.
+
 | Onde | Por onde começar | Cuidado |
 |---|---|---|
 | **Brasil** | Ficheiros de estrangeiros no FamilySearch (coleção 5000160) (v); Arquivo Nacional, entradas de estrangeiros 1875–1987 (serviço em gov.br) (v); base de entrada de portugueses 1808–1842 e listas de passageiros do Rio a partir de 1873 e de Santos a partir de 1894, no mesmo arquivo (v); São Paulo: livros da hospedaria no Museu da Imigração, pesquisa por apelido (v); paróquia e cartório para nascimentos, casamentos e óbitos | Não há índice nacional de nomes: procura estado a estado. O município de hoje pode não existir na data: vê de qual saiu. O registo civil obrigatório é de 1889 (c) |

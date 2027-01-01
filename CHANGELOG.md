@@ -3,6 +3,35 @@
 ## Por publicar (o número sai na fusão)
 - Guia de letra antiga: procurador, avós, filhos legitimados e nomes com lugar.
 
+
+## 0.3.64 — janeiro de 2027
+
+- Guia para antepassados no Brasil, na Venezuela, nos Estados Unidos e no Havai.
+- Onde procurar fotografias de antepassados.
+- Texto pronto a colar em qualquer assistente de IA, para quem não paga ou não pode instalar.
+
+## 0.3.63 — janeiro de 2027
+
+- Três ferramentas novas: grau de parentesco entre duas pessoas; quem se repete nos assentos lidos; o mesmo recorte de várias imagens numa folha.
+- GEDCOM exportado: uma ligação que é só hipótese já não sai como pai ou mãe (fica na nota).
+- GEDCOM importado: pais adotivos ficam nas notas e o que não passou é listado.
+- Latim e parentescos antigos, dioceses que mudaram, transcrição dos casamentos depois de 1940, herdeiros de quem morreu no Brasil, fotografias antigas, candidatos recusados, homónimos lado a lado, acompanhar pedidos e idades ditas.
+- Árvore, livro e GEDCOM para partilhar: a frase de um falecido que nomeia alguém que pode estar vivo agora é retirada, além de avisada.
+- Árvore: ligações sem grau já não aparecem a verde, como se estivessem provadas; o rodapé já não promete fontes que não há.
+- GEDCOM importado com dois pais ou duas mães: essa ligação fica «em dúvida».
+- Destaques: uma data como «depois de 2001» já não dá uma idade.
+- Duas dicas novas: aproveitar os outros assentos da mesma folha e pensar no que o documento responde antes de pagar por ele.
+
+## 0.3.62 — janeiro de 2027
+
+- Proteção de vivos: «desconhecido», «não sei», «sem óbito», «vive em…» ou um óbito vazio já não contam como falecimento.
+- GEDCOM importado: «BET 1900 AND 1950» e «FROM» ficam como intervalo, em vez de «c. 1900».
+- GEDCOM exportado: datas como «entre 1900 e 1910», «12/05/1880», «5 de maio de 1880» ou «década de 1880» saem certas; registo do remetente, «@» e linhas longas segundo a norma 5.5.1.
+- Apelidos com partícula: «Maria /da Conceição/», «João /de Sousa/».
+- Aviso quando o texto de um falecido fala de alguém que pode estar vivo.
+- Auditoria: «depois de 1950» no óbito do pai já não dá erro.
+- Importar um GEDCOM com dois pais ou duas mães já não apaga o segundo em silêncio: fica nas notas e é avisado.
+- Três armadilhas novas (índices incompletos, folhas em falta, listas cortadas), elo mais fraco, como perguntar à família, o que pedir ao arquivo, inventário dos registos paroquiais e regras para publicar imagens.
 ## 0.3.61 — janeiro de 2027
 
 - Poupar o tombo.pt: uma consulta por freguesia, guardar a ligação e não insistir se bloquear.

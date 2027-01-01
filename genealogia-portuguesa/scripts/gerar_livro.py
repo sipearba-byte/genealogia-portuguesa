@@ -16,7 +16,7 @@ import re
 import sys
 from datetime import date
 
-from gerar_arvore_html import ler, possivelmente_vivo
+from gerar_arvore_html import sem_mencoes, ler, possivelmente_vivo
 
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho",
          "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
@@ -284,6 +284,8 @@ ul.arv,ul.arv ul{list-style:none;padding-left:7mm;margin:0;border-left:1px solid
 
 
 def gerar(pessoas, raiz, titulo, maximo=5, so_falecidos=True, contexto=None):
+    if so_falecidos:
+        pessoas = sem_mencoes(pessoas, {x for x, p in pessoas.items() if possivelmente_vivo(p, pessoas)})
     niveis = geracoes(pessoas, raiz, maximo)
     todos = [x for n in niveis for x in n]
     visiveis = {x for x in todos if not (so_falecidos and possivelmente_vivo(pessoas[x], pessoas))}

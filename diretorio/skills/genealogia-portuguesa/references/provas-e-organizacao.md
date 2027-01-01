@@ -56,6 +56,8 @@ Duas regras que evitam graus inflacionados:
 
 Regra prática: só orig e prob podem aparecer como "facto" na história da família, e o prob sempre com a palavra "provavelmente".
 
+**A linha vale o que vale o elo mais fraco.** Se um bisavô é orig mas a ligação do filho dele é hip, tudo o que está acima desse elo é hipótese em relação a ti. Diz isso ao contar gerações.
+
 Antes de somar provas, pergunta **quem informou** cada facto. Dois assentos com o mesmo informante (o mesmo pai a declarar, o mesmo padre a copiar) valem como uma só testemunha. Um resumo feito por IA não é fonte, e três resumos não são três fontes.
 
 O que um familiar sabe **dos próprios pais ou avós** é uma pista forte e vale a pena subir por ela, mas fica marcado como memória até um documento o dizer.
@@ -90,6 +92,9 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 - A ferramenta de importação de GEDCOM — para quem já tem a árvore no MyHeritage, Ancestry, FamilySearch ou Gramps: converte o GEDCOM exportado sem o alterar. As ligações importadas não trazem grau de certeza: são pistas até haver assento.
 - A ferramenta de auditoria da árvore — verifica referências partidas; cronologia impossível (com datas completas, também filhos nascidos mais de 10 meses depois da morte do pai ou depois da morte da mãe); irmãos pela mãe nascidos com poucos meses de diferença; idades implausíveis; gerações em falta; possíveis duplicados (incluindo o irmão que morreu em criança); ligações orig sem nenhum facto com nivel: imagem; ligações prob com um só grupo de independência; códigos antigos (prov); e mostra o colapso de árvore.
 - A ferramenta de elos fracos — para cada ligação indice, hip ou duv acima da raiz, quantos antepassados dependem dela (contando o colapso de árvore: quem continua ligado por outro caminho não conta); ordena do mais pesado para o mais leve. Serve para escolher o que provar primeiro.
+- um programa próprio — grau canónico entre duas pessoas e por que caminhos; diz quando passa por ligações por provar.
+- um programa próprio — quem se repete nos assentos guardados no formato de templates/assento.json. Pistas, não provas.
+- um programa próprio — junta o mesmo recorte de várias imagens.
 - A ferramenta de exportação GEDCOM — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito, quem pode estar vivo fica como «Pessoa viva», sem dados, para os ramos não se desligarem (na dúvida, trata como vivo).
 - A ferramenta da árvore interativa — gera a árvore interativa (ver secção 9).
 

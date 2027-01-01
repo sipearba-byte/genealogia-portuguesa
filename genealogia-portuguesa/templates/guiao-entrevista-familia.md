@@ -2,6 +2,12 @@
 
 Antes: pede autorização para gravar ou tomar notas. Leva fotografias antigas — despertam memórias. Uma conversa de 30–45 minutos rende mais do que três horas seguidas.
 
+## Como perguntar
+- Não metas a resposta na pergunta: «Como se chamava a mãe dela?» e não «A mãe dela era a Maria, não era?».
+- Em cada resposta importante, pergunta como sabe: viu, viveu, ou ouviu contar, e a quem.
+
+Anota as frases como a pessoa as disse, quem as disse e em que dia, e se viu com os próprios olhos ou ouviu contar. Antes de citares alguém num livro ou numa árvore partilhada, pede-lhe.
+
 ## Para começar (fácil)
 - Onde e quando nasceu? Em que sítio da freguesia morava a família?
 - Como se chamavam os seus pais? E os avós? Lembra-se dos nomes completos?

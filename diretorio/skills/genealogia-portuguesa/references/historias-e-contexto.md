@@ -21,6 +21,11 @@ Uma ficha por pessoa: facto, fonte, grau da pessoa na árvore, inferência, cont
 ## 3. Onde buscar o contexto (sem dados da família)
 Estudos e obras de referência abertos, o arquivo regional (capelas, órfãos, passaportes), jornais digitalizados e memórias paroquiais. Pesquisa só por lugar, época e tipo de documento, **nunca com nomes de pessoas** em serviços que não sejam o arquivo onde estás a procurar a pessoa. Ver madeira-abm-por-endereco.md e fontes-para-conhecer-a-pessoa.md.
 
+## Fotografias antigas
+- O que está escrito atrás é o que alguém disse: anota quem escreveu, se se souber.
+- O nome e a terra do fotógrafo e o tipo de cartão dão um período, não um ano. Confere se bate com a idade de quem se pensa que está na foto.
+- Nunca identifiques alguém só pela cara. Mostra a foto aos mais velhos e regista quem disse o quê.
+
 ## 4. Formatos que funcionam
 - **Mapa das migrações**, uma cor por ramo: só com terras tiradas de assentos; o que for hipótese vai a tracejado.
 Um cartão curto («Hoje na história da família»: um facto, uma imagem do assento, uma linha de contexto), um capítulo por linha de família (templates/historia-da-familia.md) e um quadro de «linhas» na árvore interativa. Com humor, mas sem gozar com a pessoa: a piada é sobre o mundo da época.

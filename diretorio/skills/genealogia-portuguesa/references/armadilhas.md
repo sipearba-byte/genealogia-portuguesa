@@ -132,3 +132,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 79. **Um zero de um site avariado.** Antes de anotar «não está», pesquisa no mesmo formulário um nome muito comum. Se também der zero, foi o site que falhou.
 80. **Um zero sem lista.** «Não há» só vale se disseres que livros e que anos foram vistos e se, no mesmo livro, se lê um assento vizinho que sabias que lá estava.
 81. **«Casado» pode ser apelido.** «Domingos Roiz Casado» é o nome da pessoa, não o estado civil. O mesmo vale para outras palavras que parecem anotações: confirma nos outros assentos da família como se chamava.
+
+82. **O índice que não inclui toda a gente.** Muitos índices trazem o batizado e os pais, ou os noivos, e deixam de fora padrinhos e testemunhas. Antes de dizer que alguém não aparece, confirma num assento que já conheces que papéis o índice apanha.
+83. **A folha que falta.** Antes de dizer que um assento não está no livro, vê se os números dos assentos, as datas e a numeração das folhas seguem sem saltos, e se há um termo final com o total. Um salto é uma lacuna: anota-a, não é prova de que o assento não existiu.
+84. **A lista que parece completa.** Confirma que o filtro ficou mesmo aplicado, que a página acabou de carregar e que a contagem não está cortada num máximo ou repetida na página seguinte. Só então um zero, ou um «só há estes», conta.

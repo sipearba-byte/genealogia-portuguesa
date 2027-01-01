@@ -47,6 +47,10 @@ Regista quatro coisas diferentes, sem as misturar: o livro **existe no catálogo
 foi **passado por alto** (miniaturas, texto automático) ou foi **lido**. Antes de folhear um livro sem
 índice, combina onde paras (por exemplo, 60 imagens) e o que fazes a seguir.
 
+**Aproveita cada imagem.** Antes de a fechares, vê se a mesma folha tem outros assentos com os teus apelidos,
+o mesmo lugar ou os mesmos padrinhos, e anota-os com a referência. São pistas, não ligações, e poupam
+voltar ao mesmo livro.
+
 **Quando a pesquisa encrava**, procura na árvore quem tem muitas fontes e não tem pais: muitas vezes os
 assentos já lá estão e só falta lê-los até ao fim.
 

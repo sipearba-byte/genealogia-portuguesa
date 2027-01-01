@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.71 — janeiro de 2027
+
+- ADN: nova tabela «Que teste fazer», por objetivo, com preços de 1 de janeiro de 2027, o que precisa de subscrição, que ficheiros passam de um sítio para outro e cuidados ao ativar o kit.
+
 ## 0.3.70 — janeiro de 2027
 
 - Árvore com desenho novo: abre centrada, cartões maiores com lugar, retrato e ano de casamento, poucos botões.

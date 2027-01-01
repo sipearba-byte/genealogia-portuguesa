@@ -67,6 +67,25 @@ A atualização automática vem desligada. Liga-a em `/plugin` → **Marketplace
 
 **Outros agentes:** `npx skills add sipearba-byte/genealogia-portuguesa`, ou copia a pasta `genealogia-portuguesa/` para a pasta de skills do teu agente.
 
+## No ChatGPT e no Gemini
+
+Também funciona fora do Claude, com diferenças. Descarrega o repositório (**Code → Download ZIP**) e comprime a pasta indicada num zip só dela.
+
+- **ChatGPT:** comprime `genealogia-portuguesa/` e carrega em **Skills → Adicionar → upload**.
+- **Gemini:** comprime `diretorio/skills/genealogia-portuguesa/` (só texto, porque o Gemini não carregou a versão com programas) e carrega em **Competências → Criar → Carregar**.
+
+O que vimos a 1 de janeiro de 2027, num só teste em cada um, com planos pagos (no teu pode ser diferente):
+
+| | ChatGPT | Gemini |
+|---|---|---|
+| Carrega a skill | sim | só a versão de texto |
+| Segue os graus de prova | sim | sim |
+| Corre os programas (auditoria, árvore, leque, livro) | sim | não |
+| Abre arquivos e lê imagens | sim, no navegador dele | não |
+| GEDCOM | sim | sim, escrito no chat |
+
+No ChatGPT, um documento por arquivo: leu imagens no arquivo da Madeira, no Cultura Açores (leitura fraca) e no DigitArq (a partir do tombo.pt). O FamilySearch parou num captcha e um livro do Arquivo do Porto recusou por excesso de pedidos. Não conferimos essas transcrições: trata-as como primeira leitura e confirma na imagem.
+
 ## Usar
 
 Fala normalmente. Alguns exemplos:

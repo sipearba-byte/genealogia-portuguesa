@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.3.59 — janeiro de 2027
+
+- Descrição mais curta, para a skill poder ser carregada noutros assistentes.
+- README: como usar no ChatGPT e no Gemini, e o que funcionou num teste em cada um.
+
 ## 0.3.58 — dezembro de 2026
 
 - Auditoria: homónimos com óbitos diferentes não são duplicados; «falta uma geração» olha primeiro para o nascimento.

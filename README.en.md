@@ -56,6 +56,25 @@ Auto-update is off by default. Turn it on in `/plugin` → **Marketplaces** → 
 
 **Other agents:** `npx skills add sipearba-byte/genealogia-portuguesa`, or copy the `genealogia-portuguesa/` folder into your agent's skills folder.
 
+## ChatGPT and Gemini
+
+It also works outside Claude, with differences. Download the repository (**Code → Download ZIP**) and compress the folder below into a zip of its own.
+
+- **ChatGPT:** compress `genealogia-portuguesa/` and upload it in **Skills → Add → upload**.
+- **Gemini:** compress `diretorio/skills/genealogia-portuguesa/` (text only, since Gemini did not load the version with scripts) and upload it in **Skills → Create → Upload**.
+
+What we saw on 1 January 2027, one test on each, on paid plans (yours may differ):
+
+| | ChatGPT | Gemini |
+|---|---|---|
+| Loads the skill | yes | text version only |
+| Follows the proof grades | yes | yes |
+| Runs the scripts (audit, tree, fan chart, book) | yes | no |
+| Opens archives and reads images | yes, in its own browser | no |
+| GEDCOM | yes | yes, written in the chat |
+
+On ChatGPT, one document per archive: it read images at the Madeira archive, Cultura Açores (weak reading) and DigitArq (through tombo.pt). FamilySearch stopped at a captcha and a book at the Porto archive refused for too many requests. We did not check those transcriptions: treat them as a first reading and confirm on the image.
+
 ## Example
 
 To see what to expect at the end of the research (or midway), there is an **invented family** of 254 ancestors across 9 generations, built by hand for this repository. Nobody in it is real.

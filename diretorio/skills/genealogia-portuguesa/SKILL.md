@@ -109,6 +109,7 @@ Uma fonte de dados (JSON) e notas por sessão: references/provas-e-organizacao.m
 - um programa próprio — apelidos que estão nos campos e não aparecem na transcrição do assento (para rever na imagem).
 - A ferramenta de amostra cega — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
 - um programa próprio — grau de parentesco entre duas pessoas, para conferir uma dispensa.
+- **A página da árvore** (a ferramenta da árvore interativa) abre em quem pede e tem leque, mistérios e modo história em ecrã inteiro. Um campo foto (caminho de uma imagem ao lado do ficheiro) põe o retrato no cartão; quem pode estar vivo não o leva.
 - um programa próprio — as grafias a experimentar num índice ou numa pesquisa (Sousa/Souza, Glz). São pistas; no registo copia a grafia do assento.
 - um programa próprio — compara com a árvore de um primo ou uma versão nova: o que há só num lado e o que não bate, sem mudar nada e sem quem possa estar vivo. Para GEDCOM converte primeiro.
 - um programa próprio — padrinhos, testemunhas e pais que aparecem em mais de um assento.
@@ -177,4 +178,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | references/recursos-em-portugues.md | Portais, bases, voluntários, cursos e ferramentas em português |
 | references/condicao-social-e-escravatura.md | Escravatura nos livros, estatuto social, perguntas sensíveis |
 | references/privacidade-e-etica.md | Antes de publicar ou partilhar |
+| references/procurar-em-casa.md | Antes de pesquisar: papéis, fotografias, e-mail e memórias da família |
+| references/antepassados-galegos.md | Antepassado vindo da Galiza |
+| references/retornados-e-ex-colonias.md | Família nascida ou vivida em Angola, Moçambique e outras ex-colónias |
 | templates/ | Entrevista, plano de pesquisa (com círculo FAN), argumento de prova, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família, pedido de ajuda, pedido ao arquivo |

@@ -6,7 +6,7 @@ An agent skill for Claude (and other AI agents) that helps research ancestors in
 
 **Tell Claude your grandparents' names and where they came from. It helps you find the records, read them and avoid linking the wrong person.**
 
-![Example tree, invented family](exemplo/img/1-abre-com-pais-e-avos.png)
+![A 40 second demo with an invented family (captions in Portuguese)](docs/demo.gif)
 
 ## Try it without installing anything
 

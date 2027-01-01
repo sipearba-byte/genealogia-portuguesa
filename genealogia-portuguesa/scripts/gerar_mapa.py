@@ -31,9 +31,10 @@ circle{fill:#b4531f;fill-opacity:.75;stroke:#fff;cursor:pointer;vector-effect:no
 text{paint-order:stroke;stroke:#fff;stroke-linejoin:round;pointer-events:none;fill:#2b1b0e}
 #botoes{display:flex;flex-wrap:wrap;gap:8px;margin:12px}button{font:inherit;padding:6px 14px;border:1px solid #8a3b12;border-radius:20px;background:#fff;color:#8a3b12;cursor:pointer}
 #quem{position:absolute;top:10px;right:10px;width:min(340px,80%);max-height:90%;overflow:auto;background:#fffdf8;border-radius:10px;box-shadow:0 2px 12px #0004;padding:0 14px 8px;display:none}
-h1,table,p.nota{margin:12px}h3{margin:10px 0 4px;font-size:1rem}td,th{padding:3px 10px;text-align:left}</style></head><body>
+h1,table,p.nota{margin:12px}#tempo{display:flex;gap:10px;align-items:center;margin:0 12px 12px}#tempo input{flex:1;max-width:480px;accent-color:#8a3b12}h3{margin:10px 0 4px;font-size:1rem}td,th{padding:3px 10px;text-align:left}</style></head><body>
 <h1>Os lugares da família</h1>
 <div id="botoes"></div>
+<div id="tempo"><button id="andar">▶ Ver no tempo</button><input id="ano" type="range" step="5"><b id="ate"></b></div>
 <div id="caixa"><svg id="mapa" preserveAspectRatio="xMidYMid meet"></svg><div id="quem"></div></div>
 <p class="nota">Arrasta para andar, usa a roda ou os botões + e − para aproximar, carrega num círculo para ver quem.
 Círculos próximos juntam-se e separam-se ao aproximar. Contornos: Natural Earth.</p>
@@ -49,11 +50,15 @@ const CIDADES=[['Lisboa',38.72,-9.14],['Porto',41.15,-8.61],['Braga',41.55,-8.42
 let v={x:0,y:0,l:1};  // centro e largura da vista, em graus
 const escala=()=>{const r=svg.getBoundingClientRect();return {r,px:v.l/r.width}};
 function desenhar(){
+ document.getElementById("ate").textContent=+barra.value>=+barra.max?"todos os anos":"até "+barra.value;
  const {r,px}=escala(), alt=r.height*px;
  svg.setAttribute('viewBox',[v.x-v.l/2,v.y-alt/2,v.l,alt].join(' '));
  frente.textContent='';
  const grupos=[];
- for(const p of [...P].sort((a,b)=>b.n-a.n)){
+ // com a barra do tempo, cada lugar só conta o que já tinha acontecido até esse ano
+ const ate=+barra.value, todos=ate>=+barra.max;
+ const vivos=todos?P:P.map(p=>({...p,n:p.anos.filter(a=>a<=ate).length})).filter(p=>p.n);
+ for(const p of [...vivos].sort((a,b)=>b.n-a.n)){
   const x=p.c[1]*K,y=-p.c[0];
   const g=grupos.find(g=>Math.hypot(g.x-x,g.y-y)<22*px);
   if(g){g.n+=p.n;g.t+=p.t}else grupos.push({x,y,n:p.n,t:p.t,nome:p.nome});
@@ -79,6 +84,14 @@ function desenhar(){
   }
  }
 }
+const barra=document.getElementById('ano'), andar=document.getElementById('andar'), ANOS=P.flatMap(p=>p.anos);
+let relogio=null;
+if(ANOS.length){barra.min=Math.floor(Math.min(...ANOS)/5)*5;barra.max=Math.ceil(Math.max(...ANOS)/5)*5;barra.value=barra.max}
+else document.getElementById('tempo').hidden=true;
+const parar=()=>{clearInterval(relogio);relogio=null;andar.textContent='▶ Ver no tempo'};
+barra.oninput=()=>{parar();desenhar()};
+andar.onclick=()=>{if(relogio)return parar();if(+barra.value>=+barra.max)barra.value=barra.min;andar.textContent='❚❚ Parar';desenhar();
+ relogio=setInterval(()=>{barra.value=+barra.value+5;desenhar();if(+barra.value>=+barra.max)parar()},450)};
 function ver(lon1,lat1,lon2,lat2){
  const r=svg.getBoundingClientRect();
  v={x:(lon1+lon2)/2*K,y:-(lat1+lat2)/2,l:Math.max((lon2-lon1)*K,(lat2-lat1)*r.width/r.height)};desenhar();
@@ -165,6 +178,7 @@ def gerar(lugares, coords):
         if n in coords:
             juntos.setdefault(tuple(coords[n]), []).append(n)
     pontos = [{"c": list(c), "n": sum(len(lugares[n]) for n in nomes), "nome": nomes[0],
+               "anos": [int(a) for n in nomes for f in lugares[n] for a in re.findall(r"\((?:nasceu|morreu|casou) (\d{4})", f)],
                "t": "".join("<h3>" + html.escape(n) + "</h3><p>" + "<br>".join(map(html.escape, lugares[n])) + "</p>"
                             for n in nomes)}
               for c, nomes in juntos.items()]

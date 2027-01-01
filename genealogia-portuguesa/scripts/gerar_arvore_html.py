@@ -153,13 +153,76 @@ def _prova_de_morte_pela_idade(p, pessoas, hoje):
     return False
 
 
+_DIZ_VIVO = re.compile(r"\bviv(?:[oae]s?|ia[m]?|endo)\b|sem\s+(?:data\s+de\s+)?[oó]bito|"
+                       r"n[aã]o\s+(?:faleceu|morreu|encontrad|achad)|por\s+(?:encontrar|procurar)", re.I)
+_DIZ_MORTO = re.compile(r"falec|morreu|morrid|enterr|sepult|\bmort[oa]\b|defunt|†", re.I)
+
+
+def _prova_de_obito(obito):
+    """O campo do óbito diz mesmo que a pessoa morreu? «Desconhecido», «não sei» ou campos vazios não dizem."""
+    if isinstance(obito, dict):
+        if _DIZ_VIVO.search(" ".join(str(v) for v in obito.values() if v)):
+            return False
+        data = obito.get("data")
+        if not data:  # só o lugar (da morte ou do enterro) também serve
+            return bool(str(obito.get("local") or "").strip())
+        obito = data
+    if obito is None or obito is False:
+        return False
+    if obito is True:
+        return True
+    s = str(obito).strip()
+    negado = re.search(r"n[aã]o\s+(?:faleceu|morreu)|sem\s+(?:data\s+de\s+)?[oó]bito", s, re.I)
+    if negado:
+        return False
+    if _DIZ_MORTO.search(s):
+        return True
+    if _DIZ_VIVO.search(s):
+        return False
+    return s == "?" or bool(re.search(r"\d{4}", s))
+
+
+def mencoes_de_vivos(pessoas, ocultos):
+    """(falecido, vivo) sempre que um texto de um falecido traz o nome de alguém que ficou oculto."""
+    nomes = {}
+    for pid in ocultos:
+        partes = str(pessoas[pid].get("nome", "")).split()
+        if len(partes) > 1:
+            nomes[pid] = {" ".join(partes).lower(), f"{partes[0]} {partes[-1]}".lower()}
+
+    def textos(v):
+        if isinstance(v, str):
+            yield v
+        elif isinstance(v, dict):
+            for x in v.values():
+                yield from textos(x)
+        elif isinstance(v, list):
+            for x in v:
+                yield from textos(x)
+
+    achados = []
+    for pid, p in pessoas.items():
+        if pid in ocultos:
+            continue
+        campos = [p.get(c) for c in ("notas", "curiosidades", "factos", "casamento", "oficio", "sitio",
+                                     "porque_pai", "porque_mae")]
+        corpo = " ".join(" ".join(textos(campos)).split()).lower()
+        for vivo, formas in nomes.items():
+            if any(re.search(rf"\b{re.escape(n)}\b", corpo) for n in formas):
+                achados.append((p.get("nome", pid), pessoas[vivo].get("nome", vivo)))
+    return achados
+
+
+def avisar_mencoes(pessoas, ocultos):
+    for morto, vivo in mencoes_de_vivos(pessoas, ocultos):
+        print(f"AVISO: o texto de {morto} fala de {vivo}, que pode estar vivo. Apaga essa parte antes de partilhar.")
+
+
 def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
     nascimento, só é dado como falecido se casou há 90 anos ou mais, se um dos pais nasceu há 170
     anos ou mais, ou se tem um descendente nascido há mais de 100 anos."""
-    obito = p.get("obito")
-    # «ainda viva» escrito no campo do óbito não é um óbito
-    if obito and not re.search(r"\bviv[oa]\b", str(obito), re.I):
+    if _prova_de_obito(p.get("obito")):
         return False
     hoje = datetime.date.today().year
     a = _ano(p)
@@ -836,6 +899,8 @@ def main():
     print(f"Árvore escrita: {a.saida} ({len(prep)} pessoas, {vivos} com dados privados)")
     if vivos:
         print(f"{vivos} pessoa(s) possivelmente viva(s) ficaram ocultas na página. Para uso só teu, junta --incluir-vivos.")
+    if not a.incluir_vivos:
+        avisar_mencoes(pessoas, {pid for pid, p in pessoas.items() if possivelmente_vivo(p, pessoas)})
     print("Aviso: a proteção só esconde as pessoas dadas como possivelmente vivas. Revê as notas, curiosidades e fontes dos falecidos (podem citar vivos) antes de partilhar.")
 
 

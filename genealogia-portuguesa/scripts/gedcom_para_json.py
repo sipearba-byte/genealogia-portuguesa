@@ -40,7 +40,7 @@ def registos(texto):
         m = re.match(r"\s*(\d+) (?:(@[^@]+@) )?(\S+)(?: (.*))?$", linha)
         if not m:
             continue
-        nivel, ref, etiqueta, valor = int(m[1]), m[2], m[3], m[4] or ""
+        nivel, ref, etiqueta, valor = int(m[1]), m[2], m[3], (m[4] or "").replace("@@", "@")
         del pilha[nivel + 1:]
         pai = pilha[-1]
         if etiqueta in ("CONT", "CONC"):
@@ -63,18 +63,8 @@ def valor(no, etiqueta):
     return ""
 
 
-def data(s):
-    """«12 MAR 1781» -> «1781-03-12»; «ABT 1781» -> «c. 1781»."""
-    s = s.strip().upper()
-    if not s:
-        return None
-    prefixo = ""
-    if re.match(r"(ABT|EST|CAL|BET|FROM)\b", s):
-        prefixo = "c. "
-    elif s.startswith("BEF"):
-        prefixo = "antes de "
-    elif s.startswith("AFT"):
-        prefixo = "depois de "
+def _ponto(s):
+    """«12 MAR 1781» -> «1781-03-12»."""
     m = re.search(r"(?:(\d{1,2}) )?(?:\b([A-Z]{3}) )?\b(\d{3,4})\b", s)
     if not m:
         return None
@@ -84,7 +74,29 @@ def data(s):
         partes.append(f"{mes:02d}")
         if dia:
             partes.append(f"{int(dia):02d}")
-    return prefixo + "-".join(partes)
+    return "-".join(partes)
+
+
+def data(s):
+    """«12 MAR 1781» -> «1781-03-12»; «ABT 1781» -> «c. 1781»; «BET 1900 AND 1950» -> «entre 1900 e 1950».
+    Um intervalo nunca encolhe para o primeiro ano, para não destapar quem pode estar vivo."""
+    s = s.strip().upper()
+    if not s:
+        return None
+    intervalo = re.match(r"(?:BET|FROM)\b(.+?)\b(?:AND|TO)\b(.+)", s)
+    if intervalo:
+        a, b = _ponto(intervalo[1]), _ponto(intervalo[2])
+        if a and b:
+            return f"entre {a} e {b}"
+    prefixo = ""
+    if re.match(r"(ABT|EST|CAL|BET)\b", s):
+        prefixo = "c. "
+    elif re.match(r"(BEF|TO)\b", s):
+        prefixo = "antes de "
+    elif re.match(r"(AFT|FROM)\b", s):
+        prefixo = "depois de "
+    ponto = _ponto(s)
+    return prefixo + ponto if ponto else None
 
 
 def evento(no, etiqueta):

@@ -11,7 +11,7 @@ import sys
 from collections import defaultdict
 from datetime import date
 
-from gerar_arvore_html import contar_por_grau, ler, texto_por_grau
+from gerar_arvore_html import _SEM_TETO, _ano_mais_tardio, contar_por_grau, ler, texto_por_grau
 
 
 VALIDOS = {"orig", "indice", "prob", "hip", "duv", "refut", "prov"}
@@ -33,6 +33,19 @@ def ano(valor):
         return None, False
     aprox = bool(re.search(r"c\.|cerca|~|\?|ant|dep", s, re.I))
     return int(m.group(1)), aprox
+
+
+def ano_obito(valor):
+    """Como `ano`, mas para o óbito: «depois de 1950» não tem ano certo (None) e num intervalo conta o último."""
+    s = str((valor.get("data") if isinstance(valor, dict) else valor) or "")
+    if _SEM_TETO.search(s):
+        return None, False
+    if re.search(r"entre|\bou\b|d[eé]cada|\d{4}\s*[-/]\s*(?:\d{4}|\d{2}(?![-\d]))", s, re.I) \
+            and not DATA_COMPLETA.fullmatch(s) and not re.fullmatch(r"\s*\d{4}-\d{2}\s*", s):
+        tarde = _ano_mais_tardio(s)
+        if tarde:
+            return tarde, True
+    return ano(valor)
 
 
 def dia(valor):
@@ -86,7 +99,7 @@ def auditar(pessoas):
 
     for pid, p in pessoas.items():
         nasc, nasc_aprox = ano(p.get("nascimento"))
-        obito, obito_aprox = ano(p.get("obito"))
+        obito, obito_aprox = ano_obito(p.get("obito"))
         casam = anos_casamento(p)
         casam_aprox = aproximada(*(p.get("casamento") or []))
 
@@ -129,7 +142,7 @@ def auditar(pessoas):
             if not ref or p.get(f"certeza_{campo}") == "refut":
                 continue
             pnasc, pnasc_aprox = ano(ref.get("nascimento"))
-            pobito, pobito_aprox = ano(ref.get("obito"))
+            pobito, pobito_aprox = ano_obito(ref.get("obito"))
             idade_comum = False
             if nasc and pnasc:
                 idade = nasc - pnasc

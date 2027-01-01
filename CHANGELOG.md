@@ -6,6 +6,7 @@
 - Árvore: ligações sem grau já não aparecem a verde, como se estivessem provadas; o rodapé já não promete fontes que não há.
 - GEDCOM importado com dois pais ou duas mães: essa ligação fica «em dúvida».
 - Destaques: uma data como «depois de 2001» já não dá uma idade.
+- Duas dicas novas: aproveitar os outros assentos da mesma folha e pensar no que o documento responde antes de pagar por ele.
 
 ## 0.3.62 — janeiro de 2027
 

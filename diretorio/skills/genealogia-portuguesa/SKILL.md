@@ -64,7 +64,7 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 **Retomar:** se há ficheiros de sessões anteriores, lê primeiro o RETOMA.md e começa pelo próximo passo que lá está, sem voltar a perguntar o que já se sabe. No fim de cada sessão (ou quando a pessoa disser que vai parar), escreve-o ou atualiza-o: última coisa feita, livro e imagem onde paraste, **um** próximo passo, o que só a pessoa pode fazer e os becos a não repetir. Cabe num ecrã.
 
 ### 1. Começar pelos vivos
-Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou. Sugere que fale com os mais velhos **agora** — a memória oral é o que nenhum arquivo tem para o século XX. Guião em templates/guiao-entrevista-familia.md.
+Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou. Pergunta também o que já tem guardado (pesquisas antigas, certidões, fotos, digitalizações) e lê isso antes de pedires ou pesquisares de novo. Sugere que fale com os mais velhos **agora** — a memória oral é o que nenhum arquivo tem para o século XX. Guião em templates/guiao-entrevista-familia.md.
 
 Nunca peças números de documentos (cartão de cidadão, NIF, CPF) nem palavras-passe: não fazem falta para pesquisar antepassados.
 
@@ -107,7 +107,10 @@ Uma fonte de dados (JSON) e notas por sessão: references/provas-e-organizacao.m
 - A ferramenta de auditoria da árvore — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
 - um programa próprio — apelidos que estão nos campos e não aparecem na transcrição do assento (para rever na imagem).
 - A ferramenta de amostra cega — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
-- A ferramenta de exportação GEDCOM (por defeito, quem pode estar vivo fica sem nome nem dados) — GEDCOM para MyHeritage, FamilySearch, Ancestry.
+- um programa próprio — grau de parentesco entre duas pessoas, para conferir uma dispensa.
+- um programa próprio — padrinhos, testemunhas e pais que aparecem em mais de um assento.
+- um programa próprio — o mesmo recorte de várias imagens numa folha, para folhear mais depressa.
+- A ferramenta de exportação GEDCOM (as hipóteses ficam na nota e não como pais; o filtro correspondente do sítio muda isso; por defeito, quem pode estar vivo fica sem nome nem dados) — GEDCOM para MyHeritage, FamilySearch, Ancestry.
 
 ### 7. Quando o online acaba
 references/quando-o-online-acaba.md (sala de leitura, dispensas, testamentos, inventários, róis, fontes fiscais, habilitações, memória oral). Para a Madeira antes de 1700: references/madeira-1500-1700.md. ADN: references/adn-e-endogamia.md.
@@ -146,6 +149,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | references/arquivos-por-regiao.md | Onde estão os livros; datas que mudam o conteúdo dos assentos |
 | references/familysearch-texto-completo.md | Antes de pesquisar no FamilySearch; quando uma pesquisa dá zero |
 | references/ler-assentos.md | Para ler e interpretar um assento |
+| references/latim-nos-assentos.md | Assento ou dispensa em latim, parentescos antigos, meses abreviados (7bris, 8bris) |
 | references/leitura-com-ia.md | Antes de transcrever imagens com IA |
 | references/letra-antiga.md | Assento dado como ilegível, letra dos séculos XVI–XVIII, tinta desbotada ou que passa do verso |
 | references/armadilhas.md | Antes de ligar duas pessoas |

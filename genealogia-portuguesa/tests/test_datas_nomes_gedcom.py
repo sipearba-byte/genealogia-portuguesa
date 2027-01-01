@@ -91,7 +91,7 @@ class TestFicheiroGedcom(unittest.TestCase):
     def setUp(self):
         self.pessoas = [
             {"id": "a", "nome": "Ana Sousa", "nascimento": {"data": "1850"}, "obito": {"data": "1920"},
-             "notas": "escrever a x@y. " + "palavra " * 60 + "Contar a Rita Exemplo Lopes."},
+             "notas": "escrever a x@y. " + "palavra " * 60 + "fim. Contar a Rita Exemplo Lopes."},
             {"id": "b", "nome": "Rita Exemplo Lopes", "nascimento": {"data": "1990"}},
         ]
 
@@ -106,7 +106,8 @@ class TestFicheiroGedcom(unittest.TestCase):
                 self.assertFalse(linha.split(" CONC ", 1)[1].startswith(" "), linha)
                 self.assertFalse(linhas[i - 1].endswith(" "), linhas[i - 1])
         volta = {p["nome"]: p for p in I.converter(ged)}
-        self.assertEqual(volta["Ana Sousa"]["notas"], self.pessoas[0]["notas"])
+        # a frase que nomeia a pessoa viva não sai no ficheiro partilhado
+        self.assertEqual(volta["Ana Sousa"]["notas"], self.pessoas[0]["notas"].replace(" Contar a Rita Exemplo Lopes.", ""))
 
     def test_avisa_nota_de_falecido_que_nomeia_vivo(self):
         _, saida = exportar(self.pessoas)

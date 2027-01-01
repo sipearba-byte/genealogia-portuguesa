@@ -25,4 +25,10 @@ Perguntas:
 Com os melhores cumprimentos,
 [nome e contacto]
 
-Nos arquivos da rede DGLAB, os pedidos de reprodução fazem-se no CRAV, com conta. Confirma os custos antes de encomendar.
+Nos arquivos da rede DGLAB, os pedidos de reprodução fazem-se no CRAV, com conta. Confirma os custos antes de encomendar. Antes de pagar, completa a frase: «se este documento disser …,
+passo a saber …». Se não a consegues completar, ainda não é altura de o pedir.
+
+## Acompanhar os pedidos
+| Enviado em | Arquivo e referência | O que pedi | Custo aceite | Voltar a perguntar em | Resposta e o que foi visto |
+|---|---|---|---|---|---|
+| | | | | | |

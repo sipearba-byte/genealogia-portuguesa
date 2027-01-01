@@ -1,5 +1,17 @@
 # Alterações
 
+## 0.3.63 — janeiro de 2027
+
+- Três ferramentas novas: grau de parentesco entre duas pessoas; quem se repete nos assentos lidos; o mesmo recorte de várias imagens numa folha.
+- GEDCOM exportado: uma ligação que é só hipótese já não sai como pai ou mãe (fica na nota).
+- GEDCOM importado: pais adotivos ficam nas notas e o que não passou é listado.
+- Latim e parentescos antigos, dioceses que mudaram, transcrição dos casamentos depois de 1940, herdeiros de quem morreu no Brasil, fotografias antigas, candidatos recusados, homónimos lado a lado, acompanhar pedidos e idades ditas.
+- Árvore, livro e GEDCOM para partilhar: a frase de um falecido que nomeia alguém que pode estar vivo agora é retirada, além de avisada.
+- Árvore: ligações sem grau já não aparecem a verde, como se estivessem provadas; o rodapé já não promete fontes que não há.
+- GEDCOM importado com dois pais ou duas mães: essa ligação fica «em dúvida».
+- Destaques: uma data como «depois de 2001» já não dá uma idade.
+- Duas dicas novas: aproveitar os outros assentos da mesma folha e pensar no que o documento responde antes de pagar por ele.
+
 ## 0.3.62 — janeiro de 2027
 
 - Proteção de vivos: «desconhecido», «não sei», «sem óbito», «vive em…» ou um óbito vazio já não contam como falecimento.

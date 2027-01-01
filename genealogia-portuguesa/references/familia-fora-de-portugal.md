@@ -32,6 +32,8 @@ Na Torre do Tombo, o **Juízo da Índia e Mina, Justificações Ultramarinas** (
 Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia: usa a skill `genealogia-europeia`.
 
 ## Fora da Europa
+Brasil, Venezuela, Estados Unidos e Havai têm um guia próprio: `destinos-brasil-venezuela-eua.md`.
+
 | Onde | Por onde começar | Cuidado |
 |---|---|---|
 | **Brasil** | Ficheiros de estrangeiros no FamilySearch (coleção 5000160) (v); Arquivo Nacional, entradas de estrangeiros 1875–1987 (serviço em gov.br) (v); base de entrada de portugueses 1808–1842 e listas de passageiros do Rio a partir de 1873 e de Santos a partir de 1894, no mesmo arquivo (v); São Paulo: livros da hospedaria no Museu da Imigração, pesquisa por apelido (v); paróquia e cartório para nascimentos, casamentos e óbitos | Não há índice nacional de nomes: procura estado a estado. O município de hoje pode não existir na data: vê de qual saiu. O registo civil obrigatório é de 1889 (c) |

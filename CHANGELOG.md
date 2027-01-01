@@ -1,5 +1,11 @@
 # Alterações
 
+## 0.3.64 — janeiro de 2027
+
+- Guia para antepassados no Brasil, na Venezuela, nos Estados Unidos e no Havai.
+- Onde procurar fotografias de antepassados.
+- Texto pronto a colar em qualquer assistente de IA, para quem não paga ou não pode instalar.
+
 ## 0.3.63 — janeiro de 2027
 
 - Três ferramentas novas: grau de parentesco entre duas pessoas; quem se repete nos assentos lidos; o mesmo recorte de várias imagens numa folha.

@@ -194,6 +194,8 @@ def converter(texto):
             for ref_p, campo, rotulo in ((marido, "pai", "pai"), (mulher, "mae", "mãe")):
                 if ref_p in pessoas and f.setdefault(campo, chave(ref_p)) != chave(ref_p):
                     # Duas filiações no GEDCOM: fica a primeira, a outra não se perde.
+                    if f.get(f"certeza_{campo}") not in ("hip", "refut"):
+                        f[f"certeza_{campo}"] = "duv"
                     aviso = f"Outra filiação no GEDCOM (por resolver): {rotulo} {pessoas[ref_p].get('nome', chave(ref_p))}."
                     if aviso not in f.get("notas", ""):
                         f["notas"] = "\n".join(filter(None, [f.get("notas"), aviso]))

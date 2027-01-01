@@ -12,7 +12,7 @@ import datetime
 import re
 import sys
 
-from gerar_arvore_html import avisar_mencoes, ler, possivelmente_vivo
+from gerar_arvore_html import sem_mencoes, ler, possivelmente_vivo
 
 MESES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 CERTEZA = {"orig": "provada no original", "prov": "provada", "indice": "só em índice/transcrição",
@@ -150,6 +150,8 @@ def main():
         sys.exit(1)
     pessoas = ler(args[0])
     omitidos = {pid for pid, p in pessoas.items() if so_falecidos and possivelmente_vivo(p, pessoas)}
+    if so_falecidos:
+        pessoas = sem_mencoes(pessoas, omitidos)
 
     ids = {pid: f"@I{n}@" for n, pid in enumerate(pessoas, 1)}
     familias = {}  # (pai, mae) -> {"id", "filhos", "casamento"}
@@ -267,8 +269,6 @@ def main():
           f"{len(familias)} famílias, {len(omitidos)} omitidas por privacidade: ficam como «Pessoa viva»)")
     if omitidos:
         print(f"{len(omitidos)} pessoa(s) possivelmente viva(s) ficaram sem nome nem dados, só com o lugar na árvore. Para uso só teu, junta --incluir-vivos.")
-    if so_falecidos:
-        avisar_mencoes(pessoas, omitidos)
     print("Aviso: a proteção só omite as pessoas dadas como possivelmente vivas. Revê as notas e fontes dos falecidos (podem citar vivos) antes de partilhar.")
 
 

@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.63 — janeiro de 2027
+
+- Árvore, livro e GEDCOM para partilhar: a frase de um falecido que nomeia alguém que pode estar vivo agora é retirada, além de avisada.
+- Árvore: ligações sem grau já não aparecem a verde, como se estivessem provadas; o rodapé já não promete fontes que não há.
+- GEDCOM importado com dois pais ou duas mães: essa ligação fica «em dúvida».
+- Destaques: uma data como «depois de 2001» já não dá uma idade.
+
 ## 0.3.62 — janeiro de 2027
 
 - Proteção de vivos: «desconhecido», «não sei», «sem óbito», «vive em…» ou um óbito vazio já não contam como falecimento.

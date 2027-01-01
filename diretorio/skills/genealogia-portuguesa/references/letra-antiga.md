@@ -279,3 +279,17 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Numa dispensa, «legitimou os filhos havidos antes» fala dos filhos do próprio casal: procura esses batismos.
 - Depois de Glz ou Frz, lê até ao «e de»: pode vir «da» ou «das» seguido de um lugar, parte do nome.
 - Um pedido dado por resolvido pode ter uma resposta errada que o autor aceitou: compara sempre com a imagem.
+
+## Desconfiar do que vem de outros
+- Uma imagem «limpa» ou refeita por outra pessoa pode trazer texto inventado: confere pai, mês e ano contra o original antes de olhar para o nome.
+- Uma transcrição fluente e elogiada pode ter o ano ou os avós errados: confere cada um, sobretudo o ano escrito por extenso.
+- Antes de ler os pais, confirma pela margem que a imagem é a do casal pedido.
+
+## Pormenores que resolvem dúvidas
+- Sexo da criança ou do padrinho: compara a sobrescrita de f.ª e f.º dentro do mesmo assento.
+- Causa de morte na margem: compara com as margens vizinhas; «com testamento» é uma nota à parte.
+- Palavra sem sentido que pode ser apelido: experimenta uma cedilha sumida e confirma o apelido na pesquisa do arquivo.
+- Topónimo antigo que não existe: troca C por S e -ais por -ães, e procura pelo orago e pelo termo.
+- Texto medieval: testa primeiro a fórmula jurídica (peitar, ende, omezio, voz e coima).
+- Um segundo assento do mesmo casal, anos depois, pode ser uma revalidação por impedimento descoberto tarde.
+- Na Madeira, o apelido «da Câmara» num exposto pode vir da roda municipal e não indica parentesco.

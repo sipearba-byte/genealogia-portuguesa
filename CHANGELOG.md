@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.61 — janeiro de 2027
+
+- Poupar o tombo.pt: uma consulta por freguesia, guardar a ligação e não insistir se bloquear.
+- Parar quando um site avisa que deteta uso automático.
+- Não pedir números de documentos.
+- Se a primeira ronda der pouco, continuar pelas fontes que faltam.
+
 ## 0.3.60 — janeiro de 2027
 
 - Proteção de vivos corrigida: datas vagas («década de 1920», «depois de 1920», «1910 ou 1930») já não fazem contar como falecido quem pode estar vivo, e «ainda viva» no campo do óbito não conta como óbito.

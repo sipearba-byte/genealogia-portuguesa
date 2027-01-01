@@ -19,7 +19,7 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 - **Um papel vale mais que dez perguntas.** Convida logo a mandar a foto de um papel de casa (certidão, santinho, caderneta, passaporte, foto com data no verso) e a dizer quem é a pessoa mais velha da família com quem se pode falar. Com a foto, lê, anota o que lá está escrito e diz o que falta. Prepara três a cinco perguntas para essa pessoa (templates/guiao-entrevista-familia.md), sem parar a pesquisa à espera da resposta.
 - Se o objetivo da pessoa ainda não é claro, a pergunta é sobre o objetivo: provar a linha direta o mais longe possível, conhecer as histórias das pessoas, ou preparar algo para a família (livro, árvore, nacionalidade). Com opção por defeito: «se não souberes, começamos pelo registo de nascimento da tua avó e vamos contando as histórias».
 - Se o objetivo já é claro, a pergunta é sobre o dado de partida mais útil (nome e freguesia da avó, por exemplo), também com opção por defeito. Se a pessoa não souber nem o nome, o ponto de partida é a certidão de nascimento dela própria ou a do pai ou da mãe.
-- Se a terra for fora de Portugal, vê references/familia-fora-de-portugal.md (o site Tombo não serve lá). Se um antepassado passou pelo Brasil, Venezuela, Estados Unidos ou Havai, segue references/destinos-brasil-venezuela-eua.md sem sair do método: a pessoa não precisa de trocar de ferramenta.
+- Se a terra for fora de Portugal, vê references/familia-fora-de-portugal.md (o site Tombo não serve lá). Se um antepassado passou pelo Brasil, Venezuela, Guiana, Estados Unidos ou Havai, segue references/destinos-brasil-venezuela-eua.md sem sair do método: a pessoa não precisa de trocar de ferramenta.
 - Se perguntar por fotografias dos antepassados, vê references/fotografias.md.
 - Se a pessoa falar de uma terra portuguesa, a resposta curta leva sempre uma linha sobre os livros: o site Tombo mostra quais existem; uma aldeia pode pertencer a uma freguesia maior; pode haver livros perdidos ou sem pesquisa por texto (folheiam-se as imagens).
 - Se pedir «passo a passo» ou trouxer achados para registar, segue references/construir-a-arvore.md.
@@ -147,7 +147,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | references/perguntas-que-toda-a-gente-faz.md | Apelidos antigos, origem do apelido, porque emigraram, onde era a casa, por onde começar com pouco |
 | references/construir-a-arvore.md | «Guia-me», «passo a passo», achados para ficheiro, arrumar material, prenda, exposto, emigrante, freguesia desconhecida, retomar noutra conversa, poupar créditos |
 | references/familia-fora-de-portugal.md | Antepassado nascido noutro país ou que emigrou (Brasil, África, Goa, Macau, Américas, Europa) |
-| references/destinos-brasil-venezuela-eua.md | Antepassado que emigrou, nasceu ou viveu no Brasil, na Venezuela, nos Estados Unidos ou no Havai |
+| references/destinos-brasil-venezuela-eua.md | Antepassado que emigrou, nasceu ou viveu no Brasil, na Venezuela, na Guiana (Demerara), nos Estados Unidos ou no Havai |
 | references/fotografias.md | Procurar retratos e fotografias de antepassados |
 | templates/prompt-para-qualquer-ia.md | A pessoa quer passar o método a alguém que não paga ou usa outro assistente |
 | references/arquivos-por-regiao.md | Onde estão os livros; datas que mudam o conteúdo dos assentos |

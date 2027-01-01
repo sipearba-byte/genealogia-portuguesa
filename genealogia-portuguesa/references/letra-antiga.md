@@ -276,3 +276,10 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Num ano do séc. XVII, o `3` e o `9` confundem-se (1638 ou 1698): confirma no cabeçalho da visita, nos assentos vizinhos ou no batismo de um irmão.
 - Antes de escrever «Gomes», verifica de propósito se a inicial é `G` ou `E` (`Enes`).
 - Uma tradução ou transcrição colada por outra pessoa, com aspeto de ter sido feita por uma máquina, não serve para confirmar a tua: pode trazer nomes e freguesias inventados.
+
+## Quem é quem na fórmula
+- Em casamento por procuração, o nome depois de «por seu bastante procurador» é o do representante; os pais da noiva só vêm depois da cláusula da procuração e do tabelião.
+- «Neto paterno de X e de sua mulher Y, materno de…» são os avós, não os padrinhos.
+- Numa dispensa, «legitimou os filhos havidos antes» fala dos filhos do próprio casal: procura esses batismos.
+- Depois de `Glz` ou `Frz`, lê até ao «e de»: pode vir «da» ou «das» seguido de um lugar, parte do nome.
+- Um pedido dado por resolvido pode ter uma resposta errada que o autor aceitou: compara sempre com a imagem.

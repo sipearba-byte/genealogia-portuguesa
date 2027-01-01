@@ -1,5 +1,8 @@
 # Alterações
 
+## Por publicar (o número sai na fusão)
+- Guia de letra antiga: procurador, avós, filhos legitimados e nomes com lugar.
+
 ## 0.3.61 — janeiro de 2027
 
 - Poupar o tombo.pt: uma consulta por freguesia, guardar a ligação e não insistir se bloquear.

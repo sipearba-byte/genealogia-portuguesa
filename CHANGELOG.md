@@ -1,5 +1,11 @@
 # Alterações
 
+## 0.3.67 — janeiro de 2027
+
+- Mapa dos lugares dos antepassados.
+- Páginas grandes: cortar em pedaços que a IA lê sem reduzir.
+- Três lições de letra antiga (o «mesmo» no início, reconhecimento de filho natural, batismo feito fora).
+
 ## 0.3.66 — janeiro de 2027
 - Guia de letra antiga: procurador, avós, filhos legitimados e nomes com lugar.
 

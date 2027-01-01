@@ -6,7 +6,7 @@ Uma skill para o Claude (e outros agentes de IA) que ajuda a pesquisar antepassa
 
 **Diz ao Claude o nome dos teus avós e a terra deles. Ele ajuda-te a achar os assentos, a lê-los e a não ligar a pessoa errada.**
 
-![Exemplo de árvore, com uma família inventada](exemplo/img/1-abre-com-pais-e-avos.png)
+![A skill em 40 segundos, com uma família inventada](docs/demo.gif)
 
 [Instalar](#instalar) · [Começar](#usar) · [Ver um exemplo](#exemplo) · [Privacidade](#privacidade-e-ética)
 
@@ -122,9 +122,9 @@ Para veres o que esperar no fim da pesquisa (ou a meio dela), há uma **família
 
 ![Só um ramo](exemplo/img/3-so-um-ramo.png)
 
-O separador «O que falta» mostra o que ainda está por provar, começando pelo que mais pesa:
+Na mesma página há um leque, um modo história em ecrã inteiro e os «Mistérios»: o que falta descobrir, começando pelo que mais pesa.
 
-![O que falta](exemplo/img/5-o-que-falta.png)
+![Mistérios da família](exemplo/img/5-o-que-falta.png)
 
 Da mesma árvore sai um [livro de família](exemplo/livro-inventado.html) pronto a imprimir ([como fica uma página](exemplo/img/6-livro.png)).
 

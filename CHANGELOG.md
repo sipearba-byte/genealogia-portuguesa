@@ -1,5 +1,21 @@
 # Alterações
 
+## 0.3.70 — janeiro de 2027
+
+- Árvore com desenho novo: abre centrada, cartões maiores com lugar, retrato e ano de casamento, poucos botões.
+- Novos na mesma página: leque, mistérios da família e modo história em ecrã inteiro.
+- Árvores com milhares de pessoas geram-se em segundos em vez de minutos.
+- O mapa dos lugares ganhou uma barra do tempo.
+- Guias novos: procurar primeiro em casa, antepassados galegos, família vinda das ex-colónias.
+
+## 0.3.70 — janeiro de 2027
+
+- Árvore com desenho novo: abre centrada, cartões maiores com lugar, retrato e ano de casamento, poucos botões.
+- Novos na mesma página: leque, mistérios da família e modo história em ecrã inteiro.
+- Árvores com milhares de pessoas geram-se em segundos em vez de minutos.
+- O mapa dos lugares ganhou uma barra do tempo.
+- Guias novos: procurar primeiro em casa, antepassados galegos, família vinda das ex-colónias.
+
 ## 0.3.69 — janeiro de 2027
 
 - Novo: comparar duas árvores (a tua e a de um primo) sem mudar nenhuma.

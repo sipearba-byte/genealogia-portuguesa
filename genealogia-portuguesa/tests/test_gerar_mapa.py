@@ -75,3 +75,10 @@ def test_o_mapa_nao_pede_nada_a_internet(tmp_path):
     _, html = correr(tmp_path, {"Vila <Um>": [32.66, -16.98]})
     assert "src=" not in html and "href=" not in html and "https://" not in html
     assert "Continente" in html and "Madeira" in html
+
+
+def test_mapa_no_tempo_leva_os_anos_de_cada_ponto(tmp_path):
+    _, html = correr(tmp_path, {"Vila <Um>": [32.7, -17.0], "Vila Dois": [32.8, -16.9]})
+    assert 'type="range"' in html
+    pontos = json.loads(html.split("const P=")[1].split(", C=")[0])
+    assert sorted(a for p in pontos for a in p["anos"]) == [1820, 1850, 1910]

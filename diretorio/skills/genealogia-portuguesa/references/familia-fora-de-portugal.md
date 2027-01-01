@@ -55,6 +55,10 @@ Brasil, Venezuela, Estados Unidos e Havai têm um guia próprio: destinos-brasil
 - **Fichas de imigração de São Paulo** (1902-1980): estrangeiros com residência, às vezes com os pais e a família (v). No FamilySearch, coleção 2140223. O Arquivo Público do Estado de São Paulo tem também os livros da hospedaria e as listas do porto de Santos.
 - **Registo civil da Venezuela** (1873-2003): o óbito e o casamento podem nomear os pais (v). No FamilySearch, coleção 1823609; nem tudo está indexado, há que folhear.
 
+## A ordem dos apelidos (para quem não é português)
+
+No costume atual, o **último** apelido é o do pai e o penúltimo costuma ser o da mãe: numa ficha estrangeira, «Maria Silva Gouveia» pode aparecer arquivada como Gouveia, e o filho pode passar a usar só esse. Em Espanha a ordem é a inversa. Nos assentos antigos portugueses não havia regra (ver ler-assentos.md), por isso isto serve para procurar nos índices, não para provar parentesco.
+
 ## Nascido no estrangeiro, filho de portugueses
 
 Muitos pais registaram os filhos no consulado. Os registos civis feitos nos consulados antes de 1968 passam para a Conservatória dos Registos Centrais, e o Arquivo Histórico Diplomático guarda os fundos dos consulados (por exemplo, o do Rio de Janeiro, de 1911 a 1971). Pede primeiro a certidão do registo civil; se não aparecer, pergunta ao Arquivo Diplomático, que pode cobrar a busca e responde devagar. Não encontrar não prova que o filho não foi registado.

@@ -25,6 +25,14 @@
 7. **Verificar**: campos obrigatórios presentes (ex.: batismo sem pai nem nota de "pais incógnitos" → suspeito), datas coerentes com o livro e com os assentos vizinhos, nenhum nome copiado do assento ao lado.
 8. Marca o facto com `nivel: "transcricao"` até alguém confirmar na imagem; aí passa a `imagem`.
 
+## Tamanho da imagem
+
+Os modelos reduzem as imagens grandes antes de as ver. Nos modelos Claude recentes o limite é de cerca de 2576 píxeis no lado maior e 4784 quadrados de 28 por 28, segundo a documentação da Anthropic (janeiro de 2027). Uma página de 1900 por 2800 já passa do limite.
+
+- Corta a página em pedaços com uma faixa repetida e lê-os no tamanho original (`scripts/cortar_pagina.py`). Para modelos antigos, usa o limite de 1568.
+- Num teste em três páginas da Inquisição, legíveis, o mesmo modelo errou 1,7, 2,6 e 4,6 letras em 100 com a página inteira e 1,2, 2,4 e 3,8 com duas tiras. O ganho é pequeno e gasta o dobro das imagens: vale a pena em páginas grandes ou de letra miúda.
+- Descarregar o original é sempre melhor do que ampliar uma imagem pequena.
+
 ## Piloto por livro
 
 Antes de processar um livro inteiro: 10–20 assentos lidos à vista por uma pessoa, comparados com a leitura do modelo. Regista a taxa de erros **em nomes, datas e filiações** (não por carácter). Se for alta, o livro é revisto assento a assento.

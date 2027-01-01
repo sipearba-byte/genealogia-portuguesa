@@ -293,3 +293,6 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Texto medieval: testa primeiro a fórmula jurídica (peitar, ende, omezio, voz e coima).
 - Um segundo assento do mesmo casal, anos depois, pode ser uma revalidação por impedimento descoberto tarde.
 - Na Madeira, o apelido «da Câmara» num exposto pode vir da roda municipal e não indica parentesco.
+- Palavra estranha no início de um assento pode ser «mesmo»: compara com a data do assento anterior antes de a ler como condição da pessoa.
+- Nota de reconhecimento de filho natural remete para outro livro e folha: é uma fonte à parte para o pai.
+- Batismo feito fora da terra pode estar copiado, como certidão junta a um requerimento, no livro da paróquia de origem.

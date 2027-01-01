@@ -11,6 +11,7 @@ Só usa a biblioteca padrão.
 import json
 import re
 import sys
+from collections import Counter
 
 MESES = {m: i for i, m in enumerate(
     ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"], 1)}
@@ -112,6 +113,17 @@ def evento(no, etiqueta):
     return None
 
 
+LIDAS = {"NAME", "SEX", "BIRT", "BAPM", "CHR", "DEAT", "BURI", "OCCU", "SOUR", "NOTE", "FAMC", "FAMS"}
+SEM_CONTEUDO = {"CHAN", "_UID", "UID", "RIN", "REFN", "_UPD", "_MTTAG"}
+
+
+def nao_importado(texto):
+    """Etiquetas das pessoas que o JSON não guarda, com quantas vezes aparecem."""
+    contas = Counter(f[0] for r in registos(texto) if r[0] == "INDI" for f in r[2]
+                     if f[0] not in LIDAS | SEM_CONTEUDO)
+    return dict(contas)
+
+
 def converter(texto):
     topo = registos(texto)
     por_ref = {r[3]: r for r in topo if r[3]}
@@ -189,7 +201,13 @@ def converter(texto):
         marido, mulher = valor(r, "HUSB"), valor(r, "WIFE")
         for c in filhos(r, "CHIL"):
             f = pessoas.get(c[1].strip())
-            if not f or adotado.get((c[1], r[3])):
+            if f and adotado.get((c[1], r[3])):
+                # Não são pais de sangue: não entram na árvore, mas não se perdem.
+                quem = " e ".join(pessoas[x].get("nome", chave(x)) for x in (marido, mulher) if x in pessoas)
+                if quem:
+                    f["notas"] = "\n".join(filter(None, [f.get("notas"), f"No GEDCOM, pais adotivos ou de acolhimento: {quem}."]))
+                continue
+            if not f:
                 continue
             for ref_p, campo, rotulo in ((marido, "pai", "pai"), (mulher, "mae", "mãe")):
                 if ref_p in pessoas and f.setdefault(campo, chave(ref_p)) != chave(ref_p):
@@ -211,7 +229,8 @@ def main():
     if len(args) != 2:
         print(__doc__)
         sys.exit(1)
-    pessoas = converter(ler_texto(args[0]))
+    texto = ler_texto(args[0])
+    pessoas = converter(texto)
     if not pessoas:
         sys.exit(f"Não encontrei pessoas em {args[0]}: é mesmo um ficheiro GEDCOM?")
     with open(args[1], "w", encoding="utf-8") as f:
@@ -220,6 +239,10 @@ def main():
     print(f"Escrito {args[1]}: {len(pessoas)} pessoas.")
     if sem_grau:
         print(f"{sem_grau} ligações a pai ou mãe vêm sem grau de certeza: trata-as como por provar.")
+    fora = nao_importado(texto)
+    if fora:
+        print("Não passaram para o JSON: " + ", ".join(f"{t} ({n})" for t, n in sorted(fora.items()))
+              + ". Guarda o GEDCOM original: é o ficheiro completo.")
     duplas = sum(1 for p in pessoas if "Outra filiação no GEDCOM" in p.get("notas", ""))
     if duplas:
         print(f"{duplas} pessoas têm dois pais ou duas mães no GEDCOM: ficou o primeiro, vê as notas.")

@@ -18,6 +18,15 @@
 | 1859 (Decreto de 19 de agosto de 1859, regulamentado pelo Decreto de 2 de abril de 1862) | O decreto uniformiza os assentos: a partir de 1860 os livros passam a ter formulário fixo e os batismos nomeiam normalmente os avós paternos e maternos. Que o decreto exija os avós pelo nome **não está confirmado no texto legal**: o que está documentado é a prática dos livros uniformizados de 1860 a 1911. Na Madeira, muitos livros já os nomeiam desde cerca de 1728 (ordem de visitação de 1732) e o costume relaxou nas décadas seguintes: ver ler-assentos.md. **Verifica cada livro** |
 | 1911 | Registo civil obrigatório para toda a gente. Há duas datas citadas: o código (fevereiro de 1911) e a aplicação a toda a população (1 de abril de 1911). Diz as duas |
 
+- **Casamento católico depois de 1940:** com a Concordata, passou a ser transcrito no registo civil (Decreto-Lei 30615, de julho de 1940). Há dois registos do mesmo casamento: procura os dois, mas contam como uma só origem.
+
+## Que diocese guarda o processo
+As dispensas e habilitações ficam na diocese **daquele tempo**, que pode não ser a de hoje:
+- 1545: nascem as dioceses de Miranda (depois Bragança-Miranda, tirada a Braga) e de Leiria (tirada a Coimbra).
+- 1881-1882: extinguem-se Aveiro, Castelo Branco, Elvas, Leiria e Pinhel; a zona de Moncorvo passa de Braga para Bragança e o Porto recebe terras de Braga, Lamego e Aveiro. Leiria volta em 1918.
+- 1922: nasce a diocese de Vila Real, com freguesias de Braga, Lamego e Bragança.
+- 1977: nasce a de Viana do Castelo, tirada a Braga.
+
 ## Ponto de partida: site Tombo
 
 Agregador independente: organiza por distrito → concelho → freguesia → livro todos os livros digitalizados e liga às imagens de cada arquivo. Inclui paroquiais, registo civil e passaportes (Madeira e Açores também).

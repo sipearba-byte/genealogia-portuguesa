@@ -152,6 +152,7 @@ def main():
     omitidos = {pid for pid, p in pessoas.items() if so_falecidos and possivelmente_vivo(p, pessoas)}
     if so_falecidos:
         pessoas = sem_mencoes(pessoas, omitidos)
+    com_hipoteses = "--incluir-hipoteses" in sys.argv
 
     ids = {pid: f"@I{n}@" for n, pid in enumerate(pessoas, 1)}
     familias = {}  # (pai, mae) -> {"id", "filhos", "casamento"}
@@ -162,6 +163,7 @@ def main():
             familias[chave] = {"id": f"@F{len(familias) + 1}@", "filhos": [], "casamento": None}
         return familias[chave]
 
+    sem_hip = 0
     for pid, p in pessoas.items():
         pai = p.get("pai") if p.get("pai") in pessoas else None
         mae = p.get("mae") if p.get("mae") in pessoas else None
@@ -169,6 +171,11 @@ def main():
             pai = None  # ligação refutada: fica só na nota
         if p.get("certeza_mae") == "refut":
             mae = None
+        if not com_hipoteses:  # um palpite não pode chegar a outro programa como pai ou mãe
+            if pai and p.get("certeza_pai") == "hip":
+                pai, sem_hip = None, sem_hip + 1
+            if mae and p.get("certeza_mae") == "hip":
+                mae, sem_hip = None, sem_hip + 1
         if pai or mae:
             familia(pai, mae)["filhos"].append(pid)
         for c in p.get("casamento", []) or []:
@@ -234,6 +241,9 @@ def main():
         for campo, rotulo in (("certeza_pai", "ao pai"), ("certeza_mae", "à mãe")):
             if p.get(campo):
                 nota.append(f"Ligação {rotulo}: {CERTEZA.get(p[campo], p[campo])}.")
+            ref = p.get(campo.split("_")[1])
+            if p.get(campo) == "hip" and not com_hipoteses and ref in pessoas and ref not in omitidos:
+                nota.append(f"Por provar (hipótese), {rotulo}: {pessoas[ref].get('nome', ref)}.")
         for c in p.get("curiosidades", []) or []:
             nota.append(f"Curiosidade: {c}")
         if p.get("notas"):
@@ -267,6 +277,9 @@ def main():
         f.write("\n".join(out) + "\n")
     print(f"GEDCOM escrito: {args[1]} ({len(pessoas) - len(omitidos)} pessoas, "
           f"{len(familias)} famílias, {len(omitidos)} omitidas por privacidade: ficam como «Pessoa viva»)")
+    if sem_hip:
+        print(f"{sem_hip} ligação(ões) que são só hipótese ficaram fora da árvore (ficam na nota). "
+              "Para as levar como pais, junta --incluir-hipoteses.")
     if omitidos:
         print(f"{len(omitidos)} pessoa(s) possivelmente viva(s) ficaram sem nome nem dados, só com o lugar na árvore. Para uso só teu, junta --incluir-vivos.")
     print("Aviso: a proteção só omite as pessoas dadas como possivelmente vivas. Revê as notas e fontes dos falecidos (podem citar vivos) antes de partilhar.")

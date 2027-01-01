@@ -107,6 +107,8 @@ Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.
 - `scripts/verificar_transcricao.py arvore.json` — apelidos que estão nos campos e não aparecem na transcrição do assento (para rever na imagem).
 - `scripts/amostra_cega.py arvore.json` — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
 - `scripts/parentesco.py arvore.json ID_A ID_B` — grau de parentesco entre duas pessoas, para conferir uma dispensa.
+- `scripts/grafias.py "nome apelido"` — as grafias a experimentar num índice ou numa pesquisa (Sousa/Souza, Glz). São pistas; no registo copia a grafia do assento.
+- `scripts/comparar_arvores.py minha.json outra.json` — compara com a árvore de um primo ou uma versão nova: o que há só num lado e o que não bate, sem mudar nada e sem quem possa estar vivo. Para GEDCOM converte primeiro.
 - `scripts/pessoas_repetidas.py pasta_dos_assentos` — padrinhos, testemunhas e pais que aparecem em mais de um assento.
 - `scripts/tiras.py folha.jpg img1.jpg img2.jpg --caixa 0,0,0.25,1` — o mesmo recorte de várias imagens numa folha, para folhear mais depressa.
 - `scripts/json_para_gedcom.py arvore.json arvore.ged` (as hipóteses ficam na nota e não como pais; `--incluir-hipoteses` muda isso; por defeito, quem pode estar vivo fica sem nome nem dados; `--incluir-vivos` desliga) — GEDCOM para MyHeritage, FamilySearch, Ancestry.

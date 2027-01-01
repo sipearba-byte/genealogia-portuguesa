@@ -168,6 +168,16 @@ def auditar(pessoas):
             # Gerações em falta
             # Se o pai ou a mãe tinha uma idade comum ao nascimento, a distância vem de um casamento tardio do filho.
             pcasam = casou_com(ref, p.get("mae" if campo == "pai" else "pai"))
+            # Quem casou duas vezes: o filho nascido já no outro casamento pode ter a mãe (ou o pai) trocada.
+            outro = p.get("mae" if campo == "pai" else "pai")
+            antes = [(a, c.get("conjuge")) for c in ref.get("casamento", []) or []
+                     for a in [ano(c)[0]] if a and nasc and not nasc_aprox and a < nasc]
+            if outro and antes and max(antes, key=lambda x: x[0])[1] not in (outro, None, ""):
+                quando, conjuge = max(antes, key=lambda x: x[0])
+                quem = pessoas.get(conjuge, {}).get("nome", conjuge)
+                aviso("AVISO", pid, f"nasceu em {nasc}, quando {'o pai' if campo == 'pai' else 'a mãe'} "
+                                    f"estava casado com {quem} desde {quando}: confirma no batismo quem é "
+                                    f"{'a mãe' if campo == 'pai' else 'o pai'}")
             # Com o nascimento conhecido, conta esse (há quem case tarde); sem ele, o casamento.
             if not idade_comum and pcasam:
                 if nasc and not nasc_aprox and nasc - min(pcasam) > 40:
@@ -290,6 +300,7 @@ O_QUE_FAZER = (
     ("quase certo a mesma pessoa", "compara a referência do documento; só ficam as duas se forem gémeos com dois assentos."),
     ("código antigo", "troca 'prov' por 'orig' (visto na imagem) ou 'indice'."),
     ("confirmar", "relê as datas no assento; se estiverem certas, pode ser outra pessoa com o mesmo nome."),
+    ("estava casado com", "lê o nome do pai e da mãe no batismo do filho e vê se o primeiro cônjuge já tinha morrido."),
     ("falta uma geração", "procura o casamento que falta entre as duas datas."),
 )
 

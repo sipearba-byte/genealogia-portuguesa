@@ -109,6 +109,8 @@ Uma fonte de dados (JSON) e notas por sessão: references/provas-e-organizacao.m
 - um programa próprio — apelidos que estão nos campos e não aparecem na transcrição do assento (para rever na imagem).
 - A ferramenta de amostra cega — sorteia ligações firmes para uma segunda leitura cega; quem relê não vê os pais esperados.
 - um programa próprio — grau de parentesco entre duas pessoas, para conferir uma dispensa.
+- um programa próprio — as grafias a experimentar num índice ou numa pesquisa (Sousa/Souza, Glz). São pistas; no registo copia a grafia do assento.
+- um programa próprio — compara com a árvore de um primo ou uma versão nova: o que há só num lado e o que não bate, sem mudar nada e sem quem possa estar vivo. Para GEDCOM converte primeiro.
 - um programa próprio — padrinhos, testemunhas e pais que aparecem em mais de um assento.
 - um programa próprio — o mesmo recorte de várias imagens numa folha, para folhear mais depressa.
 - A ferramenta de exportação GEDCOM (as hipóteses ficam na nota e não como pais; o filtro correspondente do sítio muda isso; por defeito, quem pode estar vivo fica sem nome nem dados) — GEDCOM para MyHeritage, FamilySearch, Ancestry.

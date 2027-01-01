@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.69 — janeiro de 2027
+
+- Novo: comparar duas árvores (a tua e a de um primo) sem mudar nenhuma.
+- Novo: lista das grafias a experimentar para um nome ou apelido.
+- A auditoria avisa quando um filho nasceu já no outro casamento do pai ou da mãe.
+- Registo civil de 1832 e 1878 explicado com mais rigor, e a ordem dos apelidos para quem está fora.
+
 ## 0.3.68 — janeiro de 2027
 
 - Mapa refeito: abre sem internet, com contornos, cidades de referência e botões para Madeira, continente, Açores e mundo.

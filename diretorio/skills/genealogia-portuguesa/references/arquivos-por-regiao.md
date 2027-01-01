@@ -14,7 +14,8 @@
 | Data | O que muda |
 |---|---|
 | 1536 (constituições de Lisboa) e 1563 (Concílio de Trento) | Obrigação de registar batismos e casamentos. Não tomes 1563 como início universal: há livros anteriores, e muitas séries contínuas só começam no séc. XVII |
-| 1832 / 1878 | Primeiras leis de registo civil; de aplicação limitada: para os católicos continua a contar o registo paroquial |
+| 1832 | O decreto de 16 de maio cria o registo civil no papel. Há concelhos com livros na Administração do Concelho, mas não era obrigatório |
+| 1878 | O decreto de 28 de novembro, em vigor desde 1879, manda o administrador do concelho registar **só os portugueses não católicos**; os católicos continuam no registo paroquial. Por isso um não católico de 1879 a 1911 procura-se nos livros da Administração do Concelho, no arquivo distrital ou regional |
 | 1859 (Decreto de 19 de agosto de 1859, regulamentado pelo Decreto de 2 de abril de 1862) | O decreto uniformiza os assentos: a partir de 1860 os livros passam a ter formulário fixo e os batismos nomeiam normalmente os avós paternos e maternos. Que o decreto exija os avós pelo nome **não está confirmado no texto legal**: o que está documentado é a prática dos livros uniformizados de 1860 a 1911. Na Madeira, muitos livros já os nomeiam desde cerca de 1728 (ordem de visitação de 1732) e o costume relaxou nas décadas seguintes: ver ler-assentos.md. **Verifica cada livro** |
 | 1911 | Registo civil obrigatório para toda a gente. Há duas datas citadas: o código (fevereiro de 1911) e a aplicação a toda a população (1 de abril de 1911). Diz as duas |
 

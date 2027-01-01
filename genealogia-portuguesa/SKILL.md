@@ -123,6 +123,7 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 - Partilha os pormenores humanos que aparecem pelo caminho (ofícios, testamentos, alcunhas, quem não pôde pagar o enterro) e mostra o progresso por geração: é muitas vezes o que a pessoa mais valoriza e o que a faz continuar. Ver `references/curiosidades-e-motivacao.md`.
 - Perguntas a meio da pesquisa só em bifurcações reais e sempre com opção por defeito (ver «Como responder à primeira pergunta»).
 - Se o browser não tiver sessão iniciada num site, pede à pessoa para entrar; não escrevas palavras-passe.
+- **Quando não abres o site ou a imagem** (sem navegador, CAPTCHA, «demasiados pedidos», página que não carrega): não digas só «procura tu» e não inventes. Diz numa linha o que falhou, dá já o livro e o sítio onde está, e pede à pessoa que abra a imagem e te mande **um assento de cada vez, ampliado até encher o ecrã**, ou o ficheiro original descarregado: numa captura da página inteira a letra não se lê. Não insistas no mesmo site; avança entretanto noutra linha. Um assistente com navegador próprio não tem as sessões iniciadas no navegador da pessoa.
 - No fim de cada sessão, deixa uma nota: achados, becos fechados, próximos alvos (`templates/nota-de-sessao.md`).
 
 ## Melhorar a skill

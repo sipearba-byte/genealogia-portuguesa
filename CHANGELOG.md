@@ -1,5 +1,11 @@
 # Alterações
 
+## 0.3.60 — janeiro de 2027
+
+- Proteção de vivos corrigida: datas vagas («década de 1920», «depois de 1920», «1910 ou 1930») já não fazem contar como falecido quem pode estar vivo, e «ainda viva» no campo do óbito não conta como óbito.
+- Quando o assistente não consegue abrir um site, passa a pedir um assento de cada vez, ampliado, em vez de desistir.
+- README com perguntas frequentes.
+
 ## 0.3.59 — janeiro de 2027
 
 - Descrição mais curta, para a skill poder ser carregada noutros assistentes.

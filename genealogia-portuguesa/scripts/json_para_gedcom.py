@@ -67,14 +67,28 @@ def linhas_texto(nivel, tag, texto):
     return out
 
 
+_SEM_TETO = re.compile(r"depois|ap[oó]s|\bpost|a seguir|a partir|desde|\baft\b", re.I)
+
+
+def _ano_mais_tardio(texto):
+    """O ano mais recente que a data permite, para proteger vivos; None se não há limite
+    («depois de 1920») ou não há ano. «Década de 1920» vale 1929; «1910 ou 1930» vale 1930."""
+    s = str(texto or "")
+    if _SEM_TETO.search(s):
+        return None
+    anos = [int(a) for a in re.findall(r"\d{4}", s)]
+    anos += [int(a[:2] + b) for a, b in re.findall(r"(\d{4})\s*(?:-|/|a|e|ou)\s*(\d{2})(?![-\d])", s)]
+    if not anos:
+        return None
+    return max(anos) + (9 if re.search(r"d[eé]cada|\d{3}0s\b", s, re.I) else 0)
+
+
 def _ano(p):
-    m = re.search(r"(\d{4})", str((p.get("nascimento") or {}).get("data", "")))
-    return int(m.group(1)) if m else None
+    return _ano_mais_tardio((p.get("nascimento") or {}).get("data", ""))
 
 
 def _anos_de(v):
-    m = re.search(r"(\d{4})", str((v or {}).get("data", "") if isinstance(v, dict) else v or ""))
-    return int(m.group(1)) if m else None
+    return _ano_mais_tardio((v or {}).get("data", "") if isinstance(v, dict) else v)
 
 
 def _prova_de_morte_pela_idade(p, pessoas, hoje):
@@ -94,7 +108,9 @@ def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
     nascimento, só é dado como falecido se casou há 90 anos ou mais, se um dos pais nasceu há 170
     anos ou mais, ou se tem um descendente nascido há mais de 100 anos."""
-    if p.get("obito"):
+    obito = p.get("obito")
+    # «ainda viva» escrito no campo do óbito não é um óbito
+    if obito and not re.search(r"\bviv[oa]\b", str(obito), re.I):
         return False
     hoje = datetime.date.today().year
     a = _ano(p)

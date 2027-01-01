@@ -11,6 +11,8 @@
 - Lê com o acesso de cada pessoa (conta FamilySearch, site do arquivo). **Não republiques em massa imagens** de arquivos ou do FamilySearch: os termos de uso costumam proibi-lo. Citar um assento e transcrever o essencial para uso pessoal é diferente de redistribuir o arquivo.
 - Respeita os limites de pedidos dos sites; não automatizes downloads em massa.
 
+- **Antes de publicar uma imagem** (árvore online, rede social, site), vê a regra do arquivo que a tem. No DigitArq, o visualizador mostra a licença da imagem: lê-a e cumpre-a. No Arquivo Distrital de Braga, o regulamento de 2026 (Despacho n.º 6169/2026) exige autorização expressa para qualquer uso que não seja pessoal, incluindo blogues e redes sociais. Se não souberes a regra, põe a ligação e o código de referência em vez da imagem.
+
 ## Agentes de IA e termos de cada plataforma (dezembro de 2026)
 | Plataforma | O agente pode navegar na conta da pessoa? |
 |---|---|

@@ -1,5 +1,15 @@
 # Alterações
 
+## 0.3.62 — janeiro de 2027
+
+- Proteção de vivos: «desconhecido», «não sei», «sem óbito», «vive em…» ou um óbito vazio já não contam como falecimento.
+- GEDCOM importado: «BET 1900 AND 1950» e «FROM» ficam como intervalo, em vez de «c. 1900».
+- GEDCOM exportado: datas como «entre 1900 e 1910», «12/05/1880», «5 de maio de 1880» ou «década de 1880» saem certas; registo do remetente, «@» e linhas longas segundo a norma 5.5.1.
+- Apelidos com partícula: «Maria /da Conceição/», «João /de Sousa/».
+- Aviso quando o texto de um falecido fala de alguém que pode estar vivo.
+- Auditoria: «depois de 1950» no óbito do pai já não dá erro.
+- Importar um GEDCOM com dois pais ou duas mães já não apaga o segundo em silêncio: fica nas notas e é avisado.
+- Três armadilhas novas (índices incompletos, folhas em falta, listas cortadas), elo mais fraco, como perguntar à família, o que pedir ao arquivo, inventário dos registos paroquiais e regras para publicar imagens.
 ## 0.3.61 — janeiro de 2027
 
 - Poupar o tombo.pt: uma consulta por freguesia, guardar a ligação e não insistir se bloquear.

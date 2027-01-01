@@ -12,52 +12,127 @@ import datetime
 import re
 import sys
 
-from gerar_arvore_html import ler
+from gerar_arvore_html import avisar_mencoes, ler, possivelmente_vivo
 
 MESES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 CERTEZA = {"orig": "provada no original", "prov": "provada", "indice": "só em índice/transcrição",
            "prob": "provável", "hip": "hipótese", "duv": "em dúvida", "refut": "refutada"}
 
 
+_NOMES_MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+_MES_TEXTO = r"(janeiro|fevereiro|mar[cç]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|" \
+    r"jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)"
+_DATA = re.compile(
+    r"(?<!\d)(?:(?P<a1>\d{4})-(?P<m1>\d{1,2})-(?P<d1>\d{1,2})"
+    r"|(?P<d2>\d{1,2})[/.-](?P<m2>\d{1,2})[/.-](?P<a2>\d{4})"
+    rf"|(?:(?P<d3>\d{{1,2}})\s+(?:de\s+)?)?\b(?P<mt>{_MES_TEXTO})\b\.?\s+(?:de\s+)?(?P<a3>\d{{4}})"
+    r"|(?P<a4>\d{4})-(?P<m4>0\d|1[0-2])(?![-\d])"
+    r"|(?P<a6>\d{4})\s*[-/–]\s*(?P<b6>\d{2})(?![-\d/])"
+    r"|(?P<a5>\d{4}))", re.I)
+
+
+def _formatar(ano, mes=None, dia=None):
+    """Data GEDCOM; um dia ou mês que não existem no calendário ficam de fora."""
+    mes = mes if mes and 1 <= mes <= 12 else None
+    if mes and dia:
+        try:
+            datetime.date(ano, mes, dia)
+        except ValueError:
+            return str(ano)
+    partes = ([str(dia)] if mes and dia else []) + ([MESES[mes - 1]] if mes else []) + [str(ano)]
+    return " ".join(partes)
+
+
+def _pontos(s):
+    """As datas escritas no texto, por ordem: (ano, texto GEDCOM, início, fim)."""
+    for m in _DATA.finditer(s):
+        g = m.groupdict()
+        if g["a6"]:  # «1900-13», «1883/85»: dois anos
+            a = int(g["a6"])
+            yield a, str(a), m.start(), m.end("a6")
+            yield a - a % 100 + int(g["b6"]), str(a - a % 100 + int(g["b6"])), m.start("b6"), m.end()
+            continue
+        ano = int(g["a1"] or g["a2"] or g["a3"] or g["a4"] or g["a5"])
+        mes = g["m1"] or g["m2"] or g["m4"]
+        if g["mt"]:
+            mes = _NOMES_MES.index(g["mt"].lower()[:3].replace("ç", "c")) + 1
+        dia = g["d1"] or g["d2"] or g["d3"]
+        yield ano, _formatar(ano, int(mes) if mes else None, int(dia) if dia else None), m.start(), m.end()
+
+
 def data_ged(valor):
+    """Data em texto livre para GEDCOM 5.5.1. Sem um ano de quatro algarismos devolve None."""
     if isinstance(valor, dict):
         valor = valor.get("data")
     if not valor:
         return None
-    s = str(valor).strip()
-    prefixo = ("BEF " if s.startswith("antes de") else "AFT " if s.startswith("depois de")
-               else "ABT " if re.search(r"c\.|cerca|~", s, re.I) else "")
-    m = re.search(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", s)
-    if not m:
+    s = str(valor).strip().lower()
+    pontos = list(_pontos(s))
+    if not pontos:
         return None
-    a, mes, dia = m.groups()
-    partes = []
-    if dia:
-        partes.append(str(int(dia)))
-    if mes:
-        partes.append(MESES[int(mes) - 1])
-    partes.append(a)
-    return prefixo + " ".join(partes)
+    ano, texto = pontos[0][:2]
+    if re.search(r"d[eé]cada|\banos\b|\d{3}0s\b", s):
+        return f"BET {ano} AND {ano + 9}"
+    if len(pontos) > 1:
+        entre = s[pontos[0][3]:pontos[1][2]]
+        if s.startswith("entre") or re.fullmatch(r"\s*(?:-|–|/|a|e|ou|até|and)?\s*", entre):
+            primeiro, ultimo = sorted(pontos[:2], key=lambda x: x[0])
+            return f"BET {primeiro[1]} AND {ultimo[1]}"
+    if re.search(r"\b(?:depois|ap[oó]s|a partir|desde|post|aft)", s):
+        return "AFT " + texto
+    if re.search(r"\b(?:antes|até|bef)", s):
+        return "BEF " + texto
+    if re.search(r"^c\b|\bca?\.|cerca|por volta|~|\?|\babt\b", s):
+        return "ABT " + texto
+    return texto
+
+
+_PARTICULAS = ("de", "da", "do", "dos", "das", "d'")
 
 
 def separar_nome(nome, apelido=None):
-    """Nome próprio e apelido para o GEDCOM. Por defeito o apelido é a última palavra
-    (com «Júnior», «Filho», «Neto», as duas últimas); o campo `apelido` manda mais."""
+    """Nome próprio e apelido para o GEDCOM. Por defeito o apelido é a última palavra, com as partículas
+    que a ligam («de Sousa», «de Sousa e Melo») e com «Júnior», «Filho» ou «Neto»; o campo `apelido` manda mais."""
     if apelido and nome.endswith(apelido):
         return nome[: -len(apelido)].strip(), apelido
     partes = nome.split()
     n = 2 if len(partes) > 2 and partes[-1] in ("Júnior", "Junior", "Filho", "Neto", "Sobrinho") else 1
     if len(partes) <= n:
         return nome, ""
-    return " ".join(partes[:-n]), " ".join(partes[-n:])
+    i = len(partes) - n
+    while i > 1:
+        if partes[i - 1].lower() in _PARTICULAS:
+            i -= 1
+        elif partes[i - 1] == "e" and i > 2:
+            i -= 2
+        else:
+            break
+    return " ".join(partes[:i]), " ".join(partes[i:])
+
+
+def _esc(texto):
+    """No GEDCOM um «@» no meio do texto escreve-se «@@»."""
+    return str(texto).replace("@", "@@")
+
+
+def _partir(bloco, maximo=200):
+    """Pedaços para CONC, sem cortar num espaço (perdia-se ao ler) nem a meio de «@@»."""
+    while len(bloco) > maximo:
+        k = maximo
+        while k > 1 and (bloco[k - 1] in " @" or bloco[k] == " "):
+            k -= 1
+        if k == 1:
+            k = maximo
+        yield bloco[:k]
+        bloco = bloco[k:]
+    yield bloco
 
 
 def linhas_texto(nivel, tag, texto):
     """Parte texto longo em CONT/CONC (máx. ~200 caracteres por linha)."""
     out = []
-    for i, bloco in enumerate(str(texto).splitlines() or [""]):
-        pedacos = [bloco[k:k + 200] for k in range(0, len(bloco), 200)] or [""]
-        for j, pedaco in enumerate(pedacos):
+    for i, bloco in enumerate(_esc(texto).splitlines() or [""]):
+        for j, pedaco in enumerate(_partir(bloco)):
             if i == 0 and j == 0:
                 out.append(f"{nivel} {tag} {pedaco}")
             elif j == 0:
@@ -65,71 +140,6 @@ def linhas_texto(nivel, tag, texto):
             else:
                 out.append(f"{nivel + 1} CONC {pedaco}")
     return out
-
-
-_SEM_TETO = re.compile(r"depois|ap[oó]s|\bpost|a seguir|a partir|desde|\baft\b", re.I)
-
-
-def _ano_mais_tardio(texto):
-    """O ano mais recente que a data permite, para proteger vivos; None se não há limite
-    («depois de 1920») ou não há ano. «Década de 1920» vale 1929; «1910 ou 1930» vale 1930."""
-    s = str(texto or "")
-    if _SEM_TETO.search(s):
-        return None
-    anos = [int(a) for a in re.findall(r"\d{4}", s)]
-    anos += [int(a[:2] + b) for a, b in re.findall(r"(\d{4})\s*(?:-|/|a|e|ou)\s*(\d{2})(?![-\d])", s)]
-    if not anos:
-        return None
-    return max(anos) + (9 if re.search(r"d[eé]cada|\d{3}0s\b", s, re.I) else 0)
-
-
-def _ano(p):
-    return _ano_mais_tardio((p.get("nascimento") or {}).get("data", ""))
-
-
-def _anos_de(v):
-    return _ano_mais_tardio((v or {}).get("data", "") if isinstance(v, dict) else v)
-
-
-def _prova_de_morte_pela_idade(p, pessoas, hoje):
-    """Datas à volta que só deixam uma leitura: a pessoa teria hoje mais de 100 anos."""
-    for c in p.get("casamento") or []:  # casou há 90 anos ou mais
-        a = _anos_de(c)
-        if a is not None and hoje - a >= 90:
-            return True
-    for ref in (p.get("pai"), p.get("mae")):  # um dos pais nasceu há 170 anos ou mais
-        a = _ano((pessoas or {}).get(ref) or {})
-        if a is not None and hoje - a >= 170:
-            return True
-    return False
-
-
-def possivelmente_vivo(p, pessoas=None):
-    """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
-    nascimento, só é dado como falecido se casou há 90 anos ou mais, se um dos pais nasceu há 170
-    anos ou mais, ou se tem um descendente nascido há mais de 100 anos."""
-    obito = p.get("obito")
-    # «ainda viva» escrito no campo do óbito não é um óbito
-    if obito and not re.search(r"\bviv[oa]\b", str(obito), re.I):
-        return False
-    hoje = datetime.date.today().year
-    a = _ano(p)
-    if a is not None:
-        return hoje - a < 100
-    if _prova_de_morte_pela_idade(p, pessoas, hoje):
-        return False
-    if pessoas:
-        fila, vistos = [p.get("id")], set()
-        while fila:  # filhos, netos, ...
-            pid = fila.pop()
-            for q in pessoas.values():
-                if pid in (q.get("pai"), q.get("mae")) and q.get("id") not in vistos:
-                    vistos.add(q.get("id"))
-                    fila.append(q.get("id"))
-                    aq = _ano(q)
-                    if aq is not None and hoje - aq >= 100:
-                        return False
-    return True
 
 
 def main():
@@ -177,7 +187,9 @@ def main():
             famc_de[filho] = fam["id"]
 
     out = ["0 HEAD", "1 SOUR genealogia-portuguesa", "1 GEDC", "2 VERS 5.5.1", "2 FORM LINEAGE-LINKED",
-           "1 CHAR UTF-8", f"1 DATE {data_ged(datetime.date.today().isoformat())}"]
+           "1 CHAR UTF-8", "1 SUBM @U1@", f"1 DATE {data_ged(datetime.date.today().isoformat())}"]
+
+    out += ["0 @U1@ SUBM", "1 NAME genealogia-portuguesa"]
 
     for pid, p in pessoas.items():
         out.append(f"0 {ids[pid]} INDI")
@@ -192,7 +204,7 @@ def main():
             continue
         nome = p.get("nome", "?").replace("/", "-")  # no GEDCOM a barra marca o apelido
         proprio, apelido = separar_nome(nome, p.get("apelido"))
-        out.append(f"1 NAME {proprio} /{apelido}/" if apelido else f"1 NAME {nome}")
+        out.append(_esc(f"1 NAME {proprio} /{apelido}/" if apelido else f"1 NAME {nome}"))
         if p.get("sexo") in ("M", "F"):
             out.append(f"1 SEX {p['sexo']}")
         for tag, campo in (("BIRT", "nascimento"), ("DEAT", "obito")):
@@ -205,12 +217,12 @@ def main():
                 if d:
                     out.append(f"2 DATE {d}")
                 if ev.get("local"):
-                    out.append(f"2 PLAC {ev['local']}")
+                    out.append(f"2 PLAC {_esc(ev['local'])}")
         if p.get("oficio"):
-            out.append(f"1 OCCU {p['oficio']}")
+            out.append(f"1 OCCU {_esc(p['oficio'])}")
         if p.get("sitio"):
             out.append(f"1 RESI")
-            out.append(f"2 PLAC {p['sitio']}")
+            out.append(f"2 PLAC {_esc(p['sitio'])}")
         for facto in p.get("factos", []) or []:
             if facto.get("fonte"):
                 out.extend(linhas_texto(1, "SOUR", facto["fonte"]))
@@ -244,7 +256,7 @@ def main():
             if d:
                 out.append(f"2 DATE {d}")
             if c.get("local"):
-                out.append(f"2 PLAC {c['local']}")
+                out.append(f"2 PLAC {_esc(c['local'])}")
         for filho in fam["filhos"]:
             out.append(f"1 CHIL {ids[filho]}")
 
@@ -255,6 +267,8 @@ def main():
           f"{len(familias)} famílias, {len(omitidos)} omitidas por privacidade: ficam como «Pessoa viva»)")
     if omitidos:
         print(f"{len(omitidos)} pessoa(s) possivelmente viva(s) ficaram sem nome nem dados, só com o lugar na árvore. Para uso só teu, junta --incluir-vivos.")
+    if so_falecidos:
+        avisar_mencoes(pessoas, omitidos)
     print("Aviso: a proteção só omite as pessoas dadas como possivelmente vivas. Revê as notas e fontes dos falecidos (podem citar vivos) antes de partilhar.")
 
 

@@ -7,6 +7,7 @@ Uma linha por pesquisa. Serve para provar que a pesquisa foi razoavelmente exaus
 | | | | | | | | | |
 
 Notas:
+- Num livro que folheias, anota a última imagem vista mesmo sem achar nada, e que páginas não se liam. É por aí que se retoma.
 - "Termos e variantes": com e sem acentos, grafia antiga (Joze, Manoel), abreviaturas (Glz), invocação da igreja, sítio.
 - "Pesquisa de controlo": o que **tinha** de aparecer (fórmula, nome do pároco) e apareceu ou não.
 - "Motivo provável de um zero": OCR fraco, lacuna real, título errado, freguesia vizinha, só índice, livro não online…

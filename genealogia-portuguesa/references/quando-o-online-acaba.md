@@ -6,6 +6,9 @@
 - O casamento é anterior ao primeiro livro de casamentos da freguesia (em muitas terras, por volta de 1600–1650).
 - A leitura depende de uma imagem ilegível na cópia online.
 
+## Antes de desistir de um livro: o que existe ao certo
+O *Inventário colectivo dos registos paroquiais* (Torre do Tombo, vol. 1 Centro e Sul, 1993, e vol. 2 Norte, 1994; só o continente) lista por freguesia as séries, as datas extremas e onde estavam guardadas. Está na sala de referência da Torre do Tombo e em bibliotecas. Serve para saber se os anos que procuras chegaram a sobreviver. Tem falhas e é antigo: confirma sempre no catálogo atual do arquivo.
+
 ## Sala de leitura do arquivo
 - Muitos livros têm original legível onde o microfilme está borrado.
 - Leva **uma lista de uma página**, por prioridade, com: o que procuras, porque importa (que ligação decide), livro/cota, folha ou intervalo de datas. Modelo em `templates/lista-sala-de-leitura.md`.

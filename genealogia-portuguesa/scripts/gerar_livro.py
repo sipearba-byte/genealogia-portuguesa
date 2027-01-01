@@ -16,7 +16,7 @@ import re
 import sys
 from datetime import date
 
-from gerar_arvore_html import ler, possivelmente_vivo
+from gerar_arvore_html import avisar_mencoes, ler, possivelmente_vivo
 
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho",
          "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
@@ -389,6 +389,8 @@ def main():
     print(f"Livro escrito: {a.saida} ({incluidas} pessoas). Abre no navegador e imprime para PDF.")
     if total > incluidas:
         print(f"{total - incluidas} pessoa(s) possivelmente viva(s) ficaram de fora. Para uso só teu, junta --incluir-vivos.")
+    if not a.incluir_vivos:
+        avisar_mencoes(pessoas, {x for x, p in pessoas.items() if possivelmente_vivo(p, pessoas)})
     print("Antes de partilhar, lê o livro inteiro: as curiosidades e fontes de falecidos podem citar vivos.")
 
 

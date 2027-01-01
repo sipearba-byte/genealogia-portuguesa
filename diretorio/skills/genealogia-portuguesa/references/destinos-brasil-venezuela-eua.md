@@ -23,6 +23,13 @@ Usa quando a linha passa por um destes países: alguém emigrou para lá, nasceu
 
 O registo de estrangeiros só apanha quem estava no Brasil a partir de 1938 e tinha menos de 60 anos. Não há um índice nacional de nascimentos: sem o estado e o município, procura primeiro a chegada.
 
+## Guiana (Demerara)
+Destino muito comum dos madeirenses no século XIX. Nos processos de passaporte do arquivo da Madeira, o destino aparece como «Demerara».
+- **Arquivo Nacional da Guiana** (Georgetown): registos de imigrantes, incluindo passes a portugueses contratados. Consulta-se na sala de leitura ou por contacto com o arquivo.
+- **Registo civil:** as certidões pedem-se ao General Register Office da Guiana.
+- **Guyana/British Guiana Genealogical Society:** listas de pessoas que saíram de lá, com portugueses.
+- Não confirmámos uma coleção de registos de lá pesquisável por nome no FamilySearch. Um passaporte para Demerara mostra a intenção de partir, não que a pessoa chegou.
+
 ## Venezuela
 Os portugueses chegaram sobretudo entre os anos 40 e 80 do século XX, muitos da Madeira, de Aveiro e do Porto. Muitas destas pessoas ou os filhos podem estar vivos: aplica as regras de privacidade.
 - **Registo civil** (1873–2003) no FamilySearch, coleção 1823609: nascimento, casamento e óbito, muitas vezes com os pais. Nem tudo está indexado; folheia pelo município.

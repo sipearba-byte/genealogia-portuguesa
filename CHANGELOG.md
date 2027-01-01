@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.3.65 — janeiro de 2027
+
+- Guiana (Demerara) no guia dos países.
+- Fotografias: os passaportes com foto não estão em linha; como pesquisar retratos pelo nome e o que comparar.
+
 ## 0.3.64 — janeiro de 2027
 
 - Guia para antepassados no Brasil, na Venezuela, nos Estados Unidos e no Havai.

@@ -7,8 +7,8 @@ Usa quando a pessoa perguntar se há fotos, ou quando um antepassado viveu depoi
 - Os primos de outros ramos guardam fotos que a tua casa não tem, sobretudo os que emigraram: pede uma digitalização e o que está escrito atrás.
 
 ## Madeira (arquivo regional, ABM)
-- **Photographia Vicente** (retratos de 1852 a 1972): pesquisa pelo nome no Archeevo, na secção de retratos. Só parte está digitalizada. Desde 1884 a identificação vem dos livros do fotógrafo e o nome pode ser o de quem encomendou, não o de quem aparece: confirma antes de dizer que é a pessoa
-- **Registo de passaportes de 1920 a 1929:** a partir da folha 266 (setembro de 1927) há a fotografia de quem pediu o passaporte
+- **Photographia Vicente** (retratos de 1852 a 1972): pesquisa pelo nome no Archeevo, na secção de retratos. Só parte está digitalizada. Desde 1884 a identificação vem dos livros do fotógrafo e o nome pode ser o de quem encomendou, não o de quem aparece: confirma antes de dizer que é a pessoa. Procura «Retrato» com o nome completo, lê nas notas o sítio que o fotógrafo escreveu e compara com a terra e com a idade que a pessoa teria nessa data (um filho pode ter o mesmo nome)
+- **Registo de passaportes de 1920 a 1929:** a partir da folha 266 (setembro de 1927) há a fotografia de quem pediu o passaporte. A ficha não tem imagens em linha: é preciso ver na sala de leitura ou pedir, dizendo o nome e o ano
 - Se não encontrares em linha, o arquivo aceita pedidos de pesquisa, incluindo no acervo fotográfico (com limites): é a pessoa que o envia.
 
 ## Outros distritos

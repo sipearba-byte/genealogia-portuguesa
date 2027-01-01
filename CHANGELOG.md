@@ -1,5 +1,8 @@
 # Alterações
 
+## 0.3.66 — janeiro de 2027
+- Guia de letra antiga: procurador, avós, filhos legitimados e nomes com lugar.
+
 ## 0.3.65 — janeiro de 2027
 
 - Guiana (Demerara) no guia dos países.

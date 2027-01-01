@@ -27,6 +27,18 @@ Só precisas do nome de um avô ou bisavô e de uma terra, mesmo vaga. Para come
 
 Se o assistente não abrir a ligação, abre-a tu, copia o texto e cola-o na conversa. Sem instalar ficas com o método; os programas (árvore interativa, livro, leque) e as referências detalhadas vêm com a instalação.
 
+## Perguntas frequentes
+
+**Preciso de pagar?** Para colar o texto acima não se instala nada. Não testámos contas gratuitas; se a tua tiver limites curtos, pede uma pessoa ou um assento de cada vez.
+
+**Funciona no ChatGPT ou no Gemini?** Em parte. Vê [o que testámos](#no-chatgpt-e-no-gemini).
+
+**A IA só faz perguntas, ou manda-me procurar.** Dá-lhe um nome e uma terra e escreve «mostra-me já o que existe». Se ela não conseguir abrir o arquivo, abre tu a imagem e manda-lhe um assento de cada vez, ampliado até encher o ecrã.
+
+**Não encontro nada.** Nem tudo está na internet, há livros perdidos e nomes escritos de várias maneiras. Um zero numa pesquisa não prova que a pessoa não existiu ali. Vê [quando o online acaba](genealogia-portuguesa/references/quando-o-online-acaba.md).
+
+**Estou no Brasil (ou noutro país).** Serve para o lado português. Primeiro é preciso saber a freguesia de origem: vê [família fora de Portugal](genealogia-portuguesa/references/familia-fora-de-portugal.md). Não cobre arquivos de outros países.
+
 ## Porque fiz isto
 
 Comecei a reconstruir a árvore da minha família, que é madeirense, e percebi que o difícil não é encontrar o livro paroquial. É lê-lo (letra dos séculos XVI a XIX, abreviaturas, transcrições automáticas com erros) e não ligar a pessoa errada (homónimos, apelidos que mudam, o irmão que herda o nome de quem morreu criança).

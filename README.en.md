@@ -56,6 +56,18 @@ Auto-update is off by default. Turn it on in `/plugin` → **Marketplaces** → 
 
 **Other agents:** `npx skills add sipearba-byte/genealogia-portuguesa`, or copy the `genealogia-portuguesa/` folder into your agent's skills folder.
 
+## FAQ
+
+**Do I need to pay?** Pasting the prompt above installs nothing. We have not tested free accounts; if yours has short limits, ask for one person or one record at a time.
+
+**Does it work in ChatGPT or Gemini?** Partly. See what we tested below.
+
+**The AI only asks questions, or tells me to search.** Give it one name and one place and ask it to show you what exists. If it cannot open the archive, open the image yourself and send one record at a time, zoomed to fill the screen.
+
+**I find nothing.** Not everything is online, some books are lost and names are spelled many ways. An empty search does not prove the person was never there.
+
+**I live outside Portugal.** It covers the Portuguese side. You first need the parish of origin. It does not cover archives in other countries.
+
 ## ChatGPT and Gemini
 
 It also works outside Claude, with differences. Download the repository (**Code → Download ZIP**) and compress the folder below into a zip of its own.

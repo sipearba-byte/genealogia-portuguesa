@@ -32,19 +32,19 @@ Na Torre do Tombo, o **Juízo da Índia e Mina, Justificações Ultramarinas** (
 Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia e Noruega: o método de prova é o mesmo, com as fontes de cada país.
 
 ## Fora da Europa
-Canadá e África do Sul (e também França, Suíça e Luxemburgo) têm fontes por país em paises-de-emigracao.md. Brasil, Venezuela, Estados Unidos e Havai têm um guia próprio: destinos-brasil-venezuela-eua.md.
+Canadá e África do Sul (e também França, Suíça e Luxemburgo) têm fontes por país em «paises-de-emigracao»; Ucrânia, Roménia, Moldávia, Índia, Nepal, Bangladesh, Paquistão e China em «paises-leste-e-asia». Brasil, Venezuela, Estados Unidos e Havai têm um guia próprio: «destinos-brasil-venezuela-eua».
 
 | Onde | Por onde começar | Cuidado |
 |---|---|---|
 | **Brasil** | Ficheiros de estrangeiros no FamilySearch (coleção 5000160) (v); Arquivo Nacional, entradas de estrangeiros 1875–1987 (serviço no portal do governo) (v); base de entrada de portugueses 1808–1842 e listas de passageiros do Rio a partir de 1873 e de Santos a partir de 1894, no mesmo arquivo (v); São Paulo: livros da hospedaria no Museu da Imigração, pesquisa por apelido (v); paróquia e cartório para nascimentos, casamentos e óbitos | Não há índice nacional de nomes: procura estado a estado. O município de hoje pode não existir na data: vê de qual saiu. O registo civil obrigatório é de 1889 (c) |
-| **Cabo Verde** | Arquivo Nacional: batismos 1839–1914, casamentos 1848–1914, óbitos 1857–1934 (atom.arquivonacional.cv) (v); FamilySearch, registos católicos 1787–1957, 2246703 (v) | A cobertura varia por ilha e freguesia, e há freguesias com o mesmo nome em ilhas diferentes (Nossa Senhora da Luz em São Vicente e no Maio): confirma a ilha |
+| **Cabo Verde** | Arquivo Nacional: batismos 1839–1914, casamentos 1848–1914, óbitos 1857–1934 (atomno sítio do Arquivo Nacional) (v); FamilySearch, registos católicos 1787–1957, 2246703 (v) | A cobertura varia por ilha e freguesia, e há freguesias com o mesmo nome em ilhas diferentes (Nossa Senhora da Luz em São Vicente e no Maio): confirma a ilha |
 | **Angola** | Slave Societies Digital Archive (batismos de Luanda, imagens) (c); guia do FamilySearch Wiki «Angola Genealogy» (v); arquivo nacional e diocese | Sem índice completo por nome |
 | **Moçambique, São Tomé e Príncipe, Guiné** | Guias do FamilySearch Wiki; arquivo nacional, diocese e registo civil do país | Não encontrámos índice aberto por nome |
 | **Goa, Damão, Diu** | Guia do FamilySearch Wiki «Goa, India Genealogy», que inclui processos de candidatos a padre 1724–1996 e cópias de registos paroquiais no catálogo (v); certidões civis a partir de 1914 junto do governo de Goa (v) | Muitos livros são só para folhear |
 | **Macau** | Arquivo de Macau (v) | Não encontrámos índice de nomes aberto |
 | **Venezuela** | Índice Genealógico (v), sobretudo o leste; FamilySearch, paróquias e registo civil (c) | Um zero fora do leste não diz nada |
 | **África do Sul** | eGGSA, batismos e casamentos transcritos (v); processos de herança nos arquivos nacionais, com a participação de óbito (c) | Cobre sobretudo congregações europeias |
-| **EUA, Havai, Guiana, Trindade, Suriname** | Ver fontes-para-conhecer-a-pessoa.md e arquivos-por-regiao.md | Nos EUA, naturalizações e listas de passageiros dão muitas vezes a terra de origem |
+| **EUA, Havai, Guiana, Trindade, Suriname** | Ver «fontes-para-conhecer-a-pessoa» e «arquivos-por-regiao» | Nos EUA, naturalizações e listas de passageiros dão muitas vezes a terra de origem |
 
 ## Homens que estavam nos Estados Unidos, 1917 a 1920
 - **Cartões de recrutamento da I Guerra** (1917-1918): registaram-se os homens entre os 18 e os 45 anos, **mesmo estrangeiros**; a 5 de junho de 1917 foram os de 21 a 31. Podem dar data e lugar de nascimento, morada, patrão, descrição física e assinatura (v). No FamilySearch, coleção 1968530.
@@ -57,7 +57,7 @@ Canadá e África do Sul (e também França, Suíça e Luxemburgo) têm fontes p
 
 ## A ordem dos apelidos (para quem não é português)
 
-No costume atual, o **último** apelido é o do pai e o penúltimo costuma ser o da mãe: numa ficha estrangeira, «Maria Silva Gouveia» pode aparecer arquivada como Gouveia, e o filho pode passar a usar só esse. Em Espanha a ordem é a inversa. Nos assentos antigos portugueses não havia regra (ver ler-assentos.md), por isso isto serve para procurar nos índices, não para provar parentesco.
+No costume atual, o **último** apelido é o do pai e o penúltimo costuma ser o da mãe: numa ficha estrangeira, «Maria Silva Gouveia» pode aparecer arquivada como Gouveia, e o filho pode passar a usar só esse. Em Espanha a ordem é a inversa. Nos assentos antigos portugueses não havia regra (ver «ler-assentos»), por isso isto serve para procurar nos índices, não para provar parentesco.
 
 ## Nascido no estrangeiro, filho de portugueses
 
@@ -67,7 +67,7 @@ Muitos pais registaram os filhos no consulado. Os registos civis feitos nos cons
 Procura primeiro os documentos da própria família (cédula, certidão, passaporte, caderneta militar). Depois pergunta na Conservatória dos Registos Centrais se o assento foi integrado: nem todos foram (c). O Arquivo Histórico Ultramarino guarda sobretudo a administração colonial, não os assentos de cada pessoa.
 
 ## Pessoas escravizadas e libertas
-Aparecem muitas vezes só com o nome próprio, em assentos, inventários, cartas de alforria e listas de matrícula. Um apelido igual ao de um senhor não prova nada. Ver condicao-social-e-escravatura.md e conta-o com respeito, separando o que o documento diz.
+Aparecem muitas vezes só com o nome próprio, em assentos, inventários, cartas de alforria e listas de matrícula. Um apelido igual ao de um senhor não prova nada. Ver «condicao-social-e-escravatura» e conta-o com respeito, separando o que o documento diz.
 
 ## O que dizer à pessoa
 Diz até onde as fontes em linha chegam para aquele país e época, e o que só se resolve com um pedido ao arquivo, à diocese ou ao registo civil de lá. Não envies pedidos em nome dela.

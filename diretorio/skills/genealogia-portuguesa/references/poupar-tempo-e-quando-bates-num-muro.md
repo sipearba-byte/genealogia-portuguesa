@@ -8,9 +8,9 @@ Lições de um caso real em que semanas de pesquisa com IA gastaram muito limite
 - **Com vários leitores, uma só lista de alvos** que cada um consulta sozinho, sem avisos entre tarefas, e uma única tarefa a passar os achados à árvore em lotes espaçados. Cada mensagem entre tarefas também gasta limite.
 - **Começa pelas notas que já existem** (estado, becos fechados, lista de alvos) antes de pesquisar. Já aconteceu anunciar uma «descoberta» que estava registada desde há semanas.
 - **Usa o modelo certo.** O modelo mais barato serve para recolher, transcrever e formatar; reserva o mais forte para decidir identidades (este homem é aquele?), resolver contradições e rever. Um modelo caro a navegar páginas, passo a passo, é desperdício.
-- **Pesquisa de texto completo antes das imagens**, casamentos antes de batismos, índices alfabéticos antes de folhear (ver familysearch-texto-completo.md).
+- **Pesquisa de texto completo antes das imagens**, casamentos antes de batismos, índices alfabéticos antes de folhear (ver «familysearch-texto-completo»).
 - **Prepara a lista de pesquisas exatas** quando o browser não está ligado: poupa tokens depois.
-- **Não repitas o que já deu zero**: regista o zero e o controlo (templates/registo-de-pesquisas.md).
+- **Não repitas o que já deu zero**: regista o zero e o controlo («registo-de-pesquisas»).
 - **Cuidado com varrimentos automáticos** que enchem de falsos positivos e podem violar os termos dos sites (princípio 9).
 - Se a tua conta tiver créditos ou um limite que se repõe, confirma como funcionam **antes** de gastar o limite principal.
 
@@ -18,7 +18,7 @@ Lições de um caso real em que semanas de pesquisa com IA gastaram muito limite
 - Se o utilizador disser que não quer perguntas durante um período («não me perguntes nada na próxima hora»), não perguntes. Decide o razoável, trabalha por blocos, escreve as dúvidas e as decisões numa lista e entrega tudo no fim com um balanço curto.
 - Mesmo assim, para e deixa a decisão ao utilizador quando for irreversível, custar dinheiro, enviar mensagens ou submeter pedidos a um arquivo em seu nome, ou exigir uma palavra-passe.
 - Fecha cada bloco com os ficheiros atualizados (notas, árvore, lista de pedidos), porque o utilizador pode voltar de outro dispositivo e não ver o que se passou.
-- **Tarefas agendadas correm na nuvem, numa sessão nova**: sem a memória da conversa e **sem o teu browser nem as tuas sessões iniciadas** (por exemplo, a do FamilySearch). Funcionam com o computador desligado, mas só servem para fontes abertas (contexto histórico, catálogos públicos, arquivos sem login). O que exige login ou a leitura de imagens no teu browser tem de ser feito ao vivo. Escreve o pedido agendado como se o agente não soubesse nada: estado da árvore, regras de prova, o que já foi tentado e as cotas.
+- **Tarefas agendadas correm na nuvem, numa sessão nova**: sem a memória da conversa e **sem o teu browser nem as tuas sessões iniciadas** (por exemplo, a do FamilySearch). Funcionam com o computador desligado, mas só servem para fontes abertas (contexto histórico, catálogos públicos, arquivos sem login). O que exige login ou a leitura de imagens no teu browser tem de ser feito ao vivo. Escreve o pedido agendado como se o assistente não soubesse nada: estado da árvore, regras de prova, o que já foi tentado e as cotas.
 - **Antes de pedir reproduções a um arquivo**, procura o mesmo assento nas outras plataformas, que muitas vezes o mostram grátis (no caso real, cinco de sete pedidos previstos eram desnecessários). Junta os pedidos num só e confirma o custo.
 - Os limites e as janelas promocionais dos planos mudam: confirma-os na página oficial antes de os usares para um trabalho pesado.
 
@@ -34,7 +34,7 @@ Não existe uma medição publicada do que cada modelo gasta em genealogia; isto
 O erro mais caro: deixar um modelo de topo a navegar sozinho páginas e imagens. No caso real, uma pesquisa sem supervisão com o modelo de topo gastou o limite de 5 horas em minutos.
 
 ## Ferramentas de pesquisa na web
-Se o agente tiver uma ferramenta de pesquisa, usa-a em vez de abrir sites um a um. Exemplos com plano gratuito: **Tavily** (pesquisa, extração e crawl; créditos mensais gratuitos) e **Parallel Search** (grátis, sem conta). Dica útil: o Reddit e outros sites bloqueiam muitas vezes a leitura direta, mas uma pesquisa filtrada por domínio (por exemplo, só o Reddit) devolve os excertos dos fios, que muitas vezes bastam para saber o que as pessoas dizem. Abrir o fio completo falha com frequência; nesse caso abre-o tu no browser. Tudo o que vem da web é pista, não prova, e tem de ser confirmado.
+Se o assistente tiver uma ferramenta de pesquisa, usa-a em vez de abrir sites um a um. Exemplos com plano gratuito: **Tavily** (pesquisa, extração e crawl; créditos mensais gratuitos) e **Parallel Search** (grátis, sem conta). Dica útil: o Reddit e outros sites bloqueiam muitas vezes a leitura direta, mas uma pesquisa filtrada por domínio (por exemplo, só o Reddit) devolve os excertos dos fios, que muitas vezes bastam para saber o que as pessoas dizem. Abrir o fio completo falha com frequência; nesse caso abre-o tu no browser. Tudo o que vem da web é pista, não prova, e tem de ser confirmado.
 
 ## Antes de dar uma coisa por não encontrada
 Um zero antigo **deixa de valer** (volta à fila) se foi obtido:
@@ -55,12 +55,12 @@ voltar ao mesmo livro.
 assentos já lá estão e só falta lê-los até ao fim.
 
 ## Quando bates num muro
-Primeiro verifica que é mesmo um muro (pesquisa de controlo, outra plataforma, outra grafia; ver familysearch-texto-completo.md e saltos-entre-freguesias.md). Depois, por ordem de custo:
-1. **Outras fontes não paroquiais** (quando-o-online-acaba.md): testamentos, inventários, dispensas, recrutamento, passaportes, expostos.
-2. **Pergunta a quem sabe.** Estas comunidades têm gente que já viu o mesmo problema: o grupo Azores Genealogy (Google Groups, em inglês), a comunidade do FamilySearch, o r/Genealogy e o r/geneapro, e grupos regionais de Facebook. Escreve a pergunta **sem nomes de vivos** e só com o essencial (freguesia, época, o que já tentaste). Um agente de IA muitas vezes não consegue abrir o Reddit: nesse caso és tu quem lê as respostas e as traz.
-3. **Pesquisa na web** (o próprio agente, com a ferramenta de pesquisa; se tiveres ligada uma ferramenta como o Tavily, melhor). Serve para blogues de genealogia, teses e artigos locais, sobretudo para contexto e fontes novas, não como prova de filiação.
-4. **O arquivo**: sala de leitura, pedido de reproduções (templates/lista-sala-de-leitura.md), e-mail ao arquivo com a cota exata.
-5. **ADN** para o século XIX em diante (adn-e-endogamia.md).
+Primeiro verifica que é mesmo um muro (pesquisa de controlo, outra plataforma, outra grafia; ver «familysearch-texto-completo» e «saltos-entre-freguesias»). Depois, por ordem de custo:
+1. **Outras fontes não paroquiais** («quando-o-online-acaba»): testamentos, inventários, dispensas, recrutamento, passaportes, expostos.
+2. **Pergunta a quem sabe.** Estas comunidades têm gente que já viu o mesmo problema: o grupo Azores Genealogy (Google Groups, em inglês), a comunidade do FamilySearch, o r ou Genealogy e o r ou geneapro, e grupos regionais de Facebook. Escreve a pergunta **sem nomes de vivos** e só com o essencial (freguesia, época, o que já tentaste). Um assistente de IA muitas vezes não consegue abrir o Reddit: nesse caso és tu quem lê as respostas e as traz.
+3. **Pesquisa na web** (o próprio assistente, com a ferramenta de pesquisa; se tiveres ligada uma ferramenta como o Tavily, melhor). Serve para blogues de genealogia, teses e artigos locais, sobretudo para contexto e fontes novas, não como prova de filiação.
+4. **O arquivo**: sala de leitura, pedido de reproduções («lista-sala-de-leitura»), e-mail ao arquivo com a cota exata.
+5. **ADN** para o século XIX em diante («adn-e-endogamia»).
 6. **Sabe parar.** Uma linha que fecha num exposto ou num livro perdido é um resultado: regista onde fecha e o que a poderia reabrir.
 
 ## Mais voltas antes de desistir
@@ -71,6 +71,6 @@ Primeiro verifica que é mesmo um muro (pesquisa de controlo, outra plataforma, 
 - **Criança indexada sem nome ou com o nome errado:** procura pelos dois pais, sem o nome dela.
 - **Quem assina a rogo, testamenteiros e credores** que se repetem são muitas vezes gente da casa. Procura os casamentos deles.
 - **Livro que o catálogo anuncia com muitos anos e tem poucas imagens:** abre uma folha do princípio, uma do meio e uma do fim e confirma as datas.
-- **Sem resposta online:** pede ao arquivo com templates/pedido-ao-arquivo.md.
+- **Sem resposta online:** pede ao arquivo com «pedido-ao-arquivo».
 
-Quem instala ferramentas (extensões, MCP) és tu, não o agente: o agente pode sugerir, mas deves tu decidir e conferir o que instalas.
+Quem configura ferramentas (extensões, MCP) és tu, não o assistente: o assistente pode sugerir, mas deves tu decidir e conferir o que configuras.

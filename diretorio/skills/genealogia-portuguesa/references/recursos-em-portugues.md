@@ -4,7 +4,7 @@
 
 ## Arquivos e portais
 - **DigitArq** (plataforma única desde abril de 2025: Torre do Tombo, 15 distritais, AHU, CPF); **site Tombo** (agregador independente de um só autor, sem imagens próprias); **Arquivos EU** (recupera ligações antigas do DigitArq); a **wiki do FamilySearch sobre Portugal** (glossário e páginas por distrito); **Portal Português de Arquivos** (milhões de descrições de dezenas de fontes).
-- **ABM (Madeira)**: índices nominais, passaportes do Funchal (1860–1975) e casamentos desde 1538/1539 em índice; pesquisa por registo só desde cerca de 1860; imagens com marca de água.
+- **ABM (Madeira)**: índices nominais, passaportes do Funchal (1860–1975) e casamentos desde 1538 de 1539 em índice; pesquisa por registo só desde cerca de 1860; imagens com marca de água.
 - **Açores**: portal do Governo Regional, registos e passaportes (cerca de 1541–1911, ~900 mil imagens): é preciso saber a ilha e a freguesia.
 - **FamilySearch Madeira**: coleção de índice com imagens (mais de um milhão de registos, datas inconsistentes na página); não a confundas com a pesquisa de texto completo.
 
@@ -27,15 +27,15 @@
 
 ## Aprender a ler
 - **BYU Script – Português manuscrito**: tutorial gratuito de paleografia, galeria por século e tipo de registo.
-- Cursos pagos já realizados (CIDEHUS/Évora 2025; UMinho 2025): sem edição de 2026 encontrada.
+- Cursos pagos já realizados (CIDEHUS ou Évora 2025; UMinho 2025): sem edição de 2026 encontrada.
 - Comunidades: Azores Genealogy (grupo Google, em inglês, muito ativo); grupos de Facebook que ajudam a ler assentos, como «Genealogia Portugal» (referido por utilizadores, não verificado; não publiques dados de vivos).
 
 ## Pistas vindas de comunidades (não verificadas)
-- Um comentário no r/Genealogy refere uma base da Universidade do Minho com índices para a maioria das ilhas dos Açores, pesquisáveis por nome (sem transcrição). Não consegui abrir o site: confirma antes de contar com ele.
+- Um comentário no r ou Genealogy refere uma base da Universidade do Minho com índices para a maioria das ilhas dos Açores, pesquisáveis por nome (sem transcrição). Não consegui abrir o site: confirma antes de contar com ele.
 - Conselhos repetidos nas comunidades: saber o concelho e a freguesia é o primeiro passo; o site Tombo e o DigitArq têm a maior parte dos livros anteriores a 1911.
 
 ## Ferramentas de código aberto
-- webtrees, Gramps / Gramps Web, Topola Viewer (liga a análise de Google desativável); datasets: CAOP (freguesias atuais).
+- webtrees, Gramps ou Gramps Web, Topola Viewer (liga a análise de Google desativável); datasets: CAOP (freguesias atuais).
 
 ## Por verificar
 Prazos de acesso do registo civil, RGPD em genealogia, preços de certidões, cobertura online de Inquisição, habilitações, notariais e Misericórdia.

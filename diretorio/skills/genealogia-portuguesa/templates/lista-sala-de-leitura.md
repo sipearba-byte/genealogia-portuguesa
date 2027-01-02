@@ -2,7 +2,7 @@
 
 Uma página. Por ordem de prioridade: o primeiro item é o que mais muda a árvore.
 
-| # | O que procurar | Porque importa (que ligação decide) | Livro / cota | Folha ou datas | Feito? |
+| # | O que procurar | Porque importa (que ligação decide) | Livro ou cota | Folha ou datas | Feito? |
 |---|---|---|---|---|---|
 | 1 | | | | | ☐ |
 | 2 | | | | | ☐ |

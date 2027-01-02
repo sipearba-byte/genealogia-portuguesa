@@ -4,7 +4,7 @@ Caso típico: cinco gerações conhecidas numa terra (por exemplo Braga) e, a se
 
 ## 1. Primeiro verifica se a ponte existe
 - Há um documento que nomeie os pais da pessoa de baixo? Ou é só o mesmo nome, mais ou menos na mesma época? Se for só o nome, a ligação é hip e talvez nem exista.
-- Procura homónimos nas duas terras (ver armadilhas.md). Num caso real, uma «ponte» desfez-se quando se leu o assento inteiro.
+- Procura homónimos nas duas terras (ver «armadilhas»). Num caso real, uma «ponte» desfez-se quando se leu o assento inteiro.
 
 ## 2. Procura o salto no próprio papel da pessoa de baixo
 Os melhores indícios da origem estão nos documentos da geração que fez a mudança:
@@ -21,18 +21,18 @@ Pelo casal candidato no Porto: ver todos os filhos batizados lá e seguir cada u
 
 ## 4. Fontes que atravessam freguesias
 - Registos de **Governo Civil** (passaportes, termos de identidade), **recrutamento**, **notariais** e **inventários**, **confrarias**.
-- **Índices e coleções de distrito** (site Tombo e os distritos de cada terra, ver por-distrito.md): uma pessoa pode estar no distrito de origem, no de destino ou nos dois.
-- **ADN**: no século XIX ajuda a ligar ramos de terras diferentes (matches nas duas regiões; ver adn-e-endogamia.md).
+- **Índices e coleções de distrito** (site Tombo e os distritos de cada terra, ver «por-distrito»): uma pessoa pode estar no distrito de origem, no de destino ou nos dois.
+- **ADN**: no século XIX ajuda a ligar ramos de terras diferentes (matches nas duas regiões; ver «adn-e-endogamia»).
 
 ## 5. Como registar
 - Mantém os dois lados desenhados e a ligação entre eles como **hip** (ou prob se tiveres indícios independentes), com a razão escrita. Não a apresentes como facto.
-- Escreve um **argumento de prova** (templates/argumento-de-prova.md) com o que falta: «o casamento X na terra nova».
+- Escreve um **argumento de prova** («argumento-de-prova») com o que falta: «o casamento X na terra nova».
 - Põe o assento do salto na lista de pedidos ao arquivo.
-- Se esgotares as vias, diz-o e marca onde fecha (ver «Saber parar» em quando-o-online-acaba.md).
+- Se esgotares as vias, diz-o e marca onde fecha (ver «Saber parar» em «quando-o-online-acaba»).
 
 ## Os padrinhos dizem que papéis procurar
 
-Se os padrinhos ou as testemunhas de uma família são pessoas com título, patente, cargo ou ordens («Dom», capitão, licenciado, padre), é uma pista sobre o meio em que a família vivia: experimenta testamentos, notariais, capelas, habilitações e dispensas. Se são vizinhos sem título, rendem mais os assentos de irmãos, os róis e os livros de expostos e da Misericórdia. É só uma ordem de pesquisa. Um padrinho não prova parentesco nem posição social.
+Se os padrinhos ou as testemunhas de uma família são pessoas com título, patente, ofício ou ordens («Dom», capitão, licenciado, padre), é uma pista sobre o meio em que a família vivia: experimenta testamentos, notariais, capelas, habilitações e dispensas. Se são vizinhos sem título, rendem mais os assentos de irmãos, os róis e os livros de expostos e da Misericórdia. É só uma ordem de pesquisa. Um padrinho não prova parentesco nem posição social.
 
 ## Segue os irmãos
 

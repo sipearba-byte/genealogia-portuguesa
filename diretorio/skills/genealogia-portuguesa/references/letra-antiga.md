@@ -1,6 +1,6 @@
 # Letra antiga: ler o que parece ilegível
 
-*Dezembro de 2026. Para abreviaturas e fórmulas ver ler-assentos.md; para o protocolo com IA ver leitura-com-ia.md.*
+*Dezembro de 2026. Para abreviaturas e fórmulas ver «ler-assentos»; para o protocolo com IA ver «leitura-com-ia».*
 
 ## Regras
 
@@ -15,21 +15,21 @@
 | Época aproximada | Letra mais comum | O que esperar |
 |---|---|---|
 | Até c. 1640 | Cortesã, processual, encadeada | Palavras pegadas, muitas abreviaturas; um alfabeto moderno ajuda pouco |
-| c. 1550 em diante | Humanística (itálica) e mistas | Parecida com a cursiva atual; s longo, u/v e i/y trocados |
+| c. 1550 em diante | Humanística (itálica) e mistas | Parecida com a cursiva atual; s longo, u ou v e i ou y trocados |
 | Séc. XVIII–XIX | Cursiva redonda ou inclinada | Os quadros de alfabeto correntes servem bem |
 
 As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em linha são cópias posteriores**, de letra limpa: fáceis de ler, mas podem ter erros de copista. Se a letra é nova demais para a data, regista «cópia».
 
 ## Confusões que mudam uma pessoa
 
-- Letras: c/e · r/v · u/v/n · j/s · f/s longo (ſ). Duas letras iguais seguidas podem ter formas diferentes (ſs).
-- Nomes: Barbora/Barbosa · Paio/Pico · Ferreira/Pereira · Martins/Martinho · Canha/Cunha · José/João.
-- Abreviaturas parecidas: M.el (Manoel) e Miz (Martins) só se separam pela letra subida do fim; compara com outra certa na mesma página.
-- Nomes próprios de mulher parecidos (Marqueza/Margarida): procura a letra que os separa (o q desce abaixo da linha) no texto e na margem, sem completar pelo nome mais comum.
+- Letras: c ou e · r ou v · u ou v ou n · j ou s · f ou s longo (ſ). Duas letras iguais seguidas podem ter formas diferentes (ſs).
+- Nomes: Barbora ou Barbosa · Paio ou Pico · Ferreira ou Pereira · Martins ou Martinho · Canha ou Cunha · José ou João.
+- Abreviaturas parecidas: Mel (Manoel) e Miz (Martins) só se separam pela letra subida do fim; compara com outra certa na mesma página.
+- Nomes próprios de mulher parecidos (Marqueza ou Margarida): procura a letra que os separa (o q desce abaixo da linha) no texto e na margem, sem completar pelo nome mais comum.
 - Depois do nome do pai ou da mãe, «que Deus tem» (q Ds tem) quer dizer que já morreu: não o leias como apelido.
-- Um apelido abreviado com a letra final em cima (Vr.a = Vieira, Frz = Fernandes) passa facilmente por outro apelido curto (Luís): compara a letra subida com outras da mesma página.
+- Um apelido abreviado com a letra final em cima (Vra = Vieira, Frz = Fernandes) passa facilmente por outro apelido curto (Luís): compara a letra subida com outras da mesma página.
 - Lê sempre a nota à margem: pode dizer que a pessoa era conhecida por outro nome e remeter para outro assento.
-- Nos séculos XVI e XVII, Fr.co (Francisco) e G.lo (Gonçalo) confundem-se: procura o traço do r. O patronímico Enes ou Eanes é comum e passa por Gomes.
+- Nos séculos XVI e XVII, Frco (Francisco) e Glo (Gonçalo) confundem-se: procura o traço do r. O patronímico Enes ou Eanes é comum e passa por Gomes.
 - «Mulher que foi de» quer dizer viúva: o assento pode não dizer os pais dela, procura o primeiro casamento.
 - «Filho póstumo» (também «pustumo» ou «posterno») quer dizer que o pai morreu antes de a criança nascer, não que é o mais novo.
 - Se a tinta do verso ou uma mancha tapa o corpo do assento, lê primeiro a margem: costuma estar em papel limpo e dizer o nome e os pais.
@@ -37,11 +37,11 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 - Antes de lutar com um original tapado, vê se o mesmo assento existe num traslado (cópia feita mais tarde do livro): pode estar em letra limpa. O traslado é uma cópia, pode ter erros de quem copiou: regista que a leitura vem dele.
 - Um T maiúsculo pode ter a barra num traço separado por cima e passar por F ou P. Quando o assento dá o orago («freguesia de São Vicente de…»), confere o nome contra a lista de freguesias desse orago no bispado.
 - Uma assinatura de pároco confirma-se comparando com outras assinaturas dele no mesmo livro, não por um recorte.
-- Números: 1/7 · 5/9 · 3/5. Confirma por extenso e pelos assentos vizinhos.
+- Números: 1 de 7 · 5 de 9 · 3 de 5. Confirma por extenso e pelos assentos vizinhos.
 - Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
 - Lê até ao fim do assento, **depois das assinaturas**: uma emenda ou um acrescento aí pode dar o nome dos avós ou corrigir os pais escritos no corpo.
 - Há escrivães que ligam o «ei» de modo que parece «u» (solteira, Copeira): confirma noutra palavra conhecida da mesma mão antes de fixar um apelido.
-- Vas.los e Vas.cos, com as últimas letras sobrescritas, são «Vasconcelos».
+- Vaslos e Vascos, com as últimas letras sobrescritas, são «Vasconcelos».
 
 ## Método: o alfabeto deste pároco
 
@@ -62,7 +62,7 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 
 ### Tinta do verso: usar a página de trás
 
-A ferramenta de limpeza do verso espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa o filtro correspondente do sítio e o filtro correspondente do sítio (ex.: 0.5,0,1,1). **Vale a pena descarregar também a página de trás**: é o que mais ajuda quando a tinta passa. A imagem limpa sai muitas vezes lavada: estica o contraste **dela** (nunca o do original) e compara com o original. Foi visto à vista em poucas páginas, não medido.
+A ferramenta de limpeza do verso espelha a imagem das costas da folha, acerta a rotação, a escala e o desvio, e subtrai uma parte dessa tinta. Se não conseguir alinhar com confiança, devolve a página sem alterações. Num livro, as costas de um fólio recto estão normalmente na imagem seguinte; as de um fólio verso, na anterior. Em imagens de página dupla usa o filtro correspondente do sítio e o filtro correspondente do sítio (ex.: 0.5,0,1,1). **Vale a pena guardar também a página de trás**: é o que mais ajuda quando a tinta passa. A imagem limpa sai muitas vezes lavada: estica o contraste **dela** (nunca o do original) e compara com o original. Foi visto à vista em poucas páginas, não medido.
 
 **Limite:** testada em 4 pares reais da Madeira. Num (1769) a tinta passada quase desapareceu. Num (1728) havia pouca tinta passada e pouco mudou. Noutro (1668), em que as duas páginas passaram muito uma para a outra e a imagem é pequena, **apagou também texto da frente**. Num (1566) não conseguiu alinhar. Ler sempre ao lado do original e nunca decidir um nome só pela imagem limpa.
 
@@ -91,7 +91,7 @@ Testes pequenos, um só leitor (IA). Dão uma indicação, não uma taxa. Os doi
 | 4 páginas, 24 linhas por condição | 3,0 | 1,2 |
 | Outras 4 páginas, página reduzida a 800 px de altura | 1,3 | 3,2 |
 
-(Contagem sem acentos nem maiúsculas e com u/v, i/j/y equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
+(Contagem sem acentos nem maiúsculas e com u ou v, i ou j ou y equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
 
 ### Letra difícil (encadeada, séc. XVI): o maior risco é inventar
 
@@ -119,9 +119,9 @@ Estudar outra página do mesmo escrivão e reler quase não mudou nada (27 → 2
 
 - Tinta do verso simulada, página a página (limpa → com verso → depois da ferramenta): 4,5 → 9,2 → 4,5; 30,1 → 32,3 → 30,3; na terceira (11,8 → 50,6) não conseguiu alinhar e deixou como estava. A versão anterior da ferramenta, nas três juntas, passava de 33 para 39.
 - Tinta do verso real (um casamento de 1769, Madeira): o kraken errava 61 em 100 e passou a 49, comparado com uma leitura humana-assistida do mesmo assento (não é verdade confirmada). À vista, a tinta passada quase desapareceu. O limiar de confiança do alinhamento foi afinado em apenas 6 pares certos e 6 errados.
-- **Antes de dar um assento como «ilegível», descarregar a imagem em tamanho total.** Vários assentos dados como ilegíveis a partir de capturas de ecrã leram-se na imagem inteira.
+- **Antes de dar um assento como «ilegível», guardar a imagem em tamanho total.** Vários assentos dados como ilegíveis a partir de capturas de ecrã leram-se na imagem inteira.
 - **Ler nomes de sítios e de pessoas num recorte ampliado, não na página inteira.** Num assento de 1785, a página inteira deu um nome de sítio errado e o recorte ampliado deu o certo.
-- **Não ler já a pensar no nome que se espera.** Num assento de 1728 quem sabia o nome esperado leu «Pereira»; uma leitura cega leu «Pires». Nas abreviaturas, olha a última letra: Piz, Pir.s = Pires; Pra, Pr.a = Pereira.
+- **Não ler já a pensar no nome que se espera.** Num assento de 1728 quem sabia o nome esperado leu «Pereira»; uma leitura cega leu «Pires». Nas abreviaturas, olha a última letra: Piz, Pirs = Pires; Pra, Pra = Pereira.
 - Casamento de 1814 com tinta do verso: o contraste forte **piorou**. O que o tinha resolvido antes foi achar a página certa e ampliar.
 - Casamento de 1749 desbotado: realce dos canais e do fundo deu leitura parcial; os batismos dos filhos completaram o casal.
 
@@ -132,7 +132,7 @@ Manter linhas e abreviaturas, começar pelas fórmulas e datas, e pôr entre [ ]
 - 9 letras erradas em 100 (antes, noutras linhas, 27). **Não se pode atribuir a melhoria às regras:** eram linhas diferentes, de texto muito formulaico, e já depois de ver a transcrição certa das primeiras. No mesmo trecho o kraken errou 4.
 - Os parênteses retos avisam pouco: 97 % das letras fora deles estavam certas e 92 % das que estavam dentro também. Só 25 letras ficaram entre parênteses. **Falta de [ ] não quer dizer que a palavra esteja certa.**
 - «Anota o palpite e avança» é bom para quem lê à mão, desde que o palpite fique marcado como tal; nunca passa para a árvore.
-- Não testado: dar à IA os nomes esperados (um só leitor não consegue fazer o teste às cegas, e há risco de ler o que se espera), modo sem raciocínio, PDF contra JPG.
+- Não testado: dar à IA os nomes esperados (um só leitor não consegue fazer o teste às cegas, e há risco de ler o que se espera), modo sem raciocínio, Documento contra JPG.
 
 ### Um segundo leitor, no próprio computador: kraken + TraPrInq
 
@@ -140,7 +140,7 @@ Modelo aberto (CC BY 4.0) para manuscritos portugueses dos séc. XVI–XIX. Corr
 
 Usa o modelo TraPrInq (registo 14538271 do Zenodo); a preparação está na documentação de cada projeto.
 
-- Dá-lhe a imagem **descarregada em resolução total**, uma página de cada vez. O que conta é o tamanho das letras na imagem: um assento de letra limpa numa captura de 705 píxeis de largura saiu quase todo certo; a mesma página de 1814 em captura de ecrã inteiro, com o assento minúsculo, saiu como lixo, e recortes pequenos de um assento de 1578 também.
+- Dá-lhe a imagem **guardada em resolução total**, uma página de cada vez. O que conta é o tamanho das letras na imagem: um assento de letra limpa numa captura de 705 píxeis de largura saiu quase todo certo; a mesma página de 1814 em captura de ecrã inteiro, com o assento minúsculo, saiu como lixo, e recortes pequenos de um assento de 1578 também.
 - É o mais útil onde o resto falha (letra encadeada ou processual). Em letra limpa o modelo de conversa leu melhor.
 - Usa-o como segunda leitura cega: compara com a ferramenta de comparação de leituras. Onde os dois discordam num nome ou data, fica por confirmar.
 
@@ -165,7 +165,7 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 
 ### Juntar as duas leituras, treinar e outros leitores (26-12-2026)
 
-- Primeiro lê tu, às cegas; só depois olha para o rascunho do kraken e revê onde discordam. Em 8 linhas novas e legíveis, a leitura da IA errou 3,6 letras em 100 e o kraken 10, mas o kraken acertou uma palavra que a IA tinha errado («todas» / «todos»). Na letra muito difícil foi ao contrário (27 contra 4,5). Uma só página de cada, não é regra.
+- Primeiro lê tu, às cegas; só depois olha para o rascunho do kraken e revê onde discordam. Em 8 linhas novas e legíveis, a leitura da IA errou 3,6 letras em 100 e o kraken 10, mas o kraken acertou uma palavra que a IA tinha errado («todas» ou «todos»). Na letra muito difícil foi ao contrário (27 contra 4,5). Uma só página de cada, não é regra.
 - Afinar o TraPrInq com 44 linhas do mesmo processo **não melhorou** a página deixada de fora (4,5 → 4,9). Seriam precisas muito mais linhas transcritas e confirmadas.
 - McCATMuS (outro modelo aberto) errou muito mais nestas páginas: 66 e 36 em 100, contra 14 e 9 do TraPrInq.
 
@@ -181,11 +181,11 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 
 ### Imagens pequenas e tinta desbotada, com o corte automático
 
-8 páginas, letras erradas em 100: original 6,8; reduzida a 40 % 10,8; reduzida e depois ampliada ao tamanho original 8,2; desbotada 10,7; desbotada e com o fundo nivelado 9,2. **Se só tens uma imagem pequena, amplia-a antes de a dar ao kraken**, mas descarregar o original é melhor. O ganho de nivelar o fundo é bem menor do que na tabela anterior (47,7 → 15,1), que foi medida com recortes em retângulo.
+8 páginas, letras erradas em 100: original 6,8; reduzida a 40 % 10,8; reduzida e depois ampliada ao tamanho original 8,2; desbotada 10,7; desbotada e com o fundo nivelado 9,2. **Se só tens uma imagem pequena, amplia-a antes de a dar ao kraken**, mas guardar o original é melhor. O ganho de nivelar o fundo é bem menor do que na tabela anterior (47,7 → 15,1), que foi medida com recortes em retângulo.
 
 ### Do manual da BYU (a confirmar no assento)
 
-- Pares que se confundem: c/e, r/v, u/v/n, j/s, f/s. Nas datas: 1/7, 5/9, 3/5. Um algarismo mal lido muda a geração.
+- Pares que se confundem: c ou e, r ou v, u ou v ou n, j ou s, f ou s. Nas datas: 1 de 7, 5 de 9, 3 de 5. Um algarismo mal lido muda a geração.
 - Abreviaturas: ponto, til ou acento, letras subidas no fim, ou um número no princípio (7bro setembro, 8bro outubro, 9bro novembro, Xbro dezembro). A letra subida é a última da palavra: serve para distinguir nomes parecidos.
 - O efeito destas regras na contagem de erros não foi medido.
 
@@ -195,7 +195,7 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - *Basic Portuguese Paleography* (BYU, 1978)
 
 - BYU Script Tutorial, Portuguese (e páginas «Practical Suggestions», «Abbreviations», «Handwriting History»).
-- Dados de teste: SSamDav/portuguese-handwriting-16th-19th (Hugging Face, CC BY 4.0).
+- Dados de teste: SSamDav ou portuguese-handwriting-16th-19th (Hugging Face, CC BY 4.0).
 - E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
 - J. Marques, «Práticas paleográficas em Portugal no século XV»
 - Nos livros mais antigos pode haver, ao fundo ou à margem, um resumo do assento feito mais tarde noutra mão, em letra mais clara: lê-o primeiro, mas é um derivado e não substitui o assento.
@@ -215,7 +215,7 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - **Nota posterior à margem:** lê-a sempre, mesmo apagada. Pode corrigir o nome escrito no próprio assento (por exemplo, quem conheceu a noiva diz que se chamava de outra forma).
 - **Transcrições e traduções publicadas também erram**, sobretudo em datas por extenso («sincoenta e hum» é 51, não 61). Confirma sempre os números no original.
 - **Naturalidade escrita longe da terra** (assentos do Brasil ou de outro bispado): o nome pode vir de ouvido, com troca de B e V ou letras trocadas de sítio. Compara com a lista de freguesias do bispado ou concelho que o assento nomeia e, se a palavra não bater certo, fica como hipótese.
-- Uma nota posterior que chame ao casal «avós de Fulano» fala dos noivos, não dos pais deles; «avós» pode estar usado em sentido largo (antepassados), por isso confirma o grau noutros assentos. «Almox.e» é almoxarife (oficial da fazenda), não lojista.
+- Uma nota posterior que chame ao casal «avós de Fulano» fala dos noivos, não dos pais deles; «avós» pode estar usado em sentido largo (antepassados), por isso confirma o grau noutros assentos. «Almoxe» é almoxarife (oficial da fazenda), não lojista.
 - Na letra do séc. XVI o C maiúsculo pode ter um traço de arranque muito comprido e parecer duas letras soltas (um apelido como «Camelo» pode sair «e a mello»): antes de partir a palavra, testa-a como um nome só. «Alcaide do cárcere» é o carcereiro, não um presidente de câmara.
 - Em processos da Inquisição, o vocabulário do assunto resolve palavras estranhas: nos de mouriscos aparecem «Remedão» (Ramadão), «çalá» (oração ritual), «bismila», «Mafamede», «cristão» abreviado «xpão».
 
@@ -229,17 +229,17 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 
 
 ## Abreviaturas que mudam o apelido
-- Fr pode ser dois apelidos: com cauda que desce e sem letra elevada tende a Frz (Fernandes); com um pequeno a ou ra elevado é Fr.a / Frr.a (Ferreira). Antes de expandir, amplia o sinal elevado e compara com outro Fr da mesma página e do mesmo escrivão.
+- Fr pode ser dois apelidos: com cauda que desce e sem letra elevada tende a Frz (Fernandes); com um pequeno a ou ra elevado é Fra ou Frra (Ferreira). Antes de expandir, amplia o sinal elevado e compara com outro Fr da mesma página e do mesmo escrivão.
 - Nome próprio com inicial duvidosa: compara a maiúscula com um nome seguro da mesma entrada (o A de «Antonio», o M de «Maria») e conta as hastes altas antes de propor o nome.
-- Quando dois leitores discordam numa palavra de parentesco (pai/filho, irmão/genro), escreve as duas e não ligues pessoas por ela.
+- Quando dois leitores discordam numa palavra de parentesco (pai ou filho, irmão ou genro), escreve as duas e não ligues pessoas por ela.
 - Tinta quase apagada: experimenta contraste, brilho e cores invertidas do visualizador; se mesmo assim só saem partes, diz o que se lê e procura o dado noutro assento (batismo de um filho).
 
 ## Como se abrevia (saber o tipo ajuda a expandir)
-- Quatro tipos: letra solta que vale a palavra (D. = Dom); meio cortado (Fran.co); fim cortado (fol. = folha, q' = que); últimas letras subidas (m.to = muito, q.do = quando).
+- Quatro tipos: letra solta que vale a palavra (D. = Dom); meio cortado (Franco); fim cortado (fol. = folha, q' = que); últimas letras subidas (mto = muito, qdo = quando).
 - Meses em número: 7bro = setembro, 8bro = outubro, 9bro = novembro, 10bro ou Xbro = dezembro. 8bro e 9bro trocam-se facilmente: confirma pelos assentos vizinhos.
 - X, Xpo, Xpto valem «Cristo» (Xpóvão = Cristóvão).
-- u/v e i/j usam-se sem regra fixa na letra antiga: uieraõ e Iuizo são «vieram» e «Juízo».
-- A mesma abreviatura pode ter várias palavras (test.o = testemunho, testamento ou testamenteiro): decide pela frase, não pela lista.
+- u ou v e i ou j usam-se sem regra fixa na letra antiga: uieraõ e Iuizo são «vieram» e «Juízo».
+- A mesma abreviatura pode ter várias palavras (testo = testemunho, testamento ou testamenteiro): decide pela frase, não pela lista.
 - Para abreviaturas raras: M. H. O. Flexor, *Abreviaturas: manuscritos dos séculos XVI ao XIX* (2008).
 
 ## A frase antes do nome
@@ -266,7 +266,7 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 ## Apelidos, margem e ofícios
 - O apelido abreviado de uma mulher pode ser o feminino do apelido do pai (Pinto, Pinta): compara-os no mesmo assento antes de expandir.
 - A margem ajuda a achar o assento mas contamina a leitura: lê o corpo letra a letra e marca [dúvida] onde só a margem dá o nome.
-- Depois de um nome, uma abreviatura com ro subido costuma ser ofício (sap.ro = sapateiro), não apelido.
+- Depois de um nome, uma abreviatura com ro subido costuma ser ofício (sapro = sapateiro), não apelido.
 
 ## Verificações antes de fechar
 - Num ano do séc. XVII, o 3 e o 9 confundem-se (1638 ou 1698): confirma no cabeçalho da visita, nos assentos vizinhos ou no batismo de um irmão.
@@ -286,7 +286,7 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 - Antes de ler os pais, confirma pela margem que a imagem é a do casal pedido.
 
 ## Pormenores que resolvem dúvidas
-- Sexo da criança ou do padrinho: compara a sobrescrita de f.ª e f.º dentro do mesmo assento.
+- Sexo da criança ou do padrinho: compara a sobrescrita de fª e fº dentro do mesmo assento.
 - Causa de morte na margem: compara com as margens vizinhas; «com testamento» é uma nota à parte.
 - Palavra sem sentido que pode ser apelido: experimenta uma cedilha sumida e confirma o apelido na pesquisa do arquivo.
 - Topónimo antigo que não existe: troca C por S e -ais por -ães, e procura pelo orago e pelo termo.

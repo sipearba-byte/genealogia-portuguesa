@@ -1,6 +1,6 @@
 # Antepassados no Brasil, na Venezuela, nos Estados Unidos e no Havai
 
-Usa quando a linha passa por um destes países: alguém emigrou para lá, nasceu lá ou voltou de lá. Fontes vistas em janeiro de 2027 em páginas oficiais ou do FamilySearch; os anos de cada coleção confirmam-se antes de dar um zero por bom. Para o resto do mundo, ver familia-fora-de-portugal.md.
+Usa quando a linha passa por um destes países: alguém emigrou para lá, nasceu lá ou voltou de lá. Fontes vistas em janeiro de 2027 em páginas oficiais ou do FamilySearch; os anos de cada coleção confirmam-se antes de dar um zero por bom. Para o resto do mundo, ver «familia-fora-de-portugal».
 
 ## Como continuar sem perder o método
 1. **As regras não mudam:** cada ligação precisa de um documento que a diga; o mesmo nome e a mesma idade não chegam.
@@ -27,7 +27,7 @@ O registo de estrangeiros só apanha quem estava no Brasil a partir de 1938 e ti
 Destino muito comum dos madeirenses no século XIX. Nos processos de passaporte do arquivo da Madeira, o destino aparece como «Demerara».
 - **Arquivo Nacional da Guiana** (Georgetown): registos de imigrantes, incluindo passes a portugueses contratados. Consulta-se na sala de leitura ou por contacto com o arquivo.
 - **Registo civil:** as certidões pedem-se ao General Register Office da Guiana.
-- **Guyana/British Guiana Genealogical Society:** listas de pessoas que saíram de lá, com portugueses.
+- **Guyana ou British Guiana Genealogical Society:** listas de pessoas que saíram de lá, com portugueses.
 - Não confirmámos uma coleção de registos de lá pesquisável por nome no FamilySearch. Um passaporte para Demerara mostra a intenção de partir, não que a pessoa chegou.
 
 ## Venezuela

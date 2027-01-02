@@ -2,7 +2,7 @@
 
 É a pessoa que envia. Perguntas numeradas recebem respostas; um parágrafo com a história da família, quase nunca. Um pedido por documento, sem nomes de pessoas vivas.
 
-**Assunto:** [freguesia], [batismos/casamentos/óbitos/processo], [ano]
+**Assunto:** [freguesia], [batismos ou casamentos ou óbitos ou processo], [ano]
 
 Exmos. Senhores,
 

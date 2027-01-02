@@ -49,7 +49,40 @@ def chave(nome):
     return " ".join(_som(p) for p in str(nome).split() if p.lower() not in ("de", "da", "do", "das", "dos", "e", "d"))
 
 
+# Cirílico (ucraniano e russo) passado a latino como o escreveriam passaportes e registos de vários países.
+_CIRILICO = "а б в г ґ д е є ё ж з и і ї й к л м н о п р с т у ф х ц ч ш щ ъ ы ь э ю я".split()
+_LATINO = {  # uma coluna por letra de _CIRILICO; «-» não se escreve
+    "inglês, Ucrânia": "a b v h g d e ie io zh z y i i i k l m n o p r s t u f kh ts ch sh shch - y - e iu ia",
+    "inglês, Rússia": "a b v g g d e ye yo zh z i i yi y k l m n o p r s t u f kh ts ch sh shch - y - e yu ya",
+    "francês": "a b v g g d e ie io j z i i i i k l m n o p r s t ou f kh ts tch ch chtch - y - e iou ia",
+    "alemão": "a b w g g d e je jo sch s i i ji j k l m n o p r s t u f ch z tsch sch schtsch - y - e ju ja",
+    "polaco": "a b w h g d e je jo ż z y i i j k l m n o p r s t u f ch c cz sz szcz - y - e iu ia",
+}
+_INICIAL = {"є": "ye", "ї": "yi", "й": "y", "ю": "yu", "я": "ya"}  # no início da palavra (inglês, Ucrânia)
+
+
+def transliterar(palavra):
+    """Formas latinas de um nome em cirílico; lista vazia se não for cirílico."""
+    if not re.search("[\u0400-\u04ff]", palavra):
+        return []
+    formas = {}
+    for lingua, coluna in _LATINO.items():
+        tabela = dict(zip(_CIRILICO, coluna.split()))
+        letras = []
+        for i, c in enumerate(palavra.lower()):
+            lat = tabela.get(c, c)
+            if i == 0 and lingua == "inglês, Ucrânia":
+                lat = _INICIAL.get(c, lat)
+            letras.append("" if lat == "-" else lat)
+        nova = "".join(letras)
+        formas[nova[:1].upper() + nova[1:]] = None
+    return list(formas)
+
+
 def grafias(palavra, maximo=30):
+    latinas = transliterar(palavra)
+    if latinas:
+        return [palavra] + latinas
     formas = {palavra: None}
     for grupo in GRUPOS:
         if _simples(palavra) in {_simples(x) for x in grupo}:

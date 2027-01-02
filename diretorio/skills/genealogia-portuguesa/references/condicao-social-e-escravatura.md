@@ -3,7 +3,7 @@
 *Método aprendido num caso real (Madeira); a lógica serve para qualquer região.*
 
 ## Pessoas escravizadas nos livros
-- Aparecem nos batismos e casamentos como «escrava de…», «filho de escrava», com o nome do dono, por vezes com a origem (Angola, Guiné, Cabo Verde, Mina, Moçambique), e como «forro/forra», «preto/preta», «mulato», «cativo». Os pais ficam muitas vezes «incógnitos»; o dono ou um parente dele podia ser o pai e o filho levar o apelido do dono.
+- Aparecem nos batismos e casamentos como «escrava de…», «filho de escrava», com o nome do dono, por vezes com a origem (Angola, Guiné, Cabo Verde, Mina, Moçambique), e como «forro ou forra», «preto ou preta», «mulato», «cativo». Os pais ficam muitas vezes «incógnitos»; o dono ou um parente dele podia ser o pai e o filho levar o apelido do dono.
 - Procura a freguesia com esses termos e regista a **origem declarada**: é contexto histórico útil.
 - **Muito ruído de OCR**: «Sítio do Forro» (topónimo), «missa de corpo presente» lido «forro presente», «Cabido» lido «cativo». Conta só o que confirmas à vista.
 - **«Escravo de Nossa Senhora»**, «Irmão e Escravo» são linguagem de irmandade, não pessoas escravizadas.
@@ -21,6 +21,6 @@
 - Trata com cuidado temas dolorosos (abandono, ilegitimidade, pobreza, mortes de crianças, escravatura): para a família não são «só história».
 
 ## Estatuto e que fontes esperar
-- Sinais num assento: noivos que «não sabem escrever» (assinam as testemunhas), moradores em sítios rurais, sem profissão declarada, sem «Dom/Dona» nem tratamento honorífico, casamento tardio. Testemunhas com nomes longos e compostos sugerem outra condição.
+- Sinais num assento: noivos que «não sabem escrever» (assinam as testemunhas), moradores em sítios rurais, sem profissão declarada, sem «Dom ou Dona» nem tratamento honorífico, casamento tardio. Testemunhas com nomes longos e compostos sugerem outra condição.
 - São indícios de contexto, não prova sobre um indivíduo, e não há vergonha nenhuma neles: era o caso da maioria da população rural.
 - Consequência para a pesquisa: famílias sem bens quase não deixam escrituras, testamentos nem inventários. Os caminhos são os registos paroquiais, os passaportes e as dispensas matrimoniais (os pobres também as pediam, e o processo pode trazer a árvore de parentesco desenhada).

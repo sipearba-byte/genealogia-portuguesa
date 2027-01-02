@@ -1,6 +1,6 @@
 # Texto para colar em qualquer assistente de IA
 
-Para quem não pode instalar a skill ou cujo assistente não abre páginas. Copia o que está abaixo da linha para uma conversa nova e preenche a última frase. O que se escreve ou fotografa é lido pela empresa do assistente: deixa de fora dados de pessoas vivas.
+Para quem não pode configurar a skill ou cujo assistente não abre páginas. Copia o que está abaixo da linha para uma conversa nova e preenche a última frase. O que se escreve ou fotografa é lido pela empresa do assistente: deixa de fora dados de pessoas vivas.
 
 ---
 

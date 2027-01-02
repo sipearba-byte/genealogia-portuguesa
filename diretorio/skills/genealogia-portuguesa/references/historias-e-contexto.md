@@ -15,11 +15,11 @@ Uma ficha por pessoa: facto, fonte, grau da pessoa na árvore, inferência, cont
 - **A história de contexto quase nunca liga à pessoa.** Num caso real, 114 textos sobre a época encontraram uma só pessoa da árvore. O contexto explica o mundo; não lhe atribuas uma notícia só porque o apelido coincide.
 - **Uma história de lugar (a levada, a seca, o açúcar) é do lugar.** Se a pessoa morava lá, diz «viveu num sítio onde…», não «viu».
 - **Revisão por outro leitor.** Num trabalho de 24 lotes de histórias, a revisão por um segundo leitor apanhou erros em cerca de metade dos itens (datas, trocas de pais, inferências escritas como factos). Não publiques sem esta passagem.
-- **Pessoas vivas e nascidos depois de 1925**: fora das histórias partilháveis. Ver privacidade-e-etica.md.
-- **Pessoas escravizadas ou em situações dolorosas:** conta o que está escrito, sem enfeite (ver condicao-social-e-escravatura.md).
+- **Pessoas vivas e nascidos depois de 1925**: fora das histórias partilháveis. Ver «privacidade-e-etica».
+- **Pessoas escravizadas ou em situações dolorosas:** conta o que está escrito, sem enfeite (ver «condicao-social-e-escravatura»).
 
 ## 3. Onde buscar o contexto (sem dados da família)
-Estudos e obras de referência abertos, o arquivo regional (capelas, órfãos, passaportes), jornais digitalizados e memórias paroquiais. Pesquisa só por lugar, época e tipo de documento, **nunca com nomes de pessoas** em serviços que não sejam o arquivo onde estás a procurar a pessoa. Ver madeira-abm-por-endereco.md e fontes-para-conhecer-a-pessoa.md.
+Estudos e obras de referência abertos, o arquivo regional (capelas, órfãos, passaportes), jornais digitalizados e memórias paroquiais. Pesquisa só por lugar, época e tipo de documento, **nunca com nomes de pessoas** em serviços que não sejam o arquivo onde estás a procurar a pessoa. Ver «madeira-abm-por-endereco» e «fontes-para-conhecer-a-pessoa».
 
 ## Fotografias antigas
 - O que está escrito atrás é o que alguém disse: anota quem escreveu, se se souber.
@@ -28,15 +28,15 @@ Estudos e obras de referência abertos, o arquivo regional (capelas, órfãos, p
 
 ## 4. Formatos que funcionam
 - **Mapa das migrações**, uma cor por ramo: só com terras tiradas de assentos; o que for hipótese vai a tracejado.
-Um cartão curto («Hoje na história da família»: um facto, uma imagem do assento, uma linha de contexto), um capítulo por linha de família (templates/historia-da-familia.md) e um quadro de «linhas» na árvore interativa. Com humor, mas sem gozar com a pessoa: a piada é sobre o mundo da época.
+Um cartão curto («Hoje na história da família»: um facto, uma imagem do assento, uma linha de contexto), um capítulo por linha de família («historia-da-familia») e um quadro de «linhas» na árvore interativa. Com humor, mas sem gozar com a pessoa: a piada é sobre o mundo da época.
 
 ## 5. Para quem quer partilhar o método online
-Se a pessoa quiser mostrar o método na internet, partilha o **método** e uma família **inventada** (exemplo/familia-inventada.html), nunca a árvore real. Nas comunidades de genealogia, mostra o assento (sem nomes de vivos) e pergunta pela leitura, em vez de afirmar a identificação.
+Se a pessoa quiser mostrar o método na internet, partilha o **método** e uma família **inventada** (exemplo ou familia-inventada em HTML), nunca a árvore real. Nas comunidades de genealogia, mostra o assento (sem nomes de vivos) e pergunta pela leitura, em vez de afirmar a identificação.
 
 ## 6. Antepassados difíceis
 Há antepassados que foram familiares do Santo Ofício, donos de pessoas escravizadas, criminosos, ou que abandonaram filhos. Também há vítimas. Quem descobre pode sentir orgulho, vergonha ou choque, e partilhar pode trazer ataques.
 - **Conta o que o documento diz,** com a etiqueta de FACTO, e separa o que era a época (lei, costume) do que a pessoa fez. O contexto explica, não desculpa.
 - **Não atribuas sentimentos nem intenções** que não estejam escritos.
-- **Quem sofreu também tem nome:** se o documento nomeia as vítimas ou as pessoas escravizadas, dá-lhes o mesmo cuidado (ver condicao-social-e-escravatura.md).
-- **Antes de publicar,** pergunta à pessoa quem vai ler e se há descendentes vivos que possam ficar expostos. Sugere um texto que diga o que se descobriu, a fonte e o que a pessoa pensa disso hoje, sem celebrar o cargo nem o ato. A decisão de partilhar é dela.
+- **Quem sofreu também tem nome:** se o documento nomeia as vítimas ou as pessoas escravizadas, dá-lhes o mesmo cuidado (ver «condicao-social-e-escravatura»).
+- **Antes de publicar,** pergunta à pessoa quem vai ler e se há descendentes vivos que possam ficar expostos. Sugere um texto que diga o que se descobriu, a fonte e o que a pessoa pensa disso hoje, sem celebrar o ofício nem o ato. A decisão de partilhar é dela.
 - **Ninguém é responsável pelo que um antepassado fez.** Diz isto uma vez, sem sermão.

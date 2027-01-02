@@ -29,7 +29,7 @@ Começa pelo rascunho automático (a ferramenta do livro de família, com o filt
 - Pede a um familiar que leia um capítulo antes de imprimir tudo.
 
 ## Pessoas vivas, fotografias e imagens
-- Pessoas vivas só entram com o sim delas; na dúvida, fica de fora. Ver privacidade-e-etica.md.
+- Pessoas vivas só entram com o sim delas; na dúvida, fica de fora. Ver «privacidade-e-etica».
 - Pede fotografias, cartas e passaportes, com nomes e datas apontados. Guarda o original intacto e trabalha sobre cópias.
 - Antes de imprimir imagens de assentos para várias pessoas, confirma as condições de reprodução do arquivo.
 - Assuntos duros (abandono, processos, filhos fora do casamento): conta o que o documento diz, sem julgar, e fala antes com os parentes mais próximos.

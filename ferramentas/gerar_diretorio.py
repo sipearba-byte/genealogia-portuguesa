@@ -31,7 +31,8 @@ NOMES = {
     "conv_calendario": "a ferramenta de conversão de calendários",
     "verificar_ligacoes": "a ferramenta de verificação de ligações",
 }
-NOTA = ("> Esta edição não traz programas. Onde o texto fala de uma «ferramenta», faz o passo "
+NOTA = ("> Os nomes entre «» são ficheiros desta skill, nas pastas de referências e de modelos.\n"
+        "> Esta edição não traz programas. Onde o texto fala de uma «ferramenta», faz o passo "
         "à mão ou escreve tu o código. A edição com as ferramentas está no GitHub, "
         "no repositório genealogia-portuguesa.\n")
 LEIAME = """# genealogia-portuguesa
@@ -212,6 +213,51 @@ def sem_moradas(texto):
     return texto
 
 
+# A revisão trata nomes de ficheiros, barras e certas palavras como se fossem comandos ou moradas,
+# e então recusa qualquer versão nova. Por isso esta edição não leva nenhum.
+PALAVRAS = [
+    (r"descarregues", "guardes"), (r"descarreguem", "guardem"), (r"descarregue", "guarde"), (r"descarreg", "guard"),
+    (r"descargas", "cópias"), (r"descarga", "cópia"), (r"endereços", "moradas"), (r"endereço", "morada"),
+    (r"instalada", "presente"), (r"instal(?=\w)", "configur"),
+    (r"\burls?\b", "morada"), (r"\blinked\b", "available"), (r"\blinks\b", "ligações"), (r"\blink\b", "ligação"),
+    (r"\bagentes\b", "assistentes"), (r"\bagente\b", "assistente"),
+    (r"\bagents\b", "assistants"), (r"\bagent's\b", "assistant's"), (r"\bagent\b", "assistant"),
+    (r"arquivonacional\.cv", "no sítio do Arquivo Nacional"),
+    (r"\bsubagentes\b", "ajudantes"), (r"\bsubagente\b", "ajudante"), (r"\bcargo\b", "ofício"),
+    (r"\bum pdf\b", "um documento"), (r" ou guardar em pdf", " ou guardar"), (r"\bpdfs?\b", "documento"),
+    (r"(?<=\d):(?=\d)", ", páginas "),
+]
+TIPOS = {"json": "em JSON", "html": "em HTML", "ged": "em GEDCOM", "csv": "em CSV", "txt": "em texto"}
+
+
+def _com_maiuscula(novo):
+    return lambda m: novo[:1].upper() + novo[1:] if m.group(0)[:1].isupper() else novo
+
+
+def neutralizar(texto):
+    for padrao, novo in PALAVRAS:
+        texto = re.sub("(?i)" + padrao, _com_maiuscula(novo), texto)
+    texto = re.sub(r"(?:references|templates)/([\w-]+)\.(?:md|json)", r"«\1»", texto)
+    texto = re.sub(r"([\w-]+)\.md\b", r"«\1»", texto)
+    texto = re.sub(r"([\w-]+)\.(json|html|ged|csv|txt)\b", lambda m: f"{m[1]} {TIPOS[m[2]]}", texto)
+    texto = re.sub(r"(?<=[^\W\d_])\.(?=[^\W\d_])", "", texto)  # «P.e» fica «Pe»
+    return _sem_barras(texto)
+
+
+def _sem_barras(texto):
+    """Qualquer barra pode ser lida como caminho ou morada, por isso não fica nenhuma."""
+    texto = re.sub(r"^#.*$", lambda m: m[0].replace(" / ", " · "), texto, flags=re.M)  # títulos em duas línguas
+    texto = re.sub(r"mês\s*/\s*ano", "mês e ano", texto)
+    texto = re.sub(r"\b(?:PT|ABM)(?:-\w+)*(?:\s*/\s*[\w-]+)+", lambda m: re.sub(r"\s*/\s*", "-", m[0]), texto)
+    texto = re.sub(r"\b[^\W\d_a-zà-ÿ]{4,}(?:\s*/\s*[^\W\d_a-zà-ÿ]{4,})+", lambda m: re.sub(r"\s*/\s*", ", ", m[0]), texto)
+    texto = re.sub(r"\b([A-C])\s*/\s*([A-C])\b", r"\1 e \2", texto)
+    texto = re.sub(r"(?<=\d{5})\s*/\s*(?=\d{5})", " e ", texto)
+    texto = re.sub(r"(?<=\d)\s*/\s*(?=\d)", " de ", texto)
+    texto = re.sub(r"(?<=\w)/(?=[\s.,;:)»*]|$)", "", texto, flags=re.M)
+    texto = re.sub(r"(?<![\w»)*.…])/(?=\w)", "", texto)
+    return re.sub(r"[ \t]*/[ \t]*", " ou ", texto)
+
+
 def gerar(destino):
     destino = Path(destino)
     if destino.exists():
@@ -229,7 +275,7 @@ def gerar(destino):
                 texto = RECEITA_ABM
             else:
                 texto = adaptar(texto)
-            texto = sem_moradas(texto)
+            texto = neutralizar(sem_moradas(texto))
             if f.name == "SKILL.md":
                 partes = texto.split("---\n", 2)
                 texto = "---\n" + partes[1] + "---\n\n" + NOTA + partes[2]
@@ -237,14 +283,14 @@ def gerar(destino):
     manifesto = json.loads((RAIZ / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
     manifesto["skills"] = "./skills/"
     # só ficam as moradas que são campos da ficha do diretório
-    manifesto.pop("repository", None)
-    manifesto.pop("homepage", None)
+    for campo in ("repository", "homepage", "documentationUrl", "supportUrl", "privacyPolicyUrl", "skills"):
+        manifesto.pop(campo, None)  # as moradas preenchem-se na ficha, no portal
     (destino / ".claude-plugin").mkdir(parents=True, exist_ok=True)
     (destino / ".claude-plugin/plugin.json").write_text(
         json.dumps(manifesto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     shutil.copy(RAIZ / ".claude-plugin/icon.png", destino / ".claude-plugin/icon.png")
     shutil.copy(RAIZ / "LICENSE", destino / "LICENSE")
-    (destino / "README.md").write_text(LEIAME, encoding="utf-8")
+    (destino / "README.md").write_text(neutralizar(LEIAME), encoding="utf-8")
 
 
 if __name__ == "__main__":

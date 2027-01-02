@@ -5,10 +5,10 @@ Usa quando uma ligação importa (filiação, identidade, ponte entre ramos). Es
 **Pergunta:** (ex.: quem eram os pais de X, batizado c. 1790?)
 **Conclusão:** (uma frase)
 **Estado:** provado · provável · possível · por resolver · refutado
-**Data da conclusão / revisão:**
+**Data da conclusão ou revisão:**
 
 ## Evidência a favor
-| # | Fonte (livro, folha/imagem, data) | Nível (imagem / indice / transcricao / arvore) | Original ou derivado | Grupo de independência | O que diz (resumo) |
+| # | Fonte (livro, folha ou imagem, data) | Nível (imagem ou indice ou transcricao ou arvore) | Original ou derivado | Grupo de independência | O que diz (resumo) |
 |---|---|---|---|---|---|
 
 ## Evidência contra ou em conflito

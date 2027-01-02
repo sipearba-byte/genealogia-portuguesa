@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.3.73 — janeiro de 2027
+
+- Países da emigração: guia novo para França, Suíça, Luxemburgo, Canadá e África do Sul, com o que está em linha, os prazos de acesso e como pedir.
+- Noruega: acrescentado o censo nacional de 1865.
+
 ## 0.3.72 — janeiro de 2027
 
 - Genealogia europeia: novo módulo da Noruega (livros paroquiais, censos, emigração, nomes e prazos de acesso), com fontes do Nasjonalarkivet e do Digitalarkivet.

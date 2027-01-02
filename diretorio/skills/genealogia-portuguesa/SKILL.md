@@ -152,6 +152,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | references/construir-a-arvore.md | «Guia-me», «passo a passo», achados para ficheiro, arrumar material, prenda, exposto, emigrante, freguesia desconhecida, retomar noutra conversa, poupar créditos |
 | references/familia-fora-de-portugal.md | Antepassado nascido noutro país ou que emigrou (Brasil, África, Goa, Macau, Américas, Europa) |
 | references/destinos-brasil-venezuela-eua.md | Antepassado que emigrou, nasceu ou viveu no Brasil, na Venezuela, na Guiana (Demerara), nos Estados Unidos ou no Havai |
+| references/paises-de-emigracao.md | Antepassado que viveu ou nasceu em França, Suíça, Luxemburgo, Canadá ou África do Sul |
 | references/fotografias.md | Procurar retratos e fotografias de antepassados |
 | templates/prompt-para-qualquer-ia.md | A pessoa quer passar o método a alguém que não paga ou usa outro assistente |
 | references/arquivos-por-regiao.md | Onde estão os livros; datas que mudam o conteúdo dos assentos |

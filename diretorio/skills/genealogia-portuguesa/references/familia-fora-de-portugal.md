@@ -29,7 +29,7 @@ As listas de imigrantes não o apanham. Procura o registo civil no cartório do 
 Na Torre do Tombo, o **Juízo da Índia e Mina, Justificações Ultramarinas** (série do Brasil, 1700 a 1833) guarda os processos de herdeiros de quem morreu fora. Podem dizer a naturalidade, quem eram os pais, irmãos e sobrinhos, e às vezes juntam o testamento. Procura no DigitArq pelo nome do falecido e pelos apelidos dos herdeiros.
 
 ## Países europeus
-Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia: o método de prova é o mesmo, com as fontes de cada país.
+Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia e Noruega: o método de prova é o mesmo, com as fontes de cada país.
 
 ## Fora da Europa
 Brasil, Venezuela, Estados Unidos e Havai têm um guia próprio: destinos-brasil-venezuela-eua.md.

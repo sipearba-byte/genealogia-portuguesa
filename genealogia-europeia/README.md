@@ -2,7 +2,7 @@
 
 Skill para o Claude (e outros agentes) que ajuda a pesquisar antepassados em registos europeus com método de prova: **só assentos lidos à vista, nunca ligar por nomes, dois assentos independentes = «provável»**.
 
-Módulos por país: Portugal, Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia (otomana e república).
+Módulos por país: Portugal, Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia (otomana e república), Noruega.
 
 - `SKILL.md`: método comum e fluxo de trabalho.
 - `references/`: um ficheiro por país, calendários e vocabulário, privacidade e termos de serviço, workshop de 45 minutos.

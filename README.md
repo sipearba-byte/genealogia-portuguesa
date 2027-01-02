@@ -64,7 +64,7 @@ Ao fim de várias semanas, com a ajuda do Claude, a árvore já tinha mais de 70
 
 ## E fora de Portugal?
 
-A pasta [`genealogia-europeia/`](genealogia-europeia/) é uma skill irmã, com o mesmo método de prova e módulos curtos para Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia.
+A pasta [`genealogia-europeia/`](genealogia-europeia/) é uma skill irmã, com o mesmo método de prova e módulos curtos para Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia e Noruega.
 
 ## Instalar
 

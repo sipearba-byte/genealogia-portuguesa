@@ -1,7 +1,7 @@
 ---
 name: genealogia-europeia
 description: >-
-  Investigação genealógica em registos europeus com método de prova (assentos lidos à vista, nunca ligar por nomes), com módulos por país: Portugal, Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia e Turquia (otomana e república). Diz onde estão os registos paroquiais e civis, desde que ano existem, em que língua estão escritos, que calendário usam, como ler apelidos e patronímicos, e o que a lei de privacidade permite. Usa esta skill quando alguém quiser procurar antepassados fora de Portugal ou em mais de um país europeu, perceber um assento em francês, espanhol, italiano, alemão, latim ou turco otomano, comparar arquivos de vários países, ou ensinar outras pessoas (por exemplo num intercâmbio Erasmus) a fazer pesquisa genealógica — mesmo que não diga «genealogia» («de onde vinha a família do meu colega polaco?»). Para registos portugueses em profundidade (Madeira, Açores, ABM, DigitArq) usa genealogia-portuguesa. Não é para tradições e património (guardiao-do-patrimonio), nem para genealogia de casas reais sem registos, nem para pedir certidões atuais por ti.
+  Investigação genealógica em registos europeus com método de prova (assentos lidos à vista, nunca ligar por nomes), com módulos por país: Portugal, Espanha, França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia e Noruega. Diz onde estão os registos paroquiais e civis, desde que ano existem, em que língua estão escritos, que calendário usam, como ler apelidos e patronímicos, e o que a lei de privacidade permite. Usa esta skill quando alguém quiser procurar antepassados fora de Portugal ou em mais de um país europeu, perceber um assento em francês, espanhol, italiano, alemão, latim ou turco otomano, comparar arquivos de vários países, ou ensinar outras pessoas (por exemplo num intercâmbio Erasmus) a fazer pesquisa genealógica — mesmo que não diga «genealogia» («de onde vinha a família do meu colega polaco?»). Para registos portugueses em profundidade (Madeira, Açores, ABM, DigitArq) usa genealogia-portuguesa. Não é para tradições e património (guardiao-do-patrimonio), nem para genealogia de casas reais sem registos, nem para pedir certidões atuais por ti.
 ---
 
 # Genealogia europeia
@@ -47,6 +47,7 @@ Resposta **curta** (4 a 6 linhas): a ideia central, o primeiro passo e **uma só
 | Polónia | `references/pais-polonia.md` |
 | Grécia | `references/pais-grecia.md` |
 | Turquia (otomana e república) | `references/pais-turquia.md` |
+| Noruega | `references/pais-noruega.md` |
 | Outro país europeu | Usa `references/metodo-outro-pais.md` |
 
 Comuns: `references/calendarios-e-vocabulario.md`, `references/privacidade-e-termos.md`, `references/ensinar-a-outros.md` (workshop de 45 minutos para um grupo internacional).

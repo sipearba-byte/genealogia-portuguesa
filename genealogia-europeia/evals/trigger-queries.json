@@ -6,7 +6,8 @@
     "Quero ensinar genealogia a participantes de um Erasmus de vários países.",
     "A família do meu avô era da Turquia otomana, que registos existem?",
     "Encontrei dois homens com o mesmo nome em Espanha, posso ligá-los à mesma família?",
-    "Preciso de converter uma data juliana de 1700 para gregoriana."
+    "Preciso de converter uma data juliana de 1700 para gregoriana.",
+    "O meu trisavô nasceu na Noruega em 1850, onde procuro o batismo?"
   ],
   "should_not_trigger": [
     "Procuro o batismo do meu bisavô em Câmara de Lobos (Madeira).",

@@ -31,12 +31,12 @@ Estudos e obras de referência abertos, o arquivo regional (capelas, órfãos, p
 Um cartão curto («Hoje na história da família»: um facto, uma imagem do assento, uma linha de contexto), um capítulo por linha de família («historia-da-familia») e um quadro de «linhas» na árvore interativa. Com humor, mas sem gozar com a pessoa: a piada é sobre o mundo da época.
 
 ## 5. Para quem quer partilhar o método online
-Se a pessoa quiser mostrar o método na internet, partilha o **método** e uma família **inventada** (exemplo / familia-inventada em HTML), nunca a árvore real. Nas comunidades de genealogia, mostra o assento (sem nomes de vivos) e pergunta pela leitura, em vez de afirmar a identificação.
+Se a pessoa quiser mostrar o método na internet, partilha o **método** e uma família **inventada** (exemplo ou familia-inventada em HTML), nunca a árvore real. Nas comunidades de genealogia, mostra o assento (sem nomes de vivos) e pergunta pela leitura, em vez de afirmar a identificação.
 
 ## 6. Antepassados difíceis
 Há antepassados que foram familiares do Santo Ofício, donos de pessoas escravizadas, criminosos, ou que abandonaram filhos. Também há vítimas. Quem descobre pode sentir orgulho, vergonha ou choque, e partilhar pode trazer ataques.
 - **Conta o que o documento diz,** com a etiqueta de FACTO, e separa o que era a época (lei, costume) do que a pessoa fez. O contexto explica, não desculpa.
 - **Não atribuas sentimentos nem intenções** que não estejam escritos.
 - **Quem sofreu também tem nome:** se o documento nomeia as vítimas ou as pessoas escravizadas, dá-lhes o mesmo cuidado (ver «condicao-social-e-escravatura»).
-- **Antes de publicar,** pergunta à pessoa quem vai ler e se há descendentes vivos que possam ficar expostos. Sugere um texto que diga o que se descobriu, a fonte e o que a pessoa pensa disso hoje, sem celebrar o cargo nem o ato. A decisão de partilhar é dela.
+- **Antes de publicar,** pergunta à pessoa quem vai ler e se há descendentes vivos que possam ficar expostos. Sugere um texto que diga o que se descobriu, a fonte e o que a pessoa pensa disso hoje, sem celebrar o ofício nem o ato. A decisão de partilhar é dela.
 - **Ninguém é responsável pelo que um antepassado fez.** Diz isto uma vez, sem sermão.

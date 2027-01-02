@@ -2,7 +2,7 @@
 
 Uma linha por pesquisa. Serve para provar que a pesquisa foi razoavelmente exaustiva, e para nunca repetir um beco.
 
-| Data | Pergunta | Fonte / plataforma | Livro, anos, imagens ou folhas | Termos e variantes | Pesquisa de controlo | Resultado | Motivo provável de um zero | Próximo passo |
+| Data | Pergunta | Fonte ou plataforma | Livro, anos, imagens ou folhas | Termos e variantes | Pesquisa de controlo | Resultado | Motivo provável de um zero | Próximo passo |
 |---|---|---|---|---|---|---|---|---|
 | | | | | | | | | |
 

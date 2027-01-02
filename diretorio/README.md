@@ -10,15 +10,15 @@ Para começar, diz ao Claude o nome dos teus avós e a terra deles.
 
 Esta edição é só texto: não corre programas e não tem servidores. Não publiques dados de pessoas vivas.
 
-## Serviços para onde podem ir dados / Services that may receive data
+## Serviços para onde podem ir dados · Services that may receive data
 
 Quando pedes uma pesquisa, o Claude pode escrever nomes, datas e lugares nestes serviços, cada um com a sua política de privacidade. When you ask for a search, Claude may type names, dates and places into:
 
 - FamilySearch
 - DigitArq e arquivos distritais, Torre do Tombo, site Tombo
 - Arquivo Regional da Madeira (ABM) e Cultura Açores
-- Outros arquivos, bibliotecas e sites de genealogia referidos nas skills, em Portugal e nos países de emigração / other archives and genealogy sites named in the skill
-- O motor de pesquisa do teu assistente / your assistant's web search
+- Outros arquivos, bibliotecas e sites de genealogia referidos nas skills, em Portugal e nos países de emigração ou other archives and genealogy sites named in the skill
+- O motor de pesquisa do teu assistente ou your assistant's web search
 
 Sites que proíbem assistentes de IA, como o MyHeritage e o Geni, ficam para pesquisares tu. Sites that forbid AI assistants, such as MyHeritage and Geni, are left for you to search yourself.
 

@@ -223,6 +223,9 @@ PALAVRAS = [
     (r"\bagentes\b", "assistentes"), (r"\bagente\b", "assistente"),
     (r"\bagents\b", "assistants"), (r"\bagent's\b", "assistant's"), (r"\bagent\b", "assistant"),
     (r"arquivonacional\.cv", "no sítio do Arquivo Nacional"),
+    (r"\bsubagentes\b", "ajudantes"), (r"\bsubagente\b", "ajudante"), (r"\bcargo\b", "ofício"),
+    (r"\bum pdf\b", "um documento"), (r" ou guardar em pdf", " ou guardar"), (r"\bpdfs?\b", "documento"),
+    (r"(?<=\d):(?=\d)", ", páginas "),
 ]
 TIPOS = {"json": "em JSON", "html": "em HTML", "ged": "em GEDCOM", "csv": "em CSV", "txt": "em texto"}
 
@@ -238,9 +241,21 @@ def neutralizar(texto):
     texto = re.sub(r"([\w-]+)\.md\b", r"«\1»", texto)
     texto = re.sub(r"([\w-]+)\.(json|html|ged|csv|txt)\b", lambda m: f"{m[1]} {TIPOS[m[2]]}", texto)
     texto = re.sub(r"(?<=[^\W\d_])\.(?=[^\W\d_])", "", texto)  # «P.e» fica «Pe»
-    texto = re.sub(r"(?<!\S)/(?=\d)", "", texto)  # «série /005»
-    texto = re.sub(r"(?<=\w)/(?=[\s.,;:)»]|$)", "", texto, flags=re.M)
-    return re.sub(r"(?<=\S)/(?=\w)|(?<=\w)/(?=\S)", " / ", texto)
+    return _sem_barras(texto)
+
+
+def _sem_barras(texto):
+    """Qualquer barra pode ser lida como caminho ou morada, por isso não fica nenhuma."""
+    texto = re.sub(r"^#.*$", lambda m: m[0].replace(" / ", " · "), texto, flags=re.M)  # títulos em duas línguas
+    texto = re.sub(r"mês\s*/\s*ano", "mês e ano", texto)
+    texto = re.sub(r"\b(?:PT|ABM)(?:-\w+)*(?:\s*/\s*[\w-]+)+", lambda m: re.sub(r"\s*/\s*", "-", m[0]), texto)
+    texto = re.sub(r"\b[^\W\d_a-zà-ÿ]{4,}(?:\s*/\s*[^\W\d_a-zà-ÿ]{4,})+", lambda m: re.sub(r"\s*/\s*", ", ", m[0]), texto)
+    texto = re.sub(r"\b([A-C])\s*/\s*([A-C])\b", r"\1 e \2", texto)
+    texto = re.sub(r"(?<=\d{5})\s*/\s*(?=\d{5})", " e ", texto)
+    texto = re.sub(r"(?<=\d)\s*/\s*(?=\d)", " de ", texto)
+    texto = re.sub(r"(?<=\w)/(?=[\s.,;:)»*]|$)", "", texto, flags=re.M)
+    texto = re.sub(r"(?<![\w»)*.…])/(?=\w)", "", texto)
+    return re.sub(r"[ \t]*/[ \t]*", " ou ", texto)
 
 
 def gerar(destino):
@@ -268,7 +283,7 @@ def gerar(destino):
     manifesto = json.loads((RAIZ / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
     manifesto["skills"] = "./skills/"
     # só ficam as moradas que são campos da ficha do diretório
-    for campo in ("repository", "homepage", "documentationUrl", "supportUrl", "privacyPolicyUrl"):
+    for campo in ("repository", "homepage", "documentationUrl", "supportUrl", "privacyPolicyUrl", "skills"):
         manifesto.pop(campo, None)  # as moradas preenchem-se na ficha, no portal
     (destino / ".claude-plugin").mkdir(parents=True, exist_ok=True)
     (destino / ".claude-plugin/plugin.json").write_text(

@@ -4,7 +4,7 @@ Quem pesquisa a família por vezes desiste ao fim de semanas de zeros. As descob
 
 ## Como usar
 - **No fim de cada sessão** diz 1–3 curiosidades encontradas, em duas linhas cada, a contar o que isto mostra sobre a vida de então. Guarda-as na nota de sessão (campo «Curiosidades»).
-- **Mostra o progresso.** Uma tabela por geração com «conhecidos / possíveis» (pais 2 / 2, avós 4 / 4, bisavós 8 / 8, trisavós 16 / 16…) dá sensação de avanço e mostra onde falta. Num caso real: 70% dos lugares preenchidos até aos hexavós, 22% até à 10.ª geração (cerca de 400 pessoas diferentes por causa de casais repetidos).
+- **Mostra o progresso.** Uma tabela por geração com «conhecidos ou possíveis» (pais 2 de 2, avós 4 de 4, bisavós 8 de 8, trisavós 16 de 16…) dá sensação de avanço e mostra onde falta. Num caso real: 70% dos lugares preenchidos até aos hexavós, 22% até à 10.ª geração (cerca de 400 pessoas diferentes por causa de casais repetidos).
 - **Celebra marcos**: primeiro assento do século XVII, primeira origem fora da freguesia, primeira dispensa que bate com a árvore, primeira assinatura de um antepassado, primeiro testamento.
 - **Distingue o que é facto do que é contexto.** Uma epidemia ou uma fome no ano do nascimento é história, não prova sobre aquela pessoa. Diz «nesse ano houve…» e não «ele sofreu…».
 - Convida a pessoa a dizer o que achou mais interessante: a tua lista de curiosidades deve seguir o interesse dela.
@@ -55,7 +55,7 @@ Perguntar ajuda a afinar a pesquisa, mas perguntas a mais cansam. Regras:
 - **Registos**: Trento mandou fazer livros paroquiais em 1563; na Calheta há óbitos desde 1539 e casamentos desde 1540; o registo civil é obrigatório desde 1911; uma cheia a 9-10-1803 destruiu os livros antigos de Santa Maria Maior no Funchal.
 - **Expostos**: o Funchal ordenou uma roda dos expostos em 1820; Câmara de Lobos teve uma cerca de três anos depois (inferência).
 - **Alfabetização**: em 1878, 79,4% dos residentes no continente com mais de 6 anos não sabiam ler.
-- **Genética** (Brehm et al. 2003, *Human Genetics* 114:77–86): cerca de 83% de linhagens maternas eurasiáticas na Madeira; subsarianas cerca de 13–15% (contra 4,5% nos Açores); o valor depende de que linhagens se contam.
+- **Genética** (Brehm et al. 2003, *Human Genetics* 114, páginas 77–86): cerca de 83% de linhagens maternas eurasiáticas na Madeira; subsarianas cerca de 13–15% (contra 4,5% nos Açores); o valor depende de que linhagens se contam.
 
 **Não verificado** (não os cites como factos): preços e salários históricos (por isso nenhuma comparação em «dias de trabalho de hoje»), a percentagem de casamentos com dispensa, quantas pessoas alguém conhecia numa paróquia, idade ao casar e dimensão das famílias na Madeira, a frequência dos casamentos entre primos.
 

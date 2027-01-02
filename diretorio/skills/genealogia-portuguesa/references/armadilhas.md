@@ -17,7 +17,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 8. **Anos errados na transcrição automática**: confirma pelo intervalo do livro e pelos assentos vizinhos.
 9. **Duas leituras do mesmo facto que se contradizem** (um assento diz "pais já defuntos", outro diz que só a mãe tinha morrido): uma está errada — normalmente a de uma cópia borrada.
 
-10-bis. **José e João confundem-se** na letra antiga (e Manuel / Miguel, Ana / Anna / Joana). Nunca descartes uma pista só porque um nome próprio, lido numa única fonte, não bate: confirma noutra fonte.
+10-bis. **José e João confundem-se** na letra antiga (e Manuel ou Miguel, Ana ou Anna ou Joana). Nunca descartes uma pista só porque um nome próprio, lido numa única fonte, não bate: confirma noutra fonte.
 
 ## Fontes secundárias
 
@@ -48,7 +48,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 21. **Nomes religiosos** («de Jesus», «da Conceição», «do Nascimento») não são apelidos de família e variam de um assento para outro; aceita a variante se o pai, o sítio e as datas batem.
 22. **Naturalidades trocadas entre dois assentos** (ele de uma freguesia e ela de outra, e no outro assento ao contrário) podem ser dois casais diferentes, não erro. Procura primeiro um segundo casal homónimo.
 23. **Dois homens com o mesmo nome e mulheres diferentes na mesma freguesia** podem ser três: o pai, o filho e um homónimo sem relação. Só um cônjuge ainda vivo, uma data ou o nome dos pais separam. Mantém dois nós até haver prova.
-24. **Filho «segundo / terceiro do nome»** indica irmãos que morreram antes. Procura óbitos de crianças e notas marginais.
+24. **Filho «segundo ou terceiro do nome»** indica irmãos que morreram antes. Procura óbitos de crianças e notas marginais.
 
 ### Fontes e plataformas
 25. **Os índices automáticos (HTR) deformam apelidos de forma sistemática** (um «B» maiúsculo cursivo lido como outra letra, «Barros» por «Balos»). Pesquisa as variantes deformadas; se um apelido raro foi lido igual por arquivistas ao longo de décadas, é real.
@@ -78,7 +78,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 ### Datas, nomes e crenças da família
 39. **Duas leituras diferentes da data de um batismo?** Antes de escolher, vê se uma veio do assento vizinho na mesma página: os assentos seguem-se de perto e as datas confundem-se. Amplia a imagem, marca a leitura incerta como «por confirmar» e mantém o resto da ficha.
 40. **O mesmo nome com grafias diferentes em índices diferentes** (Justina e Justiniana, Rosa e Roza) pode ser uma só mulher. Antes de criar duas pessoas, compara pais, sítio e datas.
-41. **Testa uma crença da família com uma tabela «contra / a favor».** Lista cada documento e o que diz. Um campo em branco num passaporte (por exemplo, «levando em sua companhia») e o estado civil declarado pesam mais do que uma lembrança. Diz sempre o que o documento **prova** e o que apenas **não exclui**: a crença pode ainda ser verdade num período sem documentos. No caso real, a família achava que um antepassado tinha formado família no estrangeiro; o passaporte e o bilhete de identidade diziam solteiro e viajou sozinho.
+41. **Testa uma crença da família com uma tabela «contra ou a favor».** Lista cada documento e o que diz. Um campo em branco num passaporte (por exemplo, «levando em sua companhia») e o estado civil declarado pesam mais do que uma lembrança. Diz sempre o que o documento **prova** e o que apenas **não exclui**: a crença pode ainda ser verdade num período sem documentos. No caso real, a família achava que um antepassado tinha formado família no estrangeiro; o passaporte e o bilhete de identidade diziam solteiro e viajou sozinho.
 42. **Um apelido que sugere origem estrangeira ou de prestígio só vale se a descendência o traça.** Vê os pais de quem o usa. No caso real, três pistas «exóticas» no mesmo dia caíram quando se leu o assento. O apelido pode vir da mãe, da avó ou do padrinho (ver 12).
 43. **A árvore de um parente é confirmação independente, não fonte principal.** Se ele chegou à mesma cadeia por memória ou certidões e tu por assentos, as duas rotas juntas valem muito. Pergunta-lhe de onde veio cada parte (memória oral, certidões, alguém mais velho), se tem documentos ou fotografias e quem são os pais dos casais do topo. Se a imagem da árvore for ambígua (parênteses, colunas), pede uma foto mais próxima em vez de adivinhar quem é irmão e quem é primo.
 44. **O texto automático pode trocar um apelido inteiro.** No caso real, o texto automático e a árvore davam ao noivo um apelido, e a imagem dava outro, parecido. A noiva e o ano batiam certo. A identificação fica hip (um só assento é um só grupo: não chega para prob), com a leitura da imagem e o argumento escritos na nota, até outro assento (batismo de um filho, óbito) confirmar que é o mesmo homem.
@@ -109,7 +109,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 59. **Padrinhos com os nomes dos pais não são prova.** Com nomes comuns é coincidência; só vale o parentesco escrito.
 60. **Ler dentro do ramo não solta o ramo.** O ganho está no ponto fraco: calcula o ganho conjunto e lê primeiro o nó que desbloqueia mais pessoas.
 61. **«O casamento não existe» pode ser uma imagem mal lida.** O assento pode estar na metade esquerda de uma imagem de duas páginas, ou no topo da seguinte; a tinta do verso vaza e engana. Lê as duas metades e a página seguinte, e faz uma segunda leitura cega antes de Provado.
-62. **Uma letra trocada muda a pessoa.** Barbora / Barbosa, José / João, Paio / Pico, Ferreira / Pereira: reconfirma a leitura que decide a identidade.
+62. **Uma letra trocada muda a pessoa.** Barbora ou Barbosa, José ou João, Paio ou Pico, Ferreira ou Pereira: reconfirma a leitura que decide a identidade.
 63. **Pais que aparecem como avós = geração a mais.** Audita; normalmente é a mesma pessoa duplicada. Funde só com duas provas.
 64. **Scripts de lote que cortam as linhas CONT das notas.** Compara as notas antes e depois de cada script e faz backup.
 65. **Um óbito já lido costuma resolver sem abrir livro nenhum.** Procura primeiro nas fichas e notas (óbito de 1860 em diante dá pais e cônjuge).

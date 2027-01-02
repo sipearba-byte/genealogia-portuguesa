@@ -8,7 +8,7 @@ Muitos assentos antigos, dispensas e notas à margem têm latim ou parentescos d
 | baptizavi | batizei |
 | cui imposui nomen | a quem pus o nome |
 | natus, nata | nascido, nascida |
-| filius, filia legitimus / a | filho, filha de pais casados |
+| filius, filia legitimus ou a | filho, filha de pais casados |
 | naturalis, spurius | nascido fora do casamento |
 | patre incognito | pai não declarado |
 | patrinus, matrina | padrinho, madrinha |
@@ -20,7 +20,7 @@ Muitos assentos antigos, dispensas e notas à margem têm latim ou parentescos d
 | sepultus, sepulta | sepultado, sepultada |
 | sine sacramentis | sem sacramentos |
 | quondam, olim | o falecido, que foi |
-| avus, avia paterni / materni | avô, avó paternos / maternos |
+| avus, avia paterni ou materni | avô, avó paternos ou maternos |
 | consanguinitatis, affinitatis | parentesco de sangue, por afinidade (casamento) |
 
 ## Meses

@@ -64,7 +64,7 @@ Estas lições valem sem nomes. Num artefacto ou num ficheiro partilhável, não
 
 ## 9. Rótulos, auditoria e contagem (segunda ronda)
 
-- **Define os rótulos uma vez e escreve a definição no ficheiro.** Uma proposta que funcionou: Provado = três assentos vistos, ou dois com prova direta; Provável = dois; Em dúvida = um. Índice e catálogo não contam como assento visto. Um campo «imagem vista: sim / não / por confirmar» em cada ligação evita rótulos genéricos («Provado» sem dizer se foi imagem ou índice).
+- **Define os rótulos uma vez e escreve a definição no ficheiro.** Uma proposta que funcionou: Provado = três assentos vistos, ou dois com prova direta; Provável = dois; Em dúvida = um. Índice e catálogo não contam como assento visto. Um campo «imagem vista: sim ou não ou por confirmar» em cada ligação evita rótulos genéricos («Provado» sem dizer se foi imagem ou índice).
 - **Conta por travessia, não por etiqueta.** A contagem a partir da pessoa que pára nas hipóteses não é o número de fichas com rótulo firme (há fichas firmes atrás de uma hipótese). Diz sempre qual das duas é.
 - **Audita a árvore de tempos a tempos** (só leitura): ciclos, datas impossíveis, «Provável» sem imagem, notas antigas que ficaram, duplicados. Uma auditoria pode e deve **baixar** a contagem.
 - **Casamento ligado só por nomes com mais de 40 anos até ao casamento do filho** fica em Hipótese.
@@ -77,7 +77,7 @@ Estas lições valem sem nomes. Num artefacto ou num ficheiro partilhável, não
 - O **apelido de um avô ou avó que reaparece nos netos** (não vale se já é o apelido do pai ou da mãe).
 - Os **nomes próprios e apelidos dos filhos comparados com os dos tios** já na árvore; os casamentos de irmãos, procurados por um apelido raro.
 - Um **batismo pode excluir o casal homónimo**: relê os motivos das ligações recusadas contra os batismos novos.
-- Variantes na pesquisa: um apelido no masculino e no feminino (Gramacho / Gramacha), Alves / Álvares; um apelido raro com dois nomes próprios, sem exigir os dois apelidos.
+- Variantes na pesquisa: um apelido no masculino e no feminino (Gramacho ou Gramacha), Alves ou Álvares; um apelido raro com dois nomes próprios, sem exigir os dois apelidos.
 - «Par único no índice» não é identificação.
 
 ## 11. Fontes que costumam escapar (Madeira; confirmar noutras regiões)

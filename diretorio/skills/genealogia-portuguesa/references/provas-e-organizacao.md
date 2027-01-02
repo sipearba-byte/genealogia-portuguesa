@@ -29,9 +29,9 @@ Três perguntas para cada facto (método de Elizabeth Shown Mills, *Evidence Exp
 
 | Pergunta | Respostas | No caso português |
 |---|---|---|
-| A **fonte** é… | original / derivada / autoral | A **imagem** do livro paroquial é original. O **índice** do FamilySearch ou do MyHeritage, uma transcrição automática ou uma árvore colaborativa são **derivados**. Uma genealogia publicada é **autoral**. |
-| A **informação** é… | primária / secundária / indeterminada | Num batismo, a data do batismo é primária (o pároco estava lá); a naturalidade dos avós é secundária. Num óbito, a **idade é quase sempre secundária e arredondada**. |
-| A **evidência** é… | direta / indireta / negativa | "Filho de X e Y" é direta. Uma madrinha com o nome da avó é indireta. **Negativa** é uma conclusão tirada da ausência de algo que *devia* estar lá (ex.: o filho não aparece nos batismos de 10 anos de um livro completo e bem transcrito). Não é o mesmo que "não encontrei". |
+| A **fonte** é… | original ou derivada ou autoral | A **imagem** do livro paroquial é original. O **índice** do FamilySearch ou do MyHeritage, uma transcrição automática ou uma árvore colaborativa são **derivados**. Uma genealogia publicada é **autoral**. |
+| A **informação** é… | primária ou secundária ou indeterminada | Num batismo, a data do batismo é primária (o pároco estava lá); a naturalidade dos avós é secundária. Num óbito, a **idade é quase sempre secundária e arredondada**. |
+| A **evidência** é… | direta ou indireta ou negativa | "Filho de X e Y" é direta. Uma madrinha com o nome da avó é indireta. **Negativa** é uma conclusão tirada da ausência de algo que *devia* estar lá (ex.: o filho não aparece nos batismos de 10 anos de um livro completo e bem transcrito). Não é o mesmo que "não encontrei". |
 
 **Quando dois documentos se contradizem**, só podes pôr um lado de parte com uma razão escrita: é um dado único que nada confirma, vem de fontes mais sujeitas a erro, ou há um motivo concreto para acreditar menos nele (quem informou, quando, porquê). Sem uma destas razões, a pergunta fica por resolver: não escolhas o lado que dá mais jeito à árvore.
 
@@ -77,14 +77,14 @@ Quando uma ligação é difícil (homónimos, contradições, evidência indiret
 
 ## 6. Uma fonte de dados (JSON)
 
-Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o resto a partir dele (GEDCOM, árvore interativa, a história). Modelo em «pessoa»; exemplo completo em exemplo / arvore-exemplo em JSON (na raiz do repositório, fora da pasta da skill).
+Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o resto a partir dele (GEDCOM, árvore interativa, a história). Modelo em «pessoa»; exemplo completo em exemplo ou arvore-exemplo em JSON (na raiz do repositório, fora da pasta da skill).
 
 
 - nivel de cada facto: imagem (visto no original), indice, transcricao (automática), arvore (colaborativa), publicado (genealogia impressa), oral (memória da família).
 - Datas incompletas são aceites: "1781", "1781-03", "c. 1781".
 - Cada id é único e ninguém pode ser antepassado de si próprio: os scripts param e dizem onde está o erro.
 - A razão de cada ligação: uma frase por ligação a dizer que assento a sustenta. Aparece na árvore interativa.
-- imagem num facto (opcional): morada https da imagem ou um ficheiro ao lado da árvore (imagens / …). Confirma os termos do arquivo antes de partilhar cópias de imagens.
+- imagem num facto (opcional): morada https da imagem ou um ficheiro ao lado da árvore (imagens ou …). Confirma os termos do arquivo antes de partilhar cópias de imagens.
 - curiosidades: frases curtas e verdadeiras que aparecem nos cartões da árvore interativa (ofício, se sabia escrever, alcunha, testamento, emigração).
 
 ## 7. Scripts
@@ -99,14 +99,14 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 - A ferramenta da árvore interativa — gera a árvore interativa (ver secção 9).
 
 - A ferramenta da árvore em leque — árvore em leque para imprimir em A3.
-- A ferramenta do livro de família — livro de família em HTML, para imprimir ou guardar em PDF.
+- A ferramenta do livro de família — livro de família em HTML, para imprimir ou guardar.
 - A ferramenta de amostra cega — sorteia ligações firmes para reler às cegas: pedido em JSON vai para o leitor (sem os pais esperados), chave em JSON fica contigo. Lista também as ligações firmes sem nenhum assento visto.
 
 Corre a auditoria depois de cada sessão grande.
 
 ## 8. Notas de sessão e registo de pesquisas
 
-- **Registo de pesquisas** («registo-de-pesquisas»): uma linha por pesquisa — fonte, anos / folhas, termos e variantes, resultado, e **o motivo provável de um zero**. É o que permite dizer "razoavelmente exaustiva" e o que impede repetir becos.
+- **Registo de pesquisas** («registo-de-pesquisas»): uma linha por pesquisa — fonte, anos ou folhas, termos e variantes, resultado, e **o motivo provável de um zero**. É o que permite dizer "razoavelmente exaustiva" e o que impede repetir becos.
 - **Nota de sessão** («nota-de-sessao»): achados com citação e grau, becos fechados, mapas imagem → data, próximos alvos.
 - **Documento-mestre**: estado da árvore em números, o que está provado, questões em aberto, onde está cada ficheiro — revisto com data.
 - **Antes de entregar, faz uma passagem contra ti**: um revisor (pessoa ou outro modelo) com a ordem de procurar falhas, datas impossíveis e elos sem prova. Dois modelos a concordar continuam a não ser prova.
@@ -116,7 +116,7 @@ Corre a auditoria depois de cada sessão grande.
 ## 9. História em prosa e árvore interativa (a entrega final)
 
 Uma família não é uma lista de nomes. No fim, entrega duas coisas:
-1. **A árvore interativa** (a ferramenta da árvore interativa): uma página que abre no telemóvel ou no computador, sem internet, com uma caixa «Para contar à família» (os destaques dos falecidos). Mostra a árvore de cima para baixo: a pessoa de partida no topo, os pais por baixo, depois os avós, e assim até onde o registo chega, com a geração escrita em cada linha (pais, avós, bisavós…). Carregar numa pessoa abre um painel com datas, lugares, ofício, curiosidades, grau de certeza e fontes; ao abrir só se veem pais e avós, as gerações mais distantes abrem-se com um «+», e dá para ver só um ramo («Só o lado do pai / da mãe», «Ver só este ramo»), com o número de antepassados de cada lado. Há também uma «Ficha» para navegar pai a pai.
+1. **A árvore interativa** (a ferramenta da árvore interativa): uma página que abre no telemóvel ou no computador, sem internet, com uma caixa «Para contar à família» (os destaques dos falecidos). Mostra a árvore de cima para baixo: a pessoa de partida no topo, os pais por baixo, depois os avós, e assim até onde o registo chega, com a geração escrita em cada linha (pais, avós, bisavós…). Carregar numa pessoa abre um painel com datas, lugares, ofício, curiosidades, grau de certeza e fontes; ao abrir só se veem pais e avós, as gerações mais distantes abrem-se com um «+», e dá para ver só um ramo («Só o lado do pai ou da mãe», «Ver só este ramo»), com o número de antepassados de cada lado. Há também uma «Ficha» para navegar pai a pai.
 2. **A história da família** em capítulos (guia em «historia-da-familia»): origens dos apelidos, onde viviam, ofícios, emigração, testamentos, as vidas difíceis. Sempre com a distinção entre provado e hipótese.
 
 Antes de partilhar qualquer uma: confirma que a proteção de vivos está ligada (é o padrão), e ver «privacidade-e-etica».

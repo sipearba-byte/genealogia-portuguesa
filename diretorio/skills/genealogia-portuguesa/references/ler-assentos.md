@@ -8,7 +8,7 @@
 |---|---|---|
 | **Batismo** | Data do batismo (e muitas vezes do nascimento), nome, pais, padrinhos, pároco | Avós (paternos e maternos), naturalidade dos pais e avós, sítio de residência, legitimidade, notas marginais (morte em criança, casamento posterior) |
 | **Casamento** | Data, noivos, pais dos noivos, testemunhas | Avós dos noivos, naturalidades, estado (viúvo de…), dispensas de parentesco, freguesias onde correram os banhos |
-| **Óbito** | Data, nome, estado (casado / viúvo de…), sepultura | Idade (sistemático só no séc. XIX), testamento ou "disposição pia" transcritos, causa da morte (morte súbita, apoplexia), pobreza ("não fez testamento por ser pobre") |
+| **Óbito** | Data, nome, estado (casado ou viúvo de…), sepultura | Idade (sistemático só no séc. XIX), testamento ou "disposição pia" transcritos, causa da morte (morte súbita, apoplexia), pobreza ("não fez testamento por ser pobre") |
 
 **Para ler com IA, segue o protocolo em «leitura-com-ia»** (transcrição diplomática, segunda leitura cega, rever nomes e datas).
 
@@ -25,21 +25,21 @@
 
 | Expressão | O que quer dizer |
 |---|---|
-| filho legítimo / natural | Filho de pais casados / de pais não casados |
+| filho legítimo ou natural | Filho de pais casados ou de pais não casados |
 | de pais incógnitos | Pais desconhecidos (muitas vezes linha fechada) |
-| exposto / exposta | Criança abandonada (roda dos expostos, porta de casa) |
+| exposto ou exposta | Criança abandonada (roda dos expostos, porta de casa) |
 | sub conditione | Batizado "sob condição", porque já tinha sido batizado em casa (perigo de vida) |
-| já defunto | O pai / mãe / avô já tinha morrido — dá uma janela para a data de morte |
+| já defunto | O pai ou mãe ou avô já tinha morrido — dá uma janela para a data de morte |
 | viúvo que ficou de… | Casamento anterior |
-| dispensa de 3.º / 4.º grau de consanguinidade | Os noivos eram parentes; há um tronco comum 3–4 gerações acima |
+| dispensa de 3.º ou 4.º grau de consanguinidade | Os noivos eram parentes; há um tronco comum 3–4 gerações acima |
 | afinidade | Parentesco por casamento ou por relações fora dele («cópula ilícita») |
 | corridos os banhos nesta freguesia e em… | Um dos noivos viveu antes na outra freguesia |
 | morador no sítio de… | Lugar dentro da freguesia — ajuda a separar homónimos |
 | vulgo… | Alcunha ou nome por que a pessoa era conhecida |
-| livro duplicado / traslado | Cópia de um livro; o mesmo assento pode estar melhor numa das cópias |
-| disposição pia / testamento | Vontades para o funeral e missas; nomeia pais, irmãos, cônjuges, genros |
+| livro duplicado ou traslado | Cópia de um livro; o mesmo assento pode estar melhor numa das cópias |
+| disposição pia ou testamento | Vontades para o funeral e missas; nomeia pais, irmãos, cônjuges, genros |
 | trintário | 30 missas |
-| cova da fábrica / grátis por ser pobre | Sepultura paga pela igreja; sinal de pobreza |
+| cova da fábrica ou grátis por ser pobre | Sepultura paga pela igreja; sinal de pobreza |
 
 ## Abreviaturas frequentes
 
@@ -62,7 +62,7 @@
 | Alz, Alvz | Álvares (o índice pode escrever «Alves») |
 | Piz | Pires |
 | fo, fa, lego | filho, filha, legítimo |
-| 7bro, Sbro / 8bro / 9bro / Xbro | setembro / outubro / novembro / dezembro (X = dez) |
+| 7bro, Sbro ou 8bro ou 9bro ou Xbro | setembro ou outubro ou novembro ou dezembro (X = dez) |
 | Po | Pedro ou Paulo (ambígua) |
 | Vte | Vicente ou vinte (ambígua) |
 | Fr. | Frei ou Freire (ambígua) |
@@ -74,7 +74,7 @@ Uma abreviatura expandida é **um palpite**: só aceites a leitura quando a vire
 **Letras que se confundem** (a forma muda de escrivão para escrivão: compara sempre com palavras seguras da mesma mão):
 - o **s** comprido parece um **f**; num «ss» podem vir as duas formas do s;
 - **u, n, v** e às vezes **r** são quase o mesmo traço: decide pelo nome ou pela palavra inteira, não pela letra;
-- **c** e **e** pequenos, e **I** e **J** maiúsculos (também **i / j** e **i / y**), trocam-se;
+- **c** e **e** pequenos, e **I** e **J** maiúsculos (também **i ou j** e **i ou y**), trocam-se;
 - maiúsculas como **F** e **T**, ou **L** e **S**, têm laços parecidos; **h** pequeno pode ser um risco quase sem forma.
 
 Manuais gratuitos: *Paleografia Portuguesa Básica* (FamilySearch, 1978: na wiki do FamilySearch) e o quadro de letras da BYU.
@@ -91,7 +91,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **As mulheres aparecem com o apelido de solteira** quando agem sozinhas (por exemplo, como madrinhas) e com o do marido nos atos dele.
 - **Alcunhas**: um "apelido" com artigo («o Ruivo», «o Velho») é alcunha. Um apelido que sugere origem estrangeira («Francês», «Inglês») pode ser só alcunha — lê a naturalidade no assento.
 - **O casamento faz-se em geral na freguesia da noiva**: procura lá primeiro.
-- **Grafias variam** (Rosa / Roza, Diogo / Diago, Simão / Simam): pesquisa variantes.
+- **Grafias variam** (Rosa ou Roza, Diogo ou Diago, Simão ou Simam): pesquisa variantes.
 
 **Quanto vale um nome igual** (números de dois estudos sobre a nomeação em Portugal, revista *Etnográfica*, 2008; são amostras, não a tua freguesia):
 - Numa amostra de processados da Inquisição de Lisboa, os cinco nomes próprios masculinos mais comuns cobriam 40 % dos homens no séc. XVI, 45 % no XVII e 58 % nos séculos XVIII e XIX; os femininos, entre 45 % e 55 %. Nome próprio e patronímico iguais quase não identificam ninguém.
@@ -115,7 +115,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Um casal da árvore como pais de noivos.** Na janela dos avós, procura casamentos em que um casal que já tens aparece como pais do noivo ou da noiva: cada um desses assentos dá-te os pais do outro cônjuge e confirma os teus.
 - **Certidões transcritas.** Quando um dos noivos era de outra freguesia, o pároco copiava às vezes no assento a certidão do pároco de lá (banhos, batismo), com filiação. É uma segunda fonte para a outra freguesia, mas continua a ser uma cópia.
 - **Dispensas**: o grau escrito é uma pista e um teste. Contagem canónica (gerações desde o casal comum, pela linha mais comprida): 1.º = irmãos; 2.º = primos direitos (avós comuns); 3.º = primos em segundo grau (bisavós comuns); 4.º = primos em terceiro grau (**trisavós** comuns, quatro gerações acima de cada noivo). Até ao Código de Direito Canónico de 1917 o impedimento ia até ao 4.º grau; o cân. 1076 de 1917 baixou-o para o 3.º. Em 1983 (cân. 1091) a Igreja passou à contagem romana, em que primos direitos são 4.º grau: nos teus assentos, todos anteriores a 1911, o grau escrito é sempre o canónico desta tabela. «Grau igual» = os dois à mesma distância do tronco; «uma só via» = um só tronco; «afinidade» = parentesco por um casamento anterior ou por relações fora do casamento (pode haver dispensa sem parentesco de sangue). Em «1.º grau de afinidade por cópula ilícita entre o nubente e a mãe da nubente, depois do nascimento desta», o noivo teve relações com a mãe da noiva depois de a noiva nascer: não é o pai dela nem há sangue por essa via. Um assento pode juntar dois impedimentos (este e um de consanguinidade): regista cada um em separado. Procura o casal comum a essa distância.
-- **Ler ampliando**: amplia a imagem até três vezes e espera pela versão nítida; confirma números por extenso («vinte e nove» / «trinta e nove»; «oitocentos» pode ser «setecentos»). Um erro de idade inventa pessoas.
+- **Ler ampliando**: amplia a imagem até três vezes e espera pela versão nítida; confirma números por extenso («vinte e nove» ou «trinta e nove»; «oitocentos» pode ser «setecentos»). Um erro de idade inventa pessoas.
 - **Um assento cortado entre duas imagens** perde nomes (sobretudo o da mãe): lê o fim de uma e o início da seguinte.
 - **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Guarda também a imagem das costas da folha e tenta a limpeza do verso («letra-antiga»). Se continuar a não se ler, marca a leitura como duvidosa e deixa o assento para a sala de leitura.
 - **Os óbitos do séc. XVIII** dão estado civil, sepultura e, por vezes, o testamento resumido (hábito, missas, acompanhantes, herdeiros, testamenteiro); os do XIX dão idade, cônjuge, pais e naturalidade dos pais. As missas «pelos pais, sogros, maridos» revelam parentescos e casamentos anteriores.
@@ -169,7 +169,7 @@ Os averbamentos à margem de um casamento civil costumam remeter para os assento
 
 ## Quatro avós num casamento: corta a frase nos «e materno»
 
-- A ordem habitual é «neto paterno de A e de sua mulher B, e materno de C e de sua mulher D», primeiro o noivo, depois «com» e a noiva. Os apelidos dos pais passam facilmente para o par errado numa leitura corrida: copia cada par à parte, entre «paterno»/«materno» e o nome seguinte, e não completes um apelido pelo que os pais usam.
+- A ordem habitual é «neto paterno de A e de sua mulher B, e materno de C e de sua mulher D», primeiro o noivo, depois «com» e a noiva. Os apelidos dos pais passam facilmente para o par errado numa leitura corrida: copia cada par à parte, entre «paterno» ou «materno» e o nome seguinte, e não completes um apelido pelo que os pais usam.
 
 ## Uma nota curta no lugar do casamento
 

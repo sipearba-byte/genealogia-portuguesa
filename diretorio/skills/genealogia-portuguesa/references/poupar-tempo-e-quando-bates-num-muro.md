@@ -57,7 +57,7 @@ assentos já lá estão e só falta lê-los até ao fim.
 ## Quando bates num muro
 Primeiro verifica que é mesmo um muro (pesquisa de controlo, outra plataforma, outra grafia; ver «familysearch-texto-completo» e «saltos-entre-freguesias»). Depois, por ordem de custo:
 1. **Outras fontes não paroquiais** («quando-o-online-acaba»): testamentos, inventários, dispensas, recrutamento, passaportes, expostos.
-2. **Pergunta a quem sabe.** Estas comunidades têm gente que já viu o mesmo problema: o grupo Azores Genealogy (Google Groups, em inglês), a comunidade do FamilySearch, o r / Genealogy e o r / geneapro, e grupos regionais de Facebook. Escreve a pergunta **sem nomes de vivos** e só com o essencial (freguesia, época, o que já tentaste). Um assistente de IA muitas vezes não consegue abrir o Reddit: nesse caso és tu quem lê as respostas e as traz.
+2. **Pergunta a quem sabe.** Estas comunidades têm gente que já viu o mesmo problema: o grupo Azores Genealogy (Google Groups, em inglês), a comunidade do FamilySearch, o r ou Genealogy e o r ou geneapro, e grupos regionais de Facebook. Escreve a pergunta **sem nomes de vivos** e só com o essencial (freguesia, época, o que já tentaste). Um assistente de IA muitas vezes não consegue abrir o Reddit: nesse caso és tu quem lê as respostas e as traz.
 3. **Pesquisa na web** (o próprio assistente, com a ferramenta de pesquisa; se tiveres ligada uma ferramenta como o Tavily, melhor). Serve para blogues de genealogia, teses e artigos locais, sobretudo para contexto e fontes novas, não como prova de filiação.
 4. **O arquivo**: sala de leitura, pedido de reproduções («lista-sala-de-leitura»), e-mail ao arquivo com a cota exata.
 5. **ADN** para o século XIX em diante («adn-e-endogamia»).

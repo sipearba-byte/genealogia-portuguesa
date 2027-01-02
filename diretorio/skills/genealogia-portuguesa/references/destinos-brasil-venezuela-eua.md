@@ -27,7 +27,7 @@ O registo de estrangeiros só apanha quem estava no Brasil a partir de 1938 e ti
 Destino muito comum dos madeirenses no século XIX. Nos processos de passaporte do arquivo da Madeira, o destino aparece como «Demerara».
 - **Arquivo Nacional da Guiana** (Georgetown): registos de imigrantes, incluindo passes a portugueses contratados. Consulta-se na sala de leitura ou por contacto com o arquivo.
 - **Registo civil:** as certidões pedem-se ao General Register Office da Guiana.
-- **Guyana / British Guiana Genealogical Society:** listas de pessoas que saíram de lá, com portugueses.
+- **Guyana ou British Guiana Genealogical Society:** listas de pessoas que saíram de lá, com portugueses.
 - Não confirmámos uma coleção de registos de lá pesquisável por nome no FamilySearch. Um passaporte para Demerara mostra a intenção de partir, não que a pessoa chegou.
 
 ## Venezuela

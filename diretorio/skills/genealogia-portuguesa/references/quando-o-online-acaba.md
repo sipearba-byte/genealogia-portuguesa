@@ -11,7 +11,7 @@ O *Inventário colectivo dos registos paroquiais* (Torre do Tombo, vol. 1 Centro
 
 ## Sala de leitura do arquivo
 - Muitos livros têm original legível onde o microfilme está borrado.
-- Leva **uma lista de uma página**, por prioridade, com: o que procuras, porque importa (que ligação decide), livro / cota, folha ou intervalo de datas. Modelo em «lista-sala-de-leitura».
+- Leva **uma lista de uma página**, por prioridade, com: o que procuras, porque importa (que ligação decide), livro ou cota, folha ou intervalo de datas. Modelo em «lista-sala-de-leitura».
 - Pede fotografias ou reproduções quando o arquivo permitir.
 - Muitos arquivos aceitam **pedidos à distância** (pagos), úteis para um assento específico.
 
@@ -20,9 +20,9 @@ O *Inventário colectivo dos registos paroquiais* (Torre do Tombo, vol. 1 Centro
 | Fonte | O que pode dar | Onde procurar |
 |---|---|---|
 | **Processos de dispensa matrimonial** e **processos de casamento** | Para casamentos entre parentes: uma árvore de parentesco desenhada até ao antepassado comum; testemunhos que nomeiam gerações anteriores | Arquivo da diocese (câmara eclesiástica), na maioria **não digitalizados**; alguns livros de casamentos têm a árvore no verso — pesquisa «árvore de parentesco» ou «dispensa» no catálogo do arquivo |
-| **Testamentos e notariais** | Pais, irmãos, herdeiros, bens | Arquivos distritais / regionais (cartórios notariais); os óbitos do fim do séc. XVIII às vezes já os transcrevem |
+| **Testamentos e notariais** | Pais, irmãos, herdeiros, bens | Arquivos distritais ou regionais (cartórios notariais); os óbitos do fim do séc. XVIII às vezes já os transcrevem |
 | **Inventários orfanológicos e processos judiciais** | Herdeiros e bens, com nomes e idades dos filhos | Arquivos distritais e regionais (ver abaixo); há índices em plataformas comerciais |
-| **Livros de expostos e da Misericórdia** | Data e hora da exposição, sinais, roupa, por vezes um bilhete; amas; raramente os pais | Arquivo regional / distrital, fundos da Misericórdia |
+| **Livros de expostos e da Misericórdia** | Data e hora da exposição, sinais, roupa, por vezes um bilhete; amas; raramente os pais | Arquivo regional ou distrital, fundos da Misericórdia |
 | **Livros de entrada de doentes dos hospitais** (muitas vezes da Misericórdia; os mais antigos do séc. XVII em Lisboa) | Naturalidade, estado, pais (por vezes com alcunhas), ofício, data de entrada, alta ou morte | Arquivo da Misericórdia ou municipal; muito útil para quem morreu longe de casa |
 | **Livros de irmãos** (Misericórdia, irmandades) | Data de entrada e de morte, por vezes doações | Arquivo da própria instituição, muitas vezes só com autorização |
 | **Registos de enterramento dos cemitérios** (séc. XIX em diante) | Filiação, idade, naturalidade, estado, morada, sepultura | Arquivo municipal ou a administração do cemitério; no Funchal, o ABM descreve registos de sepultamentos de 1874 a 1953 |

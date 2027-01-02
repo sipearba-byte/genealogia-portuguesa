@@ -15,17 +15,17 @@
 | Época aproximada | Letra mais comum | O que esperar |
 |---|---|---|
 | Até c. 1640 | Cortesã, processual, encadeada | Palavras pegadas, muitas abreviaturas; um alfabeto moderno ajuda pouco |
-| c. 1550 em diante | Humanística (itálica) e mistas | Parecida com a cursiva atual; s longo, u / v e i / y trocados |
+| c. 1550 em diante | Humanística (itálica) e mistas | Parecida com a cursiva atual; s longo, u ou v e i ou y trocados |
 | Séc. XVIII–XIX | Cursiva redonda ou inclinada | Os quadros de alfabeto correntes servem bem |
 
 As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em linha são cópias posteriores**, de letra limpa: fáceis de ler, mas podem ter erros de copista. Se a letra é nova demais para a data, regista «cópia».
 
 ## Confusões que mudam uma pessoa
 
-- Letras: c / e · r / v · u / v / n · j / s · f / s longo (ſ). Duas letras iguais seguidas podem ter formas diferentes (ſs).
-- Nomes: Barbora / Barbosa · Paio / Pico · Ferreira / Pereira · Martins / Martinho · Canha / Cunha · José / João.
+- Letras: c ou e · r ou v · u ou v ou n · j ou s · f ou s longo (ſ). Duas letras iguais seguidas podem ter formas diferentes (ſs).
+- Nomes: Barbora ou Barbosa · Paio ou Pico · Ferreira ou Pereira · Martins ou Martinho · Canha ou Cunha · José ou João.
 - Abreviaturas parecidas: Mel (Manoel) e Miz (Martins) só se separam pela letra subida do fim; compara com outra certa na mesma página.
-- Nomes próprios de mulher parecidos (Marqueza / Margarida): procura a letra que os separa (o q desce abaixo da linha) no texto e na margem, sem completar pelo nome mais comum.
+- Nomes próprios de mulher parecidos (Marqueza ou Margarida): procura a letra que os separa (o q desce abaixo da linha) no texto e na margem, sem completar pelo nome mais comum.
 - Depois do nome do pai ou da mãe, «que Deus tem» (q Ds tem) quer dizer que já morreu: não o leias como apelido.
 - Um apelido abreviado com a letra final em cima (Vra = Vieira, Frz = Fernandes) passa facilmente por outro apelido curto (Luís): compara a letra subida com outras da mesma página.
 - Lê sempre a nota à margem: pode dizer que a pessoa era conhecida por outro nome e remeter para outro assento.
@@ -37,7 +37,7 @@ As épocas sobrepõem-se e mudam com quem escreve. **Muitos livros antigos em li
 - Antes de lutar com um original tapado, vê se o mesmo assento existe num traslado (cópia feita mais tarde do livro): pode estar em letra limpa. O traslado é uma cópia, pode ter erros de quem copiou: regista que a leitura vem dele.
 - Um T maiúsculo pode ter a barra num traço separado por cima e passar por F ou P. Quando o assento dá o orago («freguesia de São Vicente de…»), confere o nome contra a lista de freguesias desse orago no bispado.
 - Uma assinatura de pároco confirma-se comparando com outras assinaturas dele no mesmo livro, não por um recorte.
-- Números: 1 / 7 · 5 / 9 · 3 / 5. Confirma por extenso e pelos assentos vizinhos.
+- Números: 1 de 7 · 5 de 9 · 3 de 5. Confirma por extenso e pelos assentos vizinhos.
 - Sem pontuação nem acentos fiáveis; maiúsculas no meio das frases e nomes em minúscula.
 - Lê até ao fim do assento, **depois das assinaturas**: uma emenda ou um acrescento aí pode dar o nome dos avós ou corrigir os pais escritos no corpo.
 - Há escrivães que ligam o «ei» de modo que parece «u» (solteira, Copeira): confirma noutra palavra conhecida da mesma mão antes de fixar um apelido.
@@ -91,7 +91,7 @@ Testes pequenos, um só leitor (IA). Dão uma indicação, não uma taxa. Os doi
 | 4 páginas, 24 linhas por condição | 3,0 | 1,2 |
 | Outras 4 páginas, página reduzida a 800 px de altura | 1,3 | 3,2 |
 
-(Contagem sem acentos nem maiúsculas e com u / v, i / j / y equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
+(Contagem sem acentos nem maiúsculas e com u ou v, i ou j ou y equivalentes.) Os dois testes dão sinais contrários: no segundo, uma só página tinha linhas muito mais difíceis no grupo ampliado; sem ela, os dois lados ficam em 1,1. **Conclusão: em letra legível, não está provado que ampliar melhore.** A dificuldade do assento pesa mais. Ampliar continua a valer quando a letra é pequena demais para se distinguirem os traços.
 
 ### Letra difícil (encadeada, séc. XVI): o maior risco é inventar
 
@@ -132,7 +132,7 @@ Manter linhas e abreviaturas, começar pelas fórmulas e datas, e pôr entre [ ]
 - 9 letras erradas em 100 (antes, noutras linhas, 27). **Não se pode atribuir a melhoria às regras:** eram linhas diferentes, de texto muito formulaico, e já depois de ver a transcrição certa das primeiras. No mesmo trecho o kraken errou 4.
 - Os parênteses retos avisam pouco: 97 % das letras fora deles estavam certas e 92 % das que estavam dentro também. Só 25 letras ficaram entre parênteses. **Falta de [ ] não quer dizer que a palavra esteja certa.**
 - «Anota o palpite e avança» é bom para quem lê à mão, desde que o palpite fique marcado como tal; nunca passa para a árvore.
-- Não testado: dar à IA os nomes esperados (um só leitor não consegue fazer o teste às cegas, e há risco de ler o que se espera), modo sem raciocínio, PDF contra JPG.
+- Não testado: dar à IA os nomes esperados (um só leitor não consegue fazer o teste às cegas, e há risco de ler o que se espera), modo sem raciocínio, Documento contra JPG.
 
 ### Um segundo leitor, no próprio computador: kraken + TraPrInq
 
@@ -165,7 +165,7 @@ Em assentos paroquiais da Madeira (comparação à vista, sem contagem): num bat
 
 ### Juntar as duas leituras, treinar e outros leitores (26-12-2026)
 
-- Primeiro lê tu, às cegas; só depois olha para o rascunho do kraken e revê onde discordam. Em 8 linhas novas e legíveis, a leitura da IA errou 3,6 letras em 100 e o kraken 10, mas o kraken acertou uma palavra que a IA tinha errado («todas» / «todos»). Na letra muito difícil foi ao contrário (27 contra 4,5). Uma só página de cada, não é regra.
+- Primeiro lê tu, às cegas; só depois olha para o rascunho do kraken e revê onde discordam. Em 8 linhas novas e legíveis, a leitura da IA errou 3,6 letras em 100 e o kraken 10, mas o kraken acertou uma palavra que a IA tinha errado («todas» ou «todos»). Na letra muito difícil foi ao contrário (27 contra 4,5). Uma só página de cada, não é regra.
 - Afinar o TraPrInq com 44 linhas do mesmo processo **não melhorou** a página deixada de fora (4,5 → 4,9). Seriam precisas muito mais linhas transcritas e confirmadas.
 - McCATMuS (outro modelo aberto) errou muito mais nestas páginas: 66 e 36 em 100, contra 14 e 9 do TraPrInq.
 
@@ -185,7 +185,7 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 
 ### Do manual da BYU (a confirmar no assento)
 
-- Pares que se confundem: c / e, r / v, u / v / n, j / s, f / s. Nas datas: 1 / 7, 5 / 9, 3 / 5. Um algarismo mal lido muda a geração.
+- Pares que se confundem: c ou e, r ou v, u ou v ou n, j ou s, f ou s. Nas datas: 1 de 7, 5 de 9, 3 de 5. Um algarismo mal lido muda a geração.
 - Abreviaturas: ponto, til ou acento, letras subidas no fim, ou um número no princípio (7bro setembro, 8bro outubro, 9bro novembro, Xbro dezembro). A letra subida é a última da palavra: serve para distinguir nomes parecidos.
 - O efeito destas regras na contagem de erros não foi medido.
 
@@ -195,7 +195,7 @@ O corte automático do kraken serve bem. Em 8 páginas, com o corte automático 
 - *Basic Portuguese Paleography* (BYU, 1978)
 
 - BYU Script Tutorial, Portuguese (e páginas «Practical Suggestions», «Abbreviations», «Handwriting History»).
-- Dados de teste: SSamDav / portuguese-handwriting-16th-19th (Hugging Face, CC BY 4.0).
+- Dados de teste: SSamDav ou portuguese-handwriting-16th-19th (Hugging Face, CC BY 4.0).
 - E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
 - J. Marques, «Práticas paleográficas em Portugal no século XV»
 - Nos livros mais antigos pode haver, ao fundo ou à margem, um resumo do assento feito mais tarde noutra mão, em letra mais clara: lê-o primeiro, mas é um derivado e não substitui o assento.
@@ -229,16 +229,16 @@ Um topónimo pode começar no fim de uma linha e acabar na seguinte, sem hífen.
 
 
 ## Abreviaturas que mudam o apelido
-- Fr pode ser dois apelidos: com cauda que desce e sem letra elevada tende a Frz (Fernandes); com um pequeno a ou ra elevado é Fra / Frra (Ferreira). Antes de expandir, amplia o sinal elevado e compara com outro Fr da mesma página e do mesmo escrivão.
+- Fr pode ser dois apelidos: com cauda que desce e sem letra elevada tende a Frz (Fernandes); com um pequeno a ou ra elevado é Fra ou Frra (Ferreira). Antes de expandir, amplia o sinal elevado e compara com outro Fr da mesma página e do mesmo escrivão.
 - Nome próprio com inicial duvidosa: compara a maiúscula com um nome seguro da mesma entrada (o A de «Antonio», o M de «Maria») e conta as hastes altas antes de propor o nome.
-- Quando dois leitores discordam numa palavra de parentesco (pai / filho, irmão / genro), escreve as duas e não ligues pessoas por ela.
+- Quando dois leitores discordam numa palavra de parentesco (pai ou filho, irmão ou genro), escreve as duas e não ligues pessoas por ela.
 - Tinta quase apagada: experimenta contraste, brilho e cores invertidas do visualizador; se mesmo assim só saem partes, diz o que se lê e procura o dado noutro assento (batismo de um filho).
 
 ## Como se abrevia (saber o tipo ajuda a expandir)
 - Quatro tipos: letra solta que vale a palavra (D. = Dom); meio cortado (Franco); fim cortado (fol. = folha, q' = que); últimas letras subidas (mto = muito, qdo = quando).
 - Meses em número: 7bro = setembro, 8bro = outubro, 9bro = novembro, 10bro ou Xbro = dezembro. 8bro e 9bro trocam-se facilmente: confirma pelos assentos vizinhos.
 - X, Xpo, Xpto valem «Cristo» (Xpóvão = Cristóvão).
-- u / v e i / j usam-se sem regra fixa na letra antiga: uieraõ e Iuizo são «vieram» e «Juízo».
+- u ou v e i ou j usam-se sem regra fixa na letra antiga: uieraõ e Iuizo são «vieram» e «Juízo».
 - A mesma abreviatura pode ter várias palavras (testo = testemunho, testamento ou testamenteiro): decide pela frase, não pela lista.
 - Para abreviaturas raras: M. H. O. Flexor, *Abreviaturas: manuscritos dos séculos XVI ao XIX* (2008).
 

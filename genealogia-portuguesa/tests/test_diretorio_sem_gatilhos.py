@@ -45,3 +45,9 @@ def test_cada_nome_entre_aspas_de_ficheiro_existe(tmp_path):
     for f in (tmp_path / "d").rglob("*.md"):
         for nome in re.findall(r"«([a-z0-9]+(?:-[a-z0-9]+)+)»", f.read_text(encoding="utf-8")):
             assert nome not in originais or nome in ficheiros, f"{f.name} aponta para {nome}, que não está"
+
+
+def test_edicao_do_diretorio_avisa_que_na_travessa_pesquisa_a_pessoa(tmp_path):
+    subprocess.run([sys.executable, str(RAIZ / "ferramentas/gerar_diretorio.py"), str(tmp_path / "d")], check=True)
+    receita = (tmp_path / "d/skills/genealogia-portuguesa/references/madeira-abm-por-endereco.md").read_text(encoding="utf-8")
+    assert "Na Travessa é sempre a pessoa que pesquisa" in receita

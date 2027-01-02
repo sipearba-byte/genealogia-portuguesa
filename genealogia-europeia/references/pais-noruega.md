@@ -13,7 +13,7 @@ Legenda: (v) verificado em páginas oficiais do Arquivo Nacional norueguês (Nas
 
 ## Censos
 - O Digitalarkivet tem censos (*folketellinger*) de 1769 a 1920 e listas de população mais antigas (*manntall*) da década de 1660 e de 1701; parte destas listas perdeu-se (v) [3].
-- O censo de 1801 está completo e pesquisável. Os de 1870 e 1885 foram só nas cidades (v) [3].
+- O censo de 1801 está completo e pesquisável. O de 1865 é nacional, está digitalizado e pesquisa-se por nome: é o mais útil para quem procura a geração que emigrou (v) [3]. Os de 1870 e 1885 foram só nas cidades (v) [3].
 - Os censos estatais de 1900, 1910 e 1920 referem-se respetivamente a 3 de dezembro de 1900, 1 de dezembro de 1910 e 1 de dezembro de 1920 (v) [3]. Usa a data do censo para calcular o ano aproximado de nascimento a partir da idade.
 - Cruza os censos com os livros paroquiais para não confundir pessoas com o mesmo nome: um censo mostra o agregado numa data; o livro paroquial mostra o batismo, o casamento ou o enterro.
 

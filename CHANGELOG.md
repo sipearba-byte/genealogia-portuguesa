@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.77 — janeiro de 2027
+
+- O aviso de que na Travessa é a pessoa que pesquisa chega também à edição do diretório e às restantes páginas que a referem.
+
 ## 0.3.76 — janeiro de 2027
 
 - Madeira: a Travessa passa a ser pesquisada pela pessoa, não pela IA — o `robots.txt` do sítio proíbe a todos os agentes os caminhos que a referência ensinava a ler.

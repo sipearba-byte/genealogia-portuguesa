@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.74 — janeiro de 2027
+
+- Guia novo para quem tem família da Ucrânia, Roménia, Moldávia, Índia, Nepal, Bangladesh, Paquistão ou China.
+
 ## 0.3.73 — janeiro de 2027
 
 - Países da emigração: guia novo para França, Suíça, Luxemburgo, Canadá e África do Sul, com o que está em linha, os prazos de acesso e como pedir.

@@ -32,7 +32,7 @@ Na Torre do Tombo, o **Juízo da Índia e Mina, Justificações Ultramarinas** (
 Espanha (incluindo a Galiza), França, Itália, Alemanha, Reino Unido e Irlanda, Países Baixos e Bélgica, Polónia, Grécia, Turquia e Noruega: usa a skill `genealogia-europeia`.
 
 ## Fora da Europa
-Canadá e África do Sul (e também França, Suíça e Luxemburgo) têm fontes por país em `paises-de-emigracao.md`. Brasil, Venezuela, Estados Unidos e Havai têm um guia próprio: `destinos-brasil-venezuela-eua.md`.
+Canadá e África do Sul (e também França, Suíça e Luxemburgo) têm fontes por país em `paises-de-emigracao.md`; Ucrânia, Roménia, Moldávia, Índia, Nepal, Bangladesh, Paquistão e China em `paises-leste-e-asia.md`. Brasil, Venezuela, Estados Unidos e Havai têm um guia próprio: `destinos-brasil-venezuela-eua.md`.
 
 | Onde | Por onde começar | Cuidado |
 |---|---|---|

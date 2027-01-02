@@ -30,6 +30,12 @@ def ler_texto(caminho):
     try:
         return bruto.decode("utf-8-sig")
     except UnicodeDecodeError:
+        pass
+    # O MyHeritage às vezes corta uma letra a meio entre duas linhas: juntar e tentar outra vez.
+    junto = re.sub(rb"\r?\n[ \t]*\d+ CONC (?=[\x80-\xbf])", b"", bruto)
+    try:
+        return junto.decode("utf-8-sig")
+    except UnicodeDecodeError:
         return bruto.decode("cp1252", errors="replace")
 
 
@@ -37,19 +43,25 @@ def registos(texto):
     """Árvore de linhas: cada nó é [etiqueta, valor, filhos, ref]. CONT e CONC juntam-se ao valor."""
     raiz = ["", "", [], None]
     pilha = [raiz]
+    ultimo = None  # o nó que recebeu texto pela última vez
     for linha in texto.splitlines():
-        m = re.match(r"\s*(\d+) (?:(@[^@]+@) )?(\S+)(?: (.*))?$", linha)
-        if not m:
+        m = re.match(r"\s*(\d+) (?:(@[^@]+@) )?([A-Z0-9_]+|_\S+)(?: (.*))?$", linha)
+        if not m or int(m[1]) > len(pilha) - 1:
+            # Sem nível e etiqueta válidos: é um parágrafo solto de uma nota (MyHeritage).
+            if ultimo is not None and linha.strip():
+                ultimo[1] += "\n" + linha.replace("@@", "@")
             continue
         nivel, ref, etiqueta, valor = int(m[1]), m[2], m[3], (m[4] or "").replace("@@", "@")
         del pilha[nivel + 1:]
         pai = pilha[-1]
         if etiqueta in ("CONT", "CONC"):
             pai[1] += ("\n" if etiqueta == "CONT" else "") + valor
+            ultimo = pai
             continue
         no = [etiqueta, valor, [], ref]
         pai[2].append(no)
         pilha.append(no)
+        ultimo = no
     return raiz[2]
 
 

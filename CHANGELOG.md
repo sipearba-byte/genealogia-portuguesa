@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.3.78 — janeiro de 2027
+
+- Importar GEDCOM do MyHeritage: os parágrafos soltos das notas ficam na nota, e uma letra partida entre linhas já não estraga os acentos.
+- Faro: índices do registo civil depois de 1911 e processos de militares no FamilySearch.
+
 ## 0.3.77 — janeiro de 2027
 
 - O aviso de que na Travessa é a pessoa que pesquisa chega também à edição do diretório e às restantes páginas que a referem.

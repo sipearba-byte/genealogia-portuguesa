@@ -66,5 +66,8 @@ Antes de dares uma pessoa por «descrita», vê se sabes: **ofício** · **se sa
 Na Torre do Tombo (procura no DigitArq). Quem pediu o hábito teve a família investigada: nome e terra dos pais e dos quatro avós, com testemunhas. Procura também pelos irmãos do teu antepassado, porque os avós são os mesmos; que eram irmãos tem de ser provado à parte. Só para famílias em que alguém chegou a pedir o hábito.
 
 ## Militares e marítimos: notas de uso
+
+- **Militares do distrito de Faro, início do século XX** (confirmado num caso): antes de pedir a folha de matrícula ao Arquivo Geral do Exército, procura no catálogo do FamilySearch «DRM04 Faro» (originais do Arquivo Histórico Militar; conta gratuita). Começa pelo índice, que dá a data de nascimento e o número do processo, e só depois abre a caixa; se o número não estiver na caixa que o título promete, vê as vizinhas. A folha pode dar pais, naturalidade, morada, ofício e serviço, também de quem não foi à Grande Guerra. Confirma os pais com o batismo.
+- **Índice do registo civil** (Faro, 1911–1922): dá o nome próprio, o número, a folha e a data, não os pais. Num casamento procura os dois noivos e confirma o mesmo número e data; a coluna do ano do registo pode vir errada.
 - **GERMIL:** quem testou, em dezembro de 2026, só conseguiu pesquisar por nome; o índice por nome não cobria todas as unidades (infantaria e caçadores 1 a 4 sim; na cavalaria e artilharia foi preciso ler o livro folha a folha). Confirma, pode mudar.
 - **Pescadores e marinheiros:** matrículas, inscrição marítima e fianças da Marinha e da Capitania de Lisboa aparecem no texto completo do FamilySearch.

@@ -5,7 +5,7 @@
 Tudo o que o índice mostra é **pista até leres a imagem**. Índice nunca é prova (ver `provas-e-organizacao.md`).
 
 ## 1. Ferramentas (o que passou e o que não passou)
-- Uma ferramenta de leitura de páginas web que corra no servidor (por exemplo `web_fetch`) passou no Archeevo e na Travessa. Num teste, um segundo leitor de páginas devolveu o Archeevo vazio, porque a lista de fundos é gerada em JavaScript, mas leu bem a Travessa e as páginas do Geneanet.
+- Uma ferramenta de leitura de páginas web que corra no servidor (por exemplo `web_fetch`) passou no Archeevo. Na Travessa também passa, **mas o `robots.txt` dela não deixa** (secção 2): aí é a pessoa que pesquisa. Num teste, um segundo leitor de páginas devolveu o Archeevo vazio, porque a lista de fundos é gerada em JavaScript, mas leu bem a Travessa e as páginas do Geneanet.
 - Um pedido direto (`curl`) a estes sítios foi recusado pelo proxy do ambiente de teste. Não é uma regra dos sítios: se te acontecer, usa a ferramenta de leitura de páginas.
 - O Digitarq (Torre do Tombo) **não dá resultados por endereço**: é uma aplicação em JavaScript. Precisa de browser.
 - O FamilySearch, por endereço, só devolve «JavaScript is required»: precisa de browser com a sessão da própria pessoa (ver `familysearch-texto-completo.md`).
@@ -24,7 +24,9 @@ Além da Travessa e do Archeevo, há páginas de pesquisa por nome em `drabl.mad
 Um resultado é uma pista: confirma no assento ou no processo. Se escreveres ao arquivo, os pedidos de cópias de registos têm limite (30 por pedido, com 5 dias de intervalo).
 
 ## 2. Travessa (`travessa-abm.madeira.gov.pt`)
-Índice genealógico do ABM (batismos, casamentos, passaportes). Página gerada no servidor, por isso lê-se sem browser.
+Índice genealógico do ABM (batismos, casamentos, passaportes).
+
+> **É a pessoa que pesquisa aqui, não a IA.** O `robots.txt` da Travessa proíbe a todos os agentes (`User-agent: *`) os caminhos `/pesquisa`, `/ir/`, `/search`, `/genealogia/`, `/pessoas` e os mapas em `.json` — ou seja, tudo o que está descrito nesta secção (verificado a 2 de janeiro de 2027). Pelo princípio 10 da skill, a IA não os lê nem os liga por script: monta o endereço, pede à pessoa que o abra e cole o resultado, e segue pelo Archeevo (`arquivo-abm.madeira.gov.pt`), que não tem essa proibição.
 
 **O que é e o que não é:**
 - É um **mapa de casamentos**: dá o livro, o fólio e o número do registo no Archeevo. Os casamentos paroquiais estão indexados desde 1564 (Estreito de Câmara de Lobos) e 1570 (Câmara de Lobos), **mas sem os pais dos noivos**.

@@ -12,12 +12,12 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 
 ## Leituras
 
-6. **Abreviatura expandida = palpite** (ver ler-assentos.md).
+6. **Abreviatura expandida = palpite** (ver «ler-assentos»).
 7. **Teste de frequência**: se um nome lido num assento não aparece em mais nenhum livro da freguesia durante dois séculos, a leitura está provavelmente errada. Volta ao original.
 8. **Anos errados na transcrição automática**: confirma pelo intervalo do livro e pelos assentos vizinhos.
 9. **Duas leituras do mesmo facto que se contradizem** (um assento diz "pais já defuntos", outro diz que só a mãe tinha morrido): uma está errada — normalmente a de uma cópia borrada.
 
-10-bis. **José e João confundem-se** na letra antiga (e Manuel/Miguel, Ana/Anna/Joana). Nunca descartes uma pista só porque um nome próprio, lido numa única fonte, não bate: confirma noutra fonte.
+10-bis. **José e João confundem-se** na letra antiga (e Manuel / Miguel, Ana / Anna / Joana). Nunca descartes uma pista só porque um nome próprio, lido numa única fonte, não bate: confirma noutra fonte.
 
 ## Fontes secundárias
 
@@ -48,7 +48,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 21. **Nomes religiosos** («de Jesus», «da Conceição», «do Nascimento») não são apelidos de família e variam de um assento para outro; aceita a variante se o pai, o sítio e as datas batem.
 22. **Naturalidades trocadas entre dois assentos** (ele de uma freguesia e ela de outra, e no outro assento ao contrário) podem ser dois casais diferentes, não erro. Procura primeiro um segundo casal homónimo.
 23. **Dois homens com o mesmo nome e mulheres diferentes na mesma freguesia** podem ser três: o pai, o filho e um homónimo sem relação. Só um cônjuge ainda vivo, uma data ou o nome dos pais separam. Mantém dois nós até haver prova.
-24. **Filho «segundo/terceiro do nome»** indica irmãos que morreram antes. Procura óbitos de crianças e notas marginais.
+24. **Filho «segundo / terceiro do nome»** indica irmãos que morreram antes. Procura óbitos de crianças e notas marginais.
 
 ### Fontes e plataformas
 25. **Os índices automáticos (HTR) deformam apelidos de forma sistemática** (um «B» maiúsculo cursivo lido como outra letra, «Barros» por «Balos»). Pesquisa as variantes deformadas; se um apelido raro foi lido igual por arquivistas ao longo de décadas, é real.
@@ -87,7 +87,7 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 
 ## Acrescentado na versão 0.3.1 (segundo teste cego, casamento de 1743)
 
-47. **A transcrição automática pode fundir o nome do pároco com o do noivo e criar um antepassado que nunca existiu.** Caso real: um assento de 1743 começava «eu o P.e Manoel Alves da Costa Barreto, vigário nesta Colegiada… recebi a Vicente Francisco da Costa de Faria, filho de Estevão…». O texto automático colou o nome do pároco ao do noivo, e daí nasceu na árvore um «Manoel Alves da Costa Pimenta» casado com a noiva — pessoa que o assento não tem. Antes de criar um nó a partir de texto automático, **vê na imagem em que posição da frase está o nome**: depois de «eu o P.e» e antes de «vigário» é o celebrante; depois de «recebi a» é o noivo; depois de «filho de» são os pais. O mesmo pároco assina o livro durante anos — confirma-o noutra imagem do mesmo livro.
+47. **A transcrição automática pode fundir o nome do pároco com o do noivo e criar um antepassado que nunca existiu.** Caso real: um assento de 1743 começava «eu o Pe Manoel Alves da Costa Barreto, vigário nesta Colegiada… recebi a Vicente Francisco da Costa de Faria, filho de Estevão…». O texto automático colou o nome do pároco ao do noivo, e daí nasceu na árvore um «Manoel Alves da Costa Pimenta» casado com a noiva — pessoa que o assento não tem. Antes de criar um nó a partir de texto automático, **vê na imagem em que posição da frase está o nome**: depois de «eu o Pe» e antes de «vigário» é o celebrante; depois de «recebi a» é o noivo; depois de «filho de» são os pais. O mesmo pároco assina o livro durante anos — confirma-o noutra imagem do mesmo livro.
 48. **Um ark que te deram pode abrir noutra imagem.** No mesmo caso, o ark citado abria num assento de 1745, doze imagens à frente. Antes de citar um ark que não foste tu a tirar do visualizador, abre-o e confirma que a data e os nomes são os do assento de que estás a falar. Se não baterem, cita o número de imagem do visualizador e tira o ark novo tu mesmo.
 49. **Não copies uma abreviatura por extenso só porque o filho usa esse nome.** No mesmo assento, o pai era «Estevão Fr.» e o avô «Sebastião [duas letras]». «Fr.» pode ser Francisco, Fernandes, Ferreira ou Freitas. Que o neto se chame «Vicente Francisco» é argumento, não leitura: deixa a abreviatura por abrir, marcada duv, e resolve-a no batismo ou no casamento do próprio.
 
@@ -101,21 +101,21 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 54. **Um nome que muda de índice para índice não é duas pessoas até se provar.** Índice a dizer «José» e assento a dizer «João» no pai dão zero na pesquisa: pesquisa pela mãe, por nome parcial, por outra freguesia e abre a fratria antes de dizer que não existe (ver princípio 1).
 55. **A faceta de uma paróquia pode apanhar outra com o nome contido.** «Câmara de Lobos» apanha o «Estreito de Câmara de Lobos»: confirma a paróquia em cada resultado antes de contar o registo.
 56. **Genealogias publicadas e árvores online repetem lendas.** «Veio do Algarve» é uma frase de um cronista, não uma estatística: nos estudos de povoamento da Madeira os povoadores documentados vêm sobretudo do norte (cerca de 64% contra 25% do Algarve, num estudo) e a origem concreta de cada família ainda tem de se provar. Serve de ponto de partida, nunca de prova.
-57. **Um clérigo, um militar de patente, um escrivão ou um casamento entre parentes na família abre outras fontes** (habilitação *de genere*, dispensa, Santo Ofício, capelas). Procura-as: ver madeira-abm-por-endereco.md para o que existe em linha na Madeira e o que só existe em sala de leitura.
+57. **Um clérigo, um militar de patente, um escrivão ou um casamento entre parentes na família abre outras fontes** (habilitação *de genere*, dispensa, Santo Ofício, capelas). Procura-as: ver «madeira-abm-por-endereco» para o que existe em linha na Madeira e o que só existe em sala de leitura.
 
 ## Acrescentado na versão 0.3.6 (de uma árvore real, ronda de provar hipóteses)
 
-58. **Contar hipóteses como pessoas firmes.** Ligações só por nomes, freguesia e datas inflacionam a contagem. Separa firmes de hipóteses e não anuncies metas sem assentos lidos. Ver hipoteses-e-pontos-fracos.md.
+58. **Contar hipóteses como pessoas firmes.** Ligações só por nomes, freguesia e datas inflacionam a contagem. Separa firmes de hipóteses e não anuncies metas sem assentos lidos. Ver «hipoteses-e-pontos-fracos».
 59. **Padrinhos com os nomes dos pais não são prova.** Com nomes comuns é coincidência; só vale o parentesco escrito.
 60. **Ler dentro do ramo não solta o ramo.** O ganho está no ponto fraco: calcula o ganho conjunto e lê primeiro o nó que desbloqueia mais pessoas.
 61. **«O casamento não existe» pode ser uma imagem mal lida.** O assento pode estar na metade esquerda de uma imagem de duas páginas, ou no topo da seguinte; a tinta do verso vaza e engana. Lê as duas metades e a página seguinte, e faz uma segunda leitura cega antes de Provado.
-62. **Uma letra trocada muda a pessoa.** Barbora/Barbosa, José/João, Paio/Pico, Ferreira/Pereira: reconfirma a leitura que decide a identidade.
+62. **Uma letra trocada muda a pessoa.** Barbora / Barbosa, José / João, Paio / Pico, Ferreira / Pereira: reconfirma a leitura que decide a identidade.
 63. **Pais que aparecem como avós = geração a mais.** Audita; normalmente é a mesma pessoa duplicada. Funde só com duas provas.
 64. **Scripts de lote que cortam as linhas CONT das notas.** Compara as notas antes e depois de cada script e faz backup.
 65. **Um óbito já lido costuma resolver sem abrir livro nenhum.** Procura primeiro nas fichas e notas (óbito de 1860 em diante dá pais e cônjuge).
 66. **Dispensa de grau ≠ prova de identidade.** Só serve se o grau bater com o parentesco calculado na árvore, e pode ser afinidade; precisa de um segundo indício.
 67. **«Provado» sem dizer se foi imagem ou índice.** Regista «imagem vista» em cada ligação e define os rótulos uma vez. Índice e catálogo não contam como assento.
-68. **Contar etiquetas em vez de percorrer a árvore.** Fichas firmes atrás de uma hipótese inflacionam. Ver hipoteses-e-pontos-fracos.md, secção 9.
+68. **Contar etiquetas em vez de percorrer a árvore.** Fichas firmes atrás de uma hipótese inflacionam. Ver «hipoteses-e-pontos-fracos», secção 9.
 69. **Ler duas vezes o mesmo assento.** Antes de o pedir, procura-o nos achados pelos nomes, não só pelo identificador.
 70. **«Este livro não tem imagem.»** Num livro misto, vê a ficha irmã com a mesma cota antes de desistir.
 71. **A mulher «sem apelido».** Em alguns sítios e épocas há assentos de mulheres só com o nome próprio («Maria, solteira»). Não inventes o apelido pela filha nem concluas que é outra pessoa quando noutro assento aparece com um.

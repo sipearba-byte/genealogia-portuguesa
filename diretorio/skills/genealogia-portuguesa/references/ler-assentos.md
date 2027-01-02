@@ -8,9 +8,9 @@
 |---|---|---|
 | **Batismo** | Data do batismo (e muitas vezes do nascimento), nome, pais, padrinhos, pároco | Avós (paternos e maternos), naturalidade dos pais e avós, sítio de residência, legitimidade, notas marginais (morte em criança, casamento posterior) |
 | **Casamento** | Data, noivos, pais dos noivos, testemunhas | Avós dos noivos, naturalidades, estado (viúvo de…), dispensas de parentesco, freguesias onde correram os banhos |
-| **Óbito** | Data, nome, estado (casado/viúvo de…), sepultura | Idade (sistemático só no séc. XIX), testamento ou "disposição pia" transcritos, causa da morte (morte súbita, apoplexia), pobreza ("não fez testamento por ser pobre") |
+| **Óbito** | Data, nome, estado (casado / viúvo de…), sepultura | Idade (sistemático só no séc. XIX), testamento ou "disposição pia" transcritos, causa da morte (morte súbita, apoplexia), pobreza ("não fez testamento por ser pobre") |
 
-**Para ler com IA, segue o protocolo em leitura-com-ia.md** (transcrição diplomática, segunda leitura cega, rever nomes e datas).
+**Para ler com IA, segue o protocolo em «leitura-com-ia»** (transcrição diplomática, segunda leitura cega, rever nomes e datas).
 
 **Descobre cedo que livros nomeiam os quatro avós.** Varia por freguesia e por época (ex.: numa mesma terra, os batismos de 1728–1771 nomeiam avós e os de 1699–1728 só os pais). Cada assento com avós vale três gerações, e os batismos são muito mais numerosos que os casamentos.
 
@@ -29,9 +29,9 @@
 | de pais incógnitos | Pais desconhecidos (muitas vezes linha fechada) |
 | exposto / exposta | Criança abandonada (roda dos expostos, porta de casa) |
 | sub conditione | Batizado "sob condição", porque já tinha sido batizado em casa (perigo de vida) |
-| já defunto | O pai/mãe/avô já tinha morrido — dá uma janela para a data de morte |
+| já defunto | O pai / mãe / avô já tinha morrido — dá uma janela para a data de morte |
 | viúvo que ficou de… | Casamento anterior |
-| dispensa de 3.º/4.º grau de consanguinidade | Os noivos eram parentes; há um tronco comum 3–4 gerações acima |
+| dispensa de 3.º / 4.º grau de consanguinidade | Os noivos eram parentes; há um tronco comum 3–4 gerações acima |
 | afinidade | Parentesco por casamento ou por relações fora dele («cópula ilícita») |
 | corridos os banhos nesta freguesia e em… | Um dos noivos viveu antes na outra freguesia |
 | morador no sítio de… | Lugar dentro da freguesia — ajuda a separar homónimos |
@@ -45,26 +45,26 @@
 
 | Abreviatura | Leitura provável |
 |---|---|
-| Glz, Glz.e | Gonçalves |
-| Frz, Fr.z, Frz.e | Fernandes |
+| Glz, Glze | Gonçalves |
+| Frz, Frz, Frze | Fernandes |
 | Rodz, Roiz | Rodrigues |
-| Fig.ra | Figueira |
-| Fr.a | Ferreira, Fernandes, Francisca, Freitas… (ambígua!) |
-| M.el | Manuel |
-| Ant.o | António |
-| Fran.co | Francisco |
-| Dom.os | Domingos |
-| Jo.e, Joze | José |
-| Sr.a, N. S.ra | Senhora, Nossa Senhora |
-| d.o, d.a | dito, dita |
-| m.er, mer | mulher |
-| freg.a | freguesia |
-| Alz, Alv.z | Álvares (o índice pode escrever «Alves») |
+| Figra | Figueira |
+| Fra | Ferreira, Fernandes, Francisca, Freitas… (ambígua!) |
+| Mel | Manuel |
+| Anto | António |
+| Franco | Francisco |
+| Domos | Domingos |
+| Joe, Joze | José |
+| Sra, N. Sra | Senhora, Nossa Senhora |
+| do, da | dito, dita |
+| mer, mer | mulher |
+| frega | freguesia |
+| Alz, Alvz | Álvares (o índice pode escrever «Alves») |
 | Piz | Pires |
-| f.o, f.a, leg.o | filho, filha, legítimo |
+| fo, fa, lego | filho, filha, legítimo |
 | 7bro, Sbro / 8bro / 9bro / Xbro | setembro / outubro / novembro / dezembro (X = dez) |
-| P.o | Pedro ou Paulo (ambígua) |
-| V.te | Vicente ou vinte (ambígua) |
+| Po | Pedro ou Paulo (ambígua) |
+| Vte | Vicente ou vinte (ambígua) |
 | Fr. | Frei ou Freire (ambígua) |
 
 Atenção: «8.º» e «9.º» sem «bro» são ordinais (oitavo, nono), não meses. Nos números, os algarismos 1 e 7, 5 e 9 confundem-se; os numerais romanos aparecem muitas vezes em minúscula e um sinal parecido com «U» separa os milhares («1 U DXCI» = 1591). Fonte: BYU Script Tutorial, «Common Abbreviations» (português); referência impressa: E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
@@ -74,7 +74,7 @@ Uma abreviatura expandida é **um palpite**: só aceites a leitura quando a vire
 **Letras que se confundem** (a forma muda de escrivão para escrivão: compara sempre com palavras seguras da mesma mão):
 - o **s** comprido parece um **f**; num «ss» podem vir as duas formas do s;
 - **u, n, v** e às vezes **r** são quase o mesmo traço: decide pelo nome ou pela palavra inteira, não pela letra;
-- **c** e **e** pequenos, e **I** e **J** maiúsculos (também **i/j** e **i/y**), trocam-se;
+- **c** e **e** pequenos, e **I** e **J** maiúsculos (também **i / j** e **i / y**), trocam-se;
 - maiúsculas como **F** e **T**, ou **L** e **S**, têm laços parecidos; **h** pequeno pode ser um risco quase sem forma.
 
 Manuais gratuitos: *Paleografia Portuguesa Básica* (FamilySearch, 1978: na wiki do FamilySearch) e o quadro de letras da BYU.
@@ -91,7 +91,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **As mulheres aparecem com o apelido de solteira** quando agem sozinhas (por exemplo, como madrinhas) e com o do marido nos atos dele.
 - **Alcunhas**: um "apelido" com artigo («o Ruivo», «o Velho») é alcunha. Um apelido que sugere origem estrangeira («Francês», «Inglês») pode ser só alcunha — lê a naturalidade no assento.
 - **O casamento faz-se em geral na freguesia da noiva**: procura lá primeiro.
-- **Grafias variam** (Rosa/Roza, Diogo/Diago, Simão/Simam): pesquisa variantes.
+- **Grafias variam** (Rosa / Roza, Diogo / Diago, Simão / Simam): pesquisa variantes.
 
 **Quanto vale um nome igual** (números de dois estudos sobre a nomeação em Portugal, revista *Etnográfica*, 2008; são amostras, não a tua freguesia):
 - Numa amostra de processados da Inquisição de Lisboa, os cinco nomes próprios masculinos mais comuns cobriam 40 % dos homens no séc. XVI, 45 % no XVII e 58 % nos séculos XVIII e XIX; os femininos, entre 45 % e 55 %. Nome próprio e patronímico iguais quase não identificam ninguém.
@@ -117,15 +117,15 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Dispensas**: o grau escrito é uma pista e um teste. Contagem canónica (gerações desde o casal comum, pela linha mais comprida): 1.º = irmãos; 2.º = primos direitos (avós comuns); 3.º = primos em segundo grau (bisavós comuns); 4.º = primos em terceiro grau (**trisavós** comuns, quatro gerações acima de cada noivo). Até ao Código de Direito Canónico de 1917 o impedimento ia até ao 4.º grau; o cân. 1076 de 1917 baixou-o para o 3.º. Em 1983 (cân. 1091) a Igreja passou à contagem romana, em que primos direitos são 4.º grau: nos teus assentos, todos anteriores a 1911, o grau escrito é sempre o canónico desta tabela. «Grau igual» = os dois à mesma distância do tronco; «uma só via» = um só tronco; «afinidade» = parentesco por um casamento anterior ou por relações fora do casamento (pode haver dispensa sem parentesco de sangue). Em «1.º grau de afinidade por cópula ilícita entre o nubente e a mãe da nubente, depois do nascimento desta», o noivo teve relações com a mãe da noiva depois de a noiva nascer: não é o pai dela nem há sangue por essa via. Um assento pode juntar dois impedimentos (este e um de consanguinidade): regista cada um em separado. Procura o casal comum a essa distância.
 - **Ler ampliando**: amplia a imagem até três vezes e espera pela versão nítida; confirma números por extenso («vinte e nove» / «trinta e nove»; «oitocentos» pode ser «setecentos»). Um erro de idade inventa pessoas.
 - **Um assento cortado entre duas imagens** perde nomes (sobretudo o da mãe): lê o fim de uma e o início da seguinte.
-- **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Guarda também a imagem das costas da folha e tenta a limpeza do verso (letra-antiga.md). Se continuar a não se ler, marca a leitura como duvidosa e deixa o assento para a sala de leitura.
+- **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Guarda também a imagem das costas da folha e tenta a limpeza do verso («letra-antiga»). Se continuar a não se ler, marca a leitura como duvidosa e deixa o assento para a sala de leitura.
 - **Os óbitos do séc. XVIII** dão estado civil, sepultura e, por vezes, o testamento resumido (hábito, missas, acompanhantes, herdeiros, testamenteiro); os do XIX dão idade, cônjuge, pais e naturalidade dos pais. As missas «pelos pais, sogros, maridos» revelam parentescos e casamentos anteriores.
 - **Registo de «bens d'alma» de um ausente**: a data é a dos sufrágios que a família mandou fazer, não a da morte. Fórmulas como «se fizeram os bens d'alma de F., ausente, de quem não havia novas há mais de N anos» dizem só que partiu há muito (conta N para trás como estimativa) e podem nomear os pais, o lugar e o irmão que mandou fazer os ofícios. Nunca a ponhas como data de óbito.
 - **Óbito com testamento copiado** («fez testamento cujo teor é o seguinte»): pode ocupar várias páginas, com o nome à margem só na primeira; acaba na assinatura do cura. Lê até ao fim: nomeia cônjuge, filhos, netos e irmãos.
 - **Os batismos de 1860–1910** (Madeira) nomeiam os quatro avós, com notas na margem de casamento e óbito; ler o batismo de um irmão sobe uma geração.
 
 ## Antes de dizer «ilegível»
-- Segue letra-antiga.md (método com o alfabeto do pároco, tinta do verso com a página de trás, realce).
-- Descarrega a imagem inteira, no tamanho máximo. Uma captura de ecrã perde o que se lê na original.
+- Segue «letra-antiga» (método com o alfabeto do pároco, tinta do verso com a página de trás, realce).
+- Guarda a imagem inteira, no tamanho máximo. Uma captura de ecrã perde o que se lê na original.
 - Se o arquivo só der uma imagem pequena, procura a cópia do mesmo livro no FamilySearch, ou o contrário.
 - Anota também o que está riscado, escrito entre linhas, na margem e nas assinaturas.
 
@@ -147,7 +147,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **Privacidade:** uma perfilhação é um assunto de família sensível, sobretudo se há netos vivos.
 
 ## Livros inteiros para ler sem ligação
-Há programas de terceiros que descarregam todas as imagens de um livro. Não confirmámos que os termos dos arquivos o permitam. O agente não os corre sem a autorização do arquivo; pede-a primeiro, ou lê as imagens uma a uma.
+Há programas de terceiros que guardam todas as imagens de um livro. Não confirmámos que os termos dos arquivos o permitam. O assistente não os corre sem a autorização do arquivo; pede-a primeiro, ou lê as imagens uma a uma.
 - «Outro tal» a seguir a um nome: a pessoa chama-se como a anterior (por exemplo, o pai tem o mesmo nome do filho). Não é um apelido nem «outro».
 - Em depoimentos (habilitações, Inquisição, justificações), «do costume disse nada» quer dizer que a testemunha não tem parentesco nem interesse. Se disser mais do que «nada» (primo, cunhado, compadre), é prova de parentesco: procura sempre essa frase.
 
@@ -155,7 +155,7 @@ Há programas de terceiros que descarregam todas as imagens de um livro. Não co
 Um assento antigo pode dizer «freguesia de Nossa Senhora de …» em vez do nome da terra (na Madeira, Nossa Senhora da Luz é a Ponta do Sol e Nossa Senhora da Natividade é o Faial). Antes de concluir que a pessoa veio de fora, procura o orago das freguesias vizinhas e confirma-o numa fonte.
 
 ## Averbamentos do registo civil
-Os averbamentos à margem de um casamento civil costumam remeter para os assentos de nascimento dos noivos, com número e ano («aos assentos de nascimento n.º …»). Anota-os: levam direito ao registo de nascimento, que dá pais e avós. O mesmo averbamento pode registar a mudança de nome da mulher.
+Os averbamentos à margem de um casamento civil costumam remeter para os assentos de nascimento dos noivos, com número e ano («aos assentos de nascimento nº …»). Anota-os: levam direito ao registo de nascimento, que dá pais e avós. O mesmo averbamento pode registar a mudança de nome da mulher.
 
 ## Frades, coutos e mosteiros
 

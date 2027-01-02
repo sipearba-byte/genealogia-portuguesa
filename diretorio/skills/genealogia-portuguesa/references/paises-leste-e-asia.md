@@ -18,7 +18,7 @@ Um nome em cirílico aparece escrito de formas diferentes conforme o país que o
 - A Agência Nacional dos Arquivos passa certidões de nascimento, casamento e óbito de antepassados, de 1850 a 1922, e tem sala de leitura em Chișinău (v). Mais recentes: serviço do registo civil (c).
 
 ## Índia
-- **Cristãos de Goa, Damão e Diu:** ver familia-fora-de-portugal.md.
+- **Cristãos de Goa, Damão e Diu:** ver «familia-fora-de-portugal».
 - **Registos católicos** 1751 a 2014 e batismos 1786 a 1947 no FamilySearch, só parte do país (v).
 - **Hindus:** os sacerdotes dos lugares de peregrinação (como Haridwar) guardam livros por família, com a terra de origem; há coleção no FamilySearch, para folhear (v). Quase não mencionam mulheres (v). Pergunta à família se alguém lá foi.
 - Registo civil: pede-se ao conservador do lugar onde o acontecimento se deu (c).
@@ -31,4 +31,4 @@ Não encontrámos índice aberto por nome. Começa pelos documentos da família 
 - Precisas do apelido e do nome **em carateres chineses** e da aldeia ancestral. Lápides e documentos antigos de casa costumam tê-los (c). O livro encontra-se mais facilmente que cada pessoa dentro dele, e muitos omitem as filhas (c).
 
 ## Outros países
-Brasil, África lusófona, Goa, Macau e Américas: familia-fora-de-portugal.md. Europa ocidental: skill genealogia-europeia e paises-de-emigracao.md.
+Brasil, África lusófona, Goa, Macau e Américas: «familia-fora-de-portugal». Europa ocidental: skill genealogia-europeia e «paises-de-emigracao».

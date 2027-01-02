@@ -4,7 +4,7 @@ Quem pesquisa a família por vezes desiste ao fim de semanas de zeros. As descob
 
 ## Como usar
 - **No fim de cada sessão** diz 1–3 curiosidades encontradas, em duas linhas cada, a contar o que isto mostra sobre a vida de então. Guarda-as na nota de sessão (campo «Curiosidades»).
-- **Mostra o progresso.** Uma tabela por geração com «conhecidos / possíveis» (pais 2/2, avós 4/4, bisavós 8/8, trisavós 16/16…) dá sensação de avanço e mostra onde falta. Num caso real: 70% dos lugares preenchidos até aos hexavós, 22% até à 10.ª geração (cerca de 400 pessoas diferentes por causa de casais repetidos).
+- **Mostra o progresso.** Uma tabela por geração com «conhecidos / possíveis» (pais 2 / 2, avós 4 / 4, bisavós 8 / 8, trisavós 16 / 16…) dá sensação de avanço e mostra onde falta. Num caso real: 70% dos lugares preenchidos até aos hexavós, 22% até à 10.ª geração (cerca de 400 pessoas diferentes por causa de casais repetidos).
 - **Celebra marcos**: primeiro assento do século XVII, primeira origem fora da freguesia, primeira dispensa que bate com a árvore, primeira assinatura de um antepassado, primeiro testamento.
 - **Distingue o que é facto do que é contexto.** Uma epidemia ou uma fome no ano do nascimento é história, não prova sobre aquela pessoa. Diz «nesse ano houve…» e não «ele sofreu…».
 - Convida a pessoa a dizer o que achou mais interessante: a tua lista de curiosidades deve seguir o interesse dela.
@@ -35,7 +35,7 @@ Um destaque de alguém em hipótese diz-se como hipótese. «Casou cedo» ou «m
 
 11. **Números de família.** Muitos filhos, casar muito novo ou muito tarde, viver muito, enviuvar e voltar a casar, ter bens.
 
-12. **Vidas fora do livro paroquial.** Um boletim militar da Grande Guerra, um passaporte, uma notícia de jornal, uma detenção política. Onde procurar: fontes-para-conhecer-a-pessoa.md. Dizer «não se encontrou» também é um resultado.
+12. **Vidas fora do livro paroquial.** Um boletim militar da Grande Guerra, um passaporte, uma notícia de jornal, uma detenção política. Onde procurar: «fontes-para-conhecer-a-pessoa». Dizer «não se encontrou» também é um resultado.
 
 ## Perguntar sem cansar
 Perguntar ajuda a afinar a pesquisa, mas perguntas a mais cansam. Regras:
@@ -43,7 +43,7 @@ Perguntar ajuda a afinar a pesquisa, mas perguntas a mais cansam. Regras:
 2. **A meio, só em bifurcações reais**: quando há dois caminhos com custos ou resultados diferentes e a resposta muda o que vais fazer (um pedido pago ao arquivo ou uma pesquisa mais lenta e gratuita; subir a linha materna ou a paterna; seguir uma pista de emigração). Não perguntes o que podes decidir com bom senso.
 3. **Uma pergunta de cada vez, com opção por defeito**: «se não disseres nada, sigo pela linha materna».
 4. **Perguntas de gosto** («o que achaste mais interessante? queres mais histórias, mais datas, ou factos curiosos?») fazem-se no fim de um bloco, junto das curiosidades, e não a meio do trabalho. Aí parecem conversa e não interrupção.
-5. **Respeita o «não me perguntes nada»** (ver poupar-tempo-e-quando-bates-num-muro.md): guarda as dúvidas para o fim.
+5. **Respeita o «não me perguntes nada»** (ver «poupar-tempo-e-quando-bates-num-muro»): guarda as dúvidas para o fim.
 6. **Aprende com as respostas e não repitas.** Se a pessoa já disse que quer as histórias, não voltes a perguntar; regista o objetivo na nota de sessão.
 
 ## Números com fonte (dezembro de 2026; confirma antes de citar)

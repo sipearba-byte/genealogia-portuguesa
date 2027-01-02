@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.75 — janeiro de 2027
+
+- Edição do diretório sem nomes de ficheiros, barras, moradas nem palavras que a revisão automática lê como comandos.
+
 ## 0.3.74 — janeiro de 2027
 
 - Guia novo para quem tem família da Ucrânia, Roménia, Moldávia, Índia, Nepal, Bangladesh, Paquistão ou China.

@@ -8,7 +8,7 @@ Usa quando uma ligação importa (filiação, identidade, ponte entre ramos). Es
 **Data da conclusão / revisão:**
 
 ## Evidência a favor
-| # | Fonte (livro, folha/imagem, data) | Nível (imagem / indice / transcricao / arvore) | Original ou derivado | Grupo de independência | O que diz (resumo) |
+| # | Fonte (livro, folha / imagem, data) | Nível (imagem / indice / transcricao / arvore) | Original ou derivado | Grupo de independência | O que diz (resumo) |
 |---|---|---|---|---|---|
 
 ## Evidência contra ou em conflito

@@ -2,7 +2,7 @@
 
 ## 1. Ponto de partida (não bloqueia: preenche o que souberes)
 - **Objetivo** (uma frase):
-- **Pessoa/casal alvo**, datas e lugares conhecidos:
+- **Pessoa / casal alvo**, datas e lugares conhecidos:
 - **O que já se sabe** e a fonte de cada coisa:
 - **O que não se sabe**:
 
@@ -12,7 +12,7 @@ Põe por ordem tudo o que um documento já diz sobre a pessoa e os próximos del
 |---|---|---|---|
 
 ## 2. Círculo FAN (família, associados, vizinhos)
-Padrinhos, testemunhas, vizinhos de sítio, quem assina com ele/ela, profissão. Reaparecem noutros assentos e resolvem homónimos.
+Padrinhos, testemunhas, vizinhos de sítio, quem assina com ele / ela, profissão. Reaparecem noutros assentos e resolvem homónimos.
 | Pessoa | Papel (padrinho, testemunha…) | Assento | Relação provável |
 |---|---|---|---|
 
@@ -23,10 +23,10 @@ Padrinhos, testemunhas, vizinhos de sítio, quem assina com ele/ela, profissão.
 4. Sala de leitura / pedidos
 
 ## 4. Registo de pesquisas
-Ligação para registo-de-pesquisas.md. Cada pesquisa: livro, intervalo, termos (com e sem acento), resultado, controlo.
+Ligação para «registo-de-pesquisas». Cada pesquisa: livro, intervalo, termos (com e sem acento), resultado, controlo.
 
 ## 5. Estado para retomar (atualiza no fim de cada sessão)
 - **Última coisa feita:**
-- **Livro/imagem onde parei:**
+- **Livro / imagem onde parei:**
 - **Próximo passo único:**
 - **Dúvidas abertas:**

@@ -7,7 +7,7 @@ Lições de uma árvore real com mais de mil pessoas na linha direta, depois de 
 **Hipótese** = ligação feita só por nomes, freguesia e datas, sem filho, avós, alcunha ou outro dado que a confirme. A pessoa fica na árvore, marcada, **fora da contagem firme**.
 
 - Mantém sempre separadas três contagens: **firmes** (Provado + Provável), **em dúvida** (há assento à vista, mas falta confirmar), **hipóteses** e **só em índice** (indice: catálogo, resumo ou transcrição, até se ver a imagem). Diz as quatro ao utilizador, nunca só a soma. Só as firmes entram na história como facto.
-- Os rótulos são os códigos de provas-e-organizacao.md: Provado = orig, Provável = prob, Em dúvida = duv, Hipótese = hip.
+- Os rótulos são os códigos de «provas-e-organizacao»: Provado = orig, Provável = prob, Em dúvida = duv, Hipótese = hip.
 - **Um conflito por resolver** (datas, nomes ou duas fontes que se contradizem) não deixa a ligação passar de Em dúvida.
 - Uma meta («chegar às mil») só se anuncia com assentos lidos. Se uma contagem inflacionada foi dada por engano, corrige-a logo e diz quanto era firme.
 - Padrinhos com os mesmos nomes dos pais **não são prova**: nomes comuns repetem-se por coincidência. Vale o padrinho com parentesco escrito («tio», «avô»).
@@ -77,20 +77,20 @@ Estas lições valem sem nomes. Num artefacto ou num ficheiro partilhável, não
 - O **apelido de um avô ou avó que reaparece nos netos** (não vale se já é o apelido do pai ou da mãe).
 - Os **nomes próprios e apelidos dos filhos comparados com os dos tios** já na árvore; os casamentos de irmãos, procurados por um apelido raro.
 - Um **batismo pode excluir o casal homónimo**: relê os motivos das ligações recusadas contra os batismos novos.
-- Variantes na pesquisa: um apelido no masculino e no feminino (Gramacho/Gramacha), Alves/Álvares; um apelido raro com dois nomes próprios, sem exigir os dois apelidos.
+- Variantes na pesquisa: um apelido no masculino e no feminino (Gramacho / Gramacha), Alves / Álvares; um apelido raro com dois nomes próprios, sem exigir os dois apelidos.
 - «Par único no índice» não é identificação.
 
 ## 11. Fontes que costumam escapar (Madeira; confirmar noutras regiões)
 
 - **Livro «sem imagem» no ABM**: num livro misto, procura a ficha irmã com a mesma cota (batismos, casamentos, óbitos); as imagens do livro inteiro podem estar só numa delas. Confirma abrindo.
-- **Róis de crismados** (série /005 da freguesia, muitas vezes dentro dos livros de batismos, 1575-1814): em alguns anos dão o filho com os pais. Servem de segundo assento, não provam a identidade do noivo. Vê também a imagem anterior.
+- **Róis de crismados** (série 005 da freguesia, muitas vezes dentro dos livros de batismos, 1575-1814): em alguns anos dão o filho com os pais. Servem de segundo assento, não provam a identidade do noivo. Vê também a imagem anterior.
 - **Índices manuscritos de batismos** (no fim do livro ou em filme do FamilySearch) dão segundo assento para muitos casais de uma vez.
 - **Óbitos com testamento** e **registos de testamentos** (Câmara ou Misericórdia): o catálogo e artigos do arquivo regional publicam cotas.
 - **Descrições de capelas e de inventários de órfãos** no catálogo: cruzam apelidos e relações; são índice.
 
 ## 12. Carregar a árvore em sites
 
-Exporta uma cópia: vivos das gerações próximas privados, sem colaterais sem datas, só o rótulo de certeza nas notas, e o original intacto. Não carregues hipóteses numa árvore mundial partilhada (Geni): espalham-se. O carregamento e a leitura nos sites que proíbem agentes de IA são da pessoa.
+Exporta uma cópia: vivos das gerações próximas privados, sem colaterais sem datas, só o rótulo de certeza nas notas, e o original intacto. Não carregues hipóteses numa árvore mundial partilhada (Geni): espalham-se. O carregamento e a leitura nos sites que proíbem assistentes de IA são da pessoa.
 
 ## 13. Rever antes de ler mais
 

@@ -1,4 +1,4 @@
-# Sessão [n.º] — [data]
+# Sessão [nº] — [data]
 
 ## Objetivo da sessão
 [Que pergunta ou ligação se queria resolver]
@@ -7,10 +7,10 @@
 Para cada um: o que diz, a citação, o grau de certeza.
 
 ### [Título curto do achado] — [orig / prob / duv]
-Livro: [título como no catálogo] · Imagem/folha: [n.º] · Data do assento: [data] · ID: [identificador, se houver]
+Livro: [título como no catálogo] · Imagem / folha: [nº] · Data do assento: [data] · ID: [identificador, se houver]
 > [transcrição do essencial do assento]
 
-O que muda na árvore: [pessoa/ligação acrescentada ou corrigida]
+O que muda na árvore: [pessoa / ligação acrescentada ou corrigida]
 
 ## Becos fechados (não repetir)
 | O que se procurou | Onde | Resultado | Porque pode ter falhado |

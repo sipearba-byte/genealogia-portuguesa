@@ -4,12 +4,12 @@ Lê isto quando a pessoa pede «guia-me», «passo a passo», quando traz achado
 
 ## 0. A ordem geral
 1. Os vivos (nomes, datas, terras, papéis em casa): os mais velhos primeiro, álbuns, caixas de papéis e o cemitério da terra. Os antepassados esperam; quem se lembra deles não.
-2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Passam para os arquivos distritais ou regionais os livros de óbitos com mais de 30 anos, de casamentos com mais de 50 e de nascimentos com mais de 100 (DL 324/2007, art. 15.º: só livros já informatizados, em lotes de cinco em cinco anos); o resto está na Conservatória do Registo Civil (certidão ao balcão ou em no portal Civil Online, paga). As transferências podem estar atrasadas: confirma onde está o livro.
+2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Passam para os arquivos distritais ou regionais os livros de óbitos com mais de 30 anos, de casamentos com mais de 50 e de nascimentos com mais de 100 (DL 324 / 2007, art. 15.º: só livros já informatizados, em lotes de cinco em cinco anos); o resto está na Conservatória do Registo Civil (certidão ao balcão ou em no portal Civil Online, paga). As transferências podem estar atrasadas: confirma onde está o livro.
 3. Livros paroquiais, antes de 1911. Quem nasceu em 1905 tem batismo na paróquia, não registo civil.
 
 **Do zero, sem anos nem freguesias:** começa pela tua própria certidão de nascimento (costuma nomear pais e avós) e pede a seguinte a partir dela, uma geração de cada vez. O arquivo distrital ou regional ajuda presencialmente a procurar; as cópias podem ser pagas. Num pedido de certidão diz o que sabes (nome, nomes dos pais, freguesia, ano aproximado), mesmo que falte parte, e pede a **cópia integral** do assento, que traz a filiação por extenso.
 
-**Poupar nas certidões:** em dezembro de 2026, a certidão custa 10 € online e 20 € em papel (portal da Justiça). O Regulamento Emolumentar (art. 18.º, n.º 7.3) prevê também a fotocópia **não certificada**, a 1 € por página, que chega para genealogia. Pergunta à conservatória se a faz para o assento que queres e se a envia por correio ou e-mail: não está confirmado que todas o façam.
+**Poupar nas certidões:** em dezembro de 2026, a certidão custa 10 € online e 20 € em papel (portal da Justiça). O Regulamento Emolumentar (art. 18.º, nº 7.3) prevê também a fotocópia **não certificada**, a 1 € por página, que chega para genealogia. Pergunta à conservatória se a faz para o assento que queres e se a envia por correio ou e-mail: não está confirmado que todas o façam.
 
 **Atalho:** o óbito ou o casamento civil de alguém nascido antes de 1911, mas que casou ou morreu depois, pode dar os pais e a naturalidade. É muitas vezes mais barato do que procurar o batismo.
 
@@ -20,7 +20,7 @@ Depois de saber quem são os bisavós, segue os irmãos dos avós e os filhos de
 - Pede para ver os álbuns, mesmo quando dizem que «não há nada de interessante».
 - Fotografa em casa deles e pergunta logo **quem é quem**; anota os nomes por posição.
 - Não fiques com os originais: fotografa, ajuda a acondicionar e pede que os passem a um descendente.
-- O que é de vivos fica privado (ver privacidade-e-etica.md).
+- O que é de vivos fica privado (ver «privacidade-e-etica»).
 
 ## 1. O ciclo de cada geração
 Para subir de uma pessoa para os pais dela, repete sempre os mesmos passos:
@@ -59,8 +59,8 @@ Cada ligação precisa de um facto que a diga: no texto desse facto escreve a re
 ## 3. Arrumar material já acumulado
 Não passes tudo a limpo de uma vez. Por esta ordem:
 
-1. **Uma pasta com três coisas**: a árvore num só sítio, imagens/ e as notas. A árvore pode ser o arvore.json (que tu preenches e verificas por ela), uma folha de cálculo (colunas: pessoa, pai, mãe, grau, fonte) ou um programa como o Gramps (gratuito). Não obrigues um amador a editar ficheiros ou correr scripts.
-2. **Nome das imagens**: ano, tipo de assento, pessoa, freguesia e número da imagem (ex.: 1884, casamento, João Teste, São Exemplo, imagem 57). Captura sem livro nem número de imagem vai para imagens/por-identificar/.
+1. **Uma pasta com três coisas**: a árvore num só sítio, imagens e as notas. A árvore pode ser o arvore em JSON (que tu preenches e verificas por ela), uma folha de cálculo (colunas: pessoa, pai, mãe, grau, fonte) ou um programa como o Gramps (gratuito). Não obrigues um amador a editar ficheiros ou correr scripts.
+2. **Nome das imagens**: ano, tipo de assento, pessoa, freguesia e número da imagem (ex.: 1884, casamento, João Teste, São Exemplo, imagem 57). Captura sem livro nem número de imagem vai para imagens / por-identificar.
 3. **Começa pela linha direta**, de ti para cima, uma geração de cada vez. Para cada ligação pergunta: «que documento diz isto e onde está?». Sem resposta, fica hip.
 4. **Os cadernos não se deitam fora**: numera-os e cita a página em notas.
 5. **Colaterais depois.** Termina a sessão com três próximos alvos escritos.
@@ -129,9 +129,9 @@ Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada 
 - **Pesa os elos antes de escolher o alvo.** Numa árvore grande, poucos elos fracos seguram muita gente: no caso real, 15 ligações em dúvida seguravam 61% dos antepassados. A ferramenta de elos fracos lista cada ligação indice, hip ou duv com o número de antepassados que se perdiam se ela caísse. Prova primeiro as do topo e, a cada atualização, diz o total e quantos dependem de elos fracos.
 - **Regista os negativos:** o livro, o intervalo de anos ou de imagens e a freguesia já lidos sem resultado, para ninguém os repetir.
 - **Procura o índice do próprio livro.** Muitos livros paroquiais têm índice manuscrito no fim. Lê-o antes de varrer o corpo, e confirma depois o assento na imagem.
-- **Ordem por elo:** casamento do casal → batismos dos filhos (o mais velho primeiro) → casamento dos pais, 25 anos (±5) antes → margens do assento → só depois fontes não paroquiais. Ver madeira-abm-por-endereco.md para a Madeira.
+- **Ordem por elo:** casamento do casal → batismos dos filhos (o mais velho primeiro) → casamento dos pais, 25 anos (±5) antes → margens do assento → só depois fontes não paroquiais. Ver «madeira-abm-por-endereco» para a Madeira.
 - **Para cada irmão que desaparece**, procura passaportes e certidões no estrangeiro: dão pais e pistas.
-- **Ficha de variantes de nome** por pessoa (Manoel/Manuel, Fonseca/Fontes), cada uma com a fonte. A mulher não muda de apelido ao casar; os filhos herdam o do pai ou o da mãe, sem regra fixa.
+- **Ficha de variantes de nome** por pessoa (Manoel / Manuel, Fonseca / Fontes), cada uma com a fonte. A mulher não muda de apelido ao casar; os filhos herdam o do pai ou o da mãe, sem regra fixa.
 - **Rótulos honestos nas notas:** uma nota não pode contradizer o grau (já se viu «Provável» com a nota «Em dúvida»). Separa «Provado pela imagem» de «só índice».
 - **Ramos em espera** (uma árvore de terceiros que talvez seja verdadeira, uma pista forte sem assento) ficam num ficheiro e numa nota, **nunca como pessoas ligadas** e fora da contagem.
 - **Vários leitores ao mesmo tempo:** cada um com um livro, no máximo dois no arquivo e três no FamilySearch. Pede-lhes que confirmem que o zoom devolve imagem (armadilha 51), que anotem só o lido e que deixem o número da imagem e da descrição. Quem coordena confirma antes de mexer na árvore.
@@ -148,7 +148,7 @@ Lições de um teste num caso real, feito de raiz a partir de dois nomes.
 - **Inventários, órfãos e capelas:** procura pelo nome de cada membro do casal. Os resumos podem dar datas aproximadas de morte, irmãos que faltavam e uma ligação entre gerações. Para provar, lê ou pede o processo.
 - **Elos fracos cedo:** corre a procura de elos fracos (a ferramenta de elos fracos) logo que a árvore tenha umas gerações, e de novo sempre que cresça muito. No teste, mais de cem antepassados dependiam de um só resumo do catálogo, e duas imagens resolveram.
 - **Irmãos, sem juntar homónimos:** exige o nome igual e uma janela de anos, e salta casais de nomes muito comuns. Um «irmão» com o mesmo primeiro nome e um ano de nascimento ao lado do ano estimado pela idade é quase sempre o próprio antepassado. Procura também meios-irmãos, pelos pais que casaram duas vezes.
-- **Casamentos antigos:** títulos do género «noivo c.c. noiva» permitem achar o casamento dos pais; confirma sempre na imagem e com o casamento seguinte, que nomeie os avós.
+- **Casamentos antigos:** títulos do género «noivo cc. noiva» permitem achar o casamento dos pais; confirma sempre na imagem e com o casamento seguinte, que nomeie os avós.
 - **Certidões copiadas** no livro da freguesia do noivo e batismos que escrevem os quatro avós sobem várias pessoas de uma imagem: procura-os primeiro.
 - **Só se sabe o nome dos pais vivos:** ainda não dá para procurar os avós. Pede primeiro a certidão de nascimento (cópia integral) da própria pessoa, ou do pai e da mãe: é aí que aparecem os nomes dos avós. Só depois procura os casamentos deles.
 - **Passaportes e processos achados só por nomes** dão quase sempre homónimos.

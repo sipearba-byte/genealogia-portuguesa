@@ -1,6 +1,6 @@
 # França, Suíça, Luxemburgo, Canadá e África do Sul
 
-Para quem tem um antepassado que viveu ou nasceu num destes países. Lê primeiro familia-fora-de-portugal.md. Fontes oficiais vistas a 2 de janeiro de 2027: **(v)** confirmado, **(c)** a confirmar antes de usar. Boa parte desta emigração é recente: as pessoas vivas não se publicam, e muitos documentos só a própria pessoa ou os herdeiros os obtêm. Começa pelos papéis de casa.
+Para quem tem um antepassado que viveu ou nasceu num destes países. Lê primeiro «familia-fora-de-portugal». Fontes oficiais vistas a 2 de janeiro de 2027: **(v)** confirmado, **(c)** a confirmar antes de usar. Boa parte desta emigração é recente: as pessoas vivas não se publicam, e muitos documentos só a própria pessoa ou os herdeiros os obtêm. Começa pelos papéis de casa.
 
 ## França
 - **Registo civil** (desde 1792): nascimentos e casamentos abrem ao fim de 75 anos; os óbitos podem consultar-se de imediato. Nos arquivos departamentais ou municipais; os mais recentes na mairie (v). As tabelas decenais servem de índice (v).

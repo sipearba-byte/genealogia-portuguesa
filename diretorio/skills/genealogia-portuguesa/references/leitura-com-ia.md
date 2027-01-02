@@ -9,7 +9,7 @@
 - Em manuscritos ingleses dos sécs. XVIII–XIX, os modelos multimodais de topo já leem melhor do que o reconhecimento especializado (erros de 1–5% por carácter). O erro mais comum (~60%) é a **normalização**: o modelo escreve a forma mais provável em vez da que está no papel. Nomes e números são uma minoria dos erros — mas são os que importam.
 - O erro inverso também existe: o modelo **inventa arcaísmos** que não estão na fonte.
 - **Pedir ao mesmo modelo que se corrija não ajuda**, e corrigir só a partir do texto (sem a imagem) pode piorar.
-- O que mais ajuda é **comparar leituras de modelos de famílias diferentes** e rever só onde discordam: num estudo em inglês, as divergências cobriram ~4% do texto e apanharam ~3/4 dos erros restantes.
+- O que mais ajuda é **comparar leituras de modelos de famílias diferentes** e rever só onde discordam: num estudo em inglês, as divergências cobriram ~4% do texto e apanharam ~3 / 4 dos erros restantes.
 - A transcrição automática do FamilySearch (texto completo) tem erros; o próprio FamilySearch manda verificar a imagem. Também troca papéis: num assento açoriano, deu à criança os pais da madrinha (relato de utilizadores). Usa-a só para encontrar o assento.
 - **Quando duas ou três leituras concordam, podem estar todas erradas.** No estudo de 2026 com três modelos, cerca de 33 erros passaram por todos porque todos leram o mesmo errado. A concordância diminui a revisão, não a dispensa nos nomes, datas, pais e padrinhos.
 - Os modelos têm enviesamento para o inglês: os números ingleses não se transferem diretamente para um pároco rural de 1640.
@@ -21,7 +21,7 @@
 3. **Segunda leitura cega**: outro modelo, de outra família (ou o modelo do Transkribus como testemunha não-IA), sem ver a primeira leitura.
 4. **Comparar** (a ferramenta de comparação de leituras) e rever à vista só as divergências — e **sempre** nomes, datas e números, mesmo quando concordam.
 5. **Expandir abreviaturas** com um glossário, guardando as duas formas (Glz → Gonçalves). Nunca normalizar apelidos.
-6. **Extrair** para o esquema fixo do tipo de assento (templates/assento.json), com o trecho de origem em cada campo.
+6. **Extrair** para o esquema fixo do tipo de assento («assento»), com o trecho de origem em cada campo.
 7. **Verificar**: campos obrigatórios presentes (ex.: batismo sem pai nem nota de "pais incógnitos" → suspeito), datas coerentes com o livro e com os assentos vizinhos, nenhum nome copiado do assento ao lado.
 8. Marca o facto com nivel: "transcricao" até alguém confirmar na imagem; aí passa a imagem.
 
@@ -31,7 +31,7 @@ Os modelos reduzem as imagens grandes antes de as ver. Nos modelos Claude recent
 
 - Corta a página em pedaços com uma faixa repetida e lê-os no tamanho original (um programa próprio). Para modelos antigos, usa o limite de 1568.
 - Num teste em três páginas da Inquisição, legíveis, o mesmo modelo errou 1,7, 2,6 e 4,6 letras em 100 com a página inteira e 1,2, 2,4 e 3,8 com duas tiras. O ganho é pequeno e gasta o dobro das imagens: vale a pena em páginas grandes ou de letra miúda.
-- Descarregar o original é sempre melhor do que ampliar uma imagem pequena.
+- Guardar o original é sempre melhor do que ampliar uma imagem pequena.
 
 ## Piloto por livro
 
@@ -45,7 +45,7 @@ Antes de processar um livro inteiro: 10–20 assentos lidos à vista por uma pes
 
 ## Divulgação
 
-Quando partilhares, diz que a transcrição foi proposta por IA e verificada — ver privacidade-e-etica.md.
+Quando partilhares, diz que a transcrição foi proposta por IA e verificada — ver «privacidade-e-etica».
 
 ## Quando a imagem não aparece
 Se a captura diz que a imagem foi removida, está em branco ou o zoom devolve só o fundo, **não há leitura**: qualquer texto que o modelo produza é invenção. Confirma que a imagem existe antes de ler, faz um zoom por imagem e apaga as notas escritas a partir de capturas vazias. Ver armadilha 51.

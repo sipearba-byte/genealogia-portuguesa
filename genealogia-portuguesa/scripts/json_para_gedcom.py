@@ -212,8 +212,16 @@ def main():
                 out.append(f"1 FAMS {f_id}")
             continue
         nome = p.get("nome", "?").replace("/", "-")  # no GEDCOM a barra marca o apelido
-        proprio, apelido = separar_nome(nome, p.get("apelido"))
+        # «王秀英 (Wang Xiuying)»: o que está entre parênteses é outra forma do nome, não um apelido
+        m = re.fullmatch(r"(.*?)\s*\(([^()]+)\)\s*", nome)
+        nome, outro = (m.group(1), m.group(2).strip()) if m and m.group(1) else (nome, None)
+        if not p.get("apelido") and re.fullmatch("[\u4e00-\u9fff]{2,4}", nome):
+            proprio, apelido = nome[1:], nome[0]  # em chinês o apelido vem primeiro
+        else:
+            proprio, apelido = separar_nome(nome, p.get("apelido"))
         out.append(_esc(f"1 NAME {proprio} /{apelido}/" if apelido else f"1 NAME {nome}"))
+        if outro:
+            out += [_esc(f"1 NAME {outro}"), "2 TYPE aka"]
         if p.get("sexo") in ("M", "F"):
             out.append(f"1 SEX {p['sexo']}")
         for tag, campo in (("BIRT", "nascimento"), ("DEAT", "obito")):

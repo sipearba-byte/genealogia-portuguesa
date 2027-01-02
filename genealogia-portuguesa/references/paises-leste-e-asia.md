@@ -2,6 +2,8 @@
 
 Para quem vive em Portugal e tem família destes países, que estão entre as maiores comunidades estrangeiras ou de imigração crescente. Fontes vistas a 2 de janeiro de 2027: **(v)** confirmado na fonte oficial, **(c)** a confirmar. A imigração é recente: os primeiros passos são perguntar aos mais velhos e fotografar documentos, escrevendo cada nome **no alfabeto original** e em latino. As pessoas vivas não se publicam.
 
+Um nome em cirílico aparece escrito de formas diferentes conforme o país que o passou a latino (Shevchenko, Chevtchenko, Szewczenko): procura por todas. Para as obter há `scripts/grafias.py "Шевченко"`.
+
 ## Ucrânia
 - Os livros do registo civil ficam 75 anos nas conservatórias (ДРАЦС) e depois passam para o arquivo estatal da região (v). Ao arquivo pede-se uma certidão de arquivo (*arkhivna dovidka*), com nome, data e localidade; a resposta demora até 30 ou 45 dias (v).
 - Os arquivos estatais têm livros paroquiais digitalizados em linha; o arquivo central de Kiev tem os dos séculos XVIII a XX (v). Descobre primeiro a que província a aldeia pertencia na data: Kiev, Lviv (Galícia), Chernivtsi (Bucovina) guardam coisas diferentes (c).

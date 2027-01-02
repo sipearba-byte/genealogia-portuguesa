@@ -3,6 +3,8 @@
 ## 0.3.74 — janeiro de 2027
 
 - Guia novo para quem tem família da Ucrânia, Roménia, Moldávia, Índia, Nepal, Bangladesh, Paquistão ou China.
+- `grafias.py` passa nomes em cirílico às grafias inglesa, francesa, alemã e polaca.
+- GEDCOM: um nome entre parênteses deixa de virar apelido, e nos nomes em chinês o apelido é o primeiro carácter.
 
 ## 0.3.73 — janeiro de 2027
 

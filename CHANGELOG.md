@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.76 — janeiro de 2027
+
+- Madeira: a Travessa passa a ser pesquisada pela pessoa, não pela IA — o `robots.txt` do sítio proíbe a todos os agentes os caminhos que a referência ensinava a ler.
+- Um item do Archeevo sem imagem (ou que pede sessão iniciada) pode na mesma ler-se pelo livro, indo ao fólio da «Localização física».
+- Três lições novas: os códigos de margem «Bol. n.º …/… C/N à Cons. …», um marido que toma o apelido da mulher, e o reconhecimento da família depois de lhe mostrarmos os nomes.
+- Arrumada uma secção repetida no registo de alterações.
+
 ## 0.3.75 — janeiro de 2027
 
 - Edição do diretório sem nomes de ficheiros, barras, moradas nem palavras que a revisão automática lê como comandos.
@@ -22,14 +29,6 @@
 ## 0.3.71 — janeiro de 2027
 
 - ADN: nova tabela «Que teste fazer», por objetivo, com preços de 1 de janeiro de 2027, o que precisa de subscrição, que ficheiros passam de um sítio para outro e cuidados ao ativar o kit.
-
-## 0.3.70 — janeiro de 2027
-
-- Árvore com desenho novo: abre centrada, cartões maiores com lugar, retrato e ano de casamento, poucos botões.
-- Novos na mesma página: leque, mistérios da família e modo história em ecrã inteiro.
-- Árvores com milhares de pessoas geram-se em segundos em vez de minutos.
-- O mapa dos lugares ganhou uma barra do tempo.
-- Guias novos: procurar primeiro em casa, antepassados galegos, família vinda das ex-colónias.
 
 ## 0.3.70 — janeiro de 2027
 

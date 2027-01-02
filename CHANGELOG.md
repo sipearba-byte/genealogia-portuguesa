@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.72 — janeiro de 2027
+
+- Genealogia europeia: novo módulo da Noruega (livros paroquiais, censos, emigração, nomes e prazos de acesso), com fontes do Nasjonalarkivet e do Digitalarkivet.
+
 ## 0.3.71 — janeiro de 2027
 
 - ADN: nova tabela «Que teste fazer», por objetivo, com preços de 1 de janeiro de 2027, o que precisa de subscrição, que ficheiros passam de um sítio para outro e cuidados ao ativar o kit.
